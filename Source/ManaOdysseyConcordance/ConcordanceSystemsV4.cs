@@ -335,7 +335,8 @@ namespace ManaOdysseyConcordance
                 if (bankDebtSilver > 1500f)
                 {
                     AddLog($"Просрочка перед Магическим банком ({bankDebtSilver:F0} серебра) — розыск Совета вырос!");
-                    GameComponent_Notoriety.Raise(null, 0.35f, "Magic bank debt");
+                    Pawn debtor = Find.CurrentMap?.mapPawns?.FreeColonistsSpawned?.FirstOrDefault();
+                    if (debtor != null) GameComponent_Notoriety.Raise(debtor, 0.35f, "Magic bank debt");
                 }
             }
 

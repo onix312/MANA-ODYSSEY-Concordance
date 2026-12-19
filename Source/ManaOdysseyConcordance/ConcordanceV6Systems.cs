@@ -209,7 +209,8 @@ namespace ManaOdysseyConcordance
             if (shadyBetray)
             {
                 orderSyndicate = Mathf.Clamp(orderSyndicate + 8f, 0f, 100f);
-                GameComponent_Notoriety.Raise(null, 0.5f, "Syndicate betrayal");
+                Pawn scapegoat = Find.CurrentMap?.mapPawns?.FreeColonistsSpawned?.FirstOrDefault();
+                if (scapegoat != null) GameComponent_Notoriety.Raise(scapegoat, 0.5f, "Syndicate betrayal");
                 GameComponent_ConcordanceV4.Self?.AddLog($"Дело «{c.title}» тайно продано Чёрному Синдикату (+{pay} сер., +0.5 зв.).");
             }
             else
