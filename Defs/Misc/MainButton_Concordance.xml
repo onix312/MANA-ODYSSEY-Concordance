@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <MainButtonDef>
+    <defName>MOC_MainTab_Concordance</defName>
+    <label>concordance</label>
+    <description>Inspect licensed/illegal mages, active oaths, recoil status, rune contours, mirrors, and faction Word Reputation.</description>
+    <tabWindowClass>ManaOdysseyConcordance.MainTabWindow_Concordance</tabWindowClass>
+    <order>88</order>
+    <minimized>false</minimized>
+  </MainButtonDef>
+
+</Defs>

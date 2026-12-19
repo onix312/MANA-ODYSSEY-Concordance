@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Chronicle</defName>
+    <affinity>Chronicle</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Archive</li>
+      <li>Tactics</li>
+      <li>Heritage</li>
+    </nav>
+    <nodes>
+      <li><id>studypulse</id><spell>MOC_Spell_Chronicle_StudyPulse</spell><pos>-320,-240</pos></li>
+      <li><id>readfoe</id><spell>MOC_Spell_Chronicle_ReadFoe</spell><pos>0,-240</pos></li>
+      <li><id>recalllesson</id><spell>MOC_Spell_Chronicle_RecallLesson</spell><pos>320,-840</pos></li>
+      <li><id>p_battleorder</id><passive>Small</passive><path>Tactics</path><pos>0,-610</pos><effects><li><stat>Area</stat><value>12</value></li></effects></li>
+      <li><id>battleorder</id><spell>MOC_Spell_Chronicle_BattleOrder</spell><pos>0,-840</pos></li>
+      <li><id>p_erasetrauma</id><passive>Small</passive><path>Archive</path><pos>-320,-1190</pos><effects><li><stat>Cooldown</stat><value>-10</value></li></effects></li>
+      <li><id>erasetrauma</id><spell>MOC_Spell_Chronicle_EraseTrauma</spell><pos>-320,-1420</pos></li>
+      <li><id>p_grandseminar</id><passive>Notable</passive><label>heritage focus</label><path>Heritage</path><pos>320,-1750</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
+      <li><id>grandseminar</id><spell>MOC_Spell_Chronicle_GrandSeminar</spell><pos>320,-1980</pos></li>
+      <li><id>p_codexinduction</id><passive>Notable</passive><label>heritage focus</label><path>Heritage</path><pos>320,-2310</pos><effects><li><stat>Cost</stat><value>-15</value></li></effects></li>
+      <li><id>codexinduction</id><spell>MOC_Spell_Chronicle_CodexInduction</spell><pos>320,-2540</pos></li>
+      <li><id>p_livingarchive</id><passive>Small</passive><path>Archive</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>22</value></li></effects></li>
+      <li><id>livingarchive</id><spell>MOC_Spell_Chronicle_LivingArchive</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>chronicle concordance</label><path>Tactics</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+    </nodes>
+    <links>
+      <li>core studypulse</li>
+      <li>core readfoe</li>
+      <li>core recalllesson</li>
+      <li>readfoe p_battleorder</li>
+      <li>p_battleorder battleorder</li>
+      <li>studypulse p_erasetrauma</li>
+      <li>p_erasetrauma erasetrauma</li>
+      <li>recalllesson p_grandseminar</li>
+      <li>p_grandseminar grandseminar</li>
+      <li>grandseminar p_codexinduction</li>
+      <li>p_codexinduction codexinduction</li>
+      <li>erasetrauma p_livingarchive</li>
+      <li>p_livingarchive livingarchive</li>
+      <li>battleorder ks_mastery</li>
+      <li>codexinduction ks_mastery</li>
+      <li>ks_mastery livingarchive</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

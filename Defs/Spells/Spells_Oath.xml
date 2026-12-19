@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_VowOfMercy</defName>
+    <label>vow of mercy</label>
+    <description>Converts the caster's damaging strikes into non-lethal anesthetic stuns.</description>
+    <affinity>Oath</affinity>
+    <path>Mercy</path>
+    <tier>Novice</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Light_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Hediff"><at>Caster</at><hediff>MOC_VowOfMercy</hediff><duration>60</duration><byLevel>true</byLevel></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_BannerUnity</defName>
+    <label>banner of unity</label>
+    <description>Rallies nearby colonists with faster speed, aim, and nerve.</description>
+    <affinity>Oath</affinity>
+    <path>Crown</path>
+    <tier>Adept</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Light_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Hediff"><at>Caster</at><hediff>MOC_BannerUnity</hediff><duration>55</duration><radius>10</radius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_TruceSilence</defName>
+    <label>seal of silence</label>
+    <description>Silences a hostile mage or agitator, crippling psychic sensitivity.</description>
+    <affinity>Oath</affinity>
+    <path>Mercy</path>
+    <tier>Expert</tier>
+    <target>Pawn</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Light_Cast_Expert</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Enemies</who>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Hediff"><hediff>MOC_TruceSilence</hediff><duration>28</duration><byLevel>true</byLevel></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_CounterNull</defName>
+    <label>lawbreaker's purge</label>
+    <description>Strips active curses and hostile magical buffs in a golden flash.</description>
+    <affinity>Oath</affinity>
+    <path>Crown</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li><fx>MO_Light_Cast_Saint</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Nullify"><radius>7</radius><curses>true</curses><buffs>true</buffs><flights>true</flights></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_ApprenticeAwaken</defName>
+    <label>mentor's induction</label>
+    <description>LEGALLY awakens a non-mage colonist into a licensed mage with +2 bonus spell points and reduced Council heat!</description>
+    <affinity>Oath</affinity>
+    <path>Induction</path>
+    <tier>King</tier>
+    <target>Pawn</target>
+    <range>10</range>
+    <steps>
+      <li><fx>MO_Light_Cast_King</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Allies</who>
+      <mana>75</mana>
+      <cooldown>18.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ApprenticeAwaken"><bonusPoints>2</bonusPoints><heatReduction>0.30</heatReduction></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_TrialByLaw</defName>
+    <label>trial by law</label>
+    <description>Strips weapons, binds, and silences hostiles breaking the peace.</description>
+    <affinity>Oath</affinity>
+    <path>Crown</path>
+    <tier>Emperor</tier>
+    <target>Cell</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Light_Cast_Emperor</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>115</mana>
+      <cooldown>28.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_NonLethalSedate"><radius>10</radius><severity>0.68</severity><disarm>true</disarm><markCapture>true</markCapture></li><li Class="ManaOdyssey.SpellEffect_Nullify"><radius>10</radius><buffs>true</buffs><flights>true</flights></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_ConcordantMandate</defName>
+    <label>concordant mandate</label>
+    <description>Supreme decree: enforces non-lethal amnesty on foes, shields all colonists, and may legally awaken dormant potential.</description>
+    <affinity>Oath</affinity>
+    <path>Induction</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Light_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>190</mana>
+      <cooldown>65.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceMandate"><at>Caster</at><radius>20</radius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+</Defs>

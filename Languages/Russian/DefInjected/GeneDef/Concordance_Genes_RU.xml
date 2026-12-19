@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MO_Gene_Restraint.label>стихия: оковы</MO_Gene_Restraint.label>
+  <MO_Gene_Bastion.label>стихия: бастион</MO_Gene_Bastion.label>
+  <MO_Gene_Alchemy.label>стихия: алхимия</MO_Gene_Alchemy.label>
+  <MO_Gene_Gravity.label>стихия: гравитация</MO_Gene_Gravity.label>
+  <MO_Gene_Mirage.label>стихия: мираж</MO_Gene_Mirage.label>
+  <MO_Gene_Runes.label>стихия: руны</MO_Gene_Runes.label>
+  <MO_Gene_Tether.label>стихия: нити</MO_Gene_Tether.label>
+  <MO_Gene_Dream.label>стихия: сон</MO_Gene_Dream.label>
+  <MO_Gene_Oath.label>стихия: обет</MO_Gene_Oath.label>
+  <MO_Gene_Rift.label>стихия: разлом</MO_Gene_Rift.label>
+  <MO_Gene_Magnetism.label>стихия: магнетизм</MO_Gene_Magnetism.label>
+  <MO_Gene_Weather.label>стихия: погода</MO_Gene_Weather.label>
+  <MO_Gene_Chronicle.label>стихия: летопись</MO_Gene_Chronicle.label>
+  <MO_Gene_Beastcraft.label>стихия: звероводство</MO_Gene_Beastcraft.label>
+  <MO_Gene_Astral.label>стихия: астрал</MO_Gene_Astral.label>
+  <MO_Gene_Sanctum.label>стихия: святилище</MO_Gene_Sanctum.label>
+  <MOC_Gene_RecoilResistant.label>стойкость к отдаче</MOC_Gene_RecoilResistant.label>
+  <MOC_Gene_QuietAura.label>тихая аура</MOC_Gene_QuietAura.label>
+  <MOC_Gene_MercifulSoul.label>милосердная душа</MOC_Gene_MercifulSoul.label>
+  <MOC_Gene_LucidSleeper.label>ясный сон</MOC_Gene_LucidSleeper.label>
+  <MOC_Gene_PsyManaLink.label>пси-мана симбиоз</MOC_Gene_PsyManaLink.label>
+  <MOC_Gene_RecoilResistant.description>Снижает последствия мана-отдачи, ускоряет восстановление ядра и помогает терпеть боль.</MOC_Gene_RecoilResistant.description>
+  <MOC_Gene_QuietAura.description>Глушит фоновое излучение маны, снижая обнаружение Советом Магов на 28%.</MOC_Gene_QuietAura.description>
+  <MOC_Gene_MercifulSoul.description>Усиливает переговоры и ремесло плена, помогая сдавать врагов без кровопролития.</MOC_Gene_MercifulSoul.description>
+  <MOC_Gene_LucidSleeper.description>Ускоряет восстановление во сне и защищает разум от ночных кошмаров.</MOC_Gene_LucidSleeper.description>
+  <MOC_Gene_PsyManaLink.description>Связывает пси-концентрацию Royalty с резервом и регенерацией маны.</MOC_Gene_PsyManaLink.description>
+  <MO_Gene_Warden.label>ветка: железный тюремщик</MO_Gene_Warden.label>
+  <MO_Gene_Diplomat.label>ветка: серебряный посол</MO_Gene_Diplomat.label>
+  <MO_Gene_Escort.label>ветка: конвоир</MO_Gene_Escort.label>
+  <MO_Gene_Citadel.label>ветка: живая цитадель</MO_Gene_Citadel.label>
+  <MO_Gene_Breacher.label>ветка: осадный лом</MO_Gene_Breacher.label>
+  <MO_Gene_AegisWard.label>ветка: бронещит</MO_Gene_AegisWard.label>
+  <MO_Gene_Venom.label>ветка: змейный яд</MO_Gene_Venom.label>
+  <MO_Gene_Apothecary.label>ветка: фармацевт</MO_Gene_Apothecary.label>
+  <MO_Gene_Glassblower.label>ветка: стеклодув</MO_Gene_Glassblower.label>
+  <MO_Gene_Singularity.label>ветка: чёрный колодец</MO_Gene_Singularity.label>
+  <MO_Gene_Weightless.label>ветка: невесомость</MO_Gene_Weightless.label>
+  <MO_Gene_Press.label>ветка: грави-пресс</MO_Gene_Press.label>
+  <MO_Gene_Prism.label>ветка: призма</MO_Gene_Prism.label>
+  <MO_Gene_ShadeStep.label>ветка: тень</MO_Gene_ShadeStep.label>
+  <MO_Gene_Helios.label>ветка: световод</MO_Gene_Helios.label>
+  <MO_Gene_PyroGlyph.label>ветка: огненный рунник</MO_Gene_PyroGlyph.label>
+  <MO_Gene_EngineerRune.label>ветка: рунный инженер</MO_Gene_EngineerRune.label>
+  <MO_Gene_MendRune.label>ветка: лекарь-руна</MO_Gene_MendRune.label>
+  <MO_Gene_BloodCord.label>ветка: алая нить</MO_Gene_BloodCord.label>
+  <MO_Gene_ManaStream.label>ветка: поток маны</MO_Gene_ManaStream.label>
+  <MO_Gene_SoulStitch.label>ветка: стежок души</MO_Gene_SoulStitch.label>
+  <MO_Gene_NightTerror.label>ветка: кошмар наяву</MO_Gene_NightTerror.label>
+  <MO_Gene_Lucid.label>ветка: ясная грёза</MO_Gene_Lucid.label>
+  <MO_Gene_Lullaby.label>ветка: колыбельная</MO_Gene_Lullaby.label>
+  <MO_Gene_InquisitorOath.label>ветка: суд клятвы</MO_Gene_InquisitorOath.label>
+  <MO_Gene_MercyOath.label>ветка: клятва милосердия</MO_Gene_MercyOath.label>
+  <MO_Gene_CharterOath.label>ветка: хартия</MO_Gene_CharterOath.label>
+  <MO_Gene_VoidTear.label>ветка: рваный разлом</MO_Gene_VoidTear.label>
+  <MO_Gene_Pocket.label>ветка: карман пространства</MO_Gene_Pocket.label>
+  <MO_Gene_Doorway.label>ветка: врата</MO_Gene_Doorway.label>
+  <MO_Gene_Railgun.label>ветка: рельсотрон</MO_Gene_Railgun.label>
+  <MO_Gene_EmpStorm.label>ветка: эми-охотник</MO_Gene_EmpStorm.label>
+  <MO_Gene_ForgeMag.label>ветка: ферро-кузнец</MO_Gene_ForgeMag.label>
+  <MO_Gene_Blizzard.label>ветка: буран</MO_Gene_Blizzard.label>
+  <MO_Gene_Monsoon.label>ветка: муссон</MO_Gene_Monsoon.label>
+  <MO_Gene_Cyclone.label>ветка: смерч</MO_Gene_Cyclone.label>
+  <MO_Gene_Archivist.label>ветка: архивариус</MO_Gene_Archivist.label>
+  <MO_Gene_Strategist.label>ветка: полководец</MO_Gene_Strategist.label>
+  <MO_Gene_Confessor.label>ветка: исповедник</MO_Gene_Confessor.label>
+  <MO_Gene_AlphaPack.label>ветка: вожак стаи</MO_Gene_AlphaPack.label>
+  <MO_Gene_Shepherd.label>ветка: пастырь</MO_Gene_Shepherd.label>
+  <MO_Gene_Whisperer.label>ветка: укротитель</MO_Gene_Whisperer.label>
+  <MO_Gene_Pulsar.label>ветка: пульсар</MO_Gene_Pulsar.label>
+  <MO_Gene_Nebula.label>ветка: туманность</MO_Gene_Nebula.label>
+  <MO_Gene_Sail.label>ветка: орбитальный парус</MO_Gene_Sail.label>
+  <MO_Gene_InquisitionLight.label>ветка: инквизиция</MO_Gene_InquisitionLight.label>
+  <MO_Gene_Monastery.label>ветка: монастырь</MO_Gene_Monastery.label>
+  <MO_Gene_Exorcist.label>ветка: экзорцист</MO_Gene_Exorcist.label>
+  <MO_Gene_Steam.label>стихия: пар</MO_Gene_Steam.label>
+  <MO_Gene_Ink.label>стихия: каллиграфия</MO_Gene_Ink.label>
+  <MO_Gene_Geyser.label>ветка: белый гейзер</MO_Gene_Geyser.label>
+  <MO_Gene_Sauna.label>ветка: тёплая баня</MO_Gene_Sauna.label>
+  <MO_Gene_Piston.label>ветка: поршень</MO_Gene_Piston.label>
+  <MO_Gene_Scrollsmith.label>ветка: свиточник</MO_Gene_Scrollsmith.label>
+  <MO_Gene_Tattooist.label>ветка: мастер тату</MO_Gene_Tattooist.label>
+  <MO_Gene_CovenantInk.label>ветка: золотая печать</MO_Gene_CovenantInk.label>
+</LanguageData>

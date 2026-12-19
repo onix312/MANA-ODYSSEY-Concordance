@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 10 Concordance Affinity Crystals + Cruicible Attunement Recipes -->
+  <ThingDef ParentName="ResourceBase">
+    <defName>MO_ManaCrystal_Restraint</defName>
+    <label>restraint crystal</label>
+    <description>A mana crystal attuned to Restraint by a restraint mage at a mana crucible.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Restraint</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases><MarketValue>45</MarketValue><Mass>0.1</Mass></statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Restraint</defName>
+    <label>attune restraint crystal</label>
+    <description>Attune a mana crystal to Restraint. Requires a Restraint mage.</description>
+    <jobString>Attuning a restraint crystal.</jobString>
+    <workAmount>600</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li></thingDefs></fixedIngredientFilter>
+    <products><MO_ManaCrystal_Restraint>1</MO_ManaCrystal_Restraint></products>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <researchPrerequisite>MO_ManaBotany</researchPrerequisite>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Restraint</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MO_ManaCrystal_Bastion</defName>
+    <label>bastion crystal</label>
+    <description>A mana crystal attuned to Bastion by a bastion mage at a mana crucible.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Bastion</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases><MarketValue>45</MarketValue><Mass>0.1</Mass></statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Bastion</defName>
+    <label>attune bastion crystal</label>
+    <description>Attune a mana crystal to Bastion. Requires a Bastion mage.</description>
+    <jobString>Attuning a bastion crystal.</jobString>
+    <workAmount>600</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li></thingDefs></fixedIngredientFilter>
+    <products><MO_ManaCrystal_Bastion>1</MO_ManaCrystal_Bastion></products>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <researchPrerequisite>MO_ManaBotany</researchPrerequisite>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Bastion</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MO_ManaCrystal_Alchemy</defName>
+    <label>alchemy crystal</label>
+    <description>A mana crystal attuned to Alchemy by an alchemy mage at a mana crucible.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Alchemy</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases><MarketValue>65</MarketValue><Mass>0.1</Mass></statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Alchemy</defName>
+    <label>attune alchemy crystal</label>
+    <description>Attune a mana crystal to Alchemy. Requires an Alchemy mage.</description>
+    <jobString>Attuning an alchemy crystal.</jobString>
+    <workAmount>600</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li></thingDefs></fixedIngredientFilter>
+    <products><MO_ManaCrystal_Alchemy>1</MO_ManaCrystal_Alchemy></products>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <researchPrerequisite>MO_ManaBotany</researchPrerequisite>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Alchemy</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MO_ManaCrystal_Gravity</defName>
+    <label>gravity crystal</label>
+    <description>A mana crystal attuned to Gravity by a gravity mage at a mana crucible.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Gravity</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases><MarketValue>65</MarketValue><Mass>0.1</Mass></statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Gravity</defName>
+    <label>attune gravity crystal</label>
+    <description>Attune a mana crystal to Gravity. Requires a Gravity mage.</description>
+    <jobString>Attuning a gravity crystal.</jobString>
+    <workAmount>600</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li></thingDefs></fixedIngredientFilter>
+    <products><MO_ManaCrystal_Gravity>1</MO_ManaCrystal_Gravity></products>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <researchPrerequisite>MO_ManaBotany</researchPrerequisite>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Gravity</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MO_ManaCrystal_Mirage</defName>
+    <label>mirage crystal</label>
+    <description>A mana crystal attuned to Mirage by a mirage mage at a mana crucible.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Mirage</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases><MarketValue>65</MarketValue><Mass>0.1</Mass></statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Mirage</defName>
+    <label>attune mirage crystal</label>
+    <description>Attune a mana crystal to Mirage. Requires a Mirage mage.</description>
+    <jobString>Attuning a mirage crystal.</jobString>
+    <workAmount>600</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li></thingDefs></fixedIngredientFilter>
+    <products><MO_ManaCrystal_Mirage>1</MO_ManaCrystal_Mirage></products>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <researchPrerequisite>MO_ManaBotany</researchPrerequisite>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Mirage</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MO_ManaCrystal_Runes</defName>
+    <label>runes crystal</label>
+    <description>A mana crystal attuned to Runes by a runes mage at a mana crucible.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Runes</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases><MarketValue>65</MarketValue><Mass>0.1</Mass></statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Runes</defName>
+    <label>attune runes crystal</label>
+    <description>Attune a mana crystal to Runes. Requires a Runes mage.</description>
+    <jobString>Attuning a runes crystal.</jobString>
+    <workAmount>600</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li></thingDefs></fixedIngredientFilter>
+    <products><MO_ManaCrystal_Runes>1</MO_ManaCrystal_Runes></products>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <researchPrerequisite>MO_ManaBotany</researchPrerequisite>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Runes</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MO_ManaCrystal_Tether</defName>
+    <label>tether crystal</label>
+    <description>A mana crystal attuned to Tether by a tether mage at a mana crucible.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Tether</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases><MarketValue>65</MarketValue><Mass>0.1</Mass></statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Tether</defName>
+    <label>attune tether crystal</label>
+    <description>Attune a mana crystal to Tether. Requires a Tether mage.</description>
+    <jobString>Attuning a tether crystal.</jobString>
+    <workAmount>600</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li></thingDefs></fixedIngredientFilter>
+    <products><MO_ManaCrystal_Tether>1</MO_ManaCrystal_Tether></products>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <researchPrerequisite>MO_ManaBotany</researchPrerequisite>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Tether</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MO_ManaCrystal_Dream</defName>
+    <label>dream crystal</label>
+    <description>A rare primordial mana crystal attuned to Dream at a mana crucible.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Dream</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases><MarketValue>120</MarketValue><Mass>0.1</Mass></statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Dream</defName>
+    <label>attune dream crystal</label>
+    <description>Attune a mana crystal to Dream. Requires a Dream mage.</description>
+    <jobString>Attuning a dream crystal.</jobString>
+    <workAmount>750</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li></thingDefs></fixedIngredientFilter>
+    <products><MO_ManaCrystal_Dream>1</MO_ManaCrystal_Dream></products>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <researchPrerequisite>MO_ManaBotany</researchPrerequisite>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Dream</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MO_ManaCrystal_Oath</defName>
+    <label>oath crystal</label>
+    <description>A rare primordial mana crystal attuned to Oath at a mana crucible.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Oath</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases><MarketValue>120</MarketValue><Mass>0.1</Mass></statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Oath</defName>
+    <label>attune oath crystal</label>
+    <description>Attune a mana crystal to Oath. Requires an Oath mage.</description>
+    <jobString>Attuning an oath crystal.</jobString>
+    <workAmount>750</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li></thingDefs></fixedIngredientFilter>
+    <products><MO_ManaCrystal_Oath>1</MO_ManaCrystal_Oath></products>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <researchPrerequisite>MO_ManaBotany</researchPrerequisite>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Oath</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MO_ManaCrystal_Rift</defName>
+    <label>rift crystal</label>
+    <description>A rare primordial mana crystal attuned to Rift at a mana crucible.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Rift</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases><MarketValue>120</MarketValue><Mass>0.1</Mass></statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Rift</defName>
+    <label>attune rift crystal</label>
+    <description>Attune a mana crystal to Rift. Requires a Rift mage.</description>
+    <jobString>Attuning a rift crystal.</jobString>
+    <workAmount>750</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li></thingDefs></fixedIngredientFilter>
+    <products><MO_ManaCrystal_Rift>1</MO_ManaCrystal_Rift></products>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <researchPrerequisite>MO_ManaBotany</researchPrerequisite>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Rift</affinity></li></modExtensions>
+  </RecipeDef>
+
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Magnetism</defName>
+    <label>magnetism mana crystal</label>
+    <description>Attuned to Magnetism magic.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Magnetism</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Magnetism</defName>
+    <label>attune magnetism crystal</label>
+    <description>Attune raw mana crystals to Magnetism.</description>
+    <jobString>Attuning magnetism crystal.</jobString>
+    <workAmount>1200</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <products><MO_ManaCrystal_Magnetism>1</MO_ManaCrystal_Magnetism></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Magnetism</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Weather</defName>
+    <label>weather mana crystal</label>
+    <description>Attuned to Weather magic.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Weather</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Weather</defName>
+    <label>attune weather crystal</label>
+    <description>Attune raw mana crystals to Weather.</description>
+    <jobString>Attuning weather crystal.</jobString>
+    <workAmount>1200</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <products><MO_ManaCrystal_Weather>1</MO_ManaCrystal_Weather></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Weather</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Chronicle</defName>
+    <label>chronicle mana crystal</label>
+    <description>Attuned to Chronicle magic.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Chronicle</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Chronicle</defName>
+    <label>attune chronicle crystal</label>
+    <description>Attune raw mana crystals to Chronicle.</description>
+    <jobString>Attuning chronicle crystal.</jobString>
+    <workAmount>1200</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <products><MO_ManaCrystal_Chronicle>1</MO_ManaCrystal_Chronicle></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Chronicle</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Beastcraft</defName>
+    <label>beastcraft mana crystal</label>
+    <description>Attuned to Beastcraft magic.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Beastcraft</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Beastcraft</defName>
+    <label>attune beastcraft crystal</label>
+    <description>Attune raw mana crystals to Beastcraft.</description>
+    <jobString>Attuning beastcraft crystal.</jobString>
+    <workAmount>1200</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <products><MO_ManaCrystal_Beastcraft>1</MO_ManaCrystal_Beastcraft></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Beastcraft</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Astral</defName>
+    <label>astral mana crystal</label>
+    <description>Attuned to Astral magic.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Astral</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Astral</defName>
+    <label>attune astral crystal</label>
+    <description>Attune raw mana crystals to Astral.</description>
+    <jobString>Attuning astral crystal.</jobString>
+    <workAmount>1200</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <products><MO_ManaCrystal_Astral>1</MO_ManaCrystal_Astral></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Astral</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Sanctum</defName>
+    <label>sanctum mana crystal</label>
+    <description>Attuned to Sanctum magic.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Sanctum</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Sanctum</defName>
+    <label>attune sanctum crystal</label>
+    <description>Attune raw mana crystals to Sanctum.</description>
+    <jobString>Attuning sanctum crystal.</jobString>
+    <workAmount>1200</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients>
+    <products><MO_ManaCrystal_Sanctum>1</MO_ManaCrystal_Sanctum></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Sanctum</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase"><defName>MO_ManaCrystal_Steam</defName><label>steam mana crystal</label><description>Attuned to Steam magic.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Steam</texPath><graphicClass>Graphic_Single</graphicClass></graphicData><tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags></ThingDef>
+  <RecipeDef><defName>MO_Attune_Steam</defName><label>attune steam crystal</label><description>Attune crystal to Steam.</description><jobString>Attuning crystal.</jobString><workAmount>1200</workAmount><recipeUsers><li>MO_ManaCrucible</li></recipeUsers><ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients><products><MO_ManaCrystal_Steam>1</MO_ManaCrystal_Steam></products><modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Steam</affinity></li></modExtensions></RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase"><defName>MO_ManaCrystal_Ink</defName><label>ink mana crystal</label><description>Attuned to Ink magic.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Ink</texPath><graphicClass>Graphic_Single</graphicClass></graphicData><tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags></ThingDef>
+  <RecipeDef><defName>MO_Attune_Ink</defName><label>attune ink crystal</label><description>Attune crystal to Ink.</description><jobString>Attuning crystal.</jobString><workAmount>1200</workAmount><recipeUsers><li>MO_ManaCrucible</li></recipeUsers><ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li></ingredients><products><MO_ManaCrystal_Ink>1</MO_ManaCrystal_Ink></products><modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Ink</affinity></li></modExtensions></RecipeDef>
+</Defs>

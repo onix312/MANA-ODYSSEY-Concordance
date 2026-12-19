@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- #8 Concordance Mage Dress Sets -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>MOC_Dress_WardenMantle</defName>
+    <label>restraint warden mantle</label>
+    <description>Teal ceremonial coat worn by non-lethal capture squads. Enhances diplomacy and mana reserve.</description>
+    <graphicData><texPath>Things/Item/Apparel/MOC_Dress_WardenMantle</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MarketValue>460</MarketValue><Mass>1.4</Mass><MaxHitPoints>160</MaxHitPoints></statBases>
+    <equippedStatOffsets><NegotiationAbility>0.18</NegotiationAbility><MO_ManaReserve>40</MO_ManaReserve></equippedStatOffsets>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel><bodyPartGroups><li>Torso</li><li>Shoulders</li></bodyPartGroups><layers><li>Shell</li></layers></apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>MOC_Dress_OpticCloak</defName>
+    <label>mirage optic cloak</label>
+    <description>Shimmering silk cloak bending light around mirror specialists.</description>
+    <graphicData><texPath>Things/Item/Apparel/MOC_Dress_OpticCloak</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MarketValue>520</MarketValue><Mass>1.0</Mass><MaxHitPoints>140</MaxHitPoints></statBases>
+    <equippedStatOffsets><MoveSpeed>0.30</MoveSpeed><ShootingAccuracyPawn>2.0</ShootingAccuracyPawn><MO_ManaRegen>0.18</MO_ManaRegen></equippedStatOffsets>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel><bodyPartGroups><li>Torso</li><li>Shoulders</li></bodyPartGroups><layers><li>Shell</li></layers></apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_Dress_AstralSuit</defName>
+    <label>astral expedition coat</label>
+    <description>Insulated indigo star-coat tailored for Odyssey vacuum domes and harsh frontiers.</description>
+    <graphicData><texPath>Things/Item/Apparel/MOC_Dress_AstralSuit</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MarketValue>680</MarketValue><Mass>2.0</Mass><MaxHitPoints>190</MaxHitPoints><Insulation_Cold>45</Insulation_Cold><Insulation_Heat>35</Insulation_Heat></statBases>
+    <equippedStatOffsets><MO_ManaReserve>65</MO_ManaReserve><VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.35</VacuumResistance></equippedStatOffsets>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel><bodyPartGroups><li>Torso</li><li>Shoulders</li><li>Legs</li></bodyPartGroups><layers><li>Shell</li></layers></apparel>
+  </ThingDef>
+
+</Defs>

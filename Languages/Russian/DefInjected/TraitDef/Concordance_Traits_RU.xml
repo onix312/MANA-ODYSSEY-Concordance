@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MO_Mage_Restraint.degreeDatas.0.label>маг (оковы)</MO_Mage_Restraint.degreeDatas.0.label>
+  <MO_Mage_Bastion.degreeDatas.0.label>маг (бастион)</MO_Mage_Bastion.degreeDatas.0.label>
+  <MO_Mage_Alchemy.degreeDatas.0.label>маг (алхимия)</MO_Mage_Alchemy.degreeDatas.0.label>
+  <MO_Mage_Gravity.degreeDatas.0.label>маг (гравитация)</MO_Mage_Gravity.degreeDatas.0.label>
+  <MO_Mage_Mirage.degreeDatas.0.label>маг (мираж)</MO_Mage_Mirage.degreeDatas.0.label>
+  <MO_Mage_Runes.degreeDatas.0.label>маг (руны)</MO_Mage_Runes.degreeDatas.0.label>
+  <MO_Mage_Tether.degreeDatas.0.label>маг (нити)</MO_Mage_Tether.degreeDatas.0.label>
+  <MO_Mage_Dream.degreeDatas.0.label>маг (сон)</MO_Mage_Dream.degreeDatas.0.label>
+  <MO_Mage_Oath.degreeDatas.0.label>маг (обет)</MO_Mage_Oath.degreeDatas.0.label>
+  <MO_Mage_Rift.degreeDatas.0.label>маг (разлом)</MO_Mage_Rift.degreeDatas.0.label>
+  <MOC_Lawbound.degreeDatas.0.label>законопослушный учёный</MOC_Lawbound.degreeDatas.0.label>
+  <MOC_BlackMarketMage.degreeDatas.0.label>теневой алхимик</MOC_BlackMarketMage.degreeDatas.0.label>
+  <MO_Mage_Magnetism.degreeDatas.0.label>маг (магнетизм)</MO_Mage_Magnetism.degreeDatas.0.label>
+  <MO_Mage_Weather.degreeDatas.0.label>маг (погода)</MO_Mage_Weather.degreeDatas.0.label>
+  <MO_Mage_Chronicle.degreeDatas.0.label>маг (летопись)</MO_Mage_Chronicle.degreeDatas.0.label>
+  <MO_Mage_Beastcraft.degreeDatas.0.label>маг (звероводство)</MO_Mage_Beastcraft.degreeDatas.0.label>
+  <MO_Mage_Astral.degreeDatas.0.label>маг (астрал)</MO_Mage_Astral.degreeDatas.0.label>
+  <MO_Mage_Sanctum.degreeDatas.0.label>маг (святилище)</MO_Mage_Sanctum.degreeDatas.0.label>
+  <MO_Mage_Warden.degreeDatas.0.label>маг: железный тюремщик</MO_Mage_Warden.degreeDatas.0.label>
+  <MO_Mage_Diplomat.degreeDatas.0.label>маг: серебряный посол</MO_Mage_Diplomat.degreeDatas.0.label>
+  <MO_Mage_Escort.degreeDatas.0.label>маг: конвоир</MO_Mage_Escort.degreeDatas.0.label>
+  <MO_Mage_Citadel.degreeDatas.0.label>маг: живая цитадель</MO_Mage_Citadel.degreeDatas.0.label>
+  <MO_Mage_Breacher.degreeDatas.0.label>маг: осадный лом</MO_Mage_Breacher.degreeDatas.0.label>
+  <MO_Mage_AegisWard.degreeDatas.0.label>маг: бронещит</MO_Mage_AegisWard.degreeDatas.0.label>
+  <MO_Mage_Venom.degreeDatas.0.label>маг: змейный яд</MO_Mage_Venom.degreeDatas.0.label>
+  <MO_Mage_Apothecary.degreeDatas.0.label>маг: фармацевт</MO_Mage_Apothecary.degreeDatas.0.label>
+  <MO_Mage_Glassblower.degreeDatas.0.label>маг: стеклодув</MO_Mage_Glassblower.degreeDatas.0.label>
+  <MO_Mage_Singularity.degreeDatas.0.label>маг: чёрный колодец</MO_Mage_Singularity.degreeDatas.0.label>
+  <MO_Mage_Weightless.degreeDatas.0.label>маг: невесомость</MO_Mage_Weightless.degreeDatas.0.label>
+  <MO_Mage_Press.degreeDatas.0.label>маг: грави-пресс</MO_Mage_Press.degreeDatas.0.label>
+  <MO_Mage_Prism.degreeDatas.0.label>маг: призма</MO_Mage_Prism.degreeDatas.0.label>
+  <MO_Mage_ShadeStep.degreeDatas.0.label>маг: тень</MO_Mage_ShadeStep.degreeDatas.0.label>
+  <MO_Mage_Helios.degreeDatas.0.label>маг: световод</MO_Mage_Helios.degreeDatas.0.label>
+  <MO_Mage_PyroGlyph.degreeDatas.0.label>маг: огненный рунник</MO_Mage_PyroGlyph.degreeDatas.0.label>
+  <MO_Mage_EngineerRune.degreeDatas.0.label>маг: рунный инженер</MO_Mage_EngineerRune.degreeDatas.0.label>
+  <MO_Mage_MendRune.degreeDatas.0.label>маг: лекарь-руна</MO_Mage_MendRune.degreeDatas.0.label>
+  <MO_Mage_BloodCord.degreeDatas.0.label>маг: алая нить</MO_Mage_BloodCord.degreeDatas.0.label>
+  <MO_Mage_ManaStream.degreeDatas.0.label>маг: поток маны</MO_Mage_ManaStream.degreeDatas.0.label>
+  <MO_Mage_SoulStitch.degreeDatas.0.label>маг: стежок души</MO_Mage_SoulStitch.degreeDatas.0.label>
+  <MO_Mage_NightTerror.degreeDatas.0.label>маг: кошмар наяву</MO_Mage_NightTerror.degreeDatas.0.label>
+  <MO_Mage_Lucid.degreeDatas.0.label>маг: ясная грёза</MO_Mage_Lucid.degreeDatas.0.label>
+  <MO_Mage_Lullaby.degreeDatas.0.label>маг: колыбельная</MO_Mage_Lullaby.degreeDatas.0.label>
+  <MO_Mage_InquisitorOath.degreeDatas.0.label>маг: суд клятвы</MO_Mage_InquisitorOath.degreeDatas.0.label>
+  <MO_Mage_MercyOath.degreeDatas.0.label>маг: клятва милосердия</MO_Mage_MercyOath.degreeDatas.0.label>
+  <MO_Mage_CharterOath.degreeDatas.0.label>маг: хартия</MO_Mage_CharterOath.degreeDatas.0.label>
+  <MO_Mage_VoidTear.degreeDatas.0.label>маг: рваный разлом</MO_Mage_VoidTear.degreeDatas.0.label>
+  <MO_Mage_Pocket.degreeDatas.0.label>маг: карман пространства</MO_Mage_Pocket.degreeDatas.0.label>
+  <MO_Mage_Doorway.degreeDatas.0.label>маг: врата</MO_Mage_Doorway.degreeDatas.0.label>
+  <MO_Mage_Railgun.degreeDatas.0.label>маг: рельсотрон</MO_Mage_Railgun.degreeDatas.0.label>
+  <MO_Mage_EmpStorm.degreeDatas.0.label>маг: эми-охотник</MO_Mage_EmpStorm.degreeDatas.0.label>
+  <MO_Mage_ForgeMag.degreeDatas.0.label>маг: ферро-кузнец</MO_Mage_ForgeMag.degreeDatas.0.label>
+  <MO_Mage_Blizzard.degreeDatas.0.label>маг: буран</MO_Mage_Blizzard.degreeDatas.0.label>
+  <MO_Mage_Monsoon.degreeDatas.0.label>маг: муссон</MO_Mage_Monsoon.degreeDatas.0.label>
+  <MO_Mage_Cyclone.degreeDatas.0.label>маг: смерч</MO_Mage_Cyclone.degreeDatas.0.label>
+  <MO_Mage_Archivist.degreeDatas.0.label>маг: архивариус</MO_Mage_Archivist.degreeDatas.0.label>
+  <MO_Mage_Strategist.degreeDatas.0.label>маг: полководец</MO_Mage_Strategist.degreeDatas.0.label>
+  <MO_Mage_Confessor.degreeDatas.0.label>маг: исповедник</MO_Mage_Confessor.degreeDatas.0.label>
+  <MO_Mage_AlphaPack.degreeDatas.0.label>маг: вожак стаи</MO_Mage_AlphaPack.degreeDatas.0.label>
+  <MO_Mage_Shepherd.degreeDatas.0.label>маг: пастырь</MO_Mage_Shepherd.degreeDatas.0.label>
+  <MO_Mage_Whisperer.degreeDatas.0.label>маг: укротитель</MO_Mage_Whisperer.degreeDatas.0.label>
+  <MO_Mage_Pulsar.degreeDatas.0.label>маг: пульсар</MO_Mage_Pulsar.degreeDatas.0.label>
+  <MO_Mage_Nebula.degreeDatas.0.label>маг: туманность</MO_Mage_Nebula.degreeDatas.0.label>
+  <MO_Mage_Sail.degreeDatas.0.label>маг: орбитальный парус</MO_Mage_Sail.degreeDatas.0.label>
+  <MO_Mage_InquisitionLight.degreeDatas.0.label>маг: инквизиция</MO_Mage_InquisitionLight.degreeDatas.0.label>
+  <MO_Mage_Monastery.degreeDatas.0.label>маг: монастырь</MO_Mage_Monastery.degreeDatas.0.label>
+  <MO_Mage_Exorcist.degreeDatas.0.label>маг: экзорцист</MO_Mage_Exorcist.degreeDatas.0.label>
+  <MO_Mage_Steam.degreeDatas.0.label>маг (пар)</MO_Mage_Steam.degreeDatas.0.label>
+  <MO_Mage_Ink.degreeDatas.0.label>маг (каллиграфия)</MO_Mage_Ink.degreeDatas.0.label>
+  <MO_Mage_Geyser.degreeDatas.0.label>маг: белый гейзер</MO_Mage_Geyser.degreeDatas.0.label>
+  <MO_Mage_Sauna.degreeDatas.0.label>маг: тёплая баня</MO_Mage_Sauna.degreeDatas.0.label>
+  <MO_Mage_Piston.degreeDatas.0.label>маг: поршень</MO_Mage_Piston.degreeDatas.0.label>
+  <MO_Mage_Scrollsmith.degreeDatas.0.label>маг: свиточник</MO_Mage_Scrollsmith.degreeDatas.0.label>
+  <MO_Mage_Tattooist.degreeDatas.0.label>маг: мастер тату</MO_Mage_Tattooist.degreeDatas.0.label>
+  <MO_Mage_CovenantInk.degreeDatas.0.label>маг: золотая печать</MO_Mage_CovenantInk.degreeDatas.0.label>
+</LanguageData>

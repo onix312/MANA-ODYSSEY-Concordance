@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Magnetism</defName>
+    <affinity>Magnetism</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Attract</li>
+      <li>Shield</li>
+      <li>Rail</li>
+    </nav>
+    <nodes>
+      <li><id>yankarms</id><spell>MOC_Spell_Magnetism_YankArms</spell><pos>-320,-240</pos></li>
+      <li><id>coilward</id><spell>MOC_Spell_Magnetism_CoilWard</spell><pos>0,-240</pos></li>
+      <li><id>emparc</id><spell>MOC_Spell_Magnetism_EmpArc</spell><pos>320,-840</pos></li>
+      <li><id>p_mechpatch</id><passive>Small</passive><path>Shield</path><pos>0,-610</pos><effects><li><stat>Area</stat><value>12</value></li></effects></li>
+      <li><id>mechpatch</id><spell>MOC_Spell_Magnetism_MechPatch</spell><pos>0,-840</pos></li>
+      <li><id>p_polaritypull</id><passive>Small</passive><path>Attract</path><pos>-320,-1190</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
+      <li><id>polaritypull</id><spell>MOC_Spell_Magnetism_PolarityPull</spell><pos>-320,-1420</pos></li>
+      <li><id>p_raillance</id><passive>Notable</passive><label>rail focus</label><path>Rail</path><pos>320,-1750</pos><effects><li><stat>Damage</stat><value>15</value></li></effects></li>
+      <li><id>raillance</id><spell>MOC_Spell_Magnetism_RailLance</spell><pos>320,-1980</pos></li>
+      <li><id>p_stormcage</id><passive>Notable</passive><label>shield focus</label><path>Shield</path><pos>0,-2310</pos><effects><li><stat>Duration</stat><value>20</value></li></effects></li>
+      <li><id>stormcage</id><spell>MOC_Spell_Magnetism_StormCage</spell><pos>0,-2540</pos></li>
+      <li><id>p_apexmagnetar</id><passive>Small</passive><path>Rail</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>22</value></li></effects></li>
+      <li><id>apexmagnetar</id><spell>MOC_Spell_Magnetism_ApexMagnetar</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>magnetism concordance</label><path>Shield</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+    </nodes>
+    <links>
+      <li>core yankarms</li>
+      <li>core coilward</li>
+      <li>core emparc</li>
+      <li>coilward p_mechpatch</li>
+      <li>p_mechpatch mechpatch</li>
+      <li>yankarms p_polaritypull</li>
+      <li>p_polaritypull polaritypull</li>
+      <li>emparc p_raillance</li>
+      <li>p_raillance raillance</li>
+      <li>mechpatch p_stormcage</li>
+      <li>p_stormcage stormcage</li>
+      <li>raillance p_apexmagnetar</li>
+      <li>p_apexmagnetar apexmagnetar</li>
+      <li>polaritypull ks_mastery</li>
+      <li>stormcage ks_mastery</li>
+      <li>ks_mastery apexmagnetar</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

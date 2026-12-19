@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MOC_ConcordanceCharter.label>устав Конкорданса</MOC_ConcordanceCharter.label>
+  <MOC_ConcordanceCharter.description>Основывает базовые положения Конкорданса. Открывает кафедру, арканную книжную полку и пергамент чар.</MOC_ConcordanceCharter.description>
+  <MOC_CircleArchitecture.label>архитектура кругов</MOC_CircleArchitecture.label>
+  <MOC_CircleArchitecture.description>Объединяет рунические круги в постоянные станции. Открывает верстак печатей и накопитель маны.</MOC_CircleArchitecture.description>
+  <MOC_AcademicAwakening.label>академическое пробуждение</MOC_AcademicAwakening.label>
+  <MOC_AcademicAwakening.description>Безопасные законные способы пробуждать ядра маны без розыска Совета. Открывает Колыбель пробуждения, эликсир и фокус гармонии.</MOC_AcademicAwakening.description>
+  <MOC_CouncilPatents.label>патенты Совета</MOC_CouncilPatents.label>
+  <MOC_CouncilPatents.description>Официальные грамоты Совета Магов. Позволяет создавать лицензии для легального пробуждения и отмывания ядер.</MOC_CouncilPatents.description>
+  <MOC_NonLethalCircuits.label>нелетальные контуры</MOC_NonLethalCircuits.label>
+  <MOC_NonLethalCircuits.description>Плетения усыпляющей маны для безопасного захвата. Открывает кандалы, посох надзирателя и плащ стража.</MOC_NonLethalCircuits.description>
+  <MOC_StasisFields.label>поля стазиса</MOC_StasisFields.label>
+  <MOC_StasisFields.description>Устойчивые якоря сдерживания для тюрем и боя. Открывает обелиск стазиса, сферу захвата и свиток сна.</MOC_StasisFields.description>
+  <MOC_ContainmentVaults.label>камеры содержания</MOC_ContainmentVaults.label>
+  <MOC_ContainmentVaults.description>Магический анабиоз для безопасного содержания пленников. Открывает стазис-капсулу и якорь памяти.</MOC_ContainmentVaults.description>
+  <MOC_ArcaneInterior.label>магический интерьер</MOC_ArcaneInterior.label>
+  <MOC_ArcaneInterior.description>Уютная мебель с кристаллами маны. Открывает эфирный светильник и чашу безмятежности.</MOC_ArcaneInterior.description>
+  <MOC_DreamweavingFurniture.label>мебель грёз</MOC_DreamweavingFurniture.label>
+  <MOC_DreamweavingFurniture.description>Комфортные спальные места и оптика с нитями снов. Открывает кровать грёз, линзы рун и обруч резонанса.</MOC_DreamweavingFurniture.description>
+  <MOC_ConcordanceRelics.label>реликвии Конкорданса</MOC_ConcordanceRelics.label>
+  <MOC_ConcordanceRelics.description>Мастерские жезлы академий: палочка архивариуса, гравитационное копьё и плеть миража.</MOC_ConcordanceRelics.description>
+  <MOC_BlackManuscripts.label>чёрные манускрипты</MOC_BlackManuscripts.label>
+  <MOC_BlackManuscripts.description>Нелегальные трактаты в обход Совета Магов. Открывает чёрный инъектор и капюшон контрабандиста.</MOC_BlackManuscripts.description>
+  <MOC_CoreSurgery.label>хирургия ядра</MOC_CoreSurgery.label>
+  <MOC_CoreSurgery.description>Запретные обряды вырывания ядер, мутации и тёмные контракты. Открывает экстрактор, мутаген, контракт с Бездной и серп жнеца.</MOC_CoreSurgery.description>
+  <MOC_GuildAwakening.label>ученичество Гильдии и настой</MOC_GuildAwakening.label>
+  <MOC_BloodFocusRites.label>запретные кровавые фокусы</MOC_BloodFocusRites.label>
+  <MOC_ConvoyInfrastructure.label>посты конвоя и переговоров</MOC_ConvoyInfrastructure.label>
+  <MOC_ContourEngineering.label>инженерия рунных контуров</MOC_ContourEngineering.label>
+  <MOC_OpticalMirrorcraft.label>оптика и грани зеркал</MOC_OpticalMirrorcraft.label>
+  <MOC_FieldAlchemyV2.label>перегонка и возврат тары</MOC_FieldAlchemyV2.label>
+  <MOC_DreamcraftPractice.label>сновидческая практика</MOC_DreamcraftPractice.label>
+  <MOC_ChargeArtefacts.label>дежурные артефакты</MOC_ChargeArtefacts.label>
+  <MOC_GrimoireHeritage.label>пюпитры и наследие</MOC_GrimoireHeritage.label>
+  <MOC_Royalty_PsyConcordance.label>пси-мана резонанс (Royalty)</MOC_Royalty_PsyConcordance.label>
+  <MOC_Royalty_Scepter.label>скипетр согласия (Royalty)</MOC_Royalty_Scepter.label>
+  <MOC_Ideology_Rituals.label>арканные проповеди (Ideology)</MOC_Ideology_Rituals.label>
+  <MOC_Ideology_Enlightenment.label>хартия просвещения (Ideology)</MOC_Ideology_Enlightenment.label>
+  <MOC_Biotech_GeneArcana.label>сплайсинг мана-генов (Biotech)</MOC_Biotech_GeneArcana.label>
+  <MOC_Biotech_MechArcana.label>аркана механоидов (Biotech)</MOC_Biotech_MechArcana.label>
+  <MOC_Anomaly_VoidContainment.label>пустотное сдерживание (Anomaly)</MOC_Anomaly_VoidContainment.label>
+  <MOC_Anomaly_BioferriteMana.label>биоферритовая мана (Anomaly)</MOC_Anomaly_BioferriteMana.label>
+  <MOC_Odyssey_GravNavigation.label>грав-навигация (Odyssey)</MOC_Odyssey_GravNavigation.label>
+  <MOC_Odyssey_StarwardForge.label>звёздная ковка (Odyssey)</MOC_Odyssey_StarwardForge.label>
+  <MOC_Odyssey_AetherHull.label>эфирные конденсаторы (Odyssey)</MOC_Odyssey_AetherHull.label>
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <IssueDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>MOC_Issue_MercyCult</defName>
+    <label>captive mercy</label>
+    <iconPath>UI/Concordance/Medallions/Restraint</iconPath>
+  </IssueDef>
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>MOC_Precept_Mercy_Exalted</defName><issue>MOC_Issue_MercyCult</issue><label>exalted</label>
+    <description>Colony honors non-lethal captures and hates senseless slaughter.</description><impact>Medium</impact><defaultSelectionWeight>1</defaultSelectionWeight>
+  </PreceptDef>
+</Defs>

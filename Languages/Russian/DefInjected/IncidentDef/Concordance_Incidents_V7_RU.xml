@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MOC_Incident_SkyCityAcademy.label>визит Небесного Города Академии</MOC_Incident_SkyCityAcademy.label>
+  <MOC_Incident_SkyCityAcademy.letterLabel>Небесный Город Академии</MOC_Incident_SkyCityAcademy.letterLabel>
+  <MOC_Incident_SkyCityAcademy.letterText>Парящий город Академии проходит над колонией! Откройте вкладку V7, чтобы обменять кристаллы на свитки и серебро.</MOC_Incident_SkyCityAcademy.letterText>
+
+  <MOC_Incident_RebelUprising.label>восстание нелегальных магов</MOC_Incident_RebelUprising.label>
+  <MOC_Incident_RebelUprising.letterLabel>Восстание нелегалов</MOC_Incident_RebelUprising.letterLabel>
+  <MOC_Incident_RebelUprising.letterText>Нелегальные маги подняли мятеж против Совета! Выберите сторону во вкладке V7 (помочь Совету или поддержать мятеж).</MOC_Incident_RebelUprising.letterText>
+
+  <MOC_Incident_EpochShift.label>смена мировой эпохи</MOC_Incident_EpochShift.label>
+  <MOC_Incident_EpochShift.letterLabel>Смена эпохи мира</MOC_Incident_EpochShift.letterLabel>
+  <MOC_Incident_EpochShift.letterText>В мире наступила новая эпоха магии — меняются потоки маны, внимание Совета и приток кристаллов.</MOC_Incident_EpochShift.letterText>
+
+  <MOC_Incident_WorldGazette.label>газета мира Конкорданса</MOC_Incident_WorldGazette.label>
+  <MOC_Incident_WorldGazette.letterLabel>Газета мира</MOC_Incident_WorldGazette.letterLabel>
+  <MOC_Incident_WorldGazette.letterText>Гонец доставил свежую сводку новостей от соседних орденов и караванов.</MOC_Incident_WorldGazette.letterText>
+
+  <MOC_Incident_GuestAssassination.label>покушение на дипломата</MOC_Incident_GuestAssassination.label>
+  <MOC_Incident_GuestAssassination.letterLabel>Покушение на гостя</MOC_Incident_GuestAssassination.letterLabel>
+  <MOC_Incident_GuestAssassination.letterText>Убийца школы Миража охотится за важным гостем — возьмите его живым ради щедрой награды!</MOC_Incident_GuestAssassination.letterText>
+
+  <MOC_Incident_TraderIntern.label>стажёр от торговцев</MOC_Incident_TraderIntern.label>
+  <MOC_Incident_TraderIntern.letterLabel>Стажёр торговцев</MOC_Incident_TraderIntern.letterLabel>
+  <MOC_Incident_TraderIntern.letterText>Караван оставил помощника на 10 дней обучения с авансом и итоговой платой за выпуск.</MOC_Incident_TraderIntern.letterText>
+
+  <MOC_Incident_CrystalStorm.label>урожай кристаллов после бури</MOC_Incident_CrystalStorm.label>
+  <MOC_Incident_CrystalStorm.letterLabel>Кристаллы после бури</MOC_Incident_CrystalStorm.letterLabel>
+  <MOC_Incident_CrystalStorm.letterText>После бури на земле выросли свежие кристаллы маны — успейте собрать!</MOC_Incident_CrystalStorm.letterText>
+
+  <MOC_Incident_MessengerBird.label>птица-посыльная</MOC_Incident_MessengerBird.label>
+  <MOC_Incident_MessengerBird.letterLabel>Весть от птицы-посыльной</MOC_Incident_MessengerBird.letterLabel>
+  <MOC_Incident_MessengerBird.letterText>Яркая птица принесла добрые дипломатические вести, укрепив слухи и отношения с соседями.</MOC_Incident_MessengerBird.letterText>
+
+  <MOC_Incident_SiegeStagingCamp.label>лагерь подготовки к осаде</MOC_Incident_SiegeStagingCamp.label>
+  <MOC_Incident_SiegeStagingCamp.letterLabel>Осадный лагерь на краю карты</MOC_Incident_SiegeStagingCamp.letterLabel>
+  <MOC_Incident_SiegeStagingCamp.letterText>Рейдеры готовят осаду на краю карты! Во вкладке V7 можно выкрасть припасы ночью или договориться до боя.</MOC_Incident_SiegeStagingCamp.letterText>
+</LanguageData>

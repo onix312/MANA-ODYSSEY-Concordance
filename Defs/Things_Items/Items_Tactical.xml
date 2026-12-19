@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_SpellParchment</defName>
+    <label>concordance parchment</label>
+    <description>Mana-treated vellum used for drafting scrolls, Council charters, and shadow contracts.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_SpellParchment</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>50</stackLimit>
+    <statBases>
+      <MarketValue>35</MarketValue>
+      <Mass>0.08</Mass>
+    </statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_CaptureOrb</defName>
+    <label>capture orb</label>
+    <description>A palm-sized jade sphere woven with Restraint circuits. Shattering it releases a wide non-lethal sedative burst that pacifies, shackles, and marks nearby hostiles for capture.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_CaptureOrb</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+      <MarketValue>120</MarketValue>
+      <Mass>0.25</Mass>
+    </statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Trigger {0_label} (Non-Lethal Burst)</useLabel>
+        <useDuration>45</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_UseEffectCaptureOrb">
+        <radius>5.0</radius>
+        <sedateSeverity>0.92</sedateSeverity>
+        <autoCaptureMark>true</autoCaptureMark>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_RestraintCuffs</defName>
+    <label>restraint shackles</label>
+    <description>Lightweight crystal cuffs designed to end prison riots or calm a nearby hostile or berserk colonist without injury.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_RestraintCuffs</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+      <MarketValue>85</MarketValue>
+      <Mass>0.3</Mass>
+    </statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Snap {0_label} on nearest threat</useLabel>
+        <useDuration>60</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_UseEffectRestraintCuffs">
+        <durationSeconds>120</durationSeconds>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_Scroll_Slumber</defName>
+    <label>scroll of slumber</label>
+    <description>A single-use Dream-Restraint scroll. Releases a soothing non-lethal sleep pulse around the reader, downing nearby enemies painlessly.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_Scroll_Slumber</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+      <MarketValue>110</MarketValue>
+      <Mass>0.1</Mass>
+    </statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Read {0_label} (Mass Slumber)</useLabel>
+        <useDuration>60</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_UseEffectCaptureOrb">
+        <radius>7.5</radius>
+        <sedateSeverity>0.85</sedateSeverity>
+        <autoCaptureMark>false</autoCaptureMark>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_MemoryAnchor</defName>
+    <label>memory anchor</label>
+    <description>A polished crystal relic that clears mind-weariness and stabilizes a mage's concentration, granting a lawful license boost and serenity.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_MemoryAnchor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>5</stackLimit>
+    <statBases>
+      <MarketValue>260</MarketValue>
+      <Mass>0.3</Mass>
+    </statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Attune to {0_label}</useLabel>
+        <useDuration>90</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_UseEffectLegalizeCore">
+        <heatReduction>0.35</heatReduction>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <!-- Anomaly DLC Tie-in -->
+  <ThingDef ParentName="ResourceBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>MOC_AnomalyVoidTether</defName>
+    <label>void tether ampoule</label>
+    <description>A volatile Anomaly-grade siphon crystal bound with bioferrite. Instantly restores 180 mana, though drawing from the void raises Magic Council suspicion.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_AnomalyVoidTether</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>5</stackLimit>
+    <statBases>
+      <MarketValue>220</MarketValue>
+      <Mass>0.2</Mass>
+    </statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Crack {0_label} (+180 Mana)</useLabel>
+        <useDuration>45</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_VoidTether">
+        <manaRestore>180</manaRestore>
+        <starCost>0.5</starCost>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <!-- Tactical Recipes -->
+  <RecipeDef>
+    <defName>MOC_Craft_SpellParchment</defName>
+    <label>prepare concordance parchment</label>
+    <description>Treat cloth and manabloom fibers into mana-receptive parchment sheets.</description>
+    <jobString>Preparing concordance parchment.</jobString>
+    <workAmount>600</workAmount>
+    <workSkill>Crafting</workSkill>
+    <ingredients>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>MO_Manabloom</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Cloth</li><li>MO_Manabloom</li></thingDefs></fixedIngredientFilter>
+    <products><MOC_SpellParchment>4</MOC_SpellParchment></products>
+    <recipeUsers><li>MOC_AcademicLectern</li></recipeUsers>
+    <researchPrerequisite>MOC_ConcordanceCharter</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>MOC_Craft_CaptureOrb</defName>
+    <label>craft capture orb</label>
+    <description>Weave a single-use non-lethal sedative capture orb.</description>
+    <jobString>Crafting capture orb.</jobString>
+    <workAmount>1100</workAmount>
+    <workSkill>Crafting</workSkill>
+    <ingredients>
+      <li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>10</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li><li>Steel</li></thingDefs></fixedIngredientFilter>
+    <products><MOC_CaptureOrb>1</MOC_CaptureOrb></products>
+    <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+    <researchPrerequisite>MOC_StasisFields</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>MOC_Craft_RestraintCuffs</defName>
+    <label>forge restraint shackles</label>
+    <description>Forge non-lethal crystal shackles for safe prisoner and riot control.</description>
+    <jobString>Forging restraint shackles.</jobString>
+    <workAmount>850</workAmount>
+    <workSkill>Crafting</workSkill>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>MO_ManaCrystal</li></thingDefs></fixedIngredientFilter>
+    <products><MOC_RestraintCuffs>1</MOC_RestraintCuffs></products>
+    <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+    <researchPrerequisite>MOC_NonLethalCircuits</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>MOC_Craft_ScrollSlumber</defName>
+    <label>inscribe scroll of slumber</label>
+    <description>Inscribe a single-use mass slumber scroll on Concordance parchment.</description>
+    <jobString>Inscribing scroll of slumber.</jobString>
+    <workAmount>900</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients>
+      <li><filter><thingDefs><li>MOC_SpellParchment</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MOC_SpellParchment</li><li>MO_ManaCrystal</li></thingDefs></fixedIngredientFilter>
+    <products><MOC_Scroll_Slumber>1</MOC_Scroll_Slumber></products>
+    <recipeUsers><li>MOC_AcademicLectern</li><li>MOC_SealWorkbench</li></recipeUsers>
+    <researchPrerequisite>MOC_StasisFields</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>MOC_Craft_MemoryAnchor</defName>
+    <label>shape memory anchor</label>
+    <description>Shape a crystal relic to soothe cores and calm Council records.</description>
+    <jobString>Shaping memory anchor.</jobString>
+    <workAmount>1600</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients>
+      <li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>8</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li><li>Gold</li></thingDefs></fixedIngredientFilter>
+    <products><MOC_MemoryAnchor>1</MOC_MemoryAnchor></products>
+    <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+    <researchPrerequisite>MOC_ContainmentVaults</researchPrerequisite>
+  </RecipeDef>
+
+</Defs>

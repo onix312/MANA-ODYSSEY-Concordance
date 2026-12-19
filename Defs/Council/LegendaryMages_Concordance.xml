@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 16 Named Legendary Mage Backstories (one per Concordance school!) -->
+  <BackstoryDef><defName>MOC_Legend_Restraint</defName><title>Iron Warden of Oaths</title><titleShort>Warden</titleShort><description>Legend of Restraint who ended a siege with zero casualties.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Bastion</defName><title>Living Wall Architect</title><titleShort>Bastion</titleShort><description>Master of Bastion whose shields held off three armies.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Alchemy</defName><title>Alchemist of Three Vials</title><titleShort>Alchemist</titleShort><description>Pioneered tar smoke reactions and clean ampoule recycling.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Gravity</defName><title>Well-Walker Sovereign</title><titleShort>Well-Walker</titleShort><description>Bent an entire canyon inward to save a trapped caravan.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Mirage</defName><title>Keeper of White Mirror</title><titleShort>Mirror</titleShort><description>Reflected an artillery barrage through seven crystal facets.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Runes</defName><title>Grand Glyphwright</title><titleShort>Glyph</titleShort><description>Wired an entire fortress into one living rune circuit.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Tether</defName><title>Soul-Stitcher Envoy</title><titleShort>Stitcher</titleShort><description>Shared mana across forty defenders for an entire night.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Dream</defName><title>Lantern of Quiet Nights</title><titleShort>Dreamer</titleShort><description>Harvested a mountain of Dream Crystals to silence nightmares.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Oath</defName><title>Charter Keeper</title><titleShort>Charter</titleShort><description>Drafted the first truce pact recognized by the Magic Council.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Rift</defName><title>Doorway Seeker</title><titleShort>Seeker</titleShort><description>Evacuated an island colony through twin Rift gates.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Magnetism</defName><title>Cobalt Railmaster</title><titleShort>Rail</titleShort><description>Disarmed an entire mechanoid raid in one magnetic pulse.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Weather</defName><title>Eye of the Monsoon</title><titleShort>Tempest</titleShort><description>Extinguished a forest firestorm with a single local downpour.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Chronicle</defName><title>First Archivist</title><titleShort>Archivist</titleShort><description>Recorded every forgotten divergent branch in living ink.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Beastcraft</defName><title>Alpha Shepherd</title><titleShort>Shepherd</titleShort><description>Calmed a hundred manhunters without raising a blade.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Astral</defName><title>Starward Captain</title><titleShort>Captain</titleShort><description>Navigated the first grav-ship safely through the Crystal Rift.</description><slot>Adulthood</slot></BackstoryDef>
+  <BackstoryDef><defName>MOC_Legend_Sanctum</defName><title>Grand Cloister Warden</title><titleShort>Cloister</titleShort><description>Sealed a ruined city's Anomaly taint inside one golden dome.</description><slot>Adulthood</slot></BackstoryDef>
+
+</Defs>

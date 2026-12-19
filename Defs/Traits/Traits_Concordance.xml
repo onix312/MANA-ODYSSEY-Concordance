@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <TraitDef>
+    <defName>MO_Mage_Restraint</defName>
+    <commonality>0</commonality>
+    <exclusionTags><li>MO_MagicOrigin</li></exclusionTags>
+    <degreeDatas>
+      <li>
+        <label>restraint mage</label>
+        <description>[PAWN_nameDef] carries a restraint affinity: master of non-lethal sedation, capture marks, and safe pacification. Also calmer in social negotiations.</description>
+        <statOffsets>
+          <NegotiationAbility>0.12</NegotiationAbility>
+          <ArrestSuccessChance>0.20</ArrestSuccessChance>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Bastion</defName>
+    <commonality>0</commonality>
+    <exclusionTags><li>MO_MagicOrigin</li></exclusionTags>
+    <degreeDatas>
+      <li>
+        <label>bastion mage</label>
+        <description>[PAWN_nameDef] carries a bastion affinity: conjuring cover, reinforcing walls, and shielding allies. Also a steady builder.</description>
+        <statOffsets>
+          <ConstructionSpeed>0.15</ConstructionSpeed>
+          <ArmorRating_Blunt>0.08</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Alchemy</defName>
+    <commonality>0</commonality>
+    <exclusionTags><li>MO_MagicOrigin</li></exclusionTags>
+    <degreeDatas>
+      <li>
+        <label>alchemy mage</label>
+        <description>[PAWN_nameDef] carries an alchemy affinity: potions, antidotes, corrosive flasks, and transmutation. Also skilled at drug synthesis and medicine.</description>
+        <statOffsets>
+          <DrugSynthesisSpeed>0.20</DrugSynthesisSpeed>
+          <MedicalTendQuality>0.08</MedicalTendQuality>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Gravity</defName>
+    <commonality>0</commonality>
+    <exclusionTags><li>MO_MagicOrigin</li></exclusionTags>
+    <degreeDatas>
+      <li>
+        <label>gravity mage</label>
+        <description>[PAWN_nameDef] carries a gravity affinity: bending weight, levitating foes, and collapsing crowds inward. Also hauls effortlessly.</description>
+        <statOffsets>
+          <CarryingCapacity>20</CarryingCapacity>
+          <MoveSpeed>0.15</MoveSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Mirage</defName>
+    <commonality>0</commonality>
+    <exclusionTags><li>MO_MagicOrigin</li></exclusionTags>
+    <degreeDatas>
+      <li>
+        <label>mirage mage</label>
+        <description>[PAWN_nameDef] carries a mirage affinity: decoys, dazzles, stealth shrouds, and trickery. Naturally elusive.</description>
+        <statOffsets>
+          <MeleeDodgeChance>6</MeleeDodgeChance>
+          <SocialImpact>0.10</SocialImpact>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Runes</defName>
+    <commonality>0</commonality>
+    <exclusionTags><li>MO_MagicOrigin</li></exclusionTags>
+    <degreeDatas>
+      <li>
+        <label>runes mage</label>
+        <description>[PAWN_nameDef] carries a runes affinity: floor traps, weapon seals, and chain detonations. Naturally sharp at research.</description>
+        <statOffsets>
+          <ResearchSpeed>0.15</ResearchSpeed>
+          <WorkSpeedGlobal>0.06</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Tether</defName>
+    <commonality>0</commonality>
+    <exclusionTags><li>MO_MagicOrigin</li></exclusionTags>
+    <degreeDatas>
+      <li>
+        <label>tether mage</label>
+        <description>[PAWN_nameDef] carries a tether affinity: weaving lifelinks, transferring mana, and rescuing allies. Also boosts teamwork.</description>
+        <statOffsets>
+          <PsychicSensitivity>0.15</PsychicSensitivity>
+          <SocialImpact>0.10</SocialImpact>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Dream</defName>
+    <commonality>0</commonality>
+    <exclusionTags><li>MO_MagicOrigin</li></exclusionTags>
+    <degreeDatas>
+      <li>
+        <label>dream mage</label>
+        <description>[PAWN_nameDef] carries a primordial dream affinity: painless slumber, lucid recovery, and serene minds.</description>
+        <statOffsets>
+          <MentalBreakThreshold>-0.08</MentalBreakThreshold>
+          <RestRateMultiplier>0.15</RestRateMultiplier>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Oath</defName>
+    <commonality>0</commonality>
+    <exclusionTags><li>MO_MagicOrigin</li></exclusionTags>
+    <degreeDatas>
+      <li>
+        <label>oath mage</label>
+        <description>[PAWN_nameDef] carries a primordial oath affinity: vows of mercy, truce law, and lawful awakening of new mages.</description>
+        <statOffsets>
+          <SocialImpact>0.20</SocialImpact>
+          <NegotiationAbility>0.15</NegotiationAbility>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Rift</defName>
+    <commonality>0</commonality>
+    <exclusionTags><li>MO_MagicOrigin</li></exclusionTags>
+    <degreeDatas>
+      <li>
+        <label>rift mage</label>
+        <description>[PAWN_nameDef] carries a primordial rift affinity: tearing seams in space, siphoning mana, and phase-banishing foes.</description>
+        <statOffsets>
+          <PsychicSensitivity>0.20</PsychicSensitivity>
+          <MoveSpeed>0.25</MoveSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <!-- Flavor Concordance Traits -->
+  <TraitDef>
+    <defName>MOC_Lawbound</defName>
+    <commonality>0.15</commonality>
+    <degreeDatas>
+      <li>
+        <label>lawbound scholar</label>
+        <description>[PAWN_nameDef] respects the Concordance charters deeply, excelling at academy research and lawful diplomacy.</description>
+        <statOffsets>
+          <ResearchSpeed>0.18</ResearchSpeed>
+          <NegotiationAbility>0.12</NegotiationAbility>
+          <MentalBreakThreshold>-0.05</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MOC_BlackMarketMage</defName>
+    <commonality>0.10</commonality>
+    <degreeDatas>
+      <li>
+        <label>contraband tinkerer</label>
+        <description>[PAWN_nameDef] thrives in the shadow trade of unregistered crystals, illicit injectors, and back-alley alchemy.</description>
+        <statOffsets>
+          <TradePriceImprovement>0.10</TradePriceImprovement>
+          <DrugSynthesisSpeed>0.18</DrugSynthesisSpeed>
+          <PsychicSensitivity>0.10</PsychicSensitivity>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+
+  <TraitDef>
+    <defName>MO_Mage_Magnetism</defName>
+    <degreeDatas><li><label>magnetism mage</label><description>Attuned naturally to Magnetism magic (disarms, rails &amp; mech arcs).</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Weather</defName>
+    <degreeDatas><li><label>weather mage</label><description>Attuned naturally to Weather magic (rain, tailwinds &amp; tempests).</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Chronicle</defName>
+    <degreeDatas><li><label>chronicle mage</label><description>Attuned naturally to Chronicle magic (training, tactics &amp; heritage).</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Beastcraft</defName>
+    <degreeDatas><li><label>beastcraft mage</label><description>Attuned naturally to Beastcraft magic (beasts, herds &amp; healing).</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Astral</defName>
+    <degreeDatas><li><label>astral mage</label><description>Attuned naturally to Astral magic (vacuum shields &amp; starlight (Odyssey)).</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Sanctum</defName>
+    <degreeDatas><li><label>sanctum mage</label><description>Attuned naturally to Sanctum magic (consecration &amp; anti-anomaly wards).</description></li></degreeDatas>
+  </TraitDef>
+<TraitDef><defName>MO_Mage_Steam</defName><degreeDatas><li><label>steam mage</label><description>Attuned to Steam magic.</description></li></degreeDatas></TraitDef>
+<TraitDef><defName>MO_Mage_Ink</defName><degreeDatas><li><label>ink mage</label><description>Attuned to Ink magic.</description></li></degreeDatas></TraitDef>
+</Defs>

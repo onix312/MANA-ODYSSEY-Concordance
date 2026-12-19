@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 5 New Functional Biotech Genes + 2 New Xenotypes -->
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MOC_Gene_RecoilResistant</defName>
+    <label>recoil-tempered core</label>
+    <description>Halves Awakening Recoil discomfort and speeds recovery from unstable mana rites.</description>
+    <iconPath>UI/Concordance/Medallions/Bastion</iconPath>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <PainShockThreshold>0.12</PainShockThreshold>
+      <MO_ManaRegen>0.15</MO_ManaRegen>
+    </statOffsets>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MOC_Gene_QuietAura</defName>
+    <label>quiet aura signature</label>
+    <description>Masks mana fluctuations from Magic Council sensors, reducing gained notoriety stars by 28%.</description>
+    <iconPath>UI/Concordance/Medallions/Mirage</iconPath>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MO_CooldownFactor>-0.06</MO_CooldownFactor>
+    </statOffsets>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MOC_Gene_MercifulSoul</defName>
+    <label>merciful soul</label>
+    <description>Improves arrest chances, negotiation ability, and non-lethal pacification control.</description>
+    <iconPath>UI/Concordance/Medallions/Restraint</iconPath>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <statOffsets>
+      <ArrestSuccessChance>0.20</ArrestSuccessChance>
+      <NegotiationAbility>0.18</NegotiationAbility>
+    </statOffsets>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MOC_Gene_LucidSleeper</defName>
+    <label>lucid sleeper</label>
+    <description>Recovers rest swiftly and stabilizes mood through restful twilight dreaming.</description>
+    <iconPath>UI/Concordance/Medallions/Dream</iconPath>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statFactors>
+      <RestRateMultiplier>1.25</RestRateMultiplier>
+    </statFactors>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MOC_Gene_PsyManaLink</defName>
+    <label>psy-mana symbiosis</label>
+    <description>Fuses psychic focus with mana reserves for faster learning and higher mana capacity.</description>
+    <iconPath>UI/Concordance/Medallions/Astral</iconPath>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-2</biostatMet>
+    <statOffsets>
+      <MO_ManaReserve>40</MO_ManaReserve>
+      <PsychicSensitivity>0.20</PsychicSensitivity>
+      <MeditationFocusGain>0.18</MeditationFocusGain>
+    </statOffsets>
+  </GeneDef>
+
+  <XenotypeDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MOC_Xenotype_ShadowMage</defName>
+    <label>shadow mage</label>
+    <description>Covert Concordance mages carrying quiet auras, recoil resistance, Rift, Mirage, and Dream affinities.</description>
+    <iconPath>UI/Concordance/Medallions/Rift</iconPath>
+    <genes>
+      <li>MO_Gene_Rift</li>
+      <li>MO_Gene_Mirage</li>
+      <li>MO_Gene_Dream</li>
+      <li>MOC_Gene_QuietAura</li>
+      <li>MOC_Gene_RecoilResistant</li>
+    </genes>
+  </XenotypeDef>
+
+  <XenotypeDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MOC_Xenotype_Peacekeeper</defName>
+    <label>peacekeeper</label>
+    <description>Non-lethal wardens blending Restraint, Oath, Bastion, and merciful genes for live capture and diplomacy.</description>
+    <iconPath>UI/Concordance/Medallions/Restraint</iconPath>
+    <genes>
+      <li>MO_Gene_Restraint</li>
+      <li>MO_Gene_Oath</li>
+      <li>MO_Gene_Bastion</li>
+      <li>MOC_Gene_MercifulSoul</li>
+      <li>MOC_Gene_LucidSleeper</li>
+    </genes>
+  </XenotypeDef>
+
+</Defs>

@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Biotech Affinity Genes — plugs straight into ManaOdyssey.Core.Gene_Magic & MO_Magic category -->
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Restraint</defName>
+    <label>restraint affinity</label>
+    <description>Carriers of this gene are born with the restraint affinity, naturally attuned to non-lethal control and capture magic.</description>
+    <geneClass>ManaOdyssey.Core.Gene_Magic</geneClass>
+    <iconPath>UI/Concordance/Medallions/Restraint</iconPath>
+    <displayCategory>MO_Magic</displayCategory>
+    <displayOrderInCategory>30</displayOrderInCategory>
+    <exclusionTags><li>MO_AffinityGene</li></exclusionTags>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <selectionWeight>0.8</selectionWeight>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Bastion</defName>
+    <label>bastion affinity</label>
+    <description>Carriers of this gene are born with the bastion affinity, instinctively reinforcing walls, cover, and allies.</description>
+    <geneClass>ManaOdyssey.Core.Gene_Magic</geneClass>
+    <iconPath>UI/Concordance/Medallions/Bastion</iconPath>
+    <displayCategory>MO_Magic</displayCategory>
+    <displayOrderInCategory>31</displayOrderInCategory>
+    <exclusionTags><li>MO_AffinityGene</li></exclusionTags>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <selectionWeight>0.8</selectionWeight>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Alchemy</defName>
+    <label>alchemy affinity</label>
+    <description>Carriers of this gene are born with the alchemy affinity, mastering antidotes, reagents, and transmutation.</description>
+    <geneClass>ManaOdyssey.Core.Gene_Magic</geneClass>
+    <iconPath>UI/Concordance/Medallions/Alchemy</iconPath>
+    <displayCategory>MO_Magic</displayCategory>
+    <displayOrderInCategory>32</displayOrderInCategory>
+    <exclusionTags><li>MO_AffinityGene</li></exclusionTags>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <selectionWeight>0.6</selectionWeight>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Gravity</defName>
+    <label>gravity affinity</label>
+    <description>Carriers of this gene are born with the gravity affinity, able to pull, levitate, and pin foes effortlessly.</description>
+    <geneClass>ManaOdyssey.Core.Gene_Magic</geneClass>
+    <iconPath>UI/Concordance/Medallions/Gravity</iconPath>
+    <displayCategory>MO_Magic</displayCategory>
+    <displayOrderInCategory>33</displayOrderInCategory>
+    <exclusionTags><li>MO_AffinityGene</li></exclusionTags>
+    <biostatCpx>3</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <selectionWeight>0.6</selectionWeight>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Mirage</defName>
+    <label>mirage affinity</label>
+    <description>Carriers of this gene are born with the mirage affinity, weaving light-bending veils and holographic decoys.</description>
+    <geneClass>ManaOdyssey.Core.Gene_Magic</geneClass>
+    <iconPath>UI/Concordance/Medallions/Mirage</iconPath>
+    <displayCategory>MO_Magic</displayCategory>
+    <displayOrderInCategory>34</displayOrderInCategory>
+    <exclusionTags><li>MO_AffinityGene</li></exclusionTags>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <selectionWeight>0.6</selectionWeight>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Runes</defName>
+    <label>runes affinity</label>
+    <description>Carriers of this gene are born with the runes affinity, inscribing proximity glyphs and weapon seals.</description>
+    <geneClass>ManaOdyssey.Core.Gene_Magic</geneClass>
+    <iconPath>UI/Concordance/Medallions/Runes</iconPath>
+    <displayCategory>MO_Magic</displayCategory>
+    <displayOrderInCategory>35</displayOrderInCategory>
+    <exclusionTags><li>MO_AffinityGene</li></exclusionTags>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <selectionWeight>0.6</selectionWeight>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Tether</defName>
+    <label>tether affinity</label>
+    <description>Carriers of this gene are born with the tether affinity, binding squadmates with lifelinks and shared mana.</description>
+    <geneClass>ManaOdyssey.Core.Gene_Magic</geneClass>
+    <iconPath>UI/Concordance/Medallions/Tether</iconPath>
+    <displayCategory>MO_Magic</displayCategory>
+    <displayOrderInCategory>36</displayOrderInCategory>
+    <exclusionTags><li>MO_AffinityGene</li></exclusionTags>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <selectionWeight>0.6</selectionWeight>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Dream</defName>
+    <label>dream affinity</label>
+    <description>Carriers of this gene are born with the primordial dream affinity, walking calmly through lucid sleep and serenity.</description>
+    <geneClass>ManaOdyssey.Core.Gene_Magic</geneClass>
+    <iconPath>UI/Concordance/Medallions/Dream</iconPath>
+    <displayCategory>MO_Magic</displayCategory>
+    <displayOrderInCategory>37</displayOrderInCategory>
+    <exclusionTags><li>MO_AffinityGene</li></exclusionTags>
+    <biostatCpx>3</biostatCpx>
+    <biostatMet>-2</biostatMet>
+    <selectionWeight>0.3</selectionWeight>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Oath</defName>
+    <label>oath affinity</label>
+    <description>Carriers of this gene are born with the primordial oath affinity, swearing laws of mercy and awakening new mages.</description>
+    <geneClass>ManaOdyssey.Core.Gene_Magic</geneClass>
+    <iconPath>UI/Concordance/Medallions/Oath</iconPath>
+    <displayCategory>MO_Magic</displayCategory>
+    <displayOrderInCategory>38</displayOrderInCategory>
+    <exclusionTags><li>MO_AffinityGene</li></exclusionTags>
+    <biostatCpx>3</biostatCpx>
+    <biostatMet>-2</biostatMet>
+    <selectionWeight>0.3</selectionWeight>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Rift</defName>
+    <label>rift affinity</label>
+    <description>Carriers of this gene are born with the primordial rift affinity, slipping through tears in space and draining mana.</description>
+    <geneClass>ManaOdyssey.Core.Gene_Magic</geneClass>
+    <iconPath>UI/Concordance/Medallions/Rift</iconPath>
+    <displayCategory>MO_Magic</displayCategory>
+    <displayOrderInCategory>39</displayOrderInCategory>
+    <exclusionTags><li>MO_AffinityGene</li></exclusionTags>
+    <biostatCpx>3</biostatCpx>
+    <biostatMet>-2</biostatMet>
+    <selectionWeight>0.3</selectionWeight>
+  </GeneDef>
+
+  <XenotypeDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MOC_Xenotype_Concordant</defName>
+    <label>concordant</label>
+    <description>Scholarly bloodlines cultivated to maintain peace through non-lethal Restraint magic and lucid mindfulness.</description>
+    <iconPath>UI/Concordance/Medallions/Restraint</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>MO_Gene_Restraint</li>
+      <li>Mood_Optimist</li>
+      <li>PsychicAbility_Enhanced</li>
+    </genes>
+  </XenotypeDef>
+
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Magnetism</defName>
+    <label>magnetism affinity</label>
+    <description>Carries innate Magnetism affinity.</description>
+    <iconPath>UI/Concordance/Medallions/Magnetism</iconPath>
+    <biostatCpx>1</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Weather</defName>
+    <label>weather affinity</label>
+    <description>Carries innate Weather affinity.</description>
+    <iconPath>UI/Concordance/Medallions/Weather</iconPath>
+    <biostatCpx>1</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Chronicle</defName>
+    <label>chronicle affinity</label>
+    <description>Carries innate Chronicle affinity.</description>
+    <iconPath>UI/Concordance/Medallions/Chronicle</iconPath>
+    <biostatCpx>1</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Beastcraft</defName>
+    <label>beastcraft affinity</label>
+    <description>Carries innate Beastcraft affinity.</description>
+    <iconPath>UI/Concordance/Medallions/Beastcraft</iconPath>
+    <biostatCpx>1</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Astral</defName>
+    <label>astral affinity</label>
+    <description>Carries innate Astral affinity.</description>
+    <iconPath>UI/Concordance/Medallions/Astral</iconPath>
+    <biostatCpx>1</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Sanctum</defName>
+    <label>sanctum affinity</label>
+    <description>Carries innate Sanctum affinity.</description>
+    <iconPath>UI/Concordance/Medallions/Sanctum</iconPath>
+    <biostatCpx>1</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+<GeneDef MayRequire="Ludeon.RimWorld.Biotech"><defName>MO_Gene_Steam</defName><label>steam affinity</label><description>Innate Steam affinity.</description><iconPath>UI/Concordance/Medallions/Steam</iconPath><biostatCpx>1</biostatCpx><biostatMet>-1</biostatMet></GeneDef>
+<GeneDef MayRequire="Ludeon.RimWorld.Biotech"><defName>MO_Gene_Ink</defName><label>ink affinity</label><description>Innate Ink affinity.</description><iconPath>UI/Concordance/Medallions/Ink</iconPath><biostatCpx>1</biostatCpx><biostatMet>-1</biostatMet></GeneDef>
+</Defs>

@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Dedicated Research Tab for Expanded Core + Cross-DLC Concordance Branches -->
+  <ResearchTabDef>
+    <defName>MOC_Concordance_DLC</defName>
+    <label>Concordance II &amp; DLC</label>
+  </ResearchTabDef>
+
+  <!-- === Branch A: Extended Non-lethal, Runes, Optics, Alchemy, Dreams & Artefacts === -->
+  <ResearchProjectDef>
+    <defName>MOC_GuildAwakening</defName>
+    <label>guild apprenticeship &amp; recoil cure</label>
+    <description>Standardizes affordable Guild Apprentice Packets (0 Council stars, registered via RegisteredElsewhere) and Recoil Tonic brewed from heartmoss and manabloom.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites><li>MOC_ConcordanceCharter</li><li>MO_ManaBotany</li></prerequisites>
+    <researchViewX>0.0</researchViewX>
+    <researchViewY>0.2</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_BloodFocusRites</defName>
+    <label>forbidden blood focuses</label>
+    <description>Unlocks the elite high-risk illegal awakening path (Unstable Blood Focus, crafted with rare Blood Crystals) granting +1 affinity slot and +4 spell points at heavy recoil and Council notoriety.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites><li>MOC_BlackManuscripts</li><li>MO_ManaAlchemy</li></prerequisites>
+    <researchViewX>1.1</researchViewX>
+    <researchViewY>0.2</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_ConvoyInfrastructure</defName>
+    <label>negotiation &amp; convoy posts</label>
+    <description>Builds Binding Posts, Guard Posts, and Negotiation Tables to parole captives alive for faction Word Reputation.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>750</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites><li>MOC_NonLethalCircuits</li></prerequisites>
+    <researchViewX>2.2</researchViewX>
+    <researchViewY>0.2</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_ContourEngineering</defName>
+    <label>rune contour circuits</label>
+    <description>Links floor runes into automated fire-extinguishing, quarantine, and door-bolt networks with Drafting Tables and non-mage Wall Control Panels.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>950</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites><li>MOC_CircleArchitecture</li></prerequisites>
+    <researchViewX>3.3</researchViewX>
+    <researchViewY>0.2</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_OpticalMirrorcraft</defName>
+    <label>optical mirrorcraft</label>
+    <description>Crafts rotatable Mirror Facets, Light Guides, and Optics Benches to bend beams around corners, intercept shots, and guide daylight indoors.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites><li>MOC_CircleArchitecture</li></prerequisites>
+    <researchViewX>0.0</researchViewX>
+    <researchViewY>1.3</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_FieldAlchemyV2</defName>
+    <label>distillation &amp; return ampoules</label>
+    <description>Unlocks Stills, Reaction Tables, Fume Hoods, reusable ampoule recycling, and volatile tar/smoke/wall field reactions.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>850</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites><li>MO_ManaAlchemy</li></prerequisites>
+    <researchViewX>1.1</researchViewX>
+    <researchViewY>1.3</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_DreamcraftPractice</defName>
+    <label>dreamcatcher practice</label>
+    <description>Constructs Dreamcatcher Headboards, Dream Canopies (1.3x rest recovery), and Memory Mirrors that harvest tangible Dream Crystals while colonists sleep.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>950</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites><li>MOC_DreamweavingFurniture</li></prerequisites>
+    <researchViewX>2.2</researchViewX>
+    <researchViewY>1.3</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_ChargeArtefacts</defName>
+    <label>duty artefacts &amp; wands</label>
+    <description>Builds self-recharging Concordance artefacts usable even by non-mages: Watch Wand, Dreamer Wand, Convoy Shield Ring, Mirror Lens, and Truce Bell.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>1100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites><li>MO_Artefacts</li><li>MOC_GuildAwakening</li></prerequisites>
+    <researchViewX>3.3</researchViewX>
+    <researchViewY>1.3</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_GrimoireHeritage</defName>
+    <label>oath lecterns &amp; heritage</label>
+    <description>Raises Oath Lecterns (+1 cell to positional oaths) and standardizes advanced Concordance training texts.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites><li>MOC_ConcordanceCharter</li><li>MO_Grimoires</li></prerequisites>
+    <researchViewX>4.4</researchViewX>
+    <researchViewY>0.75</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- === Branch B: ROYALTY === -->
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>MOC_Royalty_PsyConcordance</defName>
+    <label>psy-mana resonance</label>
+    <description>Aligns Imperial Psylinks with mana cores. Unlocks the Concordance Psy-Altar for passive psyfocus and mana regeneration.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>950</baseCost>
+    <techLevel>Ultra</techLevel>
+    <prerequisites><li>MOC_GuildAwakening</li></prerequisites>
+    <researchViewX>0.0</researchViewX>
+    <researchViewY>2.6</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>MOC_Royalty_Scepter</defName>
+    <label>royal concord scepter</label>
+    <description>Forges the Psy-Concord Scepter blending title authority, psyfocus, and spellcasting efficiency.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>1400</baseCost>
+    <techLevel>Ultra</techLevel>
+    <prerequisites><li>MOC_Royalty_PsyConcordance</li></prerequisites>
+    <researchViewX>1.1</researchViewX>
+    <researchViewY>2.6</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- === Branch C: IDEOLOGY === -->
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>MOC_Ideology_Rituals</defName>
+    <label>arcane sermons</label>
+    <description>Constructs Arcane Sermon Lecterns uniting colony beliefs with calm mana practice.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>750</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites><li>MOC_ConcordanceCharter</li></prerequisites>
+    <researchViewX>2.2</researchViewX>
+    <researchViewY>2.6</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>MOC_Ideology_Enlightenment</defName>
+    <label>charter of enlightenment</label>
+    <description>Drafts Charters of Enlightenment granting high serenity and legal mana standing to faithful scholars.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>1050</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites><li>MOC_Ideology_Rituals</li></prerequisites>
+    <researchViewX>3.3</researchViewX>
+    <researchViewY>2.6</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- === Branch D: BIOTECH === -->
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MOC_Biotech_GeneArcana</defName>
+    <label>mana-gene splicing</label>
+    <description>Constructs Gene Splicer Benches and crafts Gene Seals harmonizing Concordance affinity genes.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>1250</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites><li>MOC_GuildAwakening</li></prerequisites>
+    <researchViewX>0.0</researchViewX>
+    <researchViewY>3.7</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MOC_Biotech_MechArcana</defName>
+    <label>mechanoid mana conduits</label>
+    <description>Unlocks Mechanoid Mana Chargers and Mech Mana Cells to mend and energize friendly mechs using mana crystals.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>1500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites><li>MOC_Biotech_GeneArcana</li></prerequisites>
+    <researchViewX>1.1</researchViewX>
+    <researchViewY>3.7</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- === Branch E: ANOMALY === -->
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>MOC_Anomaly_VoidContainment</defName>
+    <label>void containment pylons</label>
+    <description>Builds Arcane Void Containment Pylons that shield nearby colonists' minds and sight while converting Bioferrite into pure mana crystals.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>1300</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites><li>MOC_StasisFields</li></prerequisites>
+    <researchViewX>2.2</researchViewX>
+    <researchViewY>3.7</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>MOC_Anomaly_BioferriteMana</defName>
+    <label>bioferrite mana synthesis</label>
+    <description>Unlocks True-Sight Void Lenses, Bioferrite Mana Cells, and Bioferrite Extractors for dark energy containment.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>1650</baseCost>
+    <techLevel>Ultra</techLevel>
+    <prerequisites><li>MOC_Anomaly_VoidContainment</li></prerequisites>
+    <researchViewX>3.3</researchViewX>
+    <researchViewY>3.7</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- === Branch F: ODYSSEY (expanded expedition & grav-ship magic!) === -->
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_Odyssey_GravNavigation</defName>
+    <label>odyssey grav-navigation</label>
+    <description>Adapts Gravity and Rift magic for long expeditions and extreme altitudes. Unlocks the Expedition Mana Compass, Cryo-Thermos Flask, and Starlight Beacon.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>1150</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites><li>MOC_CircleArchitecture</li></prerequisites>
+    <researchViewX>0.0</researchViewX>
+    <researchViewY>4.8</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_Odyssey_StarwardForge</defName>
+    <label>starward vacuum forge</label>
+    <description>Crafts Vacuum Alloy Plates, the Starlight Staff, and Grav-Anchor Pylons protecting squads with temperature comfort and reduced mana costs.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>1600</baseCost>
+    <techLevel>Ultra</techLevel>
+    <prerequisites><li>MOC_Odyssey_GravNavigation</li></prerequisites>
+    <researchViewX>1.1</researchViewX>
+    <researchViewY>4.8</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_Odyssey_AetherHull</defName>
+    <label>aether hull condensers</label>
+    <description>Constructs Void Aether Condensers (harvesting mana crystals faster in cold/open-air/highland biomes) and Rift Expedition Beacons.</description>
+    <tab>MOC_Concordance_DLC</tab>
+    <baseCost>2000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <prerequisites><li>MOC_Odyssey_StarwardForge</li></prerequisites>
+    <researchViewX>2.2</researchViewX>
+    <researchViewY>4.8</researchViewY>
+  </ResearchProjectDef>
+
+</Defs>

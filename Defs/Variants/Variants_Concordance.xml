@@ -1,0 +1,891 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Warden</defName>
+    <label>iron warden</label>
+    <description>Unbreakable shackles and longer stun locks.</description>
+    <parent>Restraint</parent>
+    <color>#3A9C8E</color>
+    <share>0.12</share>
+    <word>warden</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#3A9C8E, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#3A9C8E, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.90</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Diplomat</defName>
+    <label>silver envoy</label>
+    <description>Breaks resolve faster and wins trust upon release.</description>
+    <parent>Restraint</parent>
+    <color>#77DFCC</color>
+    <share>0.12</share>
+    <word>envoy</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#77DFCC, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#77DFCC, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.70</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Escort</defName>
+    <label>bastion escort</label>
+    <description>Shielded prisoner extraction with zero friendly fire.</description>
+    <parent>Restraint</parent>
+    <color>#4DB8C4</color>
+    <share>0.12</share>
+    <word>escort</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#4DB8C4, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#4DB8C4, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.85</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Citadel</defName>
+    <label>living citadel</label>
+    <description>Self-mending heavy walls and thick stone ramparts.</description>
+    <parent>Bastion</parent>
+    <color>#B58E4F</color>
+    <share>0.12</share>
+    <word>citadel</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#B58E4F, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#B58E4F, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.95</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Breacher</defName>
+    <label>siege breaker</label>
+    <description>Crushes hostile barricades and repairs friendly lines.</description>
+    <parent>Bastion</parent>
+    <color>#E07A3A</color>
+    <share>0.12</share>
+    <word>siege</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#E07A3A, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#E07A3A, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.25</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>AegisWard</defName>
+    <label>iron aegis</label>
+    <description>Dense personal wards absorbing ranged barrages.</description>
+    <parent>Bastion</parent>
+    <color>#E8C374</color>
+    <share>0.12</share>
+    <word>aegis</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#E8C374, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#E8C374, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.80</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Venom</defName>
+    <label>viper venom</label>
+    <description>Potent toxins eating through heavy armor.</description>
+    <parent>Alchemy</parent>
+    <color>#5BB32E</color>
+    <share>0.12</share>
+    <word>venom</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#5BB32E, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#5BB32E, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.20</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Apothecary</defName>
+    <label>royal apothecary</label>
+    <description>Stronger coagulants, antidotes, and clean ampoules.</description>
+    <parent>Alchemy</parent>
+    <color>#A0E675</color>
+    <share>0.12</share>
+    <word>balm</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#A0E675, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#A0E675, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.75</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Glassblower</defName>
+    <label>volatile flask</label>
+    <description>Explosive smoke flasks and wide tar reactions.</description>
+    <parent>Alchemy</parent>
+    <color>#86C29B</color>
+    <share>0.12</share>
+    <word>pyro</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#86C29B, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#86C29B, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.15</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Singularity</defName>
+    <label>black well</label>
+    <description>Crushing pull dragging whole squads inward.</description>
+    <parent>Gravity</parent>
+    <color>#6D46B8</color>
+    <share>0.12</share>
+    <word>well</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#6D46B8, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#6D46B8, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.20</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Weightless</defName>
+    <label>zero drift</label>
+    <description>Lifts foes and speeds allies across rough terrain.</description>
+    <parent>Gravity</parent>
+    <color>#B49AFF</color>
+    <share>0.12</share>
+    <word>float</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#B49AFF, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#B49AFF, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.85</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Press</defName>
+    <label>iron press</label>
+    <description>Flattens armor and pins targets to the floor.</description>
+    <parent>Gravity</parent>
+    <color>#4D327A</color>
+    <share>0.12</share>
+    <word>crush</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#4D327A, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#4D327A, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.15</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Prism</defName>
+    <label>twin prism</label>
+    <description>Splits optical beams cleanly across mirror facets.</description>
+    <parent>Mirage</parent>
+    <color>#F07DD6</color>
+    <share>0.12</share>
+    <word>prism</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#F07DD6, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#F07DD6, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.05</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>ShadeStep</defName>
+    <label>silent shade</label>
+    <description>Deeper invisibility and stealthier repositioning.</description>
+    <parent>Mirage</parent>
+    <color>#9C5BA6</color>
+    <share>0.12</share>
+    <word>shade</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#9C5BA6, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#9C5BA6, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.90</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Helios</defName>
+    <label>solar guide</label>
+    <description>Harnesses daylight facets for crops and blind flashes.</description>
+    <parent>Mirage</parent>
+    <color>#FFC4EC</color>
+    <share>0.12</share>
+    <word>helios</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#FFC4EC, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#FFC4EC, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.95</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>PyroGlyph</defName>
+    <label>pyro glyph</label>
+    <description>Chain-detonating fire contours.</description>
+    <parent>Runes</parent>
+    <color>#E68232</color>
+    <share>0.12</share>
+    <word>ember</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#E68232, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#E68232, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.25</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>EngineerRune</defName>
+    <label>bolt engineer</label>
+    <description>Automated door locks, alarms, and relays.</description>
+    <parent>Runes</parent>
+    <color>#F2CE5B</color>
+    <share>0.12</share>
+    <word>gear</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#F2CE5B, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#F2CE5B, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.85</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>MendRune</defName>
+    <label>healer glyph</label>
+    <description>Restorative contour nodes protecting sickbeds.</description>
+    <parent>Runes</parent>
+    <color>#FFE29E</color>
+    <share>0.12</share>
+    <word>ward</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#FFE29E, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#FFE29E, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.80</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>BloodCord</defName>
+    <label>crimson cord</label>
+    <description>Shares life force aggressively between foes and allies.</description>
+    <parent>Tether</parent>
+    <color>#C9404A</color>
+    <share>0.12</share>
+    <word>cord</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#C9404A, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#C9404A, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.15</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>ManaStream</defName>
+    <label>azure stream</label>
+    <description>Rapidly feeds mana reservoirs across squads.</description>
+    <parent>Tether</parent>
+    <color>#5BA8E0</color>
+    <share>0.12</share>
+    <word>stream</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#5BA8E0, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#5BA8E0, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.80</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>SoulStitch</defName>
+    <label>soul stitch</label>
+    <description>Pulls downed allies cleanly through fire.</description>
+    <parent>Tether</parent>
+    <color>#F28B82</color>
+    <share>0.12</share>
+    <word>stitch</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#F28B82, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#F28B82, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.85</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>NightTerror</defName>
+    <label>waking dread</label>
+    <description>Crushing sleep debt and fear waves.</description>
+    <parent>Dream</parent>
+    <color>#573C99</color>
+    <share>0.12</share>
+    <word>dread</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#573C99, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#573C99, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.15</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Lucid</defName>
+    <label>lucid veil</label>
+    <description>Restores rest, mood, and harvests double Dream Crystals.</description>
+    <parent>Dream</parent>
+    <color>#BFA8FF</color>
+    <share>0.12</share>
+    <word>lucid</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#BFA8FF, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#BFA8FF, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.80</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Lullaby</defName>
+    <label>quiet lullaby</label>
+    <description>Soothes entire rooms and erases trauma.</description>
+    <parent>Dream</parent>
+    <color>#8E74D1</color>
+    <share>0.12</share>
+    <word>hush</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#8E74D1, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#8E74D1, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.75</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>InquisitorOath</defName>
+    <label>sworn verdict</label>
+    <description>Punishes broken pacts and enforces rigid discipline.</description>
+    <parent>Oath</parent>
+    <color>#D1A94B</color>
+    <share>0.12</share>
+    <word>verdict</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#D1A94B, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#D1A94B, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.15</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>MercyOath</defName>
+    <label>merciful vow</label>
+    <description>Zero-kill pacification with massive trust gain.</description>
+    <parent>Oath</parent>
+    <color>#FFF0C2</color>
+    <share>0.12</share>
+    <word>mercy</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#FFF0C2, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#FFF0C2, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.75</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>CharterOath</defName>
+    <label>royal charter</label>
+    <description>Lawful awakenings reducing Council suspicion.</description>
+    <parent>Oath</parent>
+    <color>#E8C87A</color>
+    <share>0.12</share>
+    <word>charter</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#E8C87A, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#E8C87A, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.90</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>VoidTear</defName>
+    <label>void tear</label>
+    <description>Piercing armor rifts shredding heavy targets.</description>
+    <parent>Rift</parent>
+    <color>#9E1F52</color>
+    <share>0.12</share>
+    <word>tear</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#9E1F52, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#9E1F52, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.25</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Pocket</defName>
+    <label>amber pocket</label>
+    <description>Sweeps loot and allies cleanly into safety.</description>
+    <parent>Rift</parent>
+    <color>#FF6FA0</color>
+    <share>0.12</share>
+    <word>pocket</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#FF6FA0, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#FF6FA0, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.85</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Doorway</defName>
+    <label>twin gate</label>
+    <description>Wider two-way gates linking squads rapidly.</description>
+    <parent>Rift</parent>
+    <color>#B8477B</color>
+    <share>0.12</share>
+    <word>gate</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#B8477B, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#B8477B, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.95</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Railgun</defName>
+    <label>cobalt rail</label>
+    <description>Hyper-velocity steel spikes tearing armor.</description>
+    <parent>Magnetism</parent>
+    <color>#3D6AD6</color>
+    <share>0.12</share>
+    <word>rail</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#3D6AD6, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#3D6AD6, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.30</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>EmpStorm</defName>
+    <label>emp hunter</label>
+    <description>Overloads mechanoids and jams firearms in wide arcs.</description>
+    <parent>Magnetism</parent>
+    <color>#82B6FF</color>
+    <share>0.12</share>
+    <word>emp</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#82B6FF, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#82B6FF, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.10</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>ForgeMag</defName>
+    <label>ferric smith</label>
+    <description>Repairs turrets, hulls, and mechs rapidly.</description>
+    <parent>Magnetism</parent>
+    <color>#6990C2</color>
+    <share>0.12</share>
+    <word>forge</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#6990C2, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#6990C2, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.85</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Blizzard</defName>
+    <label>white squall</label>
+    <description>Chilling winds slowing raiders dramatically.</description>
+    <parent>Weather</parent>
+    <color>#9AE0F5</color>
+    <share>0.12</share>
+    <word>frost</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#9AE0F5, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#9AE0F5, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.10</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Monsoon</defName>
+    <label>rich monsoon</label>
+    <description>Ripens vast harvests and extinguishes infernos.</description>
+    <parent>Weather</parent>
+    <color>#3C99BA</color>
+    <share>0.12</share>
+    <word>rain</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#3C99BA, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#3C99BA, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.85</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Cyclone</defName>
+    <label>iron cyclone</label>
+    <description>Hurls raiders back and clears all gas clouds.</description>
+    <parent>Weather</parent>
+    <color>#5BC4D9</color>
+    <share>0.12</share>
+    <word>gale</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#5BC4D9, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#5BC4D9, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.05</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Archivist</defName>
+    <label>grand archivist</label>
+    <description>Massive XP bursts and battle-echo reading.</description>
+    <parent>Chronicle</parent>
+    <color>#C49150</color>
+    <share>0.12</share>
+    <word>tome</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#C49150, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#C49150, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.85</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Strategist</defName>
+    <label>war chronicler</label>
+    <description>Exposes double agents, resolve, and tactical weak spots.</description>
+    <parent>Chronicle</parent>
+    <color>#F0C88B</color>
+    <share>0.12</share>
+    <word>order</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#F0C88B, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#F0C88B, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.00</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Confessor</defName>
+    <label>soft confessor</label>
+    <description>Erases trauma and calms rivalries peacefully.</description>
+    <parent>Chronicle</parent>
+    <color>#E8BA73</color>
+    <share>0.12</share>
+    <word>calm</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#E8BA73, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#E8BA73, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.80</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>AlphaPack</defName>
+    <label>alpha caller</label>
+    <description>Empowers bonded pets and pack fighters.</description>
+    <parent>Beastcraft</parent>
+    <color>#598F3A</color>
+    <share>0.12</share>
+    <word>alpha</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#598F3A, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#598F3A, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.10</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Shepherd</defName>
+    <label>lush shepherd</label>
+    <description>Rich pastures, rapid healing, clean barns.</description>
+    <parent>Beastcraft</parent>
+    <color>#A8DB7B</color>
+    <share>0.12</share>
+    <word>herd</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#A8DB7B, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#A8DB7B, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.80</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Whisperer</defName>
+    <label>wild whisperer</label>
+    <description>Pacifies entire manhunter packs immediately.</description>
+    <parent>Beastcraft</parent>
+    <color>#79A85F</color>
+    <share>0.12</share>
+    <word>calm</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#79A85F, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#79A85F, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.85</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Pulsar</defName>
+    <label>blue pulsar</label>
+    <description>Blinding star-lances striking through cover.</description>
+    <parent>Astral</parent>
+    <color>#5282FF</color>
+    <share>0.12</share>
+    <word>pulsar</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#5282FF, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#5282FF, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.25</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Nebula</defName>
+    <label>soft nebula</label>
+    <description>Wide vacuum domes protecting Odyssey crews.</description>
+    <parent>Astral</parent>
+    <color>#A6C2FF</color>
+    <share>0.12</share>
+    <word>nebula</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#A6C2FF, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#A6C2FF, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.90</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Sail</defName>
+    <label>solar sail</label>
+    <description>Fast blinks and long-range orbital salvage.</description>
+    <parent>Astral</parent>
+    <color>#6F99E8</color>
+    <share>0.12</share>
+    <word>sail</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#6F99E8, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#6F99E8, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.95</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>InquisitionLight</defName>
+    <label>gilded purge</label>
+    <description>Crushes dark curses and unholy threats.</description>
+    <parent>Sanctum</parent>
+    <color>#D1AE62</color>
+    <share>0.12</share>
+    <word>purge</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#D1AE62, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#D1AE62, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.20</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Monastery</defName>
+    <label>quiet cloister</label>
+    <description>Heals wounds cleanly and upholds colony serenity.</description>
+    <parent>Sanctum</parent>
+    <color>#FFF2CC</color>
+    <share>0.12</share>
+    <word>peace</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#FFF2CC, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#FFF2CC, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:0.80</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef>
+    <defName>Exorcist</defName>
+    <label>void exorcist</label>
+    <description>Locks down Anomaly entities and cleanses corruption.</description>
+    <parent>Sanctum</parent>
+    <color>#E0B973</color>
+    <share>0.12</share>
+    <word>ward</word>
+    <look>
+      <range>0.01~0.97</range>
+      <ramp>0:#05050c, 0.4:#1c2230, 0.8:#E0B973, 1:#ffffff</ramp>
+      <circle>0:#0b0e18, 0.7:#E0B973, 1:#ffffff</circle>
+    </look>
+    <rules>
+      <scale>damage:1.05</scale>
+    </rules>
+  </ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef><defName>Geyser</defName><label>white geyser</label><description>Blistering bursts hurling enemies apart.</description><parent>Steam</parent><color>#D4E8F0</color><share>0.12</share><word>geyser</word>
+    <look><range>0.01~0.97</range><ramp>0:#05050c, 0.4:#1c2230, 0.8:#D4E8F0, 1:#ffffff</ramp><circle>0:#0b0e18, 0.7:#D4E8F0, 1:#ffffff</circle></look>
+    <rules><scale>damage:1.20</scale></rules></ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef><defName>Sauna</defName><label>warm sauna</label><description>Gentle mists healing wounds and soothing cold.</description><parent>Steam</parent><color>#9CBEC2</color><share>0.12</share><word>sauna</word>
+    <look><range>0.01~0.97</range><ramp>0:#05050c, 0.4:#1c2230, 0.8:#9CBEC2, 1:#ffffff</ramp><circle>0:#0b0e18, 0.7:#9CBEC2, 1:#ffffff</circle></look>
+    <rules><scale>damage:0.75</scale></rules></ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef><defName>Piston</defName><label>iron piston</label><description>Focused pressure blasts breaking armor.</description><parent>Steam</parent><color>#7B9AA6</color><share>0.12</share><word>piston</word>
+    <look><range>0.01~0.97</range><ramp>0:#05050c, 0.4:#1c2230, 0.8:#7B9AA6, 1:#ffffff</ramp><circle>0:#0b0e18, 0.7:#7B9AA6, 1:#ffffff</circle></look>
+    <rules><scale>damage:1.15</scale></rules></ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef><defName>Scrollsmith</defName><label>scrollsmith</label><description>Sharper insight and faster transcription.</description><parent>Ink</parent><color>#5B6C99</color><share>0.12</share><word>scroll</word>
+    <look><range>0.01~0.97</range><ramp>0:#05050c, 0.4:#1c2230, 0.8:#5B6C99, 1:#ffffff</ramp><circle>0:#0b0e18, 0.7:#5B6C99, 1:#ffffff</circle></look>
+    <rules><scale>damage:0.85</scale></rules></ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef><defName>Tattooist</defName><label>sigil inker</label><description>Deep protective tattoos resisting toxins.</description><parent>Ink</parent><color>#28334D</color><share>0.12</share><word>sigil</word>
+    <look><range>0.01~0.97</range><ramp>0:#05050c, 0.4:#1c2230, 0.8:#28334D, 1:#ffffff</ramp><circle>0:#0b0e18, 0.7:#28334D, 1:#ffffff</circle></look>
+    <rules><scale>damage:0.90</scale></rules></ManaOdyssey.AffinityVariantDef>
+
+  <ManaOdyssey.AffinityVariantDef><defName>CovenantInk</defName><label>golden ink</label><description>Lawful seals earning faction trust.</description><parent>Ink</parent><color>#7C8FBF</color><share>0.12</share><word>pact</word>
+    <look><range>0.01~0.97</range><ramp>0:#05050c, 0.4:#1c2230, 0.8:#7C8FBF, 1:#ffffff</ramp><circle>0:#0b0e18, 0.7:#7C8FBF, 1:#ffffff</circle></look>
+    <rules><scale>damage:0.80</scale></rules></ManaOdyssey.AffinityVariantDef>
+</Defs>

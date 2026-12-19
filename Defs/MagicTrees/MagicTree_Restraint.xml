@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Restraint</defName>
+    <affinity>Restraint</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Subdue</li>
+      <li>Wardens</li>
+      <li>Amnesty</li>
+    </nav>
+    <nodes>
+      <li><id>tranquildart</id><spell>MOC_Spell_Restraint_TranquilDart</spell><pos>-320,-240</pos></li>
+      <li><id>shacklesnare</id><spell>MOC_Spell_Restraint_ShackleSnare</spell><pos>0,-240</pos></li>
+      <li><id>p_droparms</id><passive>Small</passive><path>Wardens</path><pos>0,-610</pos><effects><li><stat>Range</stat><value>10</value></li></effects></li>
+      <li><id>droparms</id><spell>MOC_Spell_Restraint_DropArms</spell><pos>0,-840</pos></li>
+      <li><id>p_slumbermist</id><passive>Small</passive><path>Subdue</path><pos>-320,-610</pos><effects><li><stat>Area</stat><value>12</value></li></effects></li>
+      <li><id>slumbermist</id><spell>MOC_Spell_Restraint_SlumberMist</spell><pos>-320,-840</pos></li>
+      <li><id>calmmind</id><spell>MOC_Spell_Restraint_CalmMind</spell><pos>320,-1420</pos></li>
+      <li><id>p_pacifyglyph</id><passive>Small</passive><path>Wardens</path><pos>0,-1190</pos><effects><li><stat>Cooldown</stat><value>-10</value></li></effects></li>
+      <li><id>pacifyglyph</id><spell>MOC_Spell_Restraint_PacifyGlyph</spell><pos>0,-1420</pos></li>
+      <li><id>p_captiverecall</id><passive>Notable</passive><label>amnesty focus</label><path>Amnesty</path><pos>320,-1750</pos><effects><li><stat>Range</stat><value>12</value></li></effects></li>
+      <li><id>captiverecall</id><spell>MOC_Spell_Restraint_CaptiveRecall</spell><pos>320,-1980</pos></li>
+      <li><id>p_netofmercy</id><passive>Notable</passive><label>subdue focus</label><path>Subdue</path><pos>-320,-2310</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
+      <li><id>netofmercy</id><spell>MOC_Spell_Restraint_NetOfMercy</spell><pos>-320,-2540</pos></li>
+      <li><id>p_trucedome</id><passive>Small</passive><path>Amnesty</path><pos>320,-2870</pos><effects><li><stat>Duration</stat><value>20</value></li></effects></li>
+      <li><id>trucedome</id><spell>MOC_Spell_Restraint_TruceDome</spell><pos>320,-3100</pos></li>
+      <li><id>p_sovereignamnesty</id><passive>Small</passive><path>Amnesty</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>20</value></li></effects></li>
+      <li><id>sovereignamnesty</id><spell>MOC_Spell_Restraint_SovereignAmnesty</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>restraint concordance</label><path>Wardens</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+      <li><id>v2_readresolve</id><spell>MOC_Spell_Restraint_ReadResolve</spell><pos>-560,-290</pos></li>
+      <li><id>v2_weaponjam</id><spell>MOC_Spell_Restraint_WeaponJam</spell><pos>560,-290</pos></li>
+      <li><id>v2_tetheranchor</id><spell>MOC_Spell_Restraint_TetherAnchor</spell><pos>-560,-1060</pos></li>
+      <li><id>v2_offersurrender</id><spell>MOC_Spell_Restraint_OfferSurrender</spell><pos>560,-1060</pos></li>
+      <li><id>v2_convoyshield</id><spell>MOC_Spell_Restraint_ConvoyShield</spell><pos>-560,-1220</pos></li>
+      <li><id>v2_fieldtriage</id><spell>MOC_Spell_Restraint_FieldTriage</spell><pos>560,-1220</pos></li>
+      <li><id>v2_jointcapture</id><spell>MOC_Spell_Restraint_JointCapture</spell><pos>-560,-1960</pos></li>
+      <li><id>v2_safeexit</id><spell>MOC_Spell_Restraint_SafeExit</spell><pos>560,-1960</pos></li>
+      <li><id>b4_paroleecho</id><spell>MOC_Spell_Restraint_ParoleEcho</spell><pos>-760,-960</pos></li>
+      <li><id>b4_safecorridor</id><spell>MOC_Spell_Restraint_SafeCorridor</spell><pos>760,-2120</pos></li>
+    </nodes>
+    <links>
+      <li>core tranquildart</li>
+      <li>core shacklesnare</li>
+      <li>shacklesnare p_droparms</li>
+      <li>p_droparms droparms</li>
+      <li>tranquildart p_slumbermist</li>
+      <li>p_slumbermist slumbermist</li>
+      <li>core calmmind</li>
+      <li>droparms p_pacifyglyph</li>
+      <li>p_pacifyglyph pacifyglyph</li>
+      <li>calmmind p_captiverecall</li>
+      <li>p_captiverecall captiverecall</li>
+      <li>slumbermist p_netofmercy</li>
+      <li>p_netofmercy netofmercy</li>
+      <li>captiverecall p_trucedome</li>
+      <li>p_trucedome trucedome</li>
+      <li>trucedome p_sovereignamnesty</li>
+      <li>p_sovereignamnesty sovereignamnesty</li>
+      <li>netofmercy ks_mastery</li>
+      <li>pacifyglyph ks_mastery</li>
+      <li>ks_mastery sovereignamnesty</li>
+      <li>core v2_readresolve</li>
+      <li>core v2_weaponjam</li>
+      <li>v2_readresolve v2_tetheranchor</li>
+      <li>v2_weaponjam v2_offersurrender</li>
+      <li>v2_tetheranchor v2_convoyshield</li>
+      <li>v2_offersurrender v2_fieldtriage</li>
+      <li>v2_convoyshield v2_jointcapture</li>
+      <li>v2_fieldtriage v2_safeexit</li>
+      <li>core b4_paroleecho</li>
+      <li>core b4_safecorridor</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

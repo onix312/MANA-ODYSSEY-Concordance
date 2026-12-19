@@ -1,0 +1,921 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Warden</defName>
+    <label>iron warden crystal</label>
+    <description>Rare divergent crystal (Restraint): Unbreakable shackles and longer stun locks.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Warden</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Warden</defName>
+    <label>attune iron warden crystal</label>
+    <description>Refines a crystal into rare iron warden (Restraint).</description>
+    <jobString>Attuning iron warden crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Warden>1</MO_ManaCrystal_Warden></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Warden</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Diplomat</defName>
+    <label>silver envoy crystal</label>
+    <description>Rare divergent crystal (Restraint): Breaks resolve faster and wins trust upon release.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Diplomat</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Diplomat</defName>
+    <label>attune silver envoy crystal</label>
+    <description>Refines a crystal into rare silver envoy (Restraint).</description>
+    <jobString>Attuning silver envoy crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Diplomat>1</MO_ManaCrystal_Diplomat></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Diplomat</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Escort</defName>
+    <label>bastion escort crystal</label>
+    <description>Rare divergent crystal (Restraint): Shielded prisoner extraction with zero friendly fire.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Escort</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Escort</defName>
+    <label>attune bastion escort crystal</label>
+    <description>Refines a crystal into rare bastion escort (Restraint).</description>
+    <jobString>Attuning bastion escort crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Escort>1</MO_ManaCrystal_Escort></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Escort</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Citadel</defName>
+    <label>living citadel crystal</label>
+    <description>Rare divergent crystal (Bastion): Self-mending heavy walls and thick stone ramparts.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Citadel</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Citadel</defName>
+    <label>attune living citadel crystal</label>
+    <description>Refines a crystal into rare living citadel (Bastion).</description>
+    <jobString>Attuning living citadel crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Citadel>1</MO_ManaCrystal_Citadel></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Citadel</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Breacher</defName>
+    <label>siege breaker crystal</label>
+    <description>Rare divergent crystal (Bastion): Crushes hostile barricades and repairs friendly lines.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Breacher</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Breacher</defName>
+    <label>attune siege breaker crystal</label>
+    <description>Refines a crystal into rare siege breaker (Bastion).</description>
+    <jobString>Attuning siege breaker crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Breacher>1</MO_ManaCrystal_Breacher></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Breacher</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_AegisWard</defName>
+    <label>iron aegis crystal</label>
+    <description>Rare divergent crystal (Bastion): Dense personal wards absorbing ranged barrages.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_AegisWard</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_AegisWard</defName>
+    <label>attune iron aegis crystal</label>
+    <description>Refines a crystal into rare iron aegis (Bastion).</description>
+    <jobString>Attuning iron aegis crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_AegisWard>1</MO_ManaCrystal_AegisWard></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>AegisWard</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Venom</defName>
+    <label>viper venom crystal</label>
+    <description>Rare divergent crystal (Alchemy): Potent toxins eating through heavy armor.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Venom</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Venom</defName>
+    <label>attune viper venom crystal</label>
+    <description>Refines a crystal into rare viper venom (Alchemy).</description>
+    <jobString>Attuning viper venom crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Venom>1</MO_ManaCrystal_Venom></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Venom</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Apothecary</defName>
+    <label>royal apothecary crystal</label>
+    <description>Rare divergent crystal (Alchemy): Stronger coagulants, antidotes, and clean ampoules.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Apothecary</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Apothecary</defName>
+    <label>attune royal apothecary crystal</label>
+    <description>Refines a crystal into rare royal apothecary (Alchemy).</description>
+    <jobString>Attuning royal apothecary crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Apothecary>1</MO_ManaCrystal_Apothecary></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Apothecary</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Glassblower</defName>
+    <label>volatile flask crystal</label>
+    <description>Rare divergent crystal (Alchemy): Explosive smoke flasks and wide tar reactions.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Glassblower</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Glassblower</defName>
+    <label>attune volatile flask crystal</label>
+    <description>Refines a crystal into rare volatile flask (Alchemy).</description>
+    <jobString>Attuning volatile flask crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Glassblower>1</MO_ManaCrystal_Glassblower></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Glassblower</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Singularity</defName>
+    <label>black well crystal</label>
+    <description>Rare divergent crystal (Gravity): Crushing pull dragging whole squads inward.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Singularity</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Singularity</defName>
+    <label>attune black well crystal</label>
+    <description>Refines a crystal into rare black well (Gravity).</description>
+    <jobString>Attuning black well crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Singularity>1</MO_ManaCrystal_Singularity></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Singularity</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Weightless</defName>
+    <label>zero drift crystal</label>
+    <description>Rare divergent crystal (Gravity): Lifts foes and speeds allies across rough terrain.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Weightless</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Weightless</defName>
+    <label>attune zero drift crystal</label>
+    <description>Refines a crystal into rare zero drift (Gravity).</description>
+    <jobString>Attuning zero drift crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Weightless>1</MO_ManaCrystal_Weightless></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Weightless</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Press</defName>
+    <label>iron press crystal</label>
+    <description>Rare divergent crystal (Gravity): Flattens armor and pins targets to the floor.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Press</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Press</defName>
+    <label>attune iron press crystal</label>
+    <description>Refines a crystal into rare iron press (Gravity).</description>
+    <jobString>Attuning iron press crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Press>1</MO_ManaCrystal_Press></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Press</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Prism</defName>
+    <label>twin prism crystal</label>
+    <description>Rare divergent crystal (Mirage): Splits optical beams cleanly across mirror facets.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Prism</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Prism</defName>
+    <label>attune twin prism crystal</label>
+    <description>Refines a crystal into rare twin prism (Mirage).</description>
+    <jobString>Attuning twin prism crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Prism>1</MO_ManaCrystal_Prism></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Prism</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_ShadeStep</defName>
+    <label>silent shade crystal</label>
+    <description>Rare divergent crystal (Mirage): Deeper invisibility and stealthier repositioning.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_ShadeStep</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_ShadeStep</defName>
+    <label>attune silent shade crystal</label>
+    <description>Refines a crystal into rare silent shade (Mirage).</description>
+    <jobString>Attuning silent shade crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_ShadeStep>1</MO_ManaCrystal_ShadeStep></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>ShadeStep</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Helios</defName>
+    <label>solar guide crystal</label>
+    <description>Rare divergent crystal (Mirage): Harnesses daylight facets for crops and blind flashes.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Helios</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Helios</defName>
+    <label>attune solar guide crystal</label>
+    <description>Refines a crystal into rare solar guide (Mirage).</description>
+    <jobString>Attuning solar guide crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Helios>1</MO_ManaCrystal_Helios></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Helios</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_PyroGlyph</defName>
+    <label>pyro glyph crystal</label>
+    <description>Rare divergent crystal (Runes): Chain-detonating fire contours.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_PyroGlyph</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_PyroGlyph</defName>
+    <label>attune pyro glyph crystal</label>
+    <description>Refines a crystal into rare pyro glyph (Runes).</description>
+    <jobString>Attuning pyro glyph crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_PyroGlyph>1</MO_ManaCrystal_PyroGlyph></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>PyroGlyph</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_EngineerRune</defName>
+    <label>bolt engineer crystal</label>
+    <description>Rare divergent crystal (Runes): Automated door locks, alarms, and relays.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_EngineerRune</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_EngineerRune</defName>
+    <label>attune bolt engineer crystal</label>
+    <description>Refines a crystal into rare bolt engineer (Runes).</description>
+    <jobString>Attuning bolt engineer crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_EngineerRune>1</MO_ManaCrystal_EngineerRune></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>EngineerRune</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_MendRune</defName>
+    <label>healer glyph crystal</label>
+    <description>Rare divergent crystal (Runes): Restorative contour nodes protecting sickbeds.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_MendRune</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_MendRune</defName>
+    <label>attune healer glyph crystal</label>
+    <description>Refines a crystal into rare healer glyph (Runes).</description>
+    <jobString>Attuning healer glyph crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_MendRune>1</MO_ManaCrystal_MendRune></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>MendRune</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_BloodCord</defName>
+    <label>crimson cord crystal</label>
+    <description>Rare divergent crystal (Tether): Shares life force aggressively between foes and allies.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_BloodCord</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_BloodCord</defName>
+    <label>attune crimson cord crystal</label>
+    <description>Refines a crystal into rare crimson cord (Tether).</description>
+    <jobString>Attuning crimson cord crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_BloodCord>1</MO_ManaCrystal_BloodCord></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>BloodCord</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_ManaStream</defName>
+    <label>azure stream crystal</label>
+    <description>Rare divergent crystal (Tether): Rapidly feeds mana reservoirs across squads.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_ManaStream</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_ManaStream</defName>
+    <label>attune azure stream crystal</label>
+    <description>Refines a crystal into rare azure stream (Tether).</description>
+    <jobString>Attuning azure stream crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_ManaStream>1</MO_ManaCrystal_ManaStream></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>ManaStream</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_SoulStitch</defName>
+    <label>soul stitch crystal</label>
+    <description>Rare divergent crystal (Tether): Pulls downed allies cleanly through fire.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_SoulStitch</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_SoulStitch</defName>
+    <label>attune soul stitch crystal</label>
+    <description>Refines a crystal into rare soul stitch (Tether).</description>
+    <jobString>Attuning soul stitch crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_SoulStitch>1</MO_ManaCrystal_SoulStitch></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>SoulStitch</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_NightTerror</defName>
+    <label>waking dread crystal</label>
+    <description>Rare divergent crystal (Dream): Crushing sleep debt and fear waves.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_NightTerror</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_NightTerror</defName>
+    <label>attune waking dread crystal</label>
+    <description>Refines a crystal into rare waking dread (Dream).</description>
+    <jobString>Attuning waking dread crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_NightTerror>1</MO_ManaCrystal_NightTerror></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>NightTerror</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Lucid</defName>
+    <label>lucid veil crystal</label>
+    <description>Rare divergent crystal (Dream): Restores rest, mood, and harvests double Dream Crystals.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Lucid</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Lucid</defName>
+    <label>attune lucid veil crystal</label>
+    <description>Refines a crystal into rare lucid veil (Dream).</description>
+    <jobString>Attuning lucid veil crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Lucid>1</MO_ManaCrystal_Lucid></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Lucid</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Lullaby</defName>
+    <label>quiet lullaby crystal</label>
+    <description>Rare divergent crystal (Dream): Soothes entire rooms and erases trauma.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Lullaby</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Lullaby</defName>
+    <label>attune quiet lullaby crystal</label>
+    <description>Refines a crystal into rare quiet lullaby (Dream).</description>
+    <jobString>Attuning quiet lullaby crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Lullaby>1</MO_ManaCrystal_Lullaby></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Lullaby</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_InquisitorOath</defName>
+    <label>sworn verdict crystal</label>
+    <description>Rare divergent crystal (Oath): Punishes broken pacts and enforces rigid discipline.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_InquisitorOath</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_InquisitorOath</defName>
+    <label>attune sworn verdict crystal</label>
+    <description>Refines a crystal into rare sworn verdict (Oath).</description>
+    <jobString>Attuning sworn verdict crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_InquisitorOath>1</MO_ManaCrystal_InquisitorOath></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>InquisitorOath</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_MercyOath</defName>
+    <label>merciful vow crystal</label>
+    <description>Rare divergent crystal (Oath): Zero-kill pacification with massive trust gain.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_MercyOath</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_MercyOath</defName>
+    <label>attune merciful vow crystal</label>
+    <description>Refines a crystal into rare merciful vow (Oath).</description>
+    <jobString>Attuning merciful vow crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_MercyOath>1</MO_ManaCrystal_MercyOath></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>MercyOath</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_CharterOath</defName>
+    <label>royal charter crystal</label>
+    <description>Rare divergent crystal (Oath): Lawful awakenings reducing Council suspicion.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_CharterOath</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_CharterOath</defName>
+    <label>attune royal charter crystal</label>
+    <description>Refines a crystal into rare royal charter (Oath).</description>
+    <jobString>Attuning royal charter crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_CharterOath>1</MO_ManaCrystal_CharterOath></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>CharterOath</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_VoidTear</defName>
+    <label>void tear crystal</label>
+    <description>Rare divergent crystal (Rift): Piercing armor rifts shredding heavy targets.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_VoidTear</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_VoidTear</defName>
+    <label>attune void tear crystal</label>
+    <description>Refines a crystal into rare void tear (Rift).</description>
+    <jobString>Attuning void tear crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_VoidTear>1</MO_ManaCrystal_VoidTear></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>VoidTear</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Pocket</defName>
+    <label>amber pocket crystal</label>
+    <description>Rare divergent crystal (Rift): Sweeps loot and allies cleanly into safety.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Pocket</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Pocket</defName>
+    <label>attune amber pocket crystal</label>
+    <description>Refines a crystal into rare amber pocket (Rift).</description>
+    <jobString>Attuning amber pocket crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Pocket>1</MO_ManaCrystal_Pocket></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Pocket</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Doorway</defName>
+    <label>twin gate crystal</label>
+    <description>Rare divergent crystal (Rift): Wider two-way gates linking squads rapidly.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Doorway</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Doorway</defName>
+    <label>attune twin gate crystal</label>
+    <description>Refines a crystal into rare twin gate (Rift).</description>
+    <jobString>Attuning twin gate crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Doorway>1</MO_ManaCrystal_Doorway></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Doorway</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Railgun</defName>
+    <label>cobalt rail crystal</label>
+    <description>Rare divergent crystal (Magnetism): Hyper-velocity steel spikes tearing armor.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Railgun</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Railgun</defName>
+    <label>attune cobalt rail crystal</label>
+    <description>Refines a crystal into rare cobalt rail (Magnetism).</description>
+    <jobString>Attuning cobalt rail crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Railgun>1</MO_ManaCrystal_Railgun></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Railgun</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_EmpStorm</defName>
+    <label>emp hunter crystal</label>
+    <description>Rare divergent crystal (Magnetism): Overloads mechanoids and jams firearms in wide arcs.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_EmpStorm</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_EmpStorm</defName>
+    <label>attune emp hunter crystal</label>
+    <description>Refines a crystal into rare emp hunter (Magnetism).</description>
+    <jobString>Attuning emp hunter crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_EmpStorm>1</MO_ManaCrystal_EmpStorm></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>EmpStorm</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_ForgeMag</defName>
+    <label>ferric smith crystal</label>
+    <description>Rare divergent crystal (Magnetism): Repairs turrets, hulls, and mechs rapidly.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_ForgeMag</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_ForgeMag</defName>
+    <label>attune ferric smith crystal</label>
+    <description>Refines a crystal into rare ferric smith (Magnetism).</description>
+    <jobString>Attuning ferric smith crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_ForgeMag>1</MO_ManaCrystal_ForgeMag></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>ForgeMag</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Blizzard</defName>
+    <label>white squall crystal</label>
+    <description>Rare divergent crystal (Weather): Chilling winds slowing raiders dramatically.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Blizzard</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Blizzard</defName>
+    <label>attune white squall crystal</label>
+    <description>Refines a crystal into rare white squall (Weather).</description>
+    <jobString>Attuning white squall crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Blizzard>1</MO_ManaCrystal_Blizzard></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Blizzard</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Monsoon</defName>
+    <label>rich monsoon crystal</label>
+    <description>Rare divergent crystal (Weather): Ripens vast harvests and extinguishes infernos.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Monsoon</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Monsoon</defName>
+    <label>attune rich monsoon crystal</label>
+    <description>Refines a crystal into rare rich monsoon (Weather).</description>
+    <jobString>Attuning rich monsoon crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Monsoon>1</MO_ManaCrystal_Monsoon></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Monsoon</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Cyclone</defName>
+    <label>iron cyclone crystal</label>
+    <description>Rare divergent crystal (Weather): Hurls raiders back and clears all gas clouds.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Cyclone</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Cyclone</defName>
+    <label>attune iron cyclone crystal</label>
+    <description>Refines a crystal into rare iron cyclone (Weather).</description>
+    <jobString>Attuning iron cyclone crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Cyclone>1</MO_ManaCrystal_Cyclone></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Cyclone</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Archivist</defName>
+    <label>grand archivist crystal</label>
+    <description>Rare divergent crystal (Chronicle): Massive XP bursts and battle-echo reading.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Archivist</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Archivist</defName>
+    <label>attune grand archivist crystal</label>
+    <description>Refines a crystal into rare grand archivist (Chronicle).</description>
+    <jobString>Attuning grand archivist crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Archivist>1</MO_ManaCrystal_Archivist></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Archivist</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Strategist</defName>
+    <label>war chronicler crystal</label>
+    <description>Rare divergent crystal (Chronicle): Exposes double agents, resolve, and tactical weak spots.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Strategist</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Strategist</defName>
+    <label>attune war chronicler crystal</label>
+    <description>Refines a crystal into rare war chronicler (Chronicle).</description>
+    <jobString>Attuning war chronicler crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Strategist>1</MO_ManaCrystal_Strategist></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Strategist</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Confessor</defName>
+    <label>soft confessor crystal</label>
+    <description>Rare divergent crystal (Chronicle): Erases trauma and calms rivalries peacefully.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Confessor</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Confessor</defName>
+    <label>attune soft confessor crystal</label>
+    <description>Refines a crystal into rare soft confessor (Chronicle).</description>
+    <jobString>Attuning soft confessor crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Confessor>1</MO_ManaCrystal_Confessor></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Confessor</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_AlphaPack</defName>
+    <label>alpha caller crystal</label>
+    <description>Rare divergent crystal (Beastcraft): Empowers bonded pets and pack fighters.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_AlphaPack</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_AlphaPack</defName>
+    <label>attune alpha caller crystal</label>
+    <description>Refines a crystal into rare alpha caller (Beastcraft).</description>
+    <jobString>Attuning alpha caller crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_AlphaPack>1</MO_ManaCrystal_AlphaPack></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>AlphaPack</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Shepherd</defName>
+    <label>lush shepherd crystal</label>
+    <description>Rare divergent crystal (Beastcraft): Rich pastures, rapid healing, clean barns.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Shepherd</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Shepherd</defName>
+    <label>attune lush shepherd crystal</label>
+    <description>Refines a crystal into rare lush shepherd (Beastcraft).</description>
+    <jobString>Attuning lush shepherd crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Shepherd>1</MO_ManaCrystal_Shepherd></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Shepherd</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Whisperer</defName>
+    <label>wild whisperer crystal</label>
+    <description>Rare divergent crystal (Beastcraft): Pacifies entire manhunter packs immediately.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Whisperer</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Whisperer</defName>
+    <label>attune wild whisperer crystal</label>
+    <description>Refines a crystal into rare wild whisperer (Beastcraft).</description>
+    <jobString>Attuning wild whisperer crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Whisperer>1</MO_ManaCrystal_Whisperer></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Whisperer</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Pulsar</defName>
+    <label>blue pulsar crystal</label>
+    <description>Rare divergent crystal (Astral): Blinding star-lances striking through cover.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Pulsar</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Pulsar</defName>
+    <label>attune blue pulsar crystal</label>
+    <description>Refines a crystal into rare blue pulsar (Astral).</description>
+    <jobString>Attuning blue pulsar crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Pulsar>1</MO_ManaCrystal_Pulsar></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Pulsar</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Nebula</defName>
+    <label>soft nebula crystal</label>
+    <description>Rare divergent crystal (Astral): Wide vacuum domes protecting Odyssey crews.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Nebula</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Nebula</defName>
+    <label>attune soft nebula crystal</label>
+    <description>Refines a crystal into rare soft nebula (Astral).</description>
+    <jobString>Attuning soft nebula crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Nebula>1</MO_ManaCrystal_Nebula></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Nebula</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Sail</defName>
+    <label>solar sail crystal</label>
+    <description>Rare divergent crystal (Astral): Fast blinks and long-range orbital salvage.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Sail</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Sail</defName>
+    <label>attune solar sail crystal</label>
+    <description>Refines a crystal into rare solar sail (Astral).</description>
+    <jobString>Attuning solar sail crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Sail>1</MO_ManaCrystal_Sail></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Sail</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_InquisitionLight</defName>
+    <label>gilded purge crystal</label>
+    <description>Rare divergent crystal (Sanctum): Crushes dark curses and unholy threats.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_InquisitionLight</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_InquisitionLight</defName>
+    <label>attune gilded purge crystal</label>
+    <description>Refines a crystal into rare gilded purge (Sanctum).</description>
+    <jobString>Attuning gilded purge crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_InquisitionLight>1</MO_ManaCrystal_InquisitionLight></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>InquisitionLight</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Monastery</defName>
+    <label>quiet cloister crystal</label>
+    <description>Rare divergent crystal (Sanctum): Heals wounds cleanly and upholds colony serenity.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Monastery</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Monastery</defName>
+    <label>attune quiet cloister crystal</label>
+    <description>Refines a crystal into rare quiet cloister (Sanctum).</description>
+    <jobString>Attuning quiet cloister crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Monastery>1</MO_ManaCrystal_Monastery></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Monastery</affinity></li></modExtensions>
+  </RecipeDef>
+
+  <ThingDef ParentName="MO_ManaCrystalBase">
+    <defName>MO_ManaCrystal_Exorcist</defName>
+    <label>void exorcist crystal</label>
+    <description>Rare divergent crystal (Sanctum): Locks down Anomaly entities and cleanses corruption.</description>
+    <graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Exorcist</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MO_Attune_Exorcist</defName>
+    <label>attune void exorcist crystal</label>
+    <description>Refines a crystal into rare void exorcist (Sanctum).</description>
+    <jobString>Attuning void exorcist crystal.</jobString>
+    <workAmount>1800</workAmount>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients><li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <products><MO_ManaCrystal_Exorcist>1</MO_ManaCrystal_Exorcist></products>
+    <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Exorcist</affinity></li></modExtensions>
+  </RecipeDef>
+<ThingDef ParentName="MO_ManaCrystalBase"><defName>MO_ManaCrystal_Geyser</defName><label>white geyser crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Geyser</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
+<ThingDef ParentName="MO_ManaCrystalBase"><defName>MO_ManaCrystal_Sauna</defName><label>warm sauna crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Sauna</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
+<ThingDef ParentName="MO_ManaCrystalBase"><defName>MO_ManaCrystal_Piston</defName><label>iron piston crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Piston</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
+<ThingDef ParentName="MO_ManaCrystalBase"><defName>MO_ManaCrystal_Scrollsmith</defName><label>scrollsmith crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Scrollsmith</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
+<ThingDef ParentName="MO_ManaCrystalBase"><defName>MO_ManaCrystal_Tattooist</defName><label>sigil inker crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Tattooist</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
+<ThingDef ParentName="MO_ManaCrystalBase"><defName>MO_ManaCrystal_CovenantInk</defName><label>golden ink crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_CovenantInk</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
+</Defs>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ScenarioDef>
+    <defName>MOC_Scenario_FugitiveCircle</defName>
+    <label>Concordance: Fugitive Circle</label>
+    <description>Three unregistered mages hiding from the Magic Council with a contraband hood, forged license, and black injector.</description>
+    <scenario>
+      <summary>3 fugitive mages starting with black-market tools.</summary>
+      <playerFaction><def>PlayerFaction</def><factionDef>PlayerColony</factionDef></playerFaction>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns"><def>ConfigPage_ConfigureStartingPawns</def><pawnCount>3</pawnCount><pawnChoiceCount>8</pawnChoiceCount></li>
+        <li Class="ScenPart_PlayerPawnsArriveMethod"><def>PlayerPawnsArriveMethod</def><method>DropPods</method></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>Silver</thingDef><count>600</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MO_ManaCrystal</thingDef><count>12</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MOC_FakeLicense</thingDef><count>2</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MOC_BlackInjector</thingDef><count>1</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MOC_Amulet_QuietPulse</thingDef><count>1</count></li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+
+  <ScenarioDef>
+    <defName>MOC_Scenario_AcademyOutpost</defName>
+    <label>Concordance: Academy Branch</label>
+    <description>An authorized research outpost of the Concordance Academy equipped with legal charters, apprentice packs, and mana scrolls.</description>
+    <scenario>
+      <summary>Lawful Academy branch with charters &amp; scrolls.</summary>
+      <playerFaction><def>PlayerFaction</def><factionDef>PlayerColony</factionDef></playerFaction>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns"><def>ConfigPage_ConfigureStartingPawns</def><pawnCount>4</pawnCount><pawnChoiceCount>8</pawnChoiceCount></li>
+        <li Class="ScenPart_PlayerPawnsArriveMethod"><def>PlayerPawnsArriveMethod</def><method>DropPods</method></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>Silver</thingDef><count>900</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MO_ManaCrystal</thingDef><count>15</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MOC_CouncilCharter</thingDef><count>2</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MOC_GuildApprenticePack</thingDef><count>2</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MOC_ManaScroll_Single</thingDef><count>2</count></li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+
+  <ScenarioDef>
+    <defName>MOC_Scenario_Peacekeepers</defName>
+    <label>Concordance: Peacekeeper Squad</label>
+    <description>Non-lethal wardens armed with capture gear, coagulant kits, sleep dust, and magnetic boots dedicated to zero-kill defense.</description>
+    <scenario>
+      <summary>Merciful squad focused on Restraint &amp; diplomacy.</summary>
+      <playerFaction><def>PlayerFaction</def><factionDef>PlayerColony</factionDef></playerFaction>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns"><def>ConfigPage_ConfigureStartingPawns</def><pawnCount>3</pawnCount><pawnChoiceCount>8</pawnChoiceCount></li>
+        <li Class="ScenPart_PlayerPawnsArriveMethod"><def>PlayerPawnsArriveMethod</def><method>DropPods</method></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>Silver</thingDef><count>700</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MO_ManaCrystal</thingDef><count>10</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MOC_SleepDustPouch</thingDef><count>3</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MOC_FieldCoagulantKit</thingDef><count>3</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MOC_MagneticBoots</thingDef><count>2</count></li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+
+</Defs>

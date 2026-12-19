@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Optional DLC integration checks — keeps load completely clean when DLCs are absent -->
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Anomaly</li>
+    </mods>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/TraderKindDef[defName="Orbital_Exotic"]/stockGenerators</xpath>
+      <value>
+        <li Class="StockGenerator_SingleDef">
+          <thingDef>MOC_AnomalyVoidTether</thingDef>
+          <countRange>1~2</countRange>
+        </li>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Ideology</li>
+    </mods>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="MOC_AcademicLectern"]/statBases</xpath>
+      <value>
+        <StyleDominance>10</StyleDominance>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>

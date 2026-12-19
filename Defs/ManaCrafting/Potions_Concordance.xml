@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- #7 Native AManaOdyssey Potions for Concordance schools (auto-drunk by Squad AI!) -->
+  <ThingDef ParentName="MO_PotionBase">
+    <defName>MOC_Potion_Clarity</defName>
+    <label>chronicle clarity potion</label>
+    <description>Amber draft restoring mana reserves and sharpening mind for rapid casting.</description>
+    <graphicData><texPath>Things/Item/MOC_Potion_Clarity</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MarketValue>55</MarketValue><WorkToMake>900</WorkToMake><Mass>0.2</Mass></statBases>
+    <costList><MO_Manabloom>3</MO_Manabloom><MO_ManaCrystal>1</MO_ManaCrystal></costList>
+    <ingestible><outcomeDoers><li Class="ManaOdyssey.Crafting.IngestionOutcomeDoer_Potion"><mana>0.45</mana><hediff>MOC_SerenityAura</hediff><hours>8</hours><forWho>Mage</forWho></li></outcomeDoers></ingestible>
+    <recipeMaker><researchPrerequisite>MO_ManaAlchemy</researchPrerequisite><recipeUsers><li>MO_ManaCrucible</li></recipeUsers></recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="MO_PotionBase">
+    <defName>MOC_Potion_DreamRest</defName>
+    <label>dream soothing draught</label>
+    <description>Lavender elixir closing wounds gently and easing post-battle exhaustion.</description>
+    <graphicData><texPath>Things/Item/MOC_Potion_DreamRest</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MarketValue>60</MarketValue><WorkToMake>900</WorkToMake><Mass>0.2</Mass></statBases>
+    <costList><MO_Heartmoss>3</MO_Heartmoss><MOC_DreamCrystal>1</MOC_DreamCrystal></costList>
+    <ingestible><outcomeDoers><li Class="ManaOdyssey.Crafting.IngestionOutcomeDoer_Potion"><heal>35</heal><mana>0.20</mana><hours>6</hours></li></outcomeDoers></ingestible>
+    <recipeMaker><researchPrerequisite>MO_ManaAlchemy</researchPrerequisite><recipeUsers><li>MO_ManaCrucible</li></recipeUsers></recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="MO_PotionBase">
+    <defName>MOC_Potion_AstralGuard</defName>
+    <label>astral void tonic</label>
+    <description>Starlit infusion shielding expedition crews and refilling mana rapidly.</description>
+    <graphicData><texPath>Things/Item/MOC_Potion_AstralGuard</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MarketValue>75</MarketValue><WorkToMake>1100</WorkToMake><Mass>0.2</Mass></statBases>
+    <costList><MO_Manabloom>4</MO_Manabloom><MO_ManaCrystal_Astral>1</MO_ManaCrystal_Astral></costList>
+    <ingestible><outcomeDoers><li Class="ManaOdyssey.Crafting.IngestionOutcomeDoer_Potion"><mana>0.65</mana><hediff>MOC_SwornShield</hediff><hours>6</hours><forWho>Mage</forWho></li></outcomeDoers></ingestible>
+    <recipeMaker><researchPrerequisite>MO_ManaAlchemy</researchPrerequisite><recipeUsers><li>MO_ManaCrucible</li></recipeUsers></recipeMaker>
+  </ThingDef>
+
+</Defs>

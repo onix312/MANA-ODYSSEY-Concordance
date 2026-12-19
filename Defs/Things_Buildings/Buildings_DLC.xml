@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- === ROYALTY === -->
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>MOC_PsyConcordAltar</defName>
+    <label>psy-concord altar</label>
+    <description>A royal marble altar harmonizing Psylinks with mana cores. Passively restores psyfocus and grants Psy-Mana Harmony to titled pawns nearby.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_PsyConcordAltar</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>220</MaxHitPoints><WorkToBuild>4500</WorkToBuild><Beauty>24</Beauty></statBases>
+    <costList><Gold>20</Gold><Steel>50</Steel><MO_ManaCrystal>5</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_Royalty_PsyConcordance</li></researchPrerequisites>
+    <designationCategory>Furniture</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_RoyaltyPsyAltar">
+        <radius>9</radius>
+      </li>
+      <li Class="CompProperties_Glower"><glowRadius>7</glowRadius><glowColor>(200,220,255,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+
+  <!-- === IDEOLOGY === -->
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>MOC_SermonLectern</defName>
+    <label>arcane sermon lectern</label>
+    <description>Blends colony philosophy with calm magic studies, spreading serenity and boosting mana regeneration nearby.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_SermonLectern</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>150</MaxHitPoints><WorkToBuild>2800</WorkToBuild><Beauty>16</Beauty></statBases>
+    <costList><WoodLog>50</WoodLog><Gold>8</Gold><MO_ManaCrystal>3</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_Ideology_Rituals</li></researchPrerequisites>
+    <designationCategory>Furniture</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_SerenityBrazier">
+        <radius>9</radius>
+        <manaRegenBonus>0.6</manaRegenBonus>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- === BIOTECH === -->
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MOC_MechManaCharger</defName>
+    <label>mechanoid mana charger</label>
+    <description>A biotech pylon radiating restorative blue arcs that slowly mend nearby friendly mechanoids.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_MechManaCharger</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>200</MaxHitPoints><WorkToBuild>3600</WorkToBuild></statBases>
+    <costList><Plasteel>25</Plasteel><Steel>45</Steel><MO_ManaCrystal>4</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_Biotech_MechArcana</li></researchPrerequisites>
+    <designationCategory>Misc</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_BiotechMechCharger">
+        <radius>7</radius>
+      </li>
+      <li Class="CompProperties_Glower"><glowRadius>6</glowRadius><glowColor>(120,210,255,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MOC_GeneSplicer</defName>
+    <label>mana-gene splicer</label>
+    <description>An arcane lab cradle aiding young and xenotype mages nearby with peaceful adaptation and aura stability.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_GeneSplicer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>180</MaxHitPoints><WorkToBuild>3800</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Plasteel>20</Plasteel><ComponentIndustrial>3</ComponentIndustrial><MO_ManaCrystal>5</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_Biotech_GeneArcana</li></researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_SerenityBrazier">
+        <radius>7</radius>
+        <manaRegenBonus>0.7</manaRegenBonus>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- === ANOMALY === -->
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>MOC_VoidContainmentPylon</defName>
+    <label>void containment pylon</label>
+    <description>Protects colonists nearby with Void Mind Aegis (sharper sight, steadier nerves) and lets you convert 5 Bioferrite into a pure Mana Crystal on demand.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_VoidContainmentPylon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>240</MaxHitPoints><WorkToBuild>4200</WorkToBuild></statBases>
+    <costList><Steel>55</Steel><Plasteel>20</Plasteel><MO_ManaCrystal>5</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_Anomaly_VoidContainment</li></researchPrerequisites>
+    <designationCategory>Security</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_AnomalyPylon">
+        <radius>8</radius>
+      </li>
+      <li Class="CompProperties_Glower"><glowRadius>7</glowRadius><glowColor>(210,120,255,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+
+  <!-- === ODYSSEY (4 rich expedition & grav-ship buildings!) === -->
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_GravAnchorPylon</defName>
+    <label>grav-anchor pylon</label>
+    <description>Anchors local gravity and mana flow around grav-ships and high-altitude outposts. Grants -12% mana cost, extreme temperature comfort (+18°C / -18°C), and steady mana regen.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_GravAnchorPylon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.6,1.6)</drawSize>
+    </graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>280</MaxHitPoints><WorkToBuild>4800</WorkToBuild><Beauty>10</Beauty></statBases>
+    <costList><Plasteel>35</Plasteel><Steel>40</Steel><MO_ManaCrystal>6</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_Odyssey_StarwardForge</li></researchPrerequisites>
+    <designationCategory>Misc</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_GravAnchorPylon">
+        <radius>12</radius>
+      </li>
+      <li Class="CompProperties_Glower"><glowRadius>9</glowRadius><glowColor>(150,185,255,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_VoidAetherCondenser</defName>
+    <label>void aether condenser</label>
+    <description>Passively condenses pure Mana Crystals from ambient air. Works up to 2.25x faster outdoors, in cold biomes, or at high Odyssey expedition altitudes!</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_VoidAetherCondenser</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>260</MaxHitPoints><WorkToBuild>5500</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Plasteel>40</Plasteel><Gold>15</Gold><MO_ManaCrystal>8</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_Odyssey_AetherHull</li></researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_OdysseyCondenser">
+        <ticksPerCrystal>60000</ticksPerCrystal>
+      </li>
+      <li Class="CompProperties_Glower"><glowRadius>8</glowRadius><glowColor>(130,220,255,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_RiftBeacon</defName>
+    <label>rift expedition beacon</label>
+    <description>A crimson-indigo lighthouse guiding returning squads and restoring calm serenity across expedition landing zones.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_RiftBeacon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>190</MaxHitPoints><WorkToBuild>3200</WorkToBuild><Beauty>12</Beauty></statBases>
+    <costList><Plasteel>20</Plasteel><MO_ManaCrystal>5</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_Odyssey_AetherHull</li></researchPrerequisites>
+    <designationCategory>Misc</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_SerenityBrazier">
+        <radius>10</radius>
+        <manaRegenBonus>0.8</manaRegenBonus>
+      </li>
+      <li Class="CompProperties_Glower"><glowRadius>14</glowRadius><glowColor>(200,150,255,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_StarlightLamp</defName>
+    <label>starlight beacon lamp</label>
+    <description>An unpowered floating star-crystal lighting a huge area for cold, orbital, and cavern camps.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_StarlightLamp</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Standable</passability>
+    <statBases><MaxHitPoints>80</MaxHitPoints><WorkToBuild>1000</WorkToBuild><Beauty>14</Beauty></statBases>
+    <costList><Steel>15</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_Odyssey_GravNavigation</li></researchPrerequisites>
+    <designationCategory>Furniture</designationCategory>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>15</glowRadius><glowColor>(210,230,255,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+
+</Defs>

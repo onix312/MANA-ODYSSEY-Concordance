@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Rift_TearStep</defName>
+    <label>tear step</label>
+    <description>Rips open a short seam to blink swiftly to safety.</description>
+    <affinity>Rift</affinity>
+    <path>Gate</path>
+    <tier>Novice</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li><fx>MO_Time_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Gate</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Leap"><flyer>MO_SpellShove</flyer></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Rift_PocketVault</defName>
+    <label>pocket gather</label>
+    <description>Teleports loose loot items and downed allies directly to the caster!</description>
+    <affinity>Rift</affinity>
+    <path>Gate</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Time_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Gate</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_PocketGather"><radius>9</radius><gatherItems>true</gatherItems><gatherDownedAllies>true</gatherDownedAllies></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Rift_SpatialRend</defName>
+    <label>spatial rend</label>
+    <description>An armor-ignoring spatial shear that slashes right through shields.</description>
+    <affinity>Rift</affinity>
+    <path>Seam</path>
+    <tier>Expert</tier>
+    <target>Pawn</target>
+    <range>24</range>
+    <steps>
+      <li><fx>MO_Time_Cast_Expert</fx><id>cast</id></li>
+      <li><fx>MO_Time_SecondHand_Hit</fx><id>bolt</id><after>cast</after><to>Target</to><flight>0.35</flight></li>
+      <li><fx>MO_Mana_Gate</fx><after>bolt</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Enemies</who>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <flights><li><step>bolt</step><speed>28</speed></li></flights>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Strike"><on>bolt</on><damage>28</damage><damageDef>Cut</damageDef><armorPenetration>0.95</armorPenetration><stun>1.2</stun></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Rift_BreachSiphon</defName>
+    <label>breach siphon</label>
+    <description>Rips raw mana straight from a hostile target back into the caster.</description>
+    <affinity>Rift</affinity>
+    <path>Void</path>
+    <tier>Saint</tier>
+    <target>Pawn</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Time_Cast_Saint</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Gate</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Enemies</who>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ManaTransfer"><amount>120</amount><siphonFromEnemy>true</siphonFromEnemy></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Rift_PhaseBanish</defName>
+    <label>phase banishment</label>
+    <description>Shifts a dangerous threat half out of reality, neutralizing them briefly.</description>
+    <affinity>Rift</affinity>
+    <path>Void</path>
+    <tier>King</tier>
+    <target>Pawn</target>
+    <range>28</range>
+    <steps>
+      <li><fx>MO_Time_Cast_King</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Gate</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Enemies</who>
+      <mana>75</mana>
+      <cooldown>18.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_BanishPhase"><durationSeconds>22</durationSeconds></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Rift_WormholeGate</defName>
+    <label>wormhole gate</label>
+    <description>Tears open a navigable arcane portal across the colony.</description>
+    <affinity>Rift</affinity>
+    <path>Gate</path>
+    <tier>Emperor</tier>
+    <target>Cell</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Time_Cast_Emperor</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Gate</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>115</mana>
+      <cooldown>28.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Gate"><thing>MO_ManaGate</thing><duration>45</duration></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Rift_SeamCataclysm</defName>
+    <label>cataclysm of the seam</label>
+    <description>Rips open the fabric of space: banishes an entire enemy squad, nullifies projectiles, and warps stragglers.</description>
+    <affinity>Rift</affinity>
+    <path>Seam</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>34</range>
+    <steps>
+      <li><fx>MO_Time_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Gate</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>190</mana>
+      <cooldown>65.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_BanishPhase"><radius>14</radius><durationSeconds>26</durationSeconds></li><li Class="ManaOdyssey.SpellEffect_Nullify"><radius>16</radius><flights>true</flights><buffs>true</buffs></li><li Class="ManaOdyssey.SpellEffect_Burst"><radius>8</radius><damage>42</damage><damageDef>Cut</damageDef><armorPenetration>0.9</armorPenetration><stun>2.5</stun></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+</Defs>

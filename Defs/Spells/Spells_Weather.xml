@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Weather_RainSquall</defName>
+    <label>local downpour</label>
+    <description>Extinguishes all flames inside a 9-cell downpour.</description>
+    <affinity>Weather</affinity>
+    <path>Harvest</path>
+    <tier>Novice</tier>
+    <target>Cell</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Wind_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_WeatherLocal"><radius>9</radius><action>Extinguish</action></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Weather_Tailwind</defName>
+    <label>favorable tailwind</label>
+    <description>Speeds marching colonists and caravans nearby.</description>
+    <affinity>Weather</affinity>
+    <path>Gale</path>
+    <tier>Novice</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Wind_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_WeatherLocal"><at>Caster</at><radius>10</radius><action>Tailwind</action></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Weather_ClearSkies</defName>
+    <label>sweep toxic air</label>
+    <description>Clears toxic clouds, smoke, and rot stink across the sector.</description>
+    <affinity>Weather</affinity>
+    <path>Gale</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li><fx>MO_Wind_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_WeatherLocal"><radius>12</radius><action>ClearGas</action></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Weather_FertileRain</defName>
+    <label>monsoon bloom</label>
+    <description>Waters and accelerates crops dramatically.</description>
+    <affinity>Weather</affinity>
+    <path>Harvest</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li><fx>MO_Wind_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Grow"><radius>8.5</radius><days>2.2</days></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Weather_GaleStun</defName>
+    <label>squall gust</label>
+    <description>Stuns hostiles with a blinding thunderstorm front.</description>
+    <affinity>Weather</affinity>
+    <path>Stormfront</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Wind_Cast_Expert</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_WeatherLocal"><radius>8</radius><action>StormStun</action></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Weather_HurricaneWall</defName>
+    <label>push back gales</label>
+    <description>Hurls incoming enemies back off defenders.</description>
+    <affinity>Weather</affinity>
+    <path>Gale</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li><fx>MO_Wind_Cast_Saint</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Knockback"><flyer>MO_SpellShove</flyer><toward>Out</toward><radius>7</radius><distance>6</distance><wallStun>1.5</wallStun></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Weather_LightningChain</defName>
+    <label>tempest arc</label>
+    <description>Bounces stunning thunder across 6 raiders.</description>
+    <affinity>Weather</affinity>
+    <path>Stormfront</path>
+    <tier>King</tier>
+    <target>Pawn</target>
+    <range>28</range>
+    <steps>
+      <li><fx>MO_Wind_Cast_King</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Enemies</who>
+      <mana>75</mana>
+      <cooldown>18.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Chain"><damage>16</damage><damageDef>Stun</damageDef><jumps>6</jumps><range>7</range><stun>2.5</stun></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Weather_SovereignTempest</defName>
+    <label>sovereign tempest</label>
+    <description>Extinguishes all fire, sweeps gas, stuns enemies, and grants tailwind across the battlefield.</description>
+    <affinity>Weather</affinity>
+    <path>Stormfront</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Wind_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>190</mana>
+      <cooldown>65.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_WeatherLocal"><at>Caster</at><radius>20</radius><action>Extinguish</action></li><li Class="ManaOdysseyConcordance.SpellEffect_WeatherLocal"><at>Caster</at><radius>20</radius><action>ClearGas</action></li><li Class="ManaOdysseyConcordance.SpellEffect_WeatherLocal"><at>Caster</at><radius>18</radius><action>StormStun</action></li><li Class="ManaOdysseyConcordance.SpellEffect_WeatherLocal"><at>Caster</at><radius>18</radius><action>Tailwind</action></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+</Defs>

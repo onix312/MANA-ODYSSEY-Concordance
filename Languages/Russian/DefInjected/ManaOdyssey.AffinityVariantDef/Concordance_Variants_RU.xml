@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Warden.label>железный тюремщик</Warden.label>
+  <Warden.description>Несокрушимые кандалы и длительное удержание.</Warden.description>
+  <Diplomat.label>серебряный посол</Diplomat.label>
+  <Diplomat.description>Быстрее ломит решимость и удваивает доверие.</Diplomat.description>
+  <Escort.label>конвоир</Escort.label>
+  <Escort.description>Защищённый вывод пленных под куполом.</Escort.description>
+  <Citadel.label>живая цитадель</Citadel.label>
+  <Citadel.description>Самочинящиеся стены и толстые укрепления.</Citadel.description>
+  <Breacher.label>осадный лом</Breacher.label>
+  <Breacher.description>Ломает укрепления врага и чинит свою линию.</Breacher.description>
+  <AegisWard.label>бронещит</AegisWard.label>
+  <AegisWard.description>Плотные личные барьеры против обстрела.</AegisWard.description>
+  <Venom.label>змейный яд</Venom.label>
+  <Venom.description>Сильнейшие токсины против тяжёлой брони.</Venom.description>
+  <Apothecary.label>фармацевт</Apothecary.label>
+  <Apothecary.description>Усиленные коагулянты, антидоты и чистые ампулы.</Apothecary.description>
+  <Glassblower.label>стеклодув</Glassblower.label>
+  <Glassblower.description>Взрывные дымовые колбы и широкая смола.</Glassblower.description>
+  <Singularity.label>чёрный колодец</Singularity.label>
+  <Singularity.description>Сокрушительное притяжение целых отрядов.</Singularity.description>
+  <Weightless.label>невесомость</Weightless.label>
+  <Weightless.description>Поднимает врагов и ускоряет союзников.</Weightless.description>
+  <Press.label>грави-пресс</Press.label>
+  <Press.description>Вдавливает цель в землю, ломая защиту.</Press.description>
+  <Prism.label>призма</Prism.label>
+  <Prism.description>Расщепляет лучи на множество граней.</Prism.description>
+  <ShadeStep.label>тень</ShadeStep.label>
+  <ShadeStep.description>Глубокая невидимость и тихие манёвры.</ShadeStep.description>
+  <Helios.label>световод</Helios.label>
+  <Helios.description>Солнечные грани для теплиц и ослепления.</Helios.description>
+  <PyroGlyph.label>огненный рунник</PyroGlyph.label>
+  <PyroGlyph.description>Взрывающиеся по цепи огненные контуры.</PyroGlyph.description>
+  <EngineerRune.label>рунный инженер</EngineerRune.label>
+  <EngineerRune.description>Автоматические затворы, тревога и ретрансляторы.</EngineerRune.description>
+  <MendRune.label>лекарь-руна</MendRune.label>
+  <MendRune.description>Исцеляющие узлы для палат и укрытий.</MendRune.description>
+  <BloodCord.label>алая нить</BloodCord.label>
+  <BloodCord.description>Мощный переток жизненной силы.</BloodCord.description>
+  <ManaStream.label>поток маны</ManaStream.label>
+  <ManaStream.description>Мгновенная подпитка маной всего отряда.</ManaStream.description>
+  <SoulStitch.label>стежок души</SoulStitch.label>
+  <SoulStitch.description>Вытаскивает раненых союзников из огня.</SoulStitch.description>
+  <NightTerror.label>кошмар наяву</NightTerror.label>
+  <NightTerror.description>Жёсткие кошмары и волны страха.</NightTerror.description>
+  <Lucid.label>ясная грёза</Lucid.label>
+  <Lucid.description>Восстанавливает сон и удваивает сбор кристаллов.</Lucid.description>
+  <Lullaby.label>колыбельная</Lullaby.label>
+  <Lullaby.description>Успокаивает целые залы и стирает травмы.</Lullaby.description>
+  <InquisitorOath.label>суд клятвы</InquisitorOath.label>
+  <InquisitorOath.description>Наказывает нарушителей обетов и держит строй.</InquisitorOath.description>
+  <MercyOath.label>клятва милосердия</MercyOath.label>
+  <MercyOath.description>Полное милосердие с огромной Репутацией слова.</MercyOath.description>
+  <CharterOath.label>хартия</CharterOath.label>
+  <CharterOath.description>Законное посвящение без гнева Совета.</CharterOath.description>
+  <VoidTear.label>рваный разлом</VoidTear.label>
+  <VoidTear.description>Рвёт броню тяжёлых целей и мехов.</VoidTear.description>
+  <Pocket.label>карман пространства</Pocket.label>
+  <Pocket.description>Мгновенно собирает лут и спасает союзников.</Pocket.description>
+  <Doorway.label>врата</Doorway.label>
+  <Doorway.description>Широкие двусторонние порталы.</Doorway.description>
+  <Railgun.label>рельсотрон</Railgun.label>
+  <Railgun.description>Сверхскоростные бронебойные шипы.</Railgun.description>
+  <EmpStorm.label>эми-охотник</EmpStorm.label>
+  <EmpStorm.description>Глушит мехов и клинит оружие широкой дугой.</EmpStorm.description>
+  <ForgeMag.label>ферро-кузнец</ForgeMag.label>
+  <ForgeMag.description>Мгновенный ремонт турелей и мехов.</ForgeMag.description>
+  <Blizzard.label>буран</Blizzard.label>
+  <Blizzard.description>Ледяные шквалы, сковывающие штурм.</Blizzard.description>
+  <Monsoon.label>муссон</Monsoon.label>
+  <Monsoon.description>Ускоряет урожай и тушит любые пожары.</Monsoon.description>
+  <Cyclone.label>смерч</Cyclone.label>
+  <Cyclone.description>Отбрасывает врагов и чистит воздух.</Cyclone.description>
+  <Archivist.label>архивариус</Archivist.label>
+  <Archivist.description>Огромный прирост опыта и чтение эха битв.</Archivist.description>
+  <Strategist.label>полководец</Strategist.label>
+  <Strategist.description>Раскрывает шпионов и решимость врагов.</Strategist.description>
+  <Confessor.label>исповедник</Confessor.label>
+  <Confessor.description>Снимает травмы и мирит враждующие школы.</Confessor.description>
+  <AlphaPack.label>вожак стаи</AlphaPack.label>
+  <AlphaPack.description>Усиливает боевых питомцев и отряд.</AlphaPack.description>
+  <Shepherd.label>пастырь</Shepherd.label>
+  <Shepherd.description>Пышные пастбища и лечение стада.</Shepherd.description>
+  <Whisperer.label>укротитель</Whisperer.label>
+  <Whisperer.description>Усмиряет целые стаи хищников.</Whisperer.description>
+  <Pulsar.label>пульсар</Pulsar.label>
+  <Pulsar.description>Ослепляющие звёздные копья.</Pulsar.description>
+  <Nebula.label>туманность</Nebula.label>
+  <Nebula.description>Широкие вакуум-купола для экипажа Odyssey.</Nebula.description>
+  <Sail.label>орбитальный парус</Sail.label>
+  <Sail.description>Быстрые прыжки и дальний сбор.</Sail.description>
+  <InquisitionLight.label>инквизиция</InquisitionLight.label>
+  <InquisitionLight.description>Искореняет проклятия и тёмных сущностей.</InquisitionLight.description>
+  <Monastery.label>монастырь</Monastery.label>
+  <Monastery.description>Тихое исцеление и покой колонии.</Monastery.description>
+  <Exorcist.label>экзорцист</Exorcist.label>
+  <Exorcist.description>Удерживает сущностей Anomaly и чистит скверну.</Exorcist.description>
+  <Geyser.label>белый гейзер</Geyser.label>
+  <Geyser.description>Обжигающие выбросы пара.</Geyser.description>
+  <Sauna.label>тёплая баня</Sauna.label>
+  <Sauna.description>Мягкий пар, лечащий раны и холод.</Sauna.description>
+  <Piston.label>поршень</Piston.label>
+  <Piston.description>Точечные удары давлением.</Piston.description>
+  <Scrollsmith.label>свиточник</Scrollsmith.label>
+  <Scrollsmith.description>Ускоренное создание свитков.</Scrollsmith.description>
+  <Tattooist.label>мастер тату</Tattooist.label>
+  <Tattooist.description>Глубокие защитные татуировки.</Tattooist.description>
+  <CovenantInk.label>золотая печать</CovenantInk.label>
+  <CovenantInk.description>Законные печати доверия.</CovenantInk.description>
+</LanguageData>

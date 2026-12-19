@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MOC_Settings_Category>MANA ODYSSEY: Concordance</MOC_Settings_Category>
+  <MOC_Settings_GrimoireScroll>Прокрутка столбцов в Гримуаре</MOC_Settings_GrimoireScroll>
+  <MOC_Settings_GrimoireScroll_Desc>Плавная прокрутка колёсиком мыши по столбцам стихий, когда их больше семи.</MOC_Settings_GrimoireScroll_Desc>
+  <MOC_Settings_ContrabandHood>Капюшон контрабандиста снижает розыск</MOC_Settings_ContrabandHood>
+  <MOC_Settings_ContrabandHood_Desc>Ношение капюшона контрабандиста ослабляет прирост звёзд Совета Магов за нелегальные действия.</MOC_Settings_ContrabandHood_Desc>
+  <MOC_Settings_LegalDiscount>Полный бонус очков при легальном пробуждении</MOC_Settings_LegalDiscount>
+  <MOC_Settings_LegalDiscount_Desc>Выдаёт полные бонусные очки заклинаний при законном пробуждении через обряды Конкорданса.</MOC_Settings_LegalDiscount_Desc>
+  <MOC_Settings_StarMult>Множитель розыска за нелегальные обряды: {0}x</MOC_Settings_StarMult>
+  <MOC_Settings_SedatePower>Сила нелетального усыпления: {0}x</MOC_Settings_SedatePower>
+  <MOC_Settings_HoodFactor>Множитель звёзд в капюшоне контрабандиста: {0}</MOC_Settings_HoodFactor>
+  <MOC_Settings_AbyssalDebtDays>Интервал дани Контракта с Бездной: {0} дн.</MOC_Settings_AbyssalDebtDays>
+  <MOC_Msg_LegalAwakened>{PAWN} законно пробуждён(а) как маг ({AFF}) и получает +{PTS} очк. чар.</MOC_Msg_LegalAwakened>
+  <MOC_Msg_IllegalAwakened>{PAWN} насильственно пробуждён(а) ({AFF}) в обход Совета Магов!</MOC_Msg_IllegalAwakened>
+  <MOC_Msg_CoreLegalized>Ядро маны {PAWN} теперь официально зарегистрировано в Совете Магов.</MOC_Msg_CoreLegalized>
+  <MOC_Msg_CaptureOrb>Сфера захвата сработала! Усмирено врагов: {N}.</MOC_Msg_CaptureOrb>
+  <MOC_Msg_Restrained>{PAWN} нелетально скован(а) и помечен(а) для захвата.</MOC_Msg_Restrained>
+  <MOC_Msg_Evacuated>Телепортировано целей в безопасные/тюремные койки: {N}.</MOC_Msg_Evacuated>
+  <MOC_Msg_DebtPaid>{PAWN} выплатил(а) дань Контракту с Бездной своей маной.</MOC_Msg_DebtPaid>
+  <MOC_Msg_DebtUnpaid>{PAWN} не смог(ла) оплатить Контракт с Бездной! Нахлынул ужас бездны.</MOC_Msg_DebtUnpaid>
+  <MOC_Msg_NoMageNearby>Поблизости (в радиусе 10 клеток) нет мага-колониста.</MOC_Msg_NoMageNearby>
+  <MOC_Msg_CradleEmpty>Сначала уложите не-мага в Колыбель пробуждения.</MOC_Msg_CradleEmpty>
+  <MOC_Msg_NeedCrystals>В колонии требуется кристаллов маны: {N}.</MOC_Msg_NeedCrystals>
+  <MOC_Msg_CradleStarted>Начат легальный обряд пробуждения для {PAWN}.</MOC_Msg_CradleStarted>
+  <MOC_Msg_NoCaptiveMage>Поместите пленного или лежащего мага в радиусе 6 клеток от Экстрактора.</MOC_Msg_NoCaptiveMage>
+  <MOC_Msg_CoreExtracted>Из {VICTIM} извлечён осколок ядра ({AFF})! Совет Магов обратил внимание.</MOC_Msg_CoreExtracted>
+  <MOC_Err_NoCore>Эта пешка не может нести ядро маны.</MOC_Err_NoCore>
+  <MOC_Err_NotMage>Этот предмет доступен только магам.</MOC_Err_NotMage>
+  <MOC_Err_AlreadyLicensed>Ядро этого мага уже легально зарегистрировано.</MOC_Err_AlreadyLicensed>
+  <MOC_Err_AlreadyLicensedMage>Уже является пробуждённым магом.</MOC_Err_AlreadyLicensedMage>
+  <MOC_Council_LegalAwaken>Законное пробуждение: {PAWN}</MOC_Council_LegalAwaken>
+  <MOC_Council_IllegalAwaken>Нелегальное пробуждение: {PAWN}</MOC_Council_IllegalAwaken>
+  <MOC_Council_Legalized>Легализация ядра: {PAWN}</MOC_Council_Legalized>
+  <MOC_Council_CoreExtracted>{PAWN} вырвал(а) живое ядро у {VICTIM}</MOC_Council_CoreExtracted>
+  <MOC_Council_VoidTether>{PAWN} вскрыл(а) ампулу пустотной связи</MOC_Council_VoidTether>
+  <MOC_Inspect_ShardEmpty>Пустой сосуд ядра</MOC_Inspect_ShardEmpty>
+  <MOC_Inspect_ShardAffinity>Стихия в осколке: {AFF} (жертва: {VICTIM})</MOC_Inspect_ShardAffinity>
+  <MOC_Inspect_ManaBattery>Запас маны: {0} / {1}</MOC_Inspect_ManaBattery>
+  <MOC_Inspect_CradleIdle>Колыбель свободна. Уложите не-мага для начала обряда.</MOC_Inspect_CradleIdle>
+  <MOC_Inspect_CradleActive>Пробуждение {PAWN}: {PCT}</MOC_Inspect_CradleActive>
+  <MOC_Gizmo_BatteryAbsorb>Впитать ману</MOC_Gizmo_BatteryAbsorb>
+  <MOC_Gizmo_BatteryAbsorb_Desc>Передать до {0} маны ближайшему магу-колонисту.</MOC_Gizmo_BatteryAbsorb_Desc>
+  <MOC_Gizmo_BatteryStore>Сохранить ману</MOC_Gizmo_BatteryStore>
+  <MOC_Gizmo_BatteryStore_Desc>Вложить до {0} маны от ближайшего мага-колониста.</MOC_Gizmo_BatteryStore_Desc>
+  <MOC_Gizmo_CradleStart>Начать пробуждение</MOC_Gizmo_CradleStart>
+  <MOC_Gizmo_CradleStart_Desc>Тратит {0} крист. маны для безопасного легального пробуждения спящего не-мага.</MOC_Gizmo_CradleStart_Desc>
+  <MOC_Gizmo_CradleCancel>Отменить обряд</MOC_Gizmo_CradleCancel>
+  <MOC_Gizmo_ExtractCore>Извлечь ядро (Нелегально)</MOC_Gizmo_ExtractCore>
+  <MOC_Gizmo_ExtractCore_Desc>Вырывает ядро маны у ближайшего пленного мага в Осколок (+{0} зв. Совета).</MOC_Gizmo_ExtractCore_Desc>
+  <MO_Affinity_Restraint>Оковы</MO_Affinity_Restraint>
+  <MO_Grimoire_Role_Restraint>нелетальный контроль и захват</MO_Grimoire_Role_Restraint>
+  <MO_Grimoire_Line_Restraint>Нефритовые кольца милосердия: усыпляют, разоружают, усмиряют и эвакуируют пленных без единой раны.</MO_Grimoire_Line_Restraint>
+  <MO_Affinity_Bastion>Бастион</MO_Affinity_Bastion>
+  <MO_Grimoire_Role_Bastion>укрепления, укрытия и броня</MO_Grimoire_Role_Bastion>
+  <MO_Grimoire_Line_Bastion>Латунные твердыни: возводит укрытия в бою, чинит турели и стены, держит строй.</MO_Grimoire_Line_Bastion>
+  <MO_Affinity_Alchemy>Алхимия</MO_Affinity_Alchemy>
+  <MO_Grimoire_Role_Alchemy>склянки, зелья и трансмутация</MO_Grimoire_Role_Alchemy>
+  <MO_Grimoire_Line_Alchemy>Изумрудные тигли: очищают яды, ускоряют урожай, исцеляют отряд и превращают камень в серебро.</MO_Grimoire_Line_Alchemy>
+  <MO_Affinity_Gravity>Гравитация</MO_Affinity_Gravity>
+  <MO_Grimoire_Role_Gravity>воронки, прижим и левитация</MO_Grimoire_Role_Gravity>
+  <MO_Grimoire_Line_Gravity>Индиго-колодцы: стягивают разрозненные отряды в одну точку, прижимают стрелков и поднимают врагов в воздух.</MO_Grimoire_Line_Gravity>
+  <MO_Affinity_Mirage>Мираж</MO_Affinity_Mirage>
+  <MO_Grimoire_Role_Mirage>двойники, обмен и скрытность</MO_Grimoire_Role_Mirage>
+  <MO_Grimoire_Line_Mirage>Опаловые покровы: ослепляют врагов, создают двойников, меняют местами и скрывают весь отряд.</MO_Grimoire_Line_Mirage>
+  <MO_Affinity_Runes>Руны</MO_Affinity_Runes>
+  <MO_Grimoire_Role_Runes>руны-ловушки, зачарование и подрыв</MO_Grimoire_Role_Runes>
+  <MO_Grimoire_Line_Runes>Янтарные глифы: минируют коридоры, усиливают оружие, осушают магов и подрываются цепной реакцией.</MO_Grimoire_Line_Runes>
+  <MO_Affinity_Tether>Нити</MO_Affinity_Tether>
+  <MO_Grimoire_Role_Tether>связи жизни, передача маны и спасение</MO_Grimoire_Role_Tether>
+  <MO_Grimoire_Line_Tether>Голубые нити: перераспределяют урон, передают ману союзникам, спасают раненых и осушают врагов.</MO_Grimoire_Line_Tether>
+  <MO_Affinity_Dream>Сон</MO_Affinity_Dream>
+  <MO_Grimoire_Role_Dream>сон, отдых и ясность разума</MO_Grimoire_Role_Dream>
+  <MO_Grimoire_Line_Dream>Изначальные сумерки: смывают усталость, дарят ясное блаженство и погружают целые отряды в безболезненный сон.</MO_Grimoire_Line_Dream>
+  <MO_Affinity_Oath>Обет</MO_Affinity_Oath>
+  <MO_Grimoire_Role_Oath>обет милосердия, лидерство и законное пробуждение</MO_Grimoire_Role_Oath>
+  <MO_Grimoire_Line_Oath>Золотые законы: делают удары нелетальными, заставляют молчать нарушителей и законно пробуждают учеников.</MO_Grimoire_Line_Oath>
+  <MO_Affinity_Rift>Разлом</MO_Affinity_Rift>
+  <MO_Grimoire_Role_Rift>разрывы пространства, вытягивание и изгнание</MO_Grimoire_Role_Rift>
+  <MO_Grimoire_Line_Rift>Багровые трещины реальности: собирают добычу и раненых, изгоняют врагов из фазы и рвут любую броню.</MO_Grimoire_Line_Rift>
+  <MOC_Msg_Surrendered>{PAWN} сложил(а) оружие и сдался(лась) живьём! (Решимость: {RES}%)</MOC_Msg_Surrendered>
+  <MOC_Msg_ResolveRead>Решимость {PAWN}: {RES}% | Оружие: {WPN} | Репутация слова: {REP}</MOC_Msg_ResolveRead>
+  <MOC_Msg_JointSolo>{PAWN} связан(а) в одиночку — подведите второго бойца ближе 6 клеток для захвата вдвоём.</MOC_Msg_JointSolo>
+  <MOC_Msg_SafeExit>{PAWN} принял(а) безопасный выход! Репутация слова с {FACTION} выросла.</MOC_Msg_SafeExit>
+  <MOC_Msg_GuildAwakened>{PAWN} прошёл(ла) ученичество Гильдии и официально зарегистрирован(а) (0 звёзд Совета).</MOC_Msg_GuildAwakened>
+  <MOC_Msg_BloodFocusUsed>{PAWN} пережил(а) запретный обряд крови ({AFF})! 3 дня тяжёлой отдачи.</MOC_Msg_BloodFocusUsed>
+  <MOC_Msg_RecoilEased>Отдача пробуждения у {PAWN} сокращена на 1 игровой день.</MOC_Msg_RecoilEased>
+  <MOC_Msg_PanelTriggered>Пульт активировал разрешённых рунных узлов: {0}.</MOC_Msg_PanelTriggered>
+  <MOC_Msg_NoPrisoner>На карте нет пленных для освобождения.</MOC_Msg_NoPrisoner>
+  <MOC_Msg_PrisonerParoled>{PAWN} отпущен(а) живьём! Репутация слова с {FACTION} выросла.</MOC_Msg_PrisonerParoled>
+  <MOC_Err_NoRecoil>Пешка не страдает от отдачи пробуждения.</MOC_Err_NoRecoil>
+  <MOC_Council_BloodFocus>{PAWN} совершил(а) запретный обряд с кровавым фокусом</MOC_Council_BloodFocus>
+  <MOC_Gizmo_CycleFilter>Фильтр: {0}</MOC_Gizmo_CycleFilter>
+  <MOC_Gizmo_CycleFilter_Desc>Меняет, на кого срабатывает этот узел контура.</MOC_Gizmo_CycleFilter_Desc>
+  <MOC_Gizmo_PulseNode>Ручной пуск</MOC_Gizmo_PulseNode>
+  <MOC_Gizmo_PulseNode_Desc>Немедленно активировать этот узел контура.</MOC_Gizmo_PulseNode_Desc>
+  <MOC_Gizmo_WallPanelFire>Запустить контур</MOC_Gizmo_WallPanelFire>
+  <MOC_Gizmo_WallPanelFire_Desc>Обычный колонист запускает все разрешённые руны в радиусе.</MOC_Gizmo_WallPanelFire_Desc>
+  <MOC_Gizmo_RotateMirror>Поворот: {0}°</MOC_Gizmo_RotateMirror>
+  <MOC_Gizmo_MirrorMode>Режим: {0}</MOC_Gizmo_MirrorMode>
+  <MOC_Gizmo_ParoleCaptive>Отпустить пленного (+Реп)</MOC_Gizmo_ParoleCaptive>
+  <MOC_Gizmo_ParoleCaptive_Desc>Безопасно освобождает пленного ради роста репутации слова у его фракции.</MOC_Gizmo_ParoleCaptive_Desc>
+  <MOC_Gizmo_ConvertBioferrite>Биоферрит -&gt; Кристалл</MOC_Gizmo_ConvertBioferrite>
+  <MOC_Gizmo_ConvertBioferrite_Desc>Конвертирует 5 биоферрита в 1 чистый кристалл маны.</MOC_Gizmo_ConvertBioferrite_Desc>
+  <MOC_Tab_Title>MANA ODYSSEY: Реестр Конкорданса</MOC_Tab_Title>
+  <MOC_Tab_Summary>Активные узлы рун: {0}  |  Грани зеркал: {1}  |  Розыск Совета: {2} зв.</MOC_Tab_Summary>
+  <MOC_Tab_MagesHeader>Маги колонии</MOC_Tab_MagesHeader>
+  <MOC_Tab_FactionsHeader>Репутация слова у фракций (доверие при сдаче)</MOC_Tab_FactionsHeader>
+  <MOC_Tab_Licensed>Лицензирован</MOC_Tab_Licensed>
+  <MOC_Tab_Illegal>Нелегальный</MOC_Tab_Illegal>
+  <MOC_Tab_Unregistered>Пробуждён</MOC_Tab_Unregistered>
+  <MOC_Tab_Recoil>ОТДАЧА</MOC_Tab_Recoil>
+  <MOC_Tab_Debt>ДОЛГ БЕЗДНЫ</MOC_Tab_Debt>
+  <MOC_Tab_Oath>ОБЕТ</MOC_Tab_Oath>
+  <MOC_Tab_Jump>Выбрать</MOC_Tab_Jump>
+  <MOC_Inspect_Resolve>Решимость: {0}%</MOC_Inspect_Resolve>
+  <MOC_Council_AcademyGift>Поощрение делегации Академии</MOC_Council_AcademyGift>
+  <MOC_Gizmo_RecycleAmpoules>Переработать 3 ампулы -&gt; Кристалл</MOC_Gizmo_RecycleAmpoules>
+  <MOC_Gizmo_RecycleAmpoules_Desc>Очищает 3 пустые ампулы в 1 чистый кристалл маны.</MOC_Gizmo_RecycleAmpoules_Desc>
+  <MO_Affinity_Magnetism>Магнетизм</MO_Affinity_Magnetism>
+  <MO_Grimoire_Role_Magnetism>разоружение, рельс и мехи</MO_Grimoire_Role_Magnetism>
+  <MO_Grimoire_Line_Magnetism>Кобальтовые полюса: вырывают оружие у врагов, бьют рельсовым импульсом и чинят мехов.</MO_Grimoire_Line_Magnetism>
+  <MO_Affinity_Weather>Погода</MO_Affinity_Weather>
+  <MO_Grimoire_Role_Weather>дожди, ветра и бури</MO_Grimoire_Role_Weather>
+  <MO_Grimoire_Line_Weather>Лазурные небеса: гасят пожары ливнем, сдувают ядовитый туман, питают посевы и ускоряют отряд.</MO_Grimoire_Line_Weather>
+  <MO_Affinity_Chronicle>Летопись</MO_Affinity_Chronicle>
+  <MO_Grimoire_Role_Chronicle>обучение, тактика и архив</MO_Grimoire_Role_Chronicle>
+  <MO_Grimoire_Line_Chronicle>Золото пергамента: передаёт боевой опыт, ускоряет обучение и ремесло, снимает тяжёлые воспоминания.</MO_Grimoire_Line_Chronicle>
+  <MO_Affinity_Beastcraft>Звероводство</MO_Affinity_Beastcraft>
+  <MO_Grimoire_Role_Beastcraft>звери, стада и забота</MO_Grimoire_Role_Beastcraft>
+  <MO_Grimoire_Line_Beastcraft>Мшистые узы: усмиряют хищников, лечат питомцев, питают пастбища и берегут стадо.</MO_Grimoire_Line_Beastcraft>
+  <MO_Affinity_Astral>Астрал</MO_Affinity_Astral>
+  <MO_Grimoire_Role_Astral>вакуум-щиты и звёзды (Odyssey)</MO_Grimoire_Role_Astral>
+  <MO_Grimoire_Line_Astral>Звёздное индиго: защищает экипаж от холода и вакуума, дарует прыжки и ведёт экспедиции Odyssey.</MO_Grimoire_Line_Astral>
+  <MO_Affinity_Sanctum>Святилище</MO_Affinity_Sanctum>
+  <MO_Grimoire_Role_Sanctum>освящение и защита от скверны</MO_Grimoire_Role_Sanctum>
+  <MO_Grimoire_Line_Sanctum>Позолоченные храмы: очищают скверну, успокаивают ужас, берегут разум от Anomaly и хранят мир.</MO_Grimoire_Line_Sanctum>
+  <MOC_Msg_NeedAmpoules>Для переработки в кристалл маны нужны 3 пустые ампулы на карте.</MOC_Msg_NeedAmpoules>
+  <MO_Affinity_Warden>Железный тюремщик</MO_Affinity_Warden>
+  <MO_Affinity_Diplomat>Серебряный посол</MO_Affinity_Diplomat>
+  <MO_Affinity_Escort>Конвоир</MO_Affinity_Escort>
+  <MO_Affinity_Citadel>Живая цитадель</MO_Affinity_Citadel>
+  <MO_Affinity_Breacher>Осадный лом</MO_Affinity_Breacher>
+  <MO_Affinity_AegisWard>Бронещит</MO_Affinity_AegisWard>
+  <MO_Affinity_Venom>Змейный яд</MO_Affinity_Venom>
+  <MO_Affinity_Apothecary>Фармацевт</MO_Affinity_Apothecary>
+  <MO_Affinity_Glassblower>Стеклодув</MO_Affinity_Glassblower>
+  <MO_Affinity_Singularity>Чёрный колодец</MO_Affinity_Singularity>
+  <MO_Affinity_Weightless>Невесомость</MO_Affinity_Weightless>
+  <MO_Affinity_Press>Грави-пресс</MO_Affinity_Press>
+  <MO_Affinity_Prism>Призма</MO_Affinity_Prism>
+  <MO_Affinity_ShadeStep>Тень</MO_Affinity_ShadeStep>
+  <MO_Affinity_Helios>Световод</MO_Affinity_Helios>
+  <MO_Affinity_PyroGlyph>Огненный рунник</MO_Affinity_PyroGlyph>
+  <MO_Affinity_EngineerRune>Рунный инженер</MO_Affinity_EngineerRune>
+  <MO_Affinity_MendRune>Лекарь-руна</MO_Affinity_MendRune>
+  <MO_Affinity_BloodCord>Алая нить</MO_Affinity_BloodCord>
+  <MO_Affinity_ManaStream>Поток маны</MO_Affinity_ManaStream>
+  <MO_Affinity_SoulStitch>Стежок души</MO_Affinity_SoulStitch>
+  <MO_Affinity_NightTerror>Кошмар наяву</MO_Affinity_NightTerror>
+  <MO_Affinity_Lucid>Ясная грёза</MO_Affinity_Lucid>
+  <MO_Affinity_Lullaby>Колыбельная</MO_Affinity_Lullaby>
+  <MO_Affinity_InquisitorOath>Суд клятвы</MO_Affinity_InquisitorOath>
+  <MO_Affinity_MercyOath>Клятва милосердия</MO_Affinity_MercyOath>
+  <MO_Affinity_CharterOath>Хартия</MO_Affinity_CharterOath>
+  <MO_Affinity_VoidTear>Рваный разлом</MO_Affinity_VoidTear>
+  <MO_Affinity_Pocket>Карман пространства</MO_Affinity_Pocket>
+  <MO_Affinity_Doorway>Врата</MO_Affinity_Doorway>
+  <MO_Affinity_Railgun>Рельсотрон</MO_Affinity_Railgun>
+  <MO_Affinity_EmpStorm>Эми-охотник</MO_Affinity_EmpStorm>
+  <MO_Affinity_ForgeMag>Ферро-кузнец</MO_Affinity_ForgeMag>
+  <MO_Affinity_Blizzard>Буран</MO_Affinity_Blizzard>
+  <MO_Affinity_Monsoon>Муссон</MO_Affinity_Monsoon>
+  <MO_Affinity_Cyclone>Смерч</MO_Affinity_Cyclone>
+  <MO_Affinity_Archivist>Архивариус</MO_Affinity_Archivist>
+  <MO_Affinity_Strategist>Полководец</MO_Affinity_Strategist>
+  <MO_Affinity_Confessor>Исповедник</MO_Affinity_Confessor>
+  <MO_Affinity_AlphaPack>Вожак стаи</MO_Affinity_AlphaPack>
+  <MO_Affinity_Shepherd>Пастырь</MO_Affinity_Shepherd>
+  <MO_Affinity_Whisperer>Укротитель</MO_Affinity_Whisperer>
+  <MO_Affinity_Pulsar>Пульсар</MO_Affinity_Pulsar>
+  <MO_Affinity_Nebula>Туманность</MO_Affinity_Nebula>
+  <MO_Affinity_Sail>Орбитальный парус</MO_Affinity_Sail>
+  <MO_Affinity_InquisitionLight>Инквизиция</MO_Affinity_InquisitionLight>
+  <MO_Affinity_Monastery>Монастырь</MO_Affinity_Monastery>
+  <MO_Affinity_Exorcist>Экзорцист</MO_Affinity_Exorcist>
+  <MOC_Settings_SmartMagicAI>Автономный магический ИИ</MOC_Settings_SmartMagicAI>
+  <MOC_Settings_SmartMagicAI_Desc>Маги сами тушат огонь, чистят газ, лечат союзников, разоружают врагов и уважают метки захвата.</MOC_Settings_SmartMagicAI_Desc>
+  <MOC_Settings_SmartGeneralAI>Автономный общий ИИ выживания</MOC_Settings_SmartGeneralAI>
+  <MOC_Settings_SmartGeneralAI_Desc>Все пешки бегут из газа/огня, тушат пожар рядом, отступают при ранах, спасают сбитых, сами перевязываются и едят.</MOC_Settings_SmartGeneralAI_Desc>
+  <MOC_Settings_AutoNightWatch>Ночная стража</MOC_Settings_AutoNightWatch>
+  <MOC_Settings_AutoNightWatch_Desc>Пешки в режиме «Охрана» патрулируют у фонарей Истинного Зрения ночью.</MOC_Settings_AutoNightWatch_Desc>
+  <MOC_Settings_ResolveBars>Полоска Решимости над врагами</MOC_Settings_ResolveBars>
+  <MOC_Settings_ResolveBars_Desc>Рисует цветную полоску Решимости прямо над головой враждебных людей.</MOC_Settings_ResolveBars_Desc>
+  <MOC_Settings_Combos>Комбо между школами</MOC_Settings_Combos>
+  <MOC_Settings_Combos_Desc>Включает 8 межшкольных комбо и книгу открытий.</MOC_Settings_Combos_Desc>
+  <MOC_Settings_Corruption>Мана-загрязнение земли</MOC_Settings_Corruption>
+  <MOC_Settings_Corruption_Desc>Тёмные ритуалы портят почву до очистки Святилищем/Алхимией.</MOC_Settings_Corruption_Desc>
+  <MOC_Settings_Sandbox>Вкладка Песочницы (тест)</MOC_Settings_Sandbox>
+  <MOC_Settings_Sandbox_Desc>Показывает вкладку тестирования внутри окна «Конкорданс» (выкл. по умолчанию).</MOC_Settings_Sandbox_Desc>
+  <MOC_Settings_RecoilMult>Сила отдачи пробуждения: x{0}</MOC_Settings_RecoilMult>
+  <MOC_Settings_DivergentMult>Шанс отклонённых веток: x{0}</MOC_Settings_DivergentMult>
+  <MOC_Settings_EventMult>Частота событий Конкорданса: x{0}</MOC_Settings_EventMult>
+  <MOC_Msg_ComboUnlocked>Открыто комбо: {0}!</MOC_Msg_ComboUnlocked>
+  <MOC_Msg_LivingStaffLevel>{0} пробудил новую силу ({1} кастов)!</MOC_Msg_LivingStaffLevel>
+  <MOC_Msg_CurseBroken>{0} снял проклятие с условием!</MOC_Msg_CurseBroken>
+  <MOC_Msg_LeaderShock>Командир рейда выведен из строя — решимость врагов рухнула!</MOC_Msg_LeaderShock>
+  <MOC_Msg_NoEcho>Здесь нет эха прошлых битв.</MOC_Msg_NoEcho>
+  <MOC_Msg_LightningCrystal>Громоотвод создал кристалл маны!</MOC_Msg_LightningCrystal>
+  <MOC_Msg_NeedWeaponNear>Положите лишнее оружие в радиусе 5 клеток.</MOC_Msg_NeedWeaponNear>
+  <MOC_Msg_NeedCrystals2>Нужны 2 кристалла маны на карте.</MOC_Msg_NeedCrystals2>
+  <MOC_Msg_AgentExposed>{0} разоблачён как двойной агент Совета!</MOC_Msg_AgentExposed>
+  <MOC_Gizmo_RecycleMagic>Разобрать оружие -&gt; Кристалл</MOC_Gizmo_RecycleMagic>
+  <MOC_Gizmo_RecycleMagic_Desc>Переплавляет лишнее оружие рядом в 1 кристалл маны.</MOC_Gizmo_RecycleMagic_Desc>
+  <MOC_Gizmo_CopyScroll>Копировать свиток (2 крист.)</MOC_Gizmo_CopyScroll>
+  <MOC_Gizmo_CopyScroll_Desc>Создаёт одноразовый свиток заклинания.</MOC_Gizmo_CopyScroll_Desc>
+  <MOC_Gizmo_PortalRally>Сбор раненых к маяку</MOC_Gizmo_PortalRally>
+  <MOC_Gizmo_PortalRally_Desc>Телепортирует сбитых союзников прямо к маяку.</MOC_Gizmo_PortalRally_Desc>
+  <MOC_Neg_Title>Переговоры / Суд: {0}</MOC_Neg_Title>
+  <MOC_Neg_Release>Честно отпустить (+Репутация слова и Дома)</MOC_Neg_Release>
+  <MOC_Neg_Ransom>Выкуп (получить серебро)</MOC_Neg_Ransom>
+  <MOC_Neg_CouncilHandover>Сдать Совету (−0.6 зв., +450 серебра)</MOC_Neg_CouncilHandover>
+  <MOC_Neg_Parole>Испытательный срок (в колонию с браслетом)</MOC_Neg_Parole>
+  <MOC_Neg_Persuade>Убедить словом (снизить сопротивление)</MOC_Neg_Persuade>
+  <MOC_Neg_ResistanceDrop>Сопротивление {0} снижено на {1}.</MOC_Neg_ResistanceDrop>
+  <MOC_Msg_CeremonyDone>Церемония Посвящения завершена (качество: {0})!</MOC_Msg_CeremonyDone>
+  <MOC_Site_ExpeditionLabel>Экспедиционный тайник Конкорданса</MOC_Site_ExpeditionLabel>
+  <MOC_Msg_PrisonerRedeemed>{0} искупил вину трудом (Prison Labor) и добровольно вступил в колонию!</MOC_Msg_PrisonerRedeemed>
+  <MOC_Msg_Graduated>{0} окончил Академию Конкорданса (+2 очка чар и лицензия)!</MOC_Msg_Graduated>
+  <MOC_Msg_MonolithFound>Расшифрован древний монолит Конкорданса ({0}/7)!</MOC_Msg_MonolithFound>
+  <MO_Affinity_Steam>Пар</MO_Affinity_Steam>
+  <MO_Grimoire_Role_Steam>давление, тепло и пар</MO_Grimoire_Role_Steam>
+  <MO_Grimoire_Line_Steam>Тёплый пар: ослепляет коридоры, греет залы в стужу и отбрасывает врагов давлением.</MO_Grimoire_Line_Steam>
+  <MO_Affinity_Ink>Каллиграфия</MO_Affinity_Ink>
+  <MO_Grimoire_Role_Ink>печати, татуировки и свитки</MO_Grimoire_Role_Ink>
+  <MO_Grimoire_Line_Ink>Чернила печати: наносят защитные татуировки, скрепляют договоры и ускоряют обучение.</MO_Grimoire_Line_Ink>
+  <MO_Affinity_Geyser>Белый гейзер</MO_Affinity_Geyser>
+  <MO_Affinity_Sauna>Тёплая баня</MO_Affinity_Sauna>
+  <MO_Affinity_Piston>Поршень</MO_Affinity_Piston>
+  <MO_Affinity_Scrollsmith>Свиточник</MO_Affinity_Scrollsmith>
+  <MO_Affinity_Tattooist>Мастер тату</MO_Affinity_Tattooist>
+  <MO_Affinity_CovenantInk>Золотая печать</MO_Affinity_CovenantInk>
+  <MOC_Msg_TitleEarned>{0} получил титул: «{1}»!</MOC_Msg_TitleEarned>
+  <MOC_Msg_QuietAlarmOn>Тихая тревога ВКЛ — дети и мирные уходят в безопасный зал.</MOC_Msg_QuietAlarmOn>
+  <MOC_Msg_QuietAlarmOff>Тихая тревога снята.</MOC_Msg_QuietAlarmOff>
+  <MOC_Msg_RepairedDefenses>Восстановлено узлов обороны и зеркал: {0}!</MOC_Msg_RepairedDefenses>
+  <MOC_Msg_LeaderElected>{0} избран Главой Конкорданса!</MOC_Msg_LeaderElected>
+  <MOC_Msg_AmnestyCooldown>День Амнистии доступен раз в 30 дней.</MOC_Msg_AmnestyCooldown>
+  <MOC_Msg_AmnestyDone>Проведён День Амнистии — выросло доверие, снижен розыск, пленные ближе к свободе!</MOC_Msg_AmnestyDone>
+  <MOC_Msg_ReprieveUsed>{0} остановил сильное кровотечение часами Отсрочка!</MOC_Msg_ReprieveUsed>
+</LanguageData>

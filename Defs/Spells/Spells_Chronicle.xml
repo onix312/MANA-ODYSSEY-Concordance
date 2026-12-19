@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Chronicle_StudyPulse</defName>
+    <label>archivist's spark</label>
+    <description>Transfers sharp insight granting 1400 XP in the ally's strongest passion and lifting joy.</description>
+    <affinity>Chronicle</affinity>
+    <path>Archive</path>
+    <tier>Novice</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li><fx>MO_Time_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Allies</who>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ChronicleStudy"><xpAmount>1400</xpAmount></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Chronicle_ReadFoe</defName>
+    <label>tactical record</label>
+    <description>Logs enemy resolve, weapon status, and faction Word Reputation.</description>
+    <affinity>Chronicle</affinity>
+    <path>Tactics</path>
+    <tier>Novice</tier>
+    <target>Pawn</target>
+    <range>28</range>
+    <steps>
+      <li><fx>MO_Time_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Enemies</who>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ReadResolve"/>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Chronicle_RecallLesson</defName>
+    <label>master's lesson</label>
+    <description>Grants 2800 XP and calms anxiety for apprentices and young mages.</description>
+    <affinity>Chronicle</affinity>
+    <path>Heritage</path>
+    <tier>Adept</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li><fx>MO_Time_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Allies</who>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ChronicleStudy"><xpAmount>2800</xpAmount></li><li Class="ManaOdysseyConcordance.SpellEffect_QuietNight"/>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Chronicle_BattleOrder</defName>
+    <label>chronicle rally</label>
+    <description>Inspires defenders with tactical unity and calm poise.</description>
+    <affinity>Chronicle</affinity>
+    <path>Tactics</path>
+    <tier>Adept</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Time_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Hediff"><at>Caster</at><hediff>MOC_BannerUnity</hediff><duration>60</duration><radius>12</radius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Chronicle_EraseTrauma</defName>
+    <label>redact trauma</label>
+    <description>Redacts one harsh memory cleanly from an ally's mind.</description>
+    <affinity>Chronicle</affinity>
+    <path>Archive</path>
+    <tier>Expert</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li><fx>MO_Time_Cast_Expert</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Allies</who>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_QuietNight"/>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Chronicle_GrandSeminar</defName>
+    <label>academy seminar</label>
+    <description>Teaches everyone nearby simultaneously with lucid bliss.</description>
+    <affinity>Chronicle</affinity>
+    <path>Heritage</path>
+    <tier>Saint</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Time_Cast_Saint</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ChronicleStudy"><xpAmount>3200</xpAmount></li><li Class="ManaOdysseyConcordance.SpellEffect_LucidRefresh"><at>Caster</at><radius>10</radius><restGain>0.25</restGain><joyGain>0.35</joyGain></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Chronicle_CodexInduction</defName>
+    <label>codex induction</label>
+    <description>Legally awakens an apprentice via scholarly Concordance codex.</description>
+    <affinity>Chronicle</affinity>
+    <path>Heritage</path>
+    <tier>King</tier>
+    <target>Pawn</target>
+    <range>14</range>
+    <steps>
+      <li><fx>MO_Time_Cast_King</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Allies</who>
+      <mana>75</mana>
+      <cooldown>18.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ApprenticeAwaken"><bonusPoints>2</bonusPoints><heatReduction>0.25</heatReduction></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Chronicle_LivingArchive</defName>
+    <label>living archive</label>
+    <description>Elevates the whole settlement with unity, healing comfort, and refreshed memory.</description>
+    <affinity>Chronicle</affinity>
+    <path>Archive</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Time_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>190</mana>
+      <cooldown>65.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ChronicleStudy"><xpAmount>4500</xpAmount></li><li Class="ManaOdysseyConcordance.SpellEffect_LucidRefresh"><at>Caster</at><radius>20</radius><restGain>0.8</restGain><joyGain>0.8</joyGain></li><li Class="ManaOdyssey.SpellEffect_Hediff"><at>Caster</at><hediff>MOC_BannerUnity</hediff><duration>90</duration><radius>20</radius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+</Defs>

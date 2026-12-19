@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MOC_AcademicLectern.label>кафедра Конкорданса</MOC_AcademicLectern.label>
+  <MOC_AcademicLectern.description>Стол учёного для создания пергаментов, эликсиров пробуждения и лицензий Совета Магов.</MOC_AcademicLectern.description>
+  <MOC_SealWorkbench.label>верстак печатей</MOC_SealWorkbench.label>
+  <MOC_SealWorkbench.description>Резной стол для изготовления кандалов, сфер захвата, посохов и подпольных инъекторов.</MOC_SealWorkbench.description>
+  <MOC_ArcaneBookshelf.label>арканная книжная полка</MOC_ArcaneBookshelf.label>
+  <MOC_ArcaneBookshelf.description>Стеллаж гримуаров. Ускоряет исследования и работу за кафедрой и верстаком печатей.</MOC_ArcaneBookshelf.description>
+  <MOC_SerenityBrazier.label>чаша безмятежности</MOC_SerenityBrazier.label>
+  <MOC_SerenityBrazier.description>Успокаивающая жаровня на кристаллах маны. Снижает риск срыва и ускоряет регенерацию маны рядом.</MOC_SerenityBrazier.description>
+  <MOC_AetherLamp.label>эфирный светильник</MOC_AetherLamp.label>
+  <MOC_AetherLamp.description>Парящий кристальный фонарь без электричества. Даёт мягкий свет и поднимает настроение.</MOC_AetherLamp.description>
+  <MOC_StasisAnchor.label>обелиск стазиса</MOC_StasisAnchor.label>
+  <MOC_StasisAnchor.description>Нефритовый обелиск для тюрем. Сковывает и мягко усыпляет бунтующих пленников. Работает на кристаллах маны.</MOC_StasisAnchor.description>
+  <MOC_ManaBattery.label>накопитель маны</MOC_ManaBattery.label>
+  <MOC_ManaBattery.description>Хрустальный шпиль, накапливающий ману из воздуха. Маги могут забирать и вкладывать энергию через кнопку.</MOC_ManaBattery.description>
+  <MOC_ManaBed.label>кровать грёз</MOC_ManaBed.label>
+  <MOC_ManaBed.description>Кровать с нитями Сна и Нитей. Восстанавливает ману и ускоряет отдых во время сна.</MOC_ManaBed.description>
+  <MOC_AwakeningCradle.label>колыбель пробуждения</MOC_AwakeningCradle.label>
+  <MOC_AwakeningCradle.description>Одобренная академией кровать для легального и безопасного пробуждения не-магов (2 кристалла маны, 0 звёзд Совета).</MOC_AwakeningCradle.description>
+  <MOC_CoreExtractor.label>экстрактор ядра</MOC_CoreExtractor.label>
+  <MOC_CoreExtractor.description>Запретный алтарь, вырывающий живое ядро у пленного мага в Осколок с его стихией. Сильно повышает розыск Совета Магов.</MOC_CoreExtractor.description>
+  <MOC_StasisPod.label>стазис-капсула маны</MOC_StasisPod.label>
+  <MOC_StasisPod.description>Магический криосаркофаг для безопасного хранения пленных или раненых без кровопотери и голода.</MOC_StasisPod.description>
+  <MOC_Rune_Stun.label>руна оглушения</MOC_Rune_Stun.label>
+  <MOC_Rune_Drain.label>руна истощения маны</MOC_Rune_Drain.label>
+  <MOC_Rune_Pacify.label>руна усмирения</MOC_Rune_Pacify.label>
+  <MOC_DecoyBeacon.label>миражный двойник</MOC_DecoyBeacon.label>
+  <MOC_ElixirAwakening.label>эликсир ясного пробуждения</MOC_ElixirAwakening.label>
+  <MOC_ElixirAwakening.description>Безопасное зелье, легально пробуждающее не-мага (+2 очк. чар, 0 звёзд Совета).</MOC_ElixirAwakening.description>
+  <MOC_CouncilCharter.label>лицензия Совета</MOC_CouncilCharter.label>
+  <MOC_CouncilCharter.description>Официальный патент Совета Магов: легально пробуждает (+3 очк. чар) или отмывает нелегальное ядро, снижая розыск.</MOC_CouncilCharter.description>
+  <MOC_HarmonyFocus.label>фокус гармонии</MOC_HarmonyFocus.label>
+  <MOC_HarmonyFocus.description>Кристальная печать для легализации нелегального ядра и снятия части розыска Совета.</MOC_HarmonyFocus.description>
+  <MOC_BlackInjector.label>чёрный инъектор маны</MOC_BlackInjector.label>
+  <MOC_BlackInjector.description>Дешёвый подпольный шприц: мгновенное нелегальное пробуждение прямо в бою, но риск трещины ядра и рост розыска.</MOC_BlackInjector.description>
+  <MOC_StolenCoreShard.label>украденный осколок ядра</MOC_StolenCoreShard.label>
+  <MOC_StolenCoreShard.description>Живой фрагмент ядра, вырванный у пленного. Пробуждает получателя в стихии жертвы (нелегально!).</MOC_StolenCoreShard.description>
+  <MOC_ShadowContract.label>контракт с Бездной</MOC_ShadowContract.label>
+  <MOC_ShadowContract.description>Запретный свиток: даёт редкую стихию и +4 очка чар, но накладывает долг Бездны и +2 звезды розыска.</MOC_ShadowContract.description>
+  <MOC_CoreMutagen.label>мутаген ядра</MOC_CoreMutagen.label>
+  <MOC_CoreMutagen.description>Нелегальный препарат: пробуждает и открывает +1 слот стихии, но вызывает мутагенную дрожь и розыск.</MOC_CoreMutagen.description>
+  <MOC_SpellParchment.label>пергамент Конкорданса</MOC_SpellParchment.label>
+  <MOC_CaptureOrb.label>сфера захвата</MOC_CaptureOrb.label>
+  <MOC_CaptureOrb.description>Нелетальный шар: усыпляет, сковывает и помечает врагов вокруг для безопасного пленения.</MOC_CaptureOrb.description>
+  <MOC_RestraintCuffs.label>кандалы сдерживания</MOC_RestraintCuffs.label>
+  <MOC_RestraintCuffs.description>Мгновенно усмиряют и сковывают ближайшего врага или буйного заключённого.</MOC_RestraintCuffs.description>
+  <MOC_Scroll_Slumber.label>свиток дремоты</MOC_Scroll_Slumber.label>
+  <MOC_Scroll_Slumber.description>Одноразовый свиток массового безболезненного сна.</MOC_Scroll_Slumber.description>
+  <MOC_MemoryAnchor.label>якорь памяти</MOC_MemoryAnchor.label>
+  <MOC_MemoryAnchor.description>Стабилизирует ядро мага и частично снимает розыск Совета.</MOC_MemoryAnchor.description>
+  <MOC_AnomalyVoidTether.label>ампула пустотной связи</MOC_AnomalyVoidTether.label>
+  <MOC_Staff_Warden.label>посох надзирателя</MOC_Staff_Warden.label>
+  <MOC_Staff_Archivist.label>жезл архивариуса</MOC_Staff_Archivist.label>
+  <MOC_Staff_Gravitic.label>гравитационное копьё-якорь</MOC_Staff_Gravitic.label>
+  <MOC_Staff_Mirage.label>плеть миража</MOC_Staff_Mirage.label>
+  <MOC_Staff_Siphon.label>серп хирурга душ</MOC_Staff_Siphon.label>
+  <MOC_Apparel_WardenCoat.label>плащ стража покоя</MOC_Apparel_WardenCoat.label>
+  <MOC_Apparel_ContrabandHood.label>капюшон контрабандиста</MOC_Apparel_ContrabandHood.label>
+  <MOC_Apparel_ContrabandHood.description>Тканый тенью капюшон: почти вдвое снижает прирост звёзд Совета за нелегальные действия владельца.</MOC_Apparel_ContrabandHood.description>
+  <MOC_Apparel_ResonanceCirclet.label>обруч резонанса</MOC_Apparel_ResonanceCirclet.label>
+  <MOC_Apparel_LensOfRunes.label>линзы рун архивариуса</MOC_Apparel_LensOfRunes.label>
+  <MOC_Apparel_ConcordanceRobe.label>великая роба Конкорданса</MOC_Apparel_ConcordanceRobe.label>
+  <MOC_Apparel_VoidTravelMantle.label>грави-мантия Одиссеи</MOC_Apparel_VoidTravelMantle.label>
+  <MO_ManaCrystal_Restraint.label>кристалл (оковы)</MO_ManaCrystal_Restraint.label>
+  <MO_ManaCrystal_Bastion.label>кристалл (бастион)</MO_ManaCrystal_Bastion.label>
+  <MO_ManaCrystal_Alchemy.label>кристалл (алхимия)</MO_ManaCrystal_Alchemy.label>
+  <MO_ManaCrystal_Gravity.label>кристалл (гравитация)</MO_ManaCrystal_Gravity.label>
+  <MO_ManaCrystal_Mirage.label>кристалл (мираж)</MO_ManaCrystal_Mirage.label>
+  <MO_ManaCrystal_Runes.label>кристалл (руны)</MO_ManaCrystal_Runes.label>
+  <MO_ManaCrystal_Tether.label>кристалл (нити)</MO_ManaCrystal_Tether.label>
+  <MO_ManaCrystal_Dream.label>кристалл (сон)</MO_ManaCrystal_Dream.label>
+  <MO_ManaCrystal_Oath.label>кристалл (обет)</MO_ManaCrystal_Oath.label>
+  <MO_ManaCrystal_Rift.label>кристалл (разлом)</MO_ManaCrystal_Rift.label>
+  <MOC_GuildApprenticePack.label>пакет ученика Гильдии</MOC_GuildApprenticePack.label>
+  <MOC_UnstableBloodFocus.label>нестабильный кровавый фокус</MOC_UnstableBloodFocus.label>
+  <MOC_RecoilTonic.label>настой против отдачи</MOC_RecoilTonic.label>
+  <MOC_DreamCrystal.label>кристалл записанного сна</MOC_DreamCrystal.label>
+  <MOC_EmptyAmpoule.label>пустая ампула</MOC_EmptyAmpoule.label>
+  <MOC_Artefact_WatchWand.label>перстень щита конвоя</MOC_Artefact_WatchWand.label>
+  <MOC_Artefact_DreamerLocket.label>медальон сновидца</MOC_Artefact_DreamerLocket.label>
+  <MOC_Artefact_TruceBell.label>колокольчик перемирия</MOC_Artefact_TruceBell.label>
+  <MOC_Staff_PsyConcord.label>скипетр пси-согласия</MOC_Staff_PsyConcord.label>
+  <MOC_CharterOfEnlightenment.label>хартия просвещения</MOC_CharterOfEnlightenment.label>
+  <MOC_GeneSeal.label>генная печать резонанса</MOC_GeneSeal.label>
+  <MOC_MechManaCell.label>кондуит маны механоидов</MOC_MechManaCell.label>
+  <MOC_VoidTrueLens.label>линза истинного зрения</MOC_VoidTrueLens.label>
+  <MOC_BioferriteManaCell.label>биоферритовый элемент маны</MOC_BioferriteManaCell.label>
+  <MOC_VacAlloyPlate.label>арканный вакуум-сплав</MOC_VacAlloyPlate.label>
+  <MOC_OdysseyCompass.label>компас маны экспедиции</MOC_OdysseyCompass.label>
+  <MOC_OdysseyFlask.label>крио-термос маны</MOC_OdysseyFlask.label>
+  <MOC_StarlightStaff.label>звёздный посох Одиссеи</MOC_StarlightStaff.label>
+  <MOC_ContourNode.label>узел рунного контура</MOC_ContourNode.label>
+  <MOC_TarPatch.label>смоляная полоса</MOC_TarPatch.label>
+  <MOC_MirrorFacet.label>поворотная грань зеркала</MOC_MirrorFacet.label>
+  <MOC_RuneWallPanel.label>настенный пульт рун</MOC_RuneWallPanel.label>
+  <MOC_NegotiationTable.label>стол переговоров</MOC_NegotiationTable.label>
+  <MOC_BindingPost.label>пост связывания</MOC_BindingPost.label>
+  <MOC_OathLectern.label>пюпитр обетов</MOC_OathLectern.label>
+  <MOC_DreamcatcherHeadboard.label>изголовье-ловец снов</MOC_DreamcatcherHeadboard.label>
+  <MOC_DreamCanopy.label>балдахин грёз</MOC_DreamCanopy.label>
+  <MOC_LightGuide.label>оптический световод</MOC_LightGuide.label>
+  <MOC_MemoryMirror.label>зеркало памяти</MOC_MemoryMirror.label>
+  <MOC_StillBench.label>перегонный куб</MOC_StillBench.label>
+  <MOC_PsyConcordAltar.label>алтарь пси-согласия</MOC_PsyConcordAltar.label>
+  <MOC_SermonLectern.label>кафедра проповеди</MOC_SermonLectern.label>
+  <MOC_MechManaCharger.label>зарядчик механоидов</MOC_MechManaCharger.label>
+  <MOC_GeneSplicer.label>сплайсер мана-генов</MOC_GeneSplicer.label>
+  <MOC_VoidContainmentPylon.label>пилон пустотного сдерживания</MOC_VoidContainmentPylon.label>
+  <MOC_GravAnchorPylon.label>грав-якорь стабилизатор</MOC_GravAnchorPylon.label>
+  <MOC_VoidAetherCondenser.label>эфирный конденсатор Одиссеи</MOC_VoidAetherCondenser.label>
+  <MOC_RiftBeacon.label>экспедиционный маяк разлома</MOC_RiftBeacon.label>
+  <MOC_StarlightLamp.label>светильник звёздной пыли</MOC_StarlightLamp.label>
+  <MO_ManaCrystal_Magnetism.label>кристалл (магнетизм)</MO_ManaCrystal_Magnetism.label>
+  <MO_ManaCrystal_Weather.label>кристалл (погода)</MO_ManaCrystal_Weather.label>
+  <MO_ManaCrystal_Chronicle.label>кристалл (летопись)</MO_ManaCrystal_Chronicle.label>
+  <MO_ManaCrystal_Beastcraft.label>кристалл (звероводство)</MO_ManaCrystal_Beastcraft.label>
+  <MO_ManaCrystal_Astral.label>кристалл (астрал)</MO_ManaCrystal_Astral.label>
+  <MO_ManaCrystal_Sanctum.label>кристалл (святилище)</MO_ManaCrystal_Sanctum.label>
+  <MOC_DraftingTable.label>чертёжный стол рун</MOC_DraftingTable.label>
+  <MOC_OpticsBench.label>стол оптика</MOC_OpticsBench.label>
+  <MOC_ReactionTable.label>реакционный стол</MOC_ReactionTable.label>
+  <MOC_FumeHood.label>вытяжной шкаф</MOC_FumeHood.label>
+  <MOC_GuardPost.label>караульный пост</MOC_GuardPost.label>
+  <MOC_Odyssey_VacuumDome.label>вакуум-купол Одиссеи</MOC_Odyssey_VacuumDome.label>
+  <MOC_Odyssey_RiftSurveyor.label>картограф разломов</MOC_Odyssey_RiftSurveyor.label>
+  <MOC_RoyalManaCrown.label>корона Конкорданса</MOC_RoyalManaCrown.label>
+  <MOC_ImperialLicenseScroll.label>имперский свиток помилования</MOC_ImperialLicenseScroll.label>
+  <MOC_DraftingTable.description>Хранит схемы рунных контуров и ускоряет гравировку рядом стоящих столов.</MOC_DraftingTable.description>
+  <MOC_OpticsBench.description>Стол точной шлифовки зеркальных граней, световодов и линз истинного зрения.</MOC_OpticsBench.description>
+  <MOC_ReactionTable.description>Алхимический стол многокомпонентного синтеза смолы, коагулянтов и Тоника отдачи.</MOC_ReactionTable.description>
+  <MOC_FumeHood.description>Отводит вредные пары и перерабатывает 3 пустые ампулы в 1 чистый кристалл маны.</MOC_FumeHood.description>
+  <MOC_GuardPost.description>Координирует смену караула и помечает ближайших пленников как защищённые цели захвата.</MOC_GuardPost.description>
+  <MOC_Odyssey_VacuumDome.description>Проецирует астрально-гравитационный купол на 14 клеток, стабилизируя среду на грави-кораблях и орбите.</MOC_Odyssey_VacuumDome.description>
+  <MOC_Odyssey_RiftSurveyor.description>Сканирует пространственные аномалии и пассивно добывает редкие кристаллы Разлома, Гравитации, Астрала и Снов.</MOC_Odyssey_RiftSurveyor.description>
+  <MOC_RoyalManaCrown.description>Позолоченный венец с призмами Астрала и Святилища: усиливает пси-фокус, резерв маны и дипломатию.</MOC_RoyalManaCrown.description>
+  <MOC_ImperialLicenseScroll.description>Официальный имперский указ, снижающий розыск Совета Магов на 1,2 звезды и восстанавливающий ману.</MOC_ImperialLicenseScroll.description>
+  <MO_ManaCrystal_Warden.label>кристалл: железный тюремщик</MO_ManaCrystal_Warden.label>
+  <MO_ManaCrystal_Diplomat.label>кристалл: серебряный посол</MO_ManaCrystal_Diplomat.label>
+  <MO_ManaCrystal_Escort.label>кристалл: конвоир</MO_ManaCrystal_Escort.label>
+  <MO_ManaCrystal_Citadel.label>кристалл: живая цитадель</MO_ManaCrystal_Citadel.label>
+  <MO_ManaCrystal_Breacher.label>кристалл: осадный лом</MO_ManaCrystal_Breacher.label>
+  <MO_ManaCrystal_AegisWard.label>кристалл: бронещит</MO_ManaCrystal_AegisWard.label>
+  <MO_ManaCrystal_Venom.label>кристалл: змейный яд</MO_ManaCrystal_Venom.label>
+  <MO_ManaCrystal_Apothecary.label>кристалл: фармацевт</MO_ManaCrystal_Apothecary.label>
+  <MO_ManaCrystal_Glassblower.label>кристалл: стеклодув</MO_ManaCrystal_Glassblower.label>
+  <MO_ManaCrystal_Singularity.label>кристалл: чёрный колодец</MO_ManaCrystal_Singularity.label>
+  <MO_ManaCrystal_Weightless.label>кристалл: невесомость</MO_ManaCrystal_Weightless.label>
+  <MO_ManaCrystal_Press.label>кристалл: грави-пресс</MO_ManaCrystal_Press.label>
+  <MO_ManaCrystal_Prism.label>кристалл: призма</MO_ManaCrystal_Prism.label>
+  <MO_ManaCrystal_ShadeStep.label>кристалл: тень</MO_ManaCrystal_ShadeStep.label>
+  <MO_ManaCrystal_Helios.label>кристалл: световод</MO_ManaCrystal_Helios.label>
+  <MO_ManaCrystal_PyroGlyph.label>кристалл: огненный рунник</MO_ManaCrystal_PyroGlyph.label>
+  <MO_ManaCrystal_EngineerRune.label>кристалл: рунный инженер</MO_ManaCrystal_EngineerRune.label>
+  <MO_ManaCrystal_MendRune.label>кристалл: лекарь-руна</MO_ManaCrystal_MendRune.label>
+  <MO_ManaCrystal_BloodCord.label>кристалл: алая нить</MO_ManaCrystal_BloodCord.label>
+  <MO_ManaCrystal_ManaStream.label>кристалл: поток маны</MO_ManaCrystal_ManaStream.label>
+  <MO_ManaCrystal_SoulStitch.label>кристалл: стежок души</MO_ManaCrystal_SoulStitch.label>
+  <MO_ManaCrystal_NightTerror.label>кристалл: кошмар наяву</MO_ManaCrystal_NightTerror.label>
+  <MO_ManaCrystal_Lucid.label>кристалл: ясная грёза</MO_ManaCrystal_Lucid.label>
+  <MO_ManaCrystal_Lullaby.label>кристалл: колыбельная</MO_ManaCrystal_Lullaby.label>
+  <MO_ManaCrystal_InquisitorOath.label>кристалл: суд клятвы</MO_ManaCrystal_InquisitorOath.label>
+  <MO_ManaCrystal_MercyOath.label>кристалл: клятва милосердия</MO_ManaCrystal_MercyOath.label>
+  <MO_ManaCrystal_CharterOath.label>кристалл: хартия</MO_ManaCrystal_CharterOath.label>
+  <MO_ManaCrystal_VoidTear.label>кристалл: рваный разлом</MO_ManaCrystal_VoidTear.label>
+  <MO_ManaCrystal_Pocket.label>кристалл: карман пространства</MO_ManaCrystal_Pocket.label>
+  <MO_ManaCrystal_Doorway.label>кристалл: врата</MO_ManaCrystal_Doorway.label>
+  <MO_ManaCrystal_Railgun.label>кристалл: рельсотрон</MO_ManaCrystal_Railgun.label>
+  <MO_ManaCrystal_EmpStorm.label>кристалл: эми-охотник</MO_ManaCrystal_EmpStorm.label>
+  <MO_ManaCrystal_ForgeMag.label>кристалл: ферро-кузнец</MO_ManaCrystal_ForgeMag.label>
+  <MO_ManaCrystal_Blizzard.label>кристалл: буран</MO_ManaCrystal_Blizzard.label>
+  <MO_ManaCrystal_Monsoon.label>кристалл: муссон</MO_ManaCrystal_Monsoon.label>
+  <MO_ManaCrystal_Cyclone.label>кристалл: смерч</MO_ManaCrystal_Cyclone.label>
+  <MO_ManaCrystal_Archivist.label>кристалл: архивариус</MO_ManaCrystal_Archivist.label>
+  <MO_ManaCrystal_Strategist.label>кристалл: полководец</MO_ManaCrystal_Strategist.label>
+  <MO_ManaCrystal_Confessor.label>кристалл: исповедник</MO_ManaCrystal_Confessor.label>
+  <MO_ManaCrystal_AlphaPack.label>кристалл: вожак стаи</MO_ManaCrystal_AlphaPack.label>
+  <MO_ManaCrystal_Shepherd.label>кристалл: пастырь</MO_ManaCrystal_Shepherd.label>
+  <MO_ManaCrystal_Whisperer.label>кристалл: укротитель</MO_ManaCrystal_Whisperer.label>
+  <MO_ManaCrystal_Pulsar.label>кристалл: пульсар</MO_ManaCrystal_Pulsar.label>
+  <MO_ManaCrystal_Nebula.label>кристалл: туманность</MO_ManaCrystal_Nebula.label>
+  <MO_ManaCrystal_Sail.label>кристалл: орбитальный парус</MO_ManaCrystal_Sail.label>
+  <MO_ManaCrystal_InquisitionLight.label>кристалл: инквизиция</MO_ManaCrystal_InquisitionLight.label>
+  <MO_ManaCrystal_Monastery.label>кристалл: монастырь</MO_ManaCrystal_Monastery.label>
+  <MO_ManaCrystal_Exorcist.label>кристалл: экзорцист</MO_ManaCrystal_Exorcist.label>
+  <MOC_ManaCapacitorNode.label>мана-накопитель</MOC_ManaCapacitorNode.label>
+  <MOC_ManaCapacitorNode.description>Stores and pulses mana reserves to nearby mages.</MOC_ManaCapacitorNode.description>
+  <MOC_AcademyClassroom.label>школьная аудитория</MOC_AcademyClassroom.label>
+  <MOC_AcademyClassroom.description>Accelerates learning for apprentices and children nearby.</MOC_AcademyClassroom.description>
+  <MOC_WeatherLightningRod.label>громоотвод Погоды</MOC_WeatherLightningRod.label>
+  <MOC_WeatherLightningRod.description>Captures storm energy and forms pure Mana Crystals.</MOC_WeatherLightningRod.description>
+  <MOC_MagneticRails.label>магнитные рельсы</MOC_MagneticRails.label>
+  <MOC_MagneticRails.description>Speeds movement and hauling across storage corridors.</MOC_MagneticRails.description>
+  <MOC_DreamGreenhouse.label>сонная оранжерея</MOC_DreamGreenhouse.label>
+  <MOC_DreamGreenhouse.description>Tranquil sanctuary passively condensing Dream Crystals.</MOC_DreamGreenhouse.description>
+  <MOC_AlchemyGreenhouse.label>алхимическая теплица</MOC_AlchemyGreenhouse.label>
+  <MOC_AlchemyGreenhouse.description>Cleanses ground corruption and soothes toxic buildup.</MOC_AlchemyGreenhouse.description>
+  <MOC_MirrorTradeBeacon.label>зеркальный маяк торговцев</MOC_MirrorTradeBeacon.label>
+  <MOC_MirrorTradeBeacon.description>Reflects bright signals drawing caravans and envoys.</MOC_MirrorTradeBeacon.description>
+  <MOC_OathAltar.label>алтарь клятв</MOC_OathAltar.label>
+  <MOC_OathAltar.description>Shields sworn colonists gathering nearby.</MOC_OathAltar.description>
+  <MOC_RelicMuseumCase.label>музей реликвий</MOC_RelicMuseumCase.label>
+  <MOC_RelicMuseumCase.description>Prestige display inspiring serenity and pride.</MOC_RelicMuseumCase.description>
+  <MOC_PortalBeacon.label>портал-маяк</MOC_PortalBeacon.label>
+  <MOC_PortalBeacon.description>Pulls downed colonists safely to rally point.</MOC_PortalBeacon.description>
+  <MOC_LibraryCopier.label>библиотека копирования</MOC_LibraryCopier.label>
+  <MOC_LibraryCopier.description>Copies single-use spell scrolls from 2 Mana Crystals.</MOC_LibraryCopier.description>
+  <MOC_MagicRecycler.label>утилизатор магии</MOC_MagicRecycler.label>
+  <MOC_MagicRecycler.description>Recycles spare weapons into pure Mana Crystals.</MOC_MagicRecycler.description>
+  <MOC_StainedGlassFountain.label>витражный фонтан</MOC_StainedGlassFountain.label>
+  <MOC_StainedGlassFountain.description>Softens stress and raises beauty across halls.</MOC_StainedGlassFountain.description>
+  <MOC_QuarantineGate.label>карантинный шлюз</MOC_QuarantineGate.label>
+  <MOC_QuarantineGate.description>Purges toxins and exposes Council double agents!</MOC_QuarantineGate.description>
+  <MOC_MemorialStele.label>памятная стела</MOC_MemorialStele.label>
+  <MOC_MemorialStele.description>Honors fallen mages, steadying nearby resolve.</MOC_MemorialStele.description>
+  <MOC_TrueSightLantern.label>фонарь истинного зрения</MOC_TrueSightLantern.label>
+  <MOC_TrueSightLantern.description>Reveals invisible Mirage enemies and guides night watch.</MOC_TrueSightLantern.description>
+  <MOC_TrainingDummy.label>тренировочный манекен</MOC_TrainingDummy.label>
+  <MOC_TrainingDummy.description>Safe melee/ranged/magic training nearby.</MOC_TrainingDummy.description>
+  <MOC_SleeperRuneMine.label>мина спящей руны</MOC_SleeperRuneMine.label>
+  <MOC_SleeperRuneMine.description>Triggers stun blast only when 2+ foes cross.</MOC_SleeperRuneMine.description>
+  <MOC_HiddenStash.label>тайный схрон</MOC_HiddenStash.label>
+  <MOC_HiddenStash.description>Hides contraband and slowly cools Council suspicion.</MOC_HiddenStash.description>
+  <MOC_Anomaly_EntityCell.label>магическая тюрьма сущностей</MOC_Anomaly_EntityCell.label>
+  <MOC_Anomaly_EntityCell.description>Sanctum warded cell cleansing corruption and protecting minds.</MOC_Anomaly_EntityCell.description>
+  <MOC_Odyssey_AstralHelm.label>руль астральной навигации</MOC_Odyssey_AstralHelm.label>
+  <MOC_Odyssey_AstralHelm.description>Stabilizes grav-ship crews and lowers mana fatigue.</MOC_Odyssey_AstralHelm.description>
+  <MOC_ManaScroll_Single.label>одноразовый свиток заклинания</MOC_ManaScroll_Single.label>
+  <MOC_Tome_Forbidden.label>запретный гримуар</MOC_Tome_Forbidden.label>
+  <MOC_FakeLicense.label>поддельная лицензия</MOC_FakeLicense.label>
+  <MOC_SmokeGrenadeTar.label>дымовая граната из смолы</MOC_SmokeGrenadeTar.label>
+  <MOC_SleepDustPouch.label>мешочек сонной пыли</MOC_SleepDustPouch.label>
+  <MOC_FieldCoagulantKit.label>походная аптечка-коагулянт</MOC_FieldCoagulantKit.label>
+  <MOC_Amulet_QuietPulse.label>амулет Тихий пульс</MOC_Amulet_QuietPulse.label>
+  <MOC_MagneticBoots.label>магнитные ботинки</MOC_MagneticBoots.label>
+  <MOC_MirrorShield.label>зеркальный щит</MOC_MirrorShield.label>
+  <MOC_ArchivistRobe.label>мантия архивариуса</MOC_ArchivistRobe.label>
+  <MOC_LivingConcordanceStaff.label>живой посох Конкорданса</MOC_LivingConcordanceStaff.label>
+  <MOC_AntiMagic_Suppressor.label>пилон подавления магии</MOC_AntiMagic_Suppressor.label>
+  <MOC_Potion_Clarity.label>зелье ясности Летописи</MOC_Potion_Clarity.label>
+  <MOC_Potion_DreamRest.label>сонный эликсир</MOC_Potion_DreamRest.label>
+  <MOC_Potion_AstralGuard.label>астральный вакуум-тоник</MOC_Potion_AstralGuard.label>
+  <MOC_Dress_WardenMantle.label>мантия конвоира Оков</MOC_Dress_WardenMantle.label>
+  <MOC_Dress_OpticCloak.label>плащ оптика Миража</MOC_Dress_OpticCloak.label>
+  <MOC_Dress_AstralSuit.label>астральный костюм экспедиции</MOC_Dress_AstralSuit.label>
+  <MOC_Grimoire_Concordance.label>гримуар Конкорданса</MOC_Grimoire_Concordance.label>
+  <MOC_DomainAnchor.label>якорь Домена</MOC_DomainAnchor.label>
+  <MOC_SiphonShacklePost.label>пост мана-кандалов</MOC_SiphonShacklePost.label>
+  <MOC_AcademyRosterDesk.label>доска приёма Академии</MOC_AcademyRosterDesk.label>
+  <MOC_CouncilBoard.label>доска дел Пристава</MOC_CouncilBoard.label>
+  <MOC_OrderWarTable.label>стратегический стол 4 Орденов</MOC_OrderWarTable.label>
+  <MOC_AncientMonolith.label>древний монолит Конкорданса</MOC_AncientMonolith.label>
+  <MO_ManaCrystal_Steam.label>кристалл (пар)</MO_ManaCrystal_Steam.label>
+  <MO_ManaCrystal_Ink.label>кристалл (каллиграфия)</MO_ManaCrystal_Ink.label>
+  <MO_ManaCrystal_Geyser.label>кристалл: белый гейзер</MO_ManaCrystal_Geyser.label>
+  <MO_ManaCrystal_Sauna.label>кристалл: тёплая баня</MO_ManaCrystal_Sauna.label>
+  <MO_ManaCrystal_Piston.label>кристалл: поршень</MO_ManaCrystal_Piston.label>
+  <MO_ManaCrystal_Scrollsmith.label>кристалл: свиточник</MO_ManaCrystal_Scrollsmith.label>
+  <MO_ManaCrystal_Tattooist.label>кристалл: мастер тату</MO_ManaCrystal_Tattooist.label>
+  <MO_ManaCrystal_CovenantInk.label>кристалл: золотая печать</MO_ManaCrystal_CovenantInk.label>
+  <MOC_CrystalFireplace.label>камин-кристалл</MOC_CrystalFireplace.label>
+  <MOC_CrystalFireplace.description>Heats bedrooms cleanly without wood fuel.</MOC_CrystalFireplace.description>
+  <MOC_SereneBed.label>кровать Безмятежного Сна</MOC_SereneBed.label>
+  <MOC_SereneBed.description>Calming canopy bed restoring rest and serenity rapidly.</MOC_SereneBed.description>
+  <MOC_StasisFridge.label>холодильный шкаф Стазиса</MOC_StasisFridge.label>
+  <MOC_StasisFridge.description>Halts rot for food and potions nearby without electricity.</MOC_StasisFridge.description>
+  <MOC_AlchemyBath.label>купель Алхимии</MOC_AlchemyBath.label>
+  <MOC_AlchemyBath.description>Soothes toxins, burns, and old wounds.</MOC_AlchemyBath.description>
+  <MOC_ResonatorBookshelf.label>книжный шкаф-резонатор</MOC_ResonatorBookshelf.label>
+  <MOC_ResonatorBookshelf.description>Boosts colony intellectual learning nearby.</MOC_ResonatorBookshelf.description>
+  <MOC_MoodChandelier.label>хрустальная люстра</MOC_MoodChandelier.label>
+  <MOC_MoodChandelier.description>Shifts soft hues soothing mealtime tension.</MOC_MoodChandelier.description>
+  <MOC_QuietDryCabinet.label>шкаф Тихой Сушки</MOC_QuietDryCabinet.label>
+  <MOC_QuietDryCabinet.description>Mends and freshens worn clothing automatically.</MOC_QuietDryCabinet.description>
+  <MOC_StaffRechargeRack.label>стойка заряженных посохов</MOC_StaffRechargeRack.label>
+  <MOC_StaffRechargeRack.description>Pulses gentle mana to mages walking past.</MOC_StaffRechargeRack.description>
+  <MOC_MentorPairChair.label>парное кресло наставника</MOC_MentorPairChair.label>
+  <MOC_MentorPairChair.description>Accelerates teaching between elder and apprentice.</MOC_MentorPairChair.description>
+  <MOC_GreatPeaceBeacon.label>Великий Маяк Покоя</MOC_GreatPeaceBeacon.label>
+  <MOC_GreatPeaceBeacon.description>Emits a truce pulse lowering Council heat and offering surrender.</MOC_GreatPeaceBeacon.description>
+  <MOC_ArchiveOfAllTime.label>Архив Всех Времён</MOC_ArchiveOfAllTime.label>
+  <MOC_ArchiveOfAllTime.description>Preserves knowledge and trains apprentices rapidly.</MOC_ArchiveOfAllTime.description>
+  <MOC_ColonyCrystalCore.label>Кристальное Ядро Колонии</MOC_ColonyCrystalCore.label>
+  <MOC_ColonyCrystalCore.description>Upgradable 5-era core powering colony mana &amp; serenity.</MOC_ColonyCrystalCore.description>
+  <MOC_Odyssey_SkyLift.label>Небесный Лифт Odyssey</MOC_Odyssey_SkyLift.label>
+  <MOC_Odyssey_SkyLift.description>Condenses Astral shards straight from orbit.</MOC_Odyssey_SkyLift.description>
+  <MOC_TruceTemple.label>Храм Перемирия</MOC_TruceTemple.label>
+  <MOC_TruceTemple.description>Designated safe hall during Quiet Alarm evacuations.</MOC_TruceTemple.description>
+  <MOC_UndergroundVault.label>археологический вход под базой</MOC_UndergroundVault.label>
+  <MOC_UndergroundVault.description>Excavates ancient forgotten halls beneath your colony.</MOC_UndergroundVault.description>
+  <MOC_PlaceOfPower.label>место силы</MOC_PlaceOfPower.label>
+  <MOC_PlaceOfPower.description>Radiates ancient mana renewing reserves rapidly.</MOC_PlaceOfPower.description>
+  <MOC_ReprieveWatch.label>карманные часы Отсрочка</MOC_ReprieveWatch.label>
+</LanguageData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- #21 Real Visitable Expedition Site spawned on the RimWorld planet map! -->
+  <IncidentDef>
+    <defName>MOC_Incident_ExpeditionSite</defName>
+    <label>concordance expedition site</label>
+    <category>Misc</category>
+    <targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_SpawnConcordanceSite</workerClass>
+    <baseChance>0.9</baseChance>
+    <minRefireDays>16</minRefireDays>
+    <letterLabel>Concordance expedition site spotted</letterLabel>
+    <letterText>Scouts located an arcane cache on the world map. Dispatch a caravan to claim rare crystals and relics!</letterText>
+    <letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
+</Defs>

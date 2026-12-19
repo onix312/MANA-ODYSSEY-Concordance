@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Astral</defName>
+    <affinity>Astral</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Orbit</li>
+      <li>Vacuum</li>
+      <li>Beacon</li>
+    </nav>
+    <nodes>
+      <li><id>starstep</id><spell>MOC_Spell_Astral_StarStep</spell><pos>-320,-240</pos></li>
+      <li><id>starlightglow</id><spell>MOC_Spell_Astral_StarlightGlow</spell><pos>320,-240</pos></li>
+      <li><id>voidshell</id><spell>MOC_Spell_Astral_VoidShell</spell><pos>0,-840</pos></li>
+      <li><id>p_stargather</id><passive>Small</passive><path>Beacon</path><pos>320,-1190</pos><effects><li><stat>Range</stat><value>15</value></li></effects></li>
+      <li><id>stargather</id><spell>MOC_Spell_Astral_StarGather</spell><pos>320,-1420</pos></li>
+      <li><id>p_meteorflare</id><passive>Notable</passive><label>orbit focus</label><path>Orbit</path><pos>-320,-1750</pos><effects><li><stat>Damage</stat><value>18</value></li></effects></li>
+      <li><id>meteorflare</id><spell>MOC_Spell_Astral_MeteorFlare</spell><pos>-320,-1980</pos></li>
+      <li><id>p_stargate</id><passive>Notable</passive><label>beacon focus</label><path>Beacon</path><pos>320,-2310</pos><effects><li><stat>Duration</stat><value>20</value></li></effects></li>
+      <li><id>stargate</id><spell>MOC_Spell_Astral_StarGate</spell><pos>320,-2540</pos></li>
+      <li><id>p_orbitcollapse</id><passive>Small</passive><path>Vacuum</path><pos>0,-2870</pos><effects><li><stat>Area</stat><value>18</value></li></effects></li>
+      <li><id>orbitcollapse</id><spell>MOC_Spell_Astral_OrbitCollapse</spell><pos>0,-3100</pos></li>
+      <li><id>p_celestialodyssey</id><passive>Small</passive><path>Orbit</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>24</value></li></effects></li>
+      <li><id>celestialodyssey</id><spell>MOC_Spell_Astral_CelestialOdyssey</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>astral concordance</label><path>Vacuum</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+    </nodes>
+    <links>
+      <li>core starstep</li>
+      <li>core starlightglow</li>
+      <li>core voidshell</li>
+      <li>starlightglow p_stargather</li>
+      <li>p_stargather stargather</li>
+      <li>starstep p_meteorflare</li>
+      <li>p_meteorflare meteorflare</li>
+      <li>stargather p_stargate</li>
+      <li>p_stargate stargate</li>
+      <li>voidshell p_orbitcollapse</li>
+      <li>p_orbitcollapse orbitcollapse</li>
+      <li>meteorflare p_celestialodyssey</li>
+      <li>p_celestialodyssey celestialodyssey</li>
+      <li>orbitcollapse ks_mastery</li>
+      <li>stargate ks_mastery</li>
+      <li>ks_mastery celestialodyssey</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

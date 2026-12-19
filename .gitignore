@@ -1,0 +1,7 @@
+**/obj/
+**/bin/
+**/__pycache__/
+*.pyc
+*.user
+*.suo
+.DS_Store

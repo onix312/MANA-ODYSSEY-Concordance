@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <IssueDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>MOC_Issue_IllegalMagic</defName>
+    <label>unregistered magic</label>
+    <iconPath>UI/Concordance/Medallions/Oath</iconPath>
+  </IssueDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>MOC_Precept_IllegalMagic_Forbidden</defName>
+    <issue>MOC_Issue_IllegalMagic</issue>
+    <label>strictly forbidden</label>
+    <description>Unregistered mana cores are condemned as dangerous heresy. Illicit acts raise 25% more Council notoriety.</description>
+    <impact>High</impact>
+    <displayOrderInIssue>10</displayOrderInIssue>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>MOC_Precept_IllegalMagic_Tolerated</defName>
+    <issue>MOC_Issue_IllegalMagic</issue>
+    <label>pragmatically tolerated</label>
+    <description>Independent awakening is quietly excused when needed. Council notoriety gain drops by 15%.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>20</displayOrderInIssue>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>MOC_Precept_IllegalMagic_Sacred</defName>
+    <issue>MOC_Issue_IllegalMagic</issue>
+    <label>free and sacred</label>
+    <description>Magic belongs to every free mind regardless of Council decrees. Council notoriety gain drops by 40%.</description>
+    <impact>High</impact>
+    <displayOrderInIssue>30</displayOrderInIssue>
+  </PreceptDef>
+
+</Defs>

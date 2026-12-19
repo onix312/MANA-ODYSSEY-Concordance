@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Beastcraft_CalmBeast</defName>
+    <label>soothe beast</label>
+    <description>Ends manhunter rage and heals nearby tame animals.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Bond</path>
+    <tier>Novice</tier>
+    <target>Cell</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Wood_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_BeastCalm"><radius>8</radius><healPets>true</healPets></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Beastcraft_PastureBloom</defName>
+    <label>lush pasture</label>
+    <description>Quickly grows hay, herbs, and grazing grass.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Herd</path>
+    <tier>Novice</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li><fx>MO_Wood_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Grow"><radius>7.5</radius><days>2.0</days></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Beastcraft_PackHaste</defName>
+    <label>wolf's pace</label>
+    <description>Speeds bonded fighters and beasts across the field.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Pack</path>
+    <tier>Adept</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Wood_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Hediff"><at>Caster</at><hediff>MOC_ConvoyPace</hediff><duration>45</duration><radius>10</radius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Beastcraft_MendHerd</defName>
+    <label>verdant salve</label>
+    <description>Tends wounds across pets, herds, and nearby handlers.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Herd</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li><fx>MO_Wood_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Heal"><radius>6.5</radius><amount>24</amount><tend>true</tend><tendQuality>0.9</tendQuality></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Beastcraft_HerdWard</defName>
+    <label>iron hide</label>
+    <description>Protects pets and colonists nearby with natural shields.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Pack</path>
+    <tier>Expert</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Wood_Cast_Expert</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Hediff"><at>Caster</at><hediff>MOC_SwornShield</hediff><duration>55</duration><radius>10</radius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Beastcraft_PurgeStink</defName>
+    <label>clean barn</label>
+    <description>Purges rot stink and toxic gas around barns and pens.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Herd</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li><fx>MO_Wood_Cast_Saint</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ClearGas"><radius>12</radius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Beastcraft_MassPacifyFauna</defName>
+    <label>king of the wild</label>
+    <description>Calms entire manhunter packs and heals wounded beasts.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Bond</path>
+    <tier>King</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Wood_Cast_King</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>75</mana>
+      <cooldown>18.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_BeastCalm"><at>Caster</at><radius>18</radius><healPets>true</healPets></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Beastcraft_PrimalSanctuary</defName>
+    <label>primal sanctuary</label>
+    <description>Harmonizes all fauna, regrows vast fields, and shields the whole settlement.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Bond</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Wood_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>190</mana>
+      <cooldown>65.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_BeastCalm"><at>Caster</at><radius>24</radius><healPets>true</healPets></li><li Class="ManaOdyssey.SpellEffect_Grow"><at>Caster</at><radius>16</radius><days>3.0</days></li><li Class="ManaOdyssey.SpellEffect_Heal"><at>Caster</at><radius>18</radius><amount>45</amount><tend>true</tend></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+</Defs>
