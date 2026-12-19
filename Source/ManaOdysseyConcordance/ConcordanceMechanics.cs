@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Linq;
 using ManaOdyssey;
 using ManaOdyssey.Core;
-using ManaOdyssey.ManaCast;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -147,6 +146,7 @@ namespace ManaOdysseyConcordance
 
     public class SpellEffect_OfferSurrender : SpellEffect
     {
+        public float radius = 0f;
         public float threshold = 42f;
         public float offerSeconds = 40f;
         public bool allowHealthy = true;
@@ -478,6 +478,7 @@ namespace ManaOdysseyConcordance
 
     public class SpellEffect_TarTransform : SpellEffect
     {
+        public float radius = 5f;
         public string mode = "Smoke"; // Smoke | Harden | Clear
 
         public override void Apply(SpellRun run, SpellMoment moment)
@@ -496,7 +497,7 @@ namespace ManaOdysseyConcordance
                 count++;
                 if (mode == "Smoke")
                 {
-                    GasUtility.AddGas(c, run.map, GasType.BlindSmoke, 220);
+                    GasUtility.AddGas(c, run.map, GasType.BlindSmoke, 3.0f);
                 }
                 else if (mode == "Harden" && c.Standable(run.map))
                 {
@@ -509,6 +510,7 @@ namespace ManaOdysseyConcordance
 
     public class SpellEffect_AcidPaste : SpellEffect
     {
+        public float radius = 2f;
         public float dmgFactor = 0.55f;
 
         public override void Apply(SpellRun run, SpellMoment moment)
@@ -718,6 +720,7 @@ namespace ManaOdysseyConcordance
 
     public class SpellEffect_MechManaCharge : SpellEffect
     {
+        public float radius = 4f;
         public float healAmount = 35f;
 
         public override void Apply(SpellRun run, SpellMoment moment)

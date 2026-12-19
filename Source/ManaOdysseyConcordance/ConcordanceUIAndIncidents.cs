@@ -4,7 +4,6 @@ using System.Linq;
 using ManaOdyssey;
 using ManaOdyssey.Core;
 using ManaOdyssey.Council;
-using ManaOdyssey.ManaCast;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -226,6 +225,7 @@ namespace ManaOdysseyConcordance
 
     public class SpellEffect_MagnetDisarmPull : SpellEffect
     {
+        public float radius = 3.5f;
         public bool disarmOnly = false;
         public float dmg = 0f;
 
@@ -250,6 +250,7 @@ namespace ManaOdysseyConcordance
 
     public class SpellEffect_WeatherLocal : SpellEffect
     {
+        public float radius = 9f;
         public string action = "Extinguish"; // Extinguish | ClearGas | StormStun | Tailwind
 
         public override void Apply(SpellRun run, SpellMoment moment)
@@ -285,6 +286,7 @@ namespace ManaOdysseyConcordance
 
     public class SpellEffect_ChronicleStudy : SpellEffect
     {
+        public float radius = 10f;
         public float xpAmount = 1400f;
 
         public override void Apply(SpellRun run, SpellMoment moment)
@@ -314,6 +316,7 @@ namespace ManaOdysseyConcordance
 
     public class SpellEffect_BeastCalm : SpellEffect
     {
+        public float radius = 8f;
         public bool healPets = true;
 
         public override void Apply(SpellRun run, SpellMoment moment)
@@ -335,6 +338,8 @@ namespace ManaOdysseyConcordance
 
     public class SpellEffect_SanctumConsecrate : SpellEffect
     {
+        public float radius = 10f;
+
         public override void Apply(SpellRun run, SpellMoment moment)
         {
             if (run.map == null) return;
