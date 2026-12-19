@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ==================== LEGAL / ILLEGAL AWAKENING STATUS ==================== -->
+
+  <HediffDef>
+    <defName>MOC_LicensedMage</defName>
+    <label>council-licensed mage</label>
+    <description>Registered legally with the Magic Council through academy rites or a charter. Draws slightly less suspicion from minor infractions and grants steady focus.</description>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.92, 0.85, 0.45)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <PsychicSensitivity>0.10</PsychicSensitivity>
+          <MentalBreakThreshold>-0.03</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_UnregisteredCore</defName>
+    <label>unregistered core</label>
+    <description>Awakened outside Magic Council law via illicit alchemy, surgery, or void pacts. Raw and potent, yet unstable — legalizing it via a Council Charter removes this mark.</description>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.85, 0.28, 0.45)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <PsychicSensitivity>0.15</PsychicSensitivity>
+          <MentalBreakThreshold>0.06</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_AwakeningRest</defName>
+    <label>awakening adjustment</label>
+    <description>Gentle fatigue while a newly awakened mana core settles into the nervous system.</description>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.55, 0.80, 0.90)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>15000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>-0.08</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_CoreFracture</defName>
+    <label>fractured core</label>
+    <description>A jagged scar left across the mana core by rushed or illegal awakening. Grants faster mana output at the cost of chronic pain and volatile focus.</description>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.90, 0.35, 0.35)</defaultLabelColor>
+    <stages>
+      <li>
+        <painOffset>0.10</painOffset>
+        <statOffsets>
+          <MO_ManaRegen>0.35</MO_ManaRegen>
+          <MentalBreakThreshold>0.05</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_AbyssalDebt</defName>
+    <label>abyssal debt</label>
+    <description>Bound by a forbidden Shadow Contract. Every 15 days (configurable), the contract drains 55% of max mana — failure induces dread and psychic exhaustion.</description>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.68, 0.22, 0.78)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MO_ManaReserve>30</MO_ManaReserve>
+          <MO_MagicDamage>0.12</MO_MagicDamage>
+          <HungerRateFactor>0.15</HungerRateFactor>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_ManaJitter</defName>
+    <label>mutagenic surge</label>
+    <description>Overclocked mana channels from an illicit core mutagen. Spells strike harder, yet fine manipulation trembles.</description>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.76, 0.90, 0.35)</defaultLabelColor>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Manipulation</capacity><offset>-0.12</offset></li>
+        </capMods>
+        <statOffsets>
+          <MO_MagicDamage>0.18</MO_MagicDamage>
+          <MO_CastSpeed>0.12</MO_CastSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_HollowedCore</defName>
+    <label>hollowed core</label>
+    <description>A victim whose mana core was forcibly ripped out by a Core Extractor. Leaves them severely weakened and psychically numb.</description>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.45, 0.45, 0.55)</defaultLabelColor>
+    <stages>
+      <li>
+        <painOffset>0.18</painOffset>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>-0.20</offset></li>
+        </capMods>
+        <statFactors>
+          <PsychicSensitivity>0.2</PsychicSensitivity>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ==================== NON-LETHAL CONTROL & RESTRAINT ==================== -->
+
+  <HediffDef>
+    <defName>MOC_Sedated</defName>
+    <label>tranquil sedation</label>
+    <description>Painless arcane slumber induced by Restraint or Dream magic. At high severity the target falls peacefully unconscious with zero injury.</description>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.37, 0.76, 0.72)</defaultLabelColor>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>3600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.8</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>drowsy</label>
+        <minSeverity>0.01</minSeverity>
+        <capMods>
+          <li><capacity>Moving</capacity><offset>-0.20</offset></li>
+          <li><capacity>Consciousness</capacity><offset>-0.10</offset></li>
+        </capMods>
+      </li>
+      <li>
+        <label>heavy-lidded</label>
+        <minSeverity>0.40</minSeverity>
+        <capMods>
+          <li><capacity>Moving</capacity><offset>-0.45</offset></li>
+          <li><capacity>Manipulation</capacity><offset>-0.35</offset></li>
+          <li><capacity>Consciousness</capacity><offset>-0.28</offset></li>
+        </capMods>
+      </li>
+      <li>
+        <label>pacified</label>
+        <minSeverity>0.75</minSeverity>
+        <capMods>
+          <li><capacity>Consciousness</capacity><setMax>0.12</setMax></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_Shackled</defName>
+    <label>arcane shackles</label>
+    <description>Bound by luminous jade rings of Restraint magic, drastically slowing movement and hindering escape attempts.</description>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.37, 0.76, 0.72)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2400</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Moving</capacity><setMax>0.30</setMax></li>
+          <li><capacity>Manipulation</capacity><offset>-0.40</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_CaptureMark</defName>
+    <label>marked for capture</label>
+    <description>Tagged by a Restraint mage for safe extraction and containment. Weakens combat resistance without harming health.</description>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.45, 0.90, 0.82)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>10800</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <PainShockThreshold>-0.20</PainShockThreshold>
+        </statOffsets>
+        <capMods>
+          <li><capacity>Moving</capacity><offset>-0.15</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ==================== COMBAT, SUPPORT & SCHOOL BUFFS/DEBUFFS ==================== -->
+
+  <HediffDef>
+    <defName>MOC_VowOfMercy</defName>
+    <label>vow of mercy</label>
+    <description>Sworn under the Oath school: damaging blows are converted into non-lethal anesthetic stun strikes.</description>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.96, 0.94, 0.77)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>3600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <SocialImpact>0.15</SocialImpact>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_Lifelinked</defName>
+    <label>lifelinked</label>
+    <description>Connected by a Tether thread to an allied mage. Incoming blows are partially absorbed by the anchor's mana reserve.</description>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.30, 0.72, 1.00)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2700</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_SerenityAura</defName>
+    <label>serenity aura</label>
+    <description>Soothed by harmonious Concordance magic. Calms frayed nerves and steadies mana flow.</description>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.55, 0.88, 0.82)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>3000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MentalBreakThreshold>-0.10</MentalBreakThreshold>
+          <MO_ManaRegen>0.15</MO_ManaRegen>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_WeaponEmpower</defName>
+    <label>runic empowerment</label>
+    <description>Weapons and armor inscribed with glowing amber runes strike cleaner and move faster.</description>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.95, 0.72, 0.29)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>3600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeleeHitChance>4</MeleeHitChance>
+          <ShootingAccuracyPawn>4</ShootingAccuracyPawn>
+          <MeleeArmorPenetration>0.18</MeleeArmorPenetration>
+          <MO_MagicDamage>0.12</MO_MagicDamage>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_PhaseBanished</defName>
+    <label>phase-banished</label>
+    <description>Half-shifted outside ordinary space by Rift magic. Unable to act coherently until reality re-anchors.</description>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.85, 0.22, 0.44)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1200</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Moving</capacity><setMax>0.10</setMax></li>
+          <li><capacity>Manipulation</capacity><setMax>0.10</setMax></li>
+          <li><capacity>Sight</capacity><setMax>0.25</setMax></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_MirageShroud</defName>
+    <label>mirage shroud</label>
+    <description>Wrapped in opalescent light-bending veils that obscure silhouette and distort enemy aim.</description>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.89, 0.57, 0.85)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1800</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+      <li Class="HediffCompProperties_Invisibility">
+        <fadeDurationTicks>25</fadeDurationTicks>
+        <affectedByDisruptor>false</affectedByDisruptor>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_ZeroG</defName>
+    <label>zero-G suspension</label>
+    <description>Lifted gently off the ground by Gravity magic, losing footing and firing stability.</description>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.48, 0.41, 0.93)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>900</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Moving</capacity><setMax>0.25</setMax></li>
+          <li><capacity>Manipulation</capacity><offset>-0.30</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_HeavyField</defName>
+    <label>crushing gravity</label>
+    <description>Pinned under intensified local gravity. Legs feel like lead and projectiles arc heavily.</description>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.42, 0.34, 0.80)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1200</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Moving</capacity><setMax>0.40</setMax></li>
+        </capMods>
+        <statOffsets>
+          <ShootingAccuracyPawn>-6</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_TruceSilence</defName>
+    <label>truce-bound silence</label>
+    <description>Sealed against aggressive outbursts by Oath or Restraint law.</description>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.90, 0.85, 0.55)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1500</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Talking</capacity><setMax>0.10</setMax></li>
+        </capMods>
+        <statFactors>
+          <PsychicSensitivity>0.25</PsychicSensitivity>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_LucidBliss</defName>
+    <label>lucid bliss</label>
+    <description>Refreshed by Dream magic: crystal-clear focus, brisk steps, and deep peace of mind.</description>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.61, 0.45, 1.00)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>5400</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <GlobalLearningFactor>0.20</GlobalLearningFactor>
+          <MentalBreakThreshold>-0.12</MentalBreakThreshold>
+          <MO_ManaRegen>0.20</MO_ManaRegen>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_SwornShield</defName>
+    <label>sworn shield</label>
+    <description>Protected by an ivory-gold covenant of the Bastion or Oath schools.</description>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.85, 0.70, 0.37)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>3600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.35</ArmorRating_Heat>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_BannerUnity</defName>
+    <label>banner of unity</label>
+    <description>Bolstered morale and synchronized tactical focus under the Concordance banner.</description>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.96, 0.94, 0.77)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>3600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.5</MoveSpeed>
+          <AimingDelayFactor>-0.15</AimingDelayFactor>
+          <MentalBreakThreshold>-0.15</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_ManaSiphoned</defName>
+    <label>mana siphoned</label>
+    <description>Recently drained of mana energy, leaving nerves sluggish and spells weak.</description>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.85, 0.22, 0.44)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1500</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statFactors>
+          <MO_ManaRegen>0.35</MO_ManaRegen>
+        </statFactors>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>-0.12</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_Dazzled</defName>
+    <label>mirage dazzle</label>
+    <description>Blinded by prismatic afterimages from Mirage magic.</description>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.89, 0.57, 0.85)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Sight</capacity><setMax>0.25</setMax></li>
+        </capMods>
+        <statOffsets>
+          <ShootingAccuracyPawn>-10</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

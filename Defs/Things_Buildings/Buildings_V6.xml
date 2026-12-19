@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- V6 Grand Structures: Domain Anchor, Siphon Shackles (Prison Labor), Academy, Marshal Board, Order Table, Monolith -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_DomainAnchor</defName>
+    <label>anchored domain pylon</label>
+    <description>Anchors a lasting Concordance Domain across 16 cells, restoring mana, calming minds, and cleansing corruption.</description>
+    <graphicData><texPath>Things/Building/MOC_DomainAnchor</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2,2)</drawSize></graphicData>
+    <size>(2,2)</size><tickerType>Rare</tickerType><altitudeLayer>Building</altitudeLayer><passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>320</MaxHitPoints><WorkToBuild>4500</WorkToBuild><Beauty>14</Beauty></statBases>
+    <costList><Steel>50</Steel><Gold>15</Gold><MO_ManaCrystal>8</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_DomainAnchor"><radius>16</radius></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_SiphonShacklePost</defName>
+    <label>mana siphon shackle post</label>
+    <description>Redirects excess mana from captive mages into nearby defenders while gently advancing Prison Labor redemption.</description>
+    <graphicData><texPath>Things/Building/MOC_SiphonShacklePost</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType><altitudeLayer>Building</altitudeLayer><passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>180</MaxHitPoints><WorkToBuild>2200</WorkToBuild></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>3</MO_ManaCrystal></costList>
+    <designationCategory>Security</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_SiphonShacklePost"><radius>8</radius></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_AcademyRosterDesk</defName>
+    <label>academy semester desk</label>
+    <description>Enrolls colony youth and apprentices in Concordance semesters leading to licensed graduation and bonus spell points.</description>
+    <graphicData><texPath>Things/Building/MOC_AcademyRosterDesk</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2,1)</drawSize></graphicData>
+    <size>(2,1)</size><altitudeLayer>Building</altitudeLayer><passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>150</MaxHitPoints><WorkToBuild>2400</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><WoodLog>45</WoodLog><Steel>15</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Production</designationCategory>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_CouncilBoard</defName>
+    <label>council marshal noticeboard</label>
+    <description>Lists weekly Concordance Marshal assignments that can be resolved honorably or sold secretly to the Syndicate.</description>
+    <graphicData><texPath>Things/Building/MOC_CouncilBoard</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <altitudeLayer>Building</altitudeLayer><passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>120</MaxHitPoints><WorkToBuild>1600</WorkToBuild><Beauty>4</Beauty></statBases>
+    <costList><WoodLog>35</WoodLog><Steel>10</Steel></costList>
+    <designationCategory>Misc</designationCategory>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_OrderWarTable</defName>
+    <label>great orders strategy table</label>
+    <description>Tracks global mana politics across Academy, Inquisition, Syndicate, and Anti-Magic Brotherhood.</description>
+    <graphicData><texPath>Things/Building/MOC_OrderWarTable</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2,1)</drawSize></graphicData>
+    <size>(2,1)</size><altitudeLayer>Building</altitudeLayer><passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>180</MaxHitPoints><WorkToBuild>2800</WorkToBuild><Beauty>10</Beauty></statBases>
+    <costList><Steel>30</Steel><Gold>10</Gold><MO_ManaCrystal>3</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_AncientMonolith</defName>
+    <label>ancient concordance monolith</label>
+    <description>A weathered obelisk holding 1 of 7 forgotten truths from the Age of Concordance.</description>
+    <graphicData><texPath>Things/Building/MOC_AncientMonolith</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <altitudeLayer>Building</altitudeLayer><passability>Impassable</passability>
+    <statBases><MaxHitPoints>600</MaxHitPoints><WorkToBuild>4000</WorkToBuild><Beauty>18</Beauty></statBases>
+    <costList><Steel>40</Steel><MO_ManaCrystal>5</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_AncientMonolith"/>
+      <li Class="CompProperties_Glower"><glowRadius>7</glowRadius><glowColor>(130,210,255,0)</glowColor></li></comps>
+  </ThingDef>
+
+</Defs>

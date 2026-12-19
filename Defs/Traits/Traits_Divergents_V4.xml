@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <TraitDef>
+    <defName>MO_Mage_Warden</defName>
+    <degreeDatas><li><label>iron warden mage</label><description>Rare divergent of Restraint: Unbreakable shackles and longer stun locks.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Diplomat</defName>
+    <degreeDatas><li><label>silver envoy mage</label><description>Rare divergent of Restraint: Breaks resolve faster and wins trust upon release.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Escort</defName>
+    <degreeDatas><li><label>bastion escort mage</label><description>Rare divergent of Restraint: Shielded prisoner extraction with zero friendly fire.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Citadel</defName>
+    <degreeDatas><li><label>living citadel mage</label><description>Rare divergent of Bastion: Self-mending heavy walls and thick stone ramparts.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Breacher</defName>
+    <degreeDatas><li><label>siege breaker mage</label><description>Rare divergent of Bastion: Crushes hostile barricades and repairs friendly lines.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_AegisWard</defName>
+    <degreeDatas><li><label>iron aegis mage</label><description>Rare divergent of Bastion: Dense personal wards absorbing ranged barrages.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Venom</defName>
+    <degreeDatas><li><label>viper venom mage</label><description>Rare divergent of Alchemy: Potent toxins eating through heavy armor.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Apothecary</defName>
+    <degreeDatas><li><label>royal apothecary mage</label><description>Rare divergent of Alchemy: Stronger coagulants, antidotes, and clean ampoules.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Glassblower</defName>
+    <degreeDatas><li><label>volatile flask mage</label><description>Rare divergent of Alchemy: Explosive smoke flasks and wide tar reactions.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Singularity</defName>
+    <degreeDatas><li><label>black well mage</label><description>Rare divergent of Gravity: Crushing pull dragging whole squads inward.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Weightless</defName>
+    <degreeDatas><li><label>zero drift mage</label><description>Rare divergent of Gravity: Lifts foes and speeds allies across rough terrain.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Press</defName>
+    <degreeDatas><li><label>iron press mage</label><description>Rare divergent of Gravity: Flattens armor and pins targets to the floor.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Prism</defName>
+    <degreeDatas><li><label>twin prism mage</label><description>Rare divergent of Mirage: Splits optical beams cleanly across mirror facets.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_ShadeStep</defName>
+    <degreeDatas><li><label>silent shade mage</label><description>Rare divergent of Mirage: Deeper invisibility and stealthier repositioning.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Helios</defName>
+    <degreeDatas><li><label>solar guide mage</label><description>Rare divergent of Mirage: Harnesses daylight facets for crops and blind flashes.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_PyroGlyph</defName>
+    <degreeDatas><li><label>pyro glyph mage</label><description>Rare divergent of Runes: Chain-detonating fire contours.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_EngineerRune</defName>
+    <degreeDatas><li><label>bolt engineer mage</label><description>Rare divergent of Runes: Automated door locks, alarms, and relays.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_MendRune</defName>
+    <degreeDatas><li><label>healer glyph mage</label><description>Rare divergent of Runes: Restorative contour nodes protecting sickbeds.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_BloodCord</defName>
+    <degreeDatas><li><label>crimson cord mage</label><description>Rare divergent of Tether: Shares life force aggressively between foes and allies.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_ManaStream</defName>
+    <degreeDatas><li><label>azure stream mage</label><description>Rare divergent of Tether: Rapidly feeds mana reservoirs across squads.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_SoulStitch</defName>
+    <degreeDatas><li><label>soul stitch mage</label><description>Rare divergent of Tether: Pulls downed allies cleanly through fire.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_NightTerror</defName>
+    <degreeDatas><li><label>waking dread mage</label><description>Rare divergent of Dream: Crushing sleep debt and fear waves.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Lucid</defName>
+    <degreeDatas><li><label>lucid veil mage</label><description>Rare divergent of Dream: Restores rest, mood, and harvests double Dream Crystals.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Lullaby</defName>
+    <degreeDatas><li><label>quiet lullaby mage</label><description>Rare divergent of Dream: Soothes entire rooms and erases trauma.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_InquisitorOath</defName>
+    <degreeDatas><li><label>sworn verdict mage</label><description>Rare divergent of Oath: Punishes broken pacts and enforces rigid discipline.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_MercyOath</defName>
+    <degreeDatas><li><label>merciful vow mage</label><description>Rare divergent of Oath: Zero-kill pacification with massive trust gain.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_CharterOath</defName>
+    <degreeDatas><li><label>royal charter mage</label><description>Rare divergent of Oath: Lawful awakenings reducing Council suspicion.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_VoidTear</defName>
+    <degreeDatas><li><label>void tear mage</label><description>Rare divergent of Rift: Piercing armor rifts shredding heavy targets.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Pocket</defName>
+    <degreeDatas><li><label>amber pocket mage</label><description>Rare divergent of Rift: Sweeps loot and allies cleanly into safety.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Doorway</defName>
+    <degreeDatas><li><label>twin gate mage</label><description>Rare divergent of Rift: Wider two-way gates linking squads rapidly.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Railgun</defName>
+    <degreeDatas><li><label>cobalt rail mage</label><description>Rare divergent of Magnetism: Hyper-velocity steel spikes tearing armor.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_EmpStorm</defName>
+    <degreeDatas><li><label>emp hunter mage</label><description>Rare divergent of Magnetism: Overloads mechanoids and jams firearms in wide arcs.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_ForgeMag</defName>
+    <degreeDatas><li><label>ferric smith mage</label><description>Rare divergent of Magnetism: Repairs turrets, hulls, and mechs rapidly.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Blizzard</defName>
+    <degreeDatas><li><label>white squall mage</label><description>Rare divergent of Weather: Chilling winds slowing raiders dramatically.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Monsoon</defName>
+    <degreeDatas><li><label>rich monsoon mage</label><description>Rare divergent of Weather: Ripens vast harvests and extinguishes infernos.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Cyclone</defName>
+    <degreeDatas><li><label>iron cyclone mage</label><description>Rare divergent of Weather: Hurls raiders back and clears all gas clouds.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Archivist</defName>
+    <degreeDatas><li><label>grand archivist mage</label><description>Rare divergent of Chronicle: Massive XP bursts and battle-echo reading.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Strategist</defName>
+    <degreeDatas><li><label>war chronicler mage</label><description>Rare divergent of Chronicle: Exposes double agents, resolve, and tactical weak spots.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Confessor</defName>
+    <degreeDatas><li><label>soft confessor mage</label><description>Rare divergent of Chronicle: Erases trauma and calms rivalries peacefully.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_AlphaPack</defName>
+    <degreeDatas><li><label>alpha caller mage</label><description>Rare divergent of Beastcraft: Empowers bonded pets and pack fighters.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Shepherd</defName>
+    <degreeDatas><li><label>lush shepherd mage</label><description>Rare divergent of Beastcraft: Rich pastures, rapid healing, clean barns.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Whisperer</defName>
+    <degreeDatas><li><label>wild whisperer mage</label><description>Rare divergent of Beastcraft: Pacifies entire manhunter packs immediately.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Pulsar</defName>
+    <degreeDatas><li><label>blue pulsar mage</label><description>Rare divergent of Astral: Blinding star-lances striking through cover.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Nebula</defName>
+    <degreeDatas><li><label>soft nebula mage</label><description>Rare divergent of Astral: Wide vacuum domes protecting Odyssey crews.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Sail</defName>
+    <degreeDatas><li><label>solar sail mage</label><description>Rare divergent of Astral: Fast blinks and long-range orbital salvage.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_InquisitionLight</defName>
+    <degreeDatas><li><label>gilded purge mage</label><description>Rare divergent of Sanctum: Crushes dark curses and unholy threats.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Monastery</defName>
+    <degreeDatas><li><label>quiet cloister mage</label><description>Rare divergent of Sanctum: Heals wounds cleanly and upholds colony serenity.</description></li></degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MO_Mage_Exorcist</defName>
+    <degreeDatas><li><label>void exorcist mage</label><description>Rare divergent of Sanctum: Locks down Anomaly entities and cleanses corruption.</description></li></degreeDatas>
+  </TraitDef>
+<TraitDef><defName>MO_Mage_Geyser</defName><degreeDatas><li><label>white geyser mage</label><description>Divergent of Steam: Blistering bursts hurling enemies apart.</description></li></degreeDatas></TraitDef>
+<TraitDef><defName>MO_Mage_Sauna</defName><degreeDatas><li><label>warm sauna mage</label><description>Divergent of Steam: Gentle mists healing wounds and soothing cold.</description></li></degreeDatas></TraitDef>
+<TraitDef><defName>MO_Mage_Piston</defName><degreeDatas><li><label>iron piston mage</label><description>Divergent of Steam: Focused pressure blasts breaking armor.</description></li></degreeDatas></TraitDef>
+<TraitDef><defName>MO_Mage_Scrollsmith</defName><degreeDatas><li><label>scrollsmith mage</label><description>Divergent of Ink: Sharper insight and faster transcription.</description></li></degreeDatas></TraitDef>
+<TraitDef><defName>MO_Mage_Tattooist</defName><degreeDatas><li><label>sigil inker mage</label><description>Divergent of Ink: Deep protective tattoos resisting toxins.</description></li></degreeDatas></TraitDef>
+<TraitDef><defName>MO_Mage_CovenantInk</defName><degreeDatas><li><label>golden ink mage</label><description>Divergent of Ink: Lawful seals earning faction trust.</description></li></degreeDatas></TraitDef>
+</Defs>

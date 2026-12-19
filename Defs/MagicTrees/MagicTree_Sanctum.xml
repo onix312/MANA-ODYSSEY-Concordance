@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Sanctum</defName>
+    <affinity>Sanctum</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Wards</li>
+      <li>Containment</li>
+      <li>Consecrate</li>
+    </nav>
+    <nodes>
+      <li><id>consecratefloor</id><spell>MOC_Spell_Sanctum_ConsecrateFloor</spell><pos>320,-240</pos></li>
+      <li><id>mindward</id><spell>MOC_Spell_Sanctum_MindWard</spell><pos>0,-240</pos></li>
+      <li><id>purgecurses</id><spell>MOC_Spell_Sanctum_PurgeCurses</spell><pos>-320,-840</pos></li>
+      <li><id>p_sanctuarymend</id><passive>Small</passive><path>Consecrate</path><pos>320,-610</pos><effects><li><stat>Healing</stat><value>15</value></li></effects></li>
+      <li><id>sanctuarymend</id><spell>MOC_Spell_Sanctum_SanctuaryMend</spell><pos>320,-840</pos></li>
+      <li><id>p_hallowpacify</id><passive>Small</passive><path>Containment</path><pos>0,-1190</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
+      <li><id>hallowpacify</id><spell>MOC_Spell_Sanctum_HallowPacify</spell><pos>0,-1420</pos></li>
+      <li><id>p_warddome</id><passive>Notable</passive><label>wards focus</label><path>Wards</path><pos>-320,-1750</pos><effects><li><stat>Duration</stat><value>20</value></li></effects></li>
+      <li><id>warddome</id><spell>MOC_Spell_Sanctum_WardDome</spell><pos>-320,-1980</pos></li>
+      <li><id>p_blessedcharter</id><passive>Notable</passive><label>consecrate focus</label><path>Consecrate</path><pos>320,-2310</pos><effects><li><stat>Cost</stat><value>-15</value></li></effects></li>
+      <li><id>blessedcharter</id><spell>MOC_Spell_Sanctum_BlessedCharter</spell><pos>320,-2540</pos></li>
+      <li><id>p_grandbasilica</id><passive>Small</passive><path>Wards</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>24</value></li></effects></li>
+      <li><id>grandbasilica</id><spell>MOC_Spell_Sanctum_GrandBasilica</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>sanctum concordance</label><path>Containment</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+    </nodes>
+    <links>
+      <li>core consecratefloor</li>
+      <li>core mindward</li>
+      <li>core purgecurses</li>
+      <li>consecratefloor p_sanctuarymend</li>
+      <li>p_sanctuarymend sanctuarymend</li>
+      <li>mindward p_hallowpacify</li>
+      <li>p_hallowpacify hallowpacify</li>
+      <li>purgecurses p_warddome</li>
+      <li>p_warddome warddome</li>
+      <li>sanctuarymend p_blessedcharter</li>
+      <li>p_blessedcharter blessedcharter</li>
+      <li>warddome p_grandbasilica</li>
+      <li>p_grandbasilica grandbasilica</li>
+      <li>hallowpacify ks_mastery</li>
+      <li>blessedcharter ks_mastery</li>
+      <li>ks_mastery grandbasilica</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

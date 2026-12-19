@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_ManaCapacitorNode</defName>
+    <label>mana pipe capacitor</label>
+    <description>Stores and pulses mana reserves to nearby mages.</description>
+    <graphicData><texPath>Things/Building/MOC_ManaCapacitorNode</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_ConcordanceAuraBuilding"><manaPulse>12</manaPulse><radius>8</radius></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_AcademyClassroom</defName>
+    <label>academy lecture hall</label>
+    <description>Accelerates learning for apprentices and children nearby.</description>
+    <graphicData><texPath>Things/Building/MOC_AcademyClassroom</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_AcademyClassroom"><radius>8</radius></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_WeatherLightningRod</defName>
+    <label>weather lightning rod</label>
+    <description>Captures storm energy and forms pure Mana Crystals.</description>
+    <graphicData><texPath>Things/Building/MOC_WeatherLightningRod</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_WeatherLightningRod"/></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_MagneticRails</defName>
+    <label>magnetic haul beacon</label>
+    <description>Speeds movement and hauling across storage corridors.</description>
+    <graphicData><texPath>Things/Building/MOC_MagneticRails</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_ConcordanceAuraBuilding"><hediffDefName>MOC_ConvoyPace</hediffDefName><radius>9</radius></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_DreamGreenhouse</defName>
+    <label>dream greenhouse</label>
+    <description>Tranquil sanctuary passively condensing Dream Crystals.</description>
+    <graphicData><texPath>Things/Building/MOC_DreamGreenhouse</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_DreamGreenhouse"/></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_AlchemyGreenhouse</defName>
+    <label>alchemical conservatory</label>
+    <description>Cleanses ground corruption and soothes toxic buildup.</description>
+    <graphicData><texPath>Things/Building/MOC_AlchemyGreenhouse</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_ConcordanceAuraBuilding"><cleanseCorruption>true</cleanseCorruption><radius>10</radius></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_MirrorTradeBeacon</defName>
+    <label>mirror trade beacon</label>
+    <description>Reflects bright signals drawing caravans and envoys.</description>
+    <graphicData><texPath>Things/Building/MOC_MirrorTradeBeacon</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="CompProperties_Glower"><glowRadius>10</glowRadius><glowColor>(230,180,255,0)</glowColor></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_OathAltar</defName>
+    <label>altar of oaths</label>
+    <description>Shields sworn colonists gathering nearby.</description>
+    <graphicData><texPath>Things/Building/MOC_OathAltar</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_ConcordanceAuraBuilding"><hediffDefName>MOC_SwornShield</hediffDefName><radius>10</radius></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_RelicMuseumCase</defName>
+    <label>concordance relic showcase</label>
+    <description>Prestige display inspiring serenity and pride.</description>
+    <graphicData><texPath>Things/Building/MOC_RelicMuseumCase</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_ConcordanceAuraBuilding"><hediffDefName>MOC_SerenityAura</hediffDefName><radius>8</radius></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_PortalBeacon</defName>
+    <label>inter-base portal beacon</label>
+    <description>Pulls downed colonists safely to rally point.</description>
+    <graphicData><texPath>Things/Building/MOC_PortalBeacon</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_PortalBeacon"/></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_LibraryCopier</defName>
+    <label>chronicle scriptorium</label>
+    <description>Copies single-use spell scrolls from 2 Mana Crystals.</description>
+    <graphicData><texPath>Things/Building/MOC_LibraryCopier</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_BookCopier"/></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_MagicRecycler</defName>
+    <label>arcane recycler</label>
+    <description>Recycles spare weapons into pure Mana Crystals.</description>
+    <graphicData><texPath>Things/Building/MOC_MagicRecycler</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_MagicRecycler"/></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_StainedGlassFountain</defName>
+    <label>concordance fountain</label>
+    <description>Softens stress and raises beauty across halls.</description>
+    <graphicData><texPath>Things/Building/MOC_StainedGlassFountain</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_ConcordanceAuraBuilding"><hediffDefName>MOC_SerenityAura</hediffDefName><radius>7</radius></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_QuarantineGate</defName>
+    <label>quarantine mana gate</label>
+    <description>Purges toxins and exposes Council double agents!</description>
+    <graphicData><texPath>Things/Building/MOC_QuarantineGate</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_QuarantineGate"><radius>5</radius></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_MemorialStele</defName>
+    <label>fallen mage stele</label>
+    <description>Honors fallen mages, steadying nearby resolve.</description>
+    <graphicData><texPath>Things/Building/MOC_MemorialStele</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_ConcordanceAuraBuilding"><hediffDefName>MOC_SerenityAura</hediffDefName><radius>9</radius><manaPulse>6</manaPulse></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_TrueSightLantern</defName>
+    <label>true-sight lantern</label>
+    <description>Reveals invisible Mirage enemies and guides night watch.</description>
+    <graphicData><texPath>Things/Building/MOC_TrueSightLantern</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_TrueSightLantern"><radius>12</radius></li><li Class="CompProperties_Glower"><glowRadius>12</glowRadius><glowColor>(255,235,170,0)</glowColor></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_TrainingDummy</defName>
+    <label>sparring mana dummy</label>
+    <description>Safe melee/ranged/magic training nearby.</description>
+    <graphicData><texPath>Things/Building/MOC_TrainingDummy</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_TrainingDummy"><radius>5</radius></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_SleeperRuneMine</defName>
+    <label>sleeper rune mine</label>
+    <description>Triggers stun blast only when 2+ foes cross.</description>
+    <graphicData><texPath>Things/Building/MOC_SleeperRuneMine</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_SleeperRuneMine"><radius>4</radius></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_HiddenStash</defName>
+    <label>hidden contraband stash</label>
+    <description>Hides contraband and slowly cools Council suspicion.</description>
+    <graphicData><texPath>Things/Building/MOC_HiddenStash</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_HiddenStash"/></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>MOC_Anomaly_EntityCell</defName>
+    <label>sanctum containment cell</label>
+    <description>Sanctum warded cell cleansing corruption and protecting minds.</description>
+    <graphicData><texPath>Things/Building/MOC_Anomaly_EntityCell</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_ConcordanceAuraBuilding"><hediffDefName>MOC_VoidMindAegis</hediffDefName><cleanseCorruption>true</cleanseCorruption><radius>9</radius></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_Odyssey_AstralHelm</defName>
+    <label>astral navigation helm</label>
+    <description>Stabilizes grav-ship crews and lowers mana fatigue.</description>
+    <graphicData><texPath>Things/Building/MOC_Odyssey_AstralHelm</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <designationCategory>Misc</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_ConcordanceAuraBuilding"><hediffDefName>MOC_OdysseyStabilized</hediffDefName><manaPulse>10</manaPulse><radius>14</radius></li></comps>
+  </ThingDef>
+</Defs>

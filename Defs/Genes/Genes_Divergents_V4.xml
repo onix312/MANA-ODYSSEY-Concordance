@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Warden</defName>
+    <label>iron warden affinity</label>
+    <description>Hereditary divergent affinity (Restraint): Unbreakable shackles and longer stun locks.</description>
+    <iconPath>UI/Concordance/Medallions/Warden</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Diplomat</defName>
+    <label>silver envoy affinity</label>
+    <description>Hereditary divergent affinity (Restraint): Breaks resolve faster and wins trust upon release.</description>
+    <iconPath>UI/Concordance/Medallions/Diplomat</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Escort</defName>
+    <label>bastion escort affinity</label>
+    <description>Hereditary divergent affinity (Restraint): Shielded prisoner extraction with zero friendly fire.</description>
+    <iconPath>UI/Concordance/Medallions/Escort</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Citadel</defName>
+    <label>living citadel affinity</label>
+    <description>Hereditary divergent affinity (Bastion): Self-mending heavy walls and thick stone ramparts.</description>
+    <iconPath>UI/Concordance/Medallions/Citadel</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Breacher</defName>
+    <label>siege breaker affinity</label>
+    <description>Hereditary divergent affinity (Bastion): Crushes hostile barricades and repairs friendly lines.</description>
+    <iconPath>UI/Concordance/Medallions/Breacher</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_AegisWard</defName>
+    <label>iron aegis affinity</label>
+    <description>Hereditary divergent affinity (Bastion): Dense personal wards absorbing ranged barrages.</description>
+    <iconPath>UI/Concordance/Medallions/AegisWard</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Venom</defName>
+    <label>viper venom affinity</label>
+    <description>Hereditary divergent affinity (Alchemy): Potent toxins eating through heavy armor.</description>
+    <iconPath>UI/Concordance/Medallions/Venom</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Apothecary</defName>
+    <label>royal apothecary affinity</label>
+    <description>Hereditary divergent affinity (Alchemy): Stronger coagulants, antidotes, and clean ampoules.</description>
+    <iconPath>UI/Concordance/Medallions/Apothecary</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Glassblower</defName>
+    <label>volatile flask affinity</label>
+    <description>Hereditary divergent affinity (Alchemy): Explosive smoke flasks and wide tar reactions.</description>
+    <iconPath>UI/Concordance/Medallions/Glassblower</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Singularity</defName>
+    <label>black well affinity</label>
+    <description>Hereditary divergent affinity (Gravity): Crushing pull dragging whole squads inward.</description>
+    <iconPath>UI/Concordance/Medallions/Singularity</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Weightless</defName>
+    <label>zero drift affinity</label>
+    <description>Hereditary divergent affinity (Gravity): Lifts foes and speeds allies across rough terrain.</description>
+    <iconPath>UI/Concordance/Medallions/Weightless</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Press</defName>
+    <label>iron press affinity</label>
+    <description>Hereditary divergent affinity (Gravity): Flattens armor and pins targets to the floor.</description>
+    <iconPath>UI/Concordance/Medallions/Press</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Prism</defName>
+    <label>twin prism affinity</label>
+    <description>Hereditary divergent affinity (Mirage): Splits optical beams cleanly across mirror facets.</description>
+    <iconPath>UI/Concordance/Medallions/Prism</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_ShadeStep</defName>
+    <label>silent shade affinity</label>
+    <description>Hereditary divergent affinity (Mirage): Deeper invisibility and stealthier repositioning.</description>
+    <iconPath>UI/Concordance/Medallions/ShadeStep</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Helios</defName>
+    <label>solar guide affinity</label>
+    <description>Hereditary divergent affinity (Mirage): Harnesses daylight facets for crops and blind flashes.</description>
+    <iconPath>UI/Concordance/Medallions/Helios</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_PyroGlyph</defName>
+    <label>pyro glyph affinity</label>
+    <description>Hereditary divergent affinity (Runes): Chain-detonating fire contours.</description>
+    <iconPath>UI/Concordance/Medallions/PyroGlyph</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_EngineerRune</defName>
+    <label>bolt engineer affinity</label>
+    <description>Hereditary divergent affinity (Runes): Automated door locks, alarms, and relays.</description>
+    <iconPath>UI/Concordance/Medallions/EngineerRune</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_MendRune</defName>
+    <label>healer glyph affinity</label>
+    <description>Hereditary divergent affinity (Runes): Restorative contour nodes protecting sickbeds.</description>
+    <iconPath>UI/Concordance/Medallions/MendRune</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_BloodCord</defName>
+    <label>crimson cord affinity</label>
+    <description>Hereditary divergent affinity (Tether): Shares life force aggressively between foes and allies.</description>
+    <iconPath>UI/Concordance/Medallions/BloodCord</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_ManaStream</defName>
+    <label>azure stream affinity</label>
+    <description>Hereditary divergent affinity (Tether): Rapidly feeds mana reservoirs across squads.</description>
+    <iconPath>UI/Concordance/Medallions/ManaStream</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_SoulStitch</defName>
+    <label>soul stitch affinity</label>
+    <description>Hereditary divergent affinity (Tether): Pulls downed allies cleanly through fire.</description>
+    <iconPath>UI/Concordance/Medallions/SoulStitch</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_NightTerror</defName>
+    <label>waking dread affinity</label>
+    <description>Hereditary divergent affinity (Dream): Crushing sleep debt and fear waves.</description>
+    <iconPath>UI/Concordance/Medallions/NightTerror</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Lucid</defName>
+    <label>lucid veil affinity</label>
+    <description>Hereditary divergent affinity (Dream): Restores rest, mood, and harvests double Dream Crystals.</description>
+    <iconPath>UI/Concordance/Medallions/Lucid</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Lullaby</defName>
+    <label>quiet lullaby affinity</label>
+    <description>Hereditary divergent affinity (Dream): Soothes entire rooms and erases trauma.</description>
+    <iconPath>UI/Concordance/Medallions/Lullaby</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_InquisitorOath</defName>
+    <label>sworn verdict affinity</label>
+    <description>Hereditary divergent affinity (Oath): Punishes broken pacts and enforces rigid discipline.</description>
+    <iconPath>UI/Concordance/Medallions/InquisitorOath</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_MercyOath</defName>
+    <label>merciful vow affinity</label>
+    <description>Hereditary divergent affinity (Oath): Zero-kill pacification with massive trust gain.</description>
+    <iconPath>UI/Concordance/Medallions/MercyOath</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_CharterOath</defName>
+    <label>royal charter affinity</label>
+    <description>Hereditary divergent affinity (Oath): Lawful awakenings reducing Council suspicion.</description>
+    <iconPath>UI/Concordance/Medallions/CharterOath</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_VoidTear</defName>
+    <label>void tear affinity</label>
+    <description>Hereditary divergent affinity (Rift): Piercing armor rifts shredding heavy targets.</description>
+    <iconPath>UI/Concordance/Medallions/VoidTear</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Pocket</defName>
+    <label>amber pocket affinity</label>
+    <description>Hereditary divergent affinity (Rift): Sweeps loot and allies cleanly into safety.</description>
+    <iconPath>UI/Concordance/Medallions/Pocket</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Doorway</defName>
+    <label>twin gate affinity</label>
+    <description>Hereditary divergent affinity (Rift): Wider two-way gates linking squads rapidly.</description>
+    <iconPath>UI/Concordance/Medallions/Doorway</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Railgun</defName>
+    <label>cobalt rail affinity</label>
+    <description>Hereditary divergent affinity (Magnetism): Hyper-velocity steel spikes tearing armor.</description>
+    <iconPath>UI/Concordance/Medallions/Railgun</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_EmpStorm</defName>
+    <label>emp hunter affinity</label>
+    <description>Hereditary divergent affinity (Magnetism): Overloads mechanoids and jams firearms in wide arcs.</description>
+    <iconPath>UI/Concordance/Medallions/EmpStorm</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_ForgeMag</defName>
+    <label>ferric smith affinity</label>
+    <description>Hereditary divergent affinity (Magnetism): Repairs turrets, hulls, and mechs rapidly.</description>
+    <iconPath>UI/Concordance/Medallions/ForgeMag</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Blizzard</defName>
+    <label>white squall affinity</label>
+    <description>Hereditary divergent affinity (Weather): Chilling winds slowing raiders dramatically.</description>
+    <iconPath>UI/Concordance/Medallions/Blizzard</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Monsoon</defName>
+    <label>rich monsoon affinity</label>
+    <description>Hereditary divergent affinity (Weather): Ripens vast harvests and extinguishes infernos.</description>
+    <iconPath>UI/Concordance/Medallions/Monsoon</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Cyclone</defName>
+    <label>iron cyclone affinity</label>
+    <description>Hereditary divergent affinity (Weather): Hurls raiders back and clears all gas clouds.</description>
+    <iconPath>UI/Concordance/Medallions/Cyclone</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Archivist</defName>
+    <label>grand archivist affinity</label>
+    <description>Hereditary divergent affinity (Chronicle): Massive XP bursts and battle-echo reading.</description>
+    <iconPath>UI/Concordance/Medallions/Archivist</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Strategist</defName>
+    <label>war chronicler affinity</label>
+    <description>Hereditary divergent affinity (Chronicle): Exposes double agents, resolve, and tactical weak spots.</description>
+    <iconPath>UI/Concordance/Medallions/Strategist</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Confessor</defName>
+    <label>soft confessor affinity</label>
+    <description>Hereditary divergent affinity (Chronicle): Erases trauma and calms rivalries peacefully.</description>
+    <iconPath>UI/Concordance/Medallions/Confessor</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_AlphaPack</defName>
+    <label>alpha caller affinity</label>
+    <description>Hereditary divergent affinity (Beastcraft): Empowers bonded pets and pack fighters.</description>
+    <iconPath>UI/Concordance/Medallions/AlphaPack</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Shepherd</defName>
+    <label>lush shepherd affinity</label>
+    <description>Hereditary divergent affinity (Beastcraft): Rich pastures, rapid healing, clean barns.</description>
+    <iconPath>UI/Concordance/Medallions/Shepherd</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Whisperer</defName>
+    <label>wild whisperer affinity</label>
+    <description>Hereditary divergent affinity (Beastcraft): Pacifies entire manhunter packs immediately.</description>
+    <iconPath>UI/Concordance/Medallions/Whisperer</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Pulsar</defName>
+    <label>blue pulsar affinity</label>
+    <description>Hereditary divergent affinity (Astral): Blinding star-lances striking through cover.</description>
+    <iconPath>UI/Concordance/Medallions/Pulsar</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Nebula</defName>
+    <label>soft nebula affinity</label>
+    <description>Hereditary divergent affinity (Astral): Wide vacuum domes protecting Odyssey crews.</description>
+    <iconPath>UI/Concordance/Medallions/Nebula</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Sail</defName>
+    <label>solar sail affinity</label>
+    <description>Hereditary divergent affinity (Astral): Fast blinks and long-range orbital salvage.</description>
+    <iconPath>UI/Concordance/Medallions/Sail</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_InquisitionLight</defName>
+    <label>gilded purge affinity</label>
+    <description>Hereditary divergent affinity (Sanctum): Crushes dark curses and unholy threats.</description>
+    <iconPath>UI/Concordance/Medallions/InquisitionLight</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Monastery</defName>
+    <label>quiet cloister affinity</label>
+    <description>Hereditary divergent affinity (Sanctum): Heals wounds cleanly and upholds colony serenity.</description>
+    <iconPath>UI/Concordance/Medallions/Monastery</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MO_Gene_Exorcist</defName>
+    <label>void exorcist affinity</label>
+    <description>Hereditary divergent affinity (Sanctum): Locks down Anomaly entities and cleanses corruption.</description>
+    <iconPath>UI/Concordance/Medallions/Exorcist</iconPath>
+    <biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet>
+  </GeneDef>
+<GeneDef MayRequire="Ludeon.RimWorld.Biotech"><defName>MO_Gene_Geyser</defName><label>white geyser affinity</label><description>Divergent (Steam).</description><iconPath>UI/Concordance/Medallions/Geyser</iconPath><biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet></GeneDef>
+<GeneDef MayRequire="Ludeon.RimWorld.Biotech"><defName>MO_Gene_Sauna</defName><label>warm sauna affinity</label><description>Divergent (Steam).</description><iconPath>UI/Concordance/Medallions/Sauna</iconPath><biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet></GeneDef>
+<GeneDef MayRequire="Ludeon.RimWorld.Biotech"><defName>MO_Gene_Piston</defName><label>iron piston affinity</label><description>Divergent (Steam).</description><iconPath>UI/Concordance/Medallions/Piston</iconPath><biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet></GeneDef>
+<GeneDef MayRequire="Ludeon.RimWorld.Biotech"><defName>MO_Gene_Scrollsmith</defName><label>scrollsmith affinity</label><description>Divergent (Ink).</description><iconPath>UI/Concordance/Medallions/Scrollsmith</iconPath><biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet></GeneDef>
+<GeneDef MayRequire="Ludeon.RimWorld.Biotech"><defName>MO_Gene_Tattooist</defName><label>sigil inker affinity</label><description>Divergent (Ink).</description><iconPath>UI/Concordance/Medallions/Tattooist</iconPath><biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet></GeneDef>
+<GeneDef MayRequire="Ludeon.RimWorld.Biotech"><defName>MO_Gene_CovenantInk</defName><label>golden ink affinity</label><description>Divergent (Ink).</description><iconPath>UI/Concordance/Medallions/CovenantInk</iconPath><biostatCpx>2</biostatCpx><biostatMet>-1</biostatMet></GeneDef>
+</Defs>

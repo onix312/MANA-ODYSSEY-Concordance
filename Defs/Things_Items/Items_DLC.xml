@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- === ROYALTY === -->
+  <ThingDef ParentName="MO_StaffCrafted" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>MOC_Staff_PsyConcord</defName>
+    <label>psy-concord scepter</label>
+    <description>An Imperial gilded scepter binding Psylink resonance directly into a mage's core. Dramatically raises psyfocus gain, mana regeneration, and negotiation authority.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapons/MOC_Staff_PsyConcord</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList><Gold>20</Gold><Plasteel>25</Plasteel><MO_ManaCrystal>8</MO_ManaCrystal></costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_Royalty_Scepter</researchPrerequisite>
+      <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
+    </recipeMaker>
+    <statBases><MarketValue>1650</MarketValue><WorkToMake>18000</WorkToMake><Mass>1.1</Mass><MaxHitPoints>190</MaxHitPoints></statBases>
+    <equippedStatOffsets>
+      <MeditationFocusGain>0.35</MeditationFocusGain>
+      <PsychicSensitivity>0.30</PsychicSensitivity>
+      <MO_ManaRegen>0.45</MO_ManaRegen>
+      <MO_CastSpeed>0.18</MO_CastSpeed>
+      <SocialImpact>0.20</SocialImpact>
+    </equippedStatOffsets>
+    <tools>
+      <li><label>crown</label><capacities><li>Blunt</li></capacities><power>10</power><cooldownTime>1.8</cooldownTime></li>
+    </tools>
+  </ThingDef>
+
+  <!-- === IDEOLOGY === -->
+  <ThingDef ParentName="ResourceBase" MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>MOC_CharterOfEnlightenment</defName>
+    <label>charter of enlightenment</label>
+    <description>A ceremonial ideological charter certifying moral harmony. Using it grants lawful Guild standing, eases awakening recoil, and inspires colony faith.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_CharterOfEnlightenment</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases><MarketValue>480</MarketValue><Mass>0.3</Mass><MaxHitPoints>70</MaxHitPoints></statBases>
+    <stackLimit>10</stackLimit>
+    <thingCategories><li>Items</li></thingCategories>
+    <costList><Cloth>25</Cloth><Gold>5</Gold><MO_ManaCrystal>5</MO_ManaCrystal></costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_Ideology_Enlightenment</researchPrerequisite>
+      <recipeUsers><li>MOC_AcademicLectern</li></recipeUsers>
+    </recipeMaker>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>Read charter of enlightenment</useLabel><useDuration>180</useDuration></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_GuildApprentice"><bonusPoints>2</bonusPoints></li>
+      <li Class="CompProperties_UseEffectDestroySelf"/>
+    </comps>
+  </ThingDef>
+
+  <!-- === BIOTECH === -->
+  <ThingDef ParentName="ApparelBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MOC_GeneSeal</defName>
+    <label>gene resonance seal</label>
+    <description>A biotech wearable seal that harmonizes affinity genes with the mana core, boosting cast speed, mana reserve, and learning speed for young mages.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_GeneSeal</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList><Plasteel>15</Plasteel><MO_ManaCrystal>5</MO_ManaCrystal></costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_Biotech_GeneArcana</researchPrerequisite>
+      <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <statBases><MarketValue>780</MarketValue><WorkToMake>9500</WorkToMake><Mass>0.2</Mass><MaxHitPoints>130</MaxHitPoints></statBases>
+    <equippedStatOffsets>
+      <MO_ManaReserve>45</MO_ManaReserve>
+      <MO_CastSpeed>0.12</MO_CastSpeed>
+      <GlobalLearningFactor>0.20</GlobalLearningFactor>
+    </equippedStatOffsets>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel><bodyPartGroups><li>Neck</li></bodyPartGroups><layers><li>OnSkin</li></layers></apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MOC_MechManaCell</defName>
+    <label>mechanoid mana conduit</label>
+    <description>A rechargeable biotech device allowing a mechanitor or colonist to mend and recharge friendly mechanoids with mana.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_MechManaCell</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList><Plasteel>20</Plasteel><ComponentIndustrial>2</ComponentIndustrial><MO_ManaCrystal>6</MO_ManaCrystal></costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_Biotech_MechArcana</researchPrerequisite>
+      <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <statBases><MarketValue>890</MarketValue><WorkToMake>11000</WorkToMake><Mass>0.4</Mass><MaxHitPoints>140</MaxHitPoints></statBases>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel><bodyPartGroups><li>Waist</li></bodyPartGroups><layers><li>Belt</li></layers></apparel>
+    <comps>
+      <li Class="ManaOdyssey.Artefacts.CompProperties_Artefact">
+        <spells><li>MOC_Spell_Bastion_MechConduit</li></spells>
+        <charges>3</charges>
+        <rechargeHours>18</rechargeHours>
+        <ammoDef>MO_ManaCrystal</ammoDef>
+        <ammoPerCharge>1</ammoPerCharge>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- === ANOMALY === -->
+  <ThingDef ParentName="ApparelBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>MOC_VoidTrueLens</defName>
+    <label>true-sight void lens</label>
+    <description>An eerie ocular lens forged with bioferrite rings. Heightens sight, shooting accuracy, and psychic resilience against Anomaly entities.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_VoidTrueLens</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList><Silver>40</Silver><MO_ManaCrystal>5</MO_ManaCrystal></costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_Anomaly_BioferriteMana</researchPrerequisite>
+      <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <statBases><MarketValue>920</MarketValue><WorkToMake>11500</WorkToMake><Mass>0.15</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <equippedStatOffsets>
+      <ShootingAccuracyPawn>5</ShootingAccuracyPawn>
+      <MO_CastRange>0.20</MO_CastRange>
+      <MentalBreakThreshold>-0.10</MentalBreakThreshold>
+    </equippedStatOffsets>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel><bodyPartGroups><li>Eyes</li></bodyPartGroups><layers><li>Overhead</li></layers></apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>MOC_BioferriteManaCell</defName>
+    <label>bioferrite mana cell</label>
+    <description>Stabilized dark energy extracted from bioferrite. Immediately restores massive mana reserves in emergencies.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_BioferriteManaCell</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases><MarketValue>210</MarketValue><Mass>0.25</Mass><MaxHitPoints>75</MaxHitPoints></statBases>
+    <stackLimit>15</stackLimit>
+    <thingCategories><li>Items</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>Drain bioferrite mana cell</useLabel><useDuration>90</useDuration></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_ManaFlask"><heatReduction>0.0</heatReduction><manaRestore>180</manaRestore><restRestore>0.10</restRestore></li>
+      <li Class="CompProperties_UseEffectDestroySelf"/>
+    </comps>
+  </ThingDef>
+
+  <!-- === ODYSSEY (Expanded expedition gear, Vacuum Alloy & Starlight Staff!) === -->
+  <ThingDef ParentName="ResourceBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_VacAlloyPlate</defName>
+    <label>arcane vacuum alloy</label>
+    <description>Featherlight plasteel-and-mana laminate engineered for high-altitude crossings, grav-ships, and extreme cold.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_VacAlloyPlate</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases><MarketValue>95</MarketValue><Mass>0.3</Mass><MaxHitPoints>220</MaxHitPoints></statBases>
+    <stackLimit>75</stackLimit>
+    <thingCategories><li>Manufactured</li></thingCategories>
+    <costList><Plasteel>10</Plasteel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_Odyssey_StarwardForge</researchPrerequisite>
+      <recipeUsers><li>MOC_SealWorkbench</li><li>MO_ManaCrucible</li></recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_OdysseyCompass</defName>
+    <label>expedition mana compass</label>
+    <description>A star-needle brass compass tuned to Rift seams. Accelerates walking speed, scouting, foraging, and casting range on expeditions.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_OdysseyCompass</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList><Gold>10</Gold><Plasteel>15</Plasteel><MO_ManaCrystal>5</MO_ManaCrystal></costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_Odyssey_GravNavigation</researchPrerequisite>
+      <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <statBases><MarketValue>860</MarketValue><WorkToMake>9500</WorkToMake><Mass>0.2</Mass><MaxHitPoints>130</MaxHitPoints></statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>0.40</MoveSpeed>
+      <ForagedNutritionPerDay>0.40</ForagedNutritionPerDay>
+      <MO_CastRange>0.18</MO_CastRange>
+    </equippedStatOffsets>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel><bodyPartGroups><li>Waist</li></bodyPartGroups><layers><li>Belt</li></layers></apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_OdysseyFlask</defName>
+    <label>cryo-thermos mana flask</label>
+    <description>An expedition elixir stabilizing mana reserves and comforting mages during harsh Odyssey journeys.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_OdysseyFlask</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases><MarketValue>185</MarketValue><Mass>0.25</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <stackLimit>20</stackLimit>
+    <thingCategories><li>Items</li></thingCategories>
+    <costList><Steel>10</Steel><MO_ManaCrystal>3</MO_ManaCrystal></costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_Odyssey_GravNavigation</researchPrerequisite>
+      <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    </recipeMaker>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>Sip expedition flask</useLabel><useDuration>90</useDuration></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_ManaFlask"><heatReduction>0.25</heatReduction><manaRestore>110</manaRestore><restRestore>0.30</restRestore></li>
+      <li Class="CompProperties_UseEffectDestroySelf"/>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="MO_StaffCrafted" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_StarlightStaff</defName>
+    <label>starward odyssey staff</label>
+    <description>Forged from Arcane Vacuum Alloy and Rift crystals. Massive spell range, potency, and thermal insulation for explorers beyond the rim.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapons/MOC_StarlightStaff</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList><Plasteel>30</Plasteel><Gold>15</Gold><MO_ManaCrystal>8</MO_ManaCrystal></costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_Odyssey_StarwardForge</researchPrerequisite>
+      <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
+    </recipeMaker>
+    <statBases><MarketValue>1580</MarketValue><WorkToMake>17500</WorkToMake><Mass>1.2</Mass><MaxHitPoints>220</MaxHitPoints></statBases>
+    <equippedStatOffsets>
+      <MO_CastRange>0.30</MO_CastRange>
+      <MO_SpellPotency>0.22</MO_SpellPotency>
+      <MO_ManaCostFactor>-0.14</MO_ManaCostFactor>
+      <ComfyTemperatureMin>-15</ComfyTemperatureMin>
+      <ComfyTemperatureMax>15</ComfyTemperatureMax>
+    </equippedStatOffsets>
+    <tools>
+      <li><label>star tip</label><capacities><li>Blunt</li></capacities><power>12</power><cooldownTime>1.7</cooldownTime></li>
+    </tools>
+  </ThingDef>
+
+
+  <ThingDef ParentName="ApparelBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>MOC_RoyalManaCrown</defName>
+    <label>concordance royal crown</label>
+    <description>A gilded crown fitted with Astral and Sanctum prisms. Elevates psyfocus gain, mana reserve, diplomacy, and authority.</description>
+    <graphicData><texPath>Things/Item/Apparel/MOC_RoyalManaCrown</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <costList><Gold>25</Gold><Plasteel>10</Plasteel><MO_ManaCrystal>6</MO_ManaCrystal></costList>
+    <recipeMaker><researchPrerequisite>MOC_Royalty_Scepter</researchPrerequisite><recipeUsers><li>MOC_SealWorkbench</li></recipeUsers><unfinishedThingDef>UnfinishedApparel</unfinishedThingDef></recipeMaker>
+    <statBases><MarketValue>1450</MarketValue><WorkToMake>14000</WorkToMake><Mass>0.5</Mass><MaxHitPoints>150</MaxHitPoints></statBases>
+    <equippedStatOffsets><MeditationFocusGain>0.30</MeditationFocusGain><MO_ManaReserve>65</MO_ManaReserve><SocialImpact>0.25</SocialImpact><NegotiationAbility>0.20</NegotiationAbility></equippedStatOffsets>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel><bodyPartGroups><li>UpperHead</li></bodyPartGroups><layers><li>Overhead</li></layers></apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>MOC_ImperialLicenseScroll</defName>
+    <label>imperial mana pardon scroll</label>
+    <description>An official Imperial pardon clearing 1.2 stars of Magic Council notoriety and topping up mana reserves.</description>
+    <graphicData><texPath>Things/Item/MOC_ImperialLicenseScroll</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MarketValue>520</MarketValue><Mass>0.2</Mass><MaxHitPoints>60</MaxHitPoints></statBases>
+    <stackLimit>10</stackLimit>
+    <thingCategories><li>Items</li></thingCategories>
+    <costList><Gold>10</Gold><MO_ManaCrystal>4</MO_ManaCrystal></costList>
+    <recipeMaker><researchPrerequisite>MOC_Royalty_PsyConcordance</researchPrerequisite><recipeUsers><li>MOC_AcademicLectern</li></recipeUsers></recipeMaker>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>Present imperial pardon</useLabel><useDuration>90</useDuration></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_ManaFlask"><heatReduction>1.2</heatReduction><manaRestore>100</manaRestore><restRestore>0.15</restRestore></li>
+      <li Class="CompProperties_UseEffectDestroySelf"/>
+    </comps>
+  </ThingDef>
+</Defs>

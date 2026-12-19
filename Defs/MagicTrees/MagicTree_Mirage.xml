@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Mirage</defName>
+    <affinity>Mirage</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Veil</li>
+      <li>Phantom</li>
+      <li>Trick</li>
+    </nav>
+    <nodes>
+      <li><id>dazzleflash</id><spell>MOC_Spell_Mirage_DazzleFlash</spell><pos>-320,-240</pos></li>
+      <li><id>p_mirrorshroud</id><passive>Small</passive><path>Veil</path><pos>-320,-610</pos><effects><li><stat>Duration</stat><value>12</value></li></effects></li>
+      <li><id>mirrorshroud</id><spell>MOC_Spell_Mirage_MirrorShroud</spell><pos>-320,-840</pos></li>
+      <li><id>phantomdecoy</id><spell>MOC_Spell_Mirage_PhantomDecoy</spell><pos>0,-840</pos></li>
+      <li><id>trickswap</id><spell>MOC_Spell_Mirage_TrickSwap</spell><pos>320,-1420</pos></li>
+      <li><id>p_fogretreat</id><passive>Notable</passive><label>veil focus</label><path>Veil</path><pos>-320,-1750</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
+      <li><id>fogretreat</id><spell>MOC_Spell_Mirage_FogRetreat</spell><pos>-320,-1980</pos></li>
+      <li><id>p_hallucinationmist</id><passive>Notable</passive><label>phantom focus</label><path>Phantom</path><pos>0,-2310</pos><effects><li><stat>Duration</stat><value>15</value></li></effects></li>
+      <li><id>hallucinationmist</id><spell>MOC_Spell_Mirage_HallucinationMist</spell><pos>0,-2540</pos></li>
+      <li><id>p_shatteredveil</id><passive>Small</passive><path>Trick</path><pos>320,-2870</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
+      <li><id>shatteredveil</id><spell>MOC_Spell_Mirage_ShatteredVeil</spell><pos>320,-3100</pos></li>
+      <li><id>p_grandmasquerade</id><passive>Small</passive><path>Phantom</path><pos>0,-3390</pos><effects><li><stat>Duration</stat><value>25</value></li></effects></li>
+      <li><id>grandmasquerade</id><spell>MOC_Spell_Mirage_GrandMasquerade</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>mirage concordance</label><path>Phantom</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+      <li><id>v2_placemirror</id><spell>MOC_Spell_Mirage_PlaceMirror</spell><pos>-560,-290</pos></li>
+      <li><id>v2_refractedbeam</id><spell>MOC_Spell_Mirage_RefractedBeam</spell><pos>560,-900</pos></li>
+      <li><id>v2_mattescreen</id><spell>MOC_Spell_Mirage_MatteScreen</spell><pos>-560,-1640</pos></li>
+      <li><id>v2_splitprism</id><spell>MOC_Spell_Mirage_SplitPrism</spell><pos>560,-2210</pos></li>
+      <li><id>b4_solarmirror</id><spell>MOC_Spell_Mirage_SolarMirror</spell><pos>-760,-1520</pos></li>
+      <li><id>b4_periscopefacet</id><spell>MOC_Spell_Mirage_PeriscopeFacet</spell><pos>760,-2120</pos></li>
+    </nodes>
+    <links>
+      <li>core dazzleflash</li>
+      <li>dazzleflash p_mirrorshroud</li>
+      <li>p_mirrorshroud mirrorshroud</li>
+      <li>core phantomdecoy</li>
+      <li>core trickswap</li>
+      <li>mirrorshroud p_fogretreat</li>
+      <li>p_fogretreat fogretreat</li>
+      <li>phantomdecoy p_hallucinationmist</li>
+      <li>p_hallucinationmist hallucinationmist</li>
+      <li>trickswap p_shatteredveil</li>
+      <li>p_shatteredveil shatteredveil</li>
+      <li>hallucinationmist p_grandmasquerade</li>
+      <li>p_grandmasquerade grandmasquerade</li>
+      <li>fogretreat ks_mastery</li>
+      <li>shatteredveil ks_mastery</li>
+      <li>ks_mastery grandmasquerade</li>
+      <li>core v2_placemirror</li>
+      <li>core v2_refractedbeam</li>
+      <li>v2_placemirror v2_mattescreen</li>
+      <li>v2_refractedbeam v2_splitprism</li>
+      <li>core b4_solarmirror</li>
+      <li>core b4_periscopefacet</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

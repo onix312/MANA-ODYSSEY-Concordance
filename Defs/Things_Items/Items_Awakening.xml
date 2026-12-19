@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ==================== LEGAL AWAKENING ITEMS ==================== -->
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_ElixirAwakening</defName>
+    <label>elixir of clear awakening</label>
+    <description>A refined Concordance draught that safely awakens a dormant mana core with legal Magic Council registration, +2 bonus spell points, and zero notoriety penalty. Leaves brief awakening fatigue.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_ElixirAwakening</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+      <MarketValue>380</MarketValue>
+      <Mass>0.4</Mass>
+      <MaxHitPoints>50</MaxHitPoints>
+    </statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Drink {0_label} (Legal Awakening)</useLabel>
+        <useDuration>180</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_UseEffectLegalAwaken">
+        <bonusPoints>2</bonusPoints>
+        <recoveryHours>6</recoveryHours>
+        <heatReduction>0.15</heatReduction>
+        <forceRandomAffinity>true</forceRandomAffinity>
+        <sourceKey>elixir</sourceKey>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_CouncilCharter</defName>
+    <label>council charter</label>
+    <description>An official gold-stamped patent issued or drafted under Magic Council law. Legally awakens a non-mage with +3 spell points, OR legalizes an unregistered core, reducing Council notoriety heat.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_CouncilCharter</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>5</stackLimit>
+    <statBases>
+      <MarketValue>650</MarketValue>
+      <Mass>0.2</Mass>
+      <MaxHitPoints>50</MaxHitPoints>
+    </statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Sign {0_label} (Register / Legalize Core)</useLabel>
+        <useDuration>120</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_UseEffectLegalAwaken">
+        <bonusPoints>3</bonusPoints>
+        <recoveryHours>0</recoveryHours>
+        <heatReduction>0.65</heatReduction>
+        <forceRandomAffinity>true</forceRandomAffinity>
+        <sourceKey>charter</sourceKey>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_HarmonyFocus</defName>
+    <label>harmony focus</label>
+    <description>A crystal seal used to launder an unregistered mana core back into Council compliance, removing the Unregistered Core mark and clearing substantial heat.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_HarmonyFocus</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+      <MarketValue>280</MarketValue>
+      <Mass>0.25</Mass>
+      <MaxHitPoints>60</MaxHitPoints>
+    </statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Harmonize core with {0_label}</useLabel>
+        <useDuration>150</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_UseEffectLegalizeCore">
+        <heatReduction>0.80</heatReduction>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <!-- ==================== ILLEGAL AWAKENING ITEMS ==================== -->
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_BlackInjector</defName>
+    <label>black mana injector</label>
+    <description>An illicit street syringe jammed with volatile crystal dust. Awakens a mage instantly and cheaply, even in combat — but risks fracturing the core and adds Magic Council notoriety.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_BlackInjector</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+      <MarketValue>190</MarketValue>
+      <Mass>0.15</Mass>
+      <MaxHitPoints>40</MaxHitPoints>
+    </statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Inject {0_label} (Illegal Awakening)</useLabel>
+        <useDuration>60</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_UseEffectIllegalAwaken">
+        <bonusPoints>2</bonusPoints>
+        <starCost>1.0</starCost>
+        <mutationChance>0.35</mutationChance>
+        <rollRareAffinity>false</rollRareAffinity>
+        <grantExtraSlot>false</grantExtraSlot>
+        <sourceKey>injector</sourceKey>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_StolenCoreShard</defName>
+    <label>stolen core shard</label>
+    <description>A warm, pulsing fragment torn from a living mage at a Core Extractor. Implanting it awakens the user directly into the victim's affinity — at severe Council cost and fracture risk.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_StolenCoreShard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <tradeNeverStack>true</tradeNeverStack>
+    <statBases>
+      <MarketValue>450</MarketValue>
+      <Mass>0.2</Mass>
+      <MaxHitPoints>60</MaxHitPoints>
+    </statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Implant {0_label} (Illegal)</useLabel>
+        <useDuration>120</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_StolenCoreShard">
+        <starCost>0.75</starCost>
+        <scarChance>0.25</scarChance>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_ShadowContract</defName>
+    <label>shadow contract</label>
+    <description>A forbidden pact scrolled in black ink. Grants immediate awakening into a rare Secondary or Primordial affinity with +4 bonus spell points — but binds the signer to an Abyssal Debt and triggers heavy Council notoriety.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_ShadowContract</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>5</stackLimit>
+    <statBases>
+      <MarketValue>520</MarketValue>
+      <Mass>0.15</Mass>
+      <MaxHitPoints>40</MaxHitPoints>
+    </statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Sign {0_label} (Forbidden Pact)</useLabel>
+        <useDuration>90</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_UseEffectIllegalAwaken">
+        <bonusPoints>4</bonusPoints>
+        <starCost>2.0</starCost>
+        <mutationChance>0.15</mutationChance>
+        <rollRareAffinity>true</rollRareAffinity>
+        <grantExtraSlot>false</grantExtraSlot>
+        <penaltyHediff>MOC_AbyssalDebt</penaltyHediff>
+        <penaltySeverity>1.0</penaltySeverity>
+        <sourceKey>shadow_contract</sourceKey>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_CoreMutagen</defName>
+    <label>unstable core mutagen</label>
+    <description>An illegal cocktail forcing a mage core to split open an extra affinity slot! Grants +2 spell points and +1 affinity slot, but inflicts Mutagenic Surge and raises Council heat.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_CoreMutagen</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>5</stackLimit>
+    <statBases>
+      <MarketValue>480</MarketValue>
+      <Mass>0.2</Mass>
+      <MaxHitPoints>40</MaxHitPoints>
+    </statBases>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Consume {0_label} (Illegal Mutation)</useLabel>
+        <useDuration>90</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_UseEffectIllegalAwaken">
+        <bonusPoints>2</bonusPoints>
+        <starCost>1.25</starCost>
+        <mutationChance>0.40</mutationChance>
+        <rollRareAffinity>false</rollRareAffinity>
+        <grantExtraSlot>true</grantExtraSlot>
+        <penaltyHediff>MOC_ManaJitter</penaltyHediff>
+        <penaltySeverity>1.0</penaltySeverity>
+        <sourceKey>mutagen</sourceKey>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <!-- ==================== RECIPES ==================== -->
+
+  <RecipeDef>
+    <defName>MOC_Craft_ElixirAwakening</defName>
+    <label>brew elixir of clear awakening</label>
+    <description>Distill a lawful awakening elixir from manabloom, mana crystals, and medicine.</description>
+    <jobString>Brewing elixir of awakening.</jobString>
+    <workAmount>2400</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients>
+      <li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>MO_Manabloom</li></thingDefs></filter><count>12</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li><li>MO_Manabloom</li><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><MOC_ElixirAwakening>1</MOC_ElixirAwakening></products>
+    <recipeUsers><li>MOC_AcademicLectern</li><li>MO_ManaCrucible</li></recipeUsers>
+    <researchPrerequisite>MOC_AcademicAwakening</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>MOC_Craft_CouncilCharter</defName>
+    <label>draft council charter</label>
+    <description>Inscribe an officially formatted Council patent using gold, spell parchment, and mana crystals.</description>
+    <jobString>Drafting council charter.</jobString>
+    <workAmount>3600</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients>
+      <li><filter><thingDefs><li>MOC_SpellParchment</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MOC_SpellParchment</li><li>Gold</li><li>MO_ManaCrystal</li></thingDefs></fixedIngredientFilter>
+    <products><MOC_CouncilCharter>1</MOC_CouncilCharter></products>
+    <recipeUsers><li>MOC_AcademicLectern</li></recipeUsers>
+    <researchPrerequisite>MOC_CouncilPatents</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>MOC_Craft_HarmonyFocus</defName>
+    <label>craft harmony focus</label>
+    <description>Shape a crystal seal capable of laundering an unregistered core.</description>
+    <jobString>Crafting harmony focus.</jobString>
+    <workAmount>1800</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients>
+      <li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>60</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><MOC_HarmonyFocus>1</MOC_HarmonyFocus></products>
+    <recipeUsers><li>MOC_AcademicLectern</li><li>MOC_SealWorkbench</li></recipeUsers>
+    <researchPrerequisite>MOC_AcademicAwakening</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>MOC_Craft_BlackInjector</defName>
+    <label>assemble black mana injector</label>
+    <description>Assemble a cheap, risky street injector for rapid illicit awakening.</description>
+    <jobString>Assembling black mana injector.</jobString>
+    <workAmount>900</workAmount>
+    <workSkill>Crafting</workSkill>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>15</count></li>
+      <li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li><li>MO_ManaCrystal</li></thingDefs></fixedIngredientFilter>
+    <products><MOC_BlackInjector>1</MOC_BlackInjector></products>
+    <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+    <researchPrerequisite>MOC_BlackManuscripts</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>MOC_Craft_ShadowContract</defName>
+    <label>bind shadow contract</label>
+    <description>Write a forbidden debt pact promising a rare affinity at heavy risk.</description>
+    <jobString>Writing shadow contract.</jobString>
+    <workAmount>2200</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients>
+      <li><filter><thingDefs><li>MOC_SpellParchment</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>100</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MOC_SpellParchment</li><li>MO_ManaCrystal</li><li>Silver</li></thingDefs></fixedIngredientFilter>
+    <products><MOC_ShadowContract>1</MOC_ShadowContract></products>
+    <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+    <researchPrerequisite>MOC_CoreSurgery</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>MOC_Craft_CoreMutagen</defName>
+    <label>synthesize core mutagen</label>
+    <description>Blend a forbidden mutagen capable of splitting open an extra affinity slot.</description>
+    <jobString>Synthesizing core mutagen.</jobString>
+    <workAmount>2600</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <ingredients>
+      <li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>5</count></li>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>10</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MO_ManaCrystal</li><li>MedicineIndustrial</li><li>Plasteel</li></thingDefs></fixedIngredientFilter>
+    <products><MOC_CoreMutagen>1</MOC_CoreMutagen></products>
+    <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+    <researchPrerequisite>MOC_CoreSurgery</researchPrerequisite>
+  </RecipeDef>
+
+</Defs>

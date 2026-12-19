@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_ReprieveWatch</defName><label>reprieve pocket watch</label>
+    <description>Halts severe bleeding and closes urgent wounds once, buying precious time for a medic.</description>
+    <graphicData><texPath>Things/Item/MOC_ReprieveWatch</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MarketValue>380</MarketValue><Mass>0.1</Mass><MaxHitPoints>60</MaxHitPoints></statBases>
+    <stackLimit>5</stackLimit><thingCategories><li>Items</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>Freeze bleeding (Reprieve)</useLabel><useDuration>45</useDuration></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_ReprieveWatch"/>
+      <li Class="CompProperties_UseEffectDestroySelf"/>
+    </comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchTabDef>
+    <defName>MOC_Concordance</defName>
+    <label>Concordance</label>
+  </ResearchTabDef>
+
+  <!-- Branch 1: Academic / Legal Awakening -->
+  <ResearchProjectDef>
+    <defName>MOC_ConcordanceCharter</defName>
+    <label>concordance charter</label>
+    <description>Establish the foundational statutes of the Concordance. Unlocks the academic lectern, arcane bookshelf, and spell parchment crafting.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>MOC_Concordance</tab>
+    <prerequisites>
+      <li>MO_ManaBotany</li>
+    </prerequisites>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>0.50</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_CircleArchitecture</defName>
+    <label>circle architecture</label>
+    <description>Harmonize carved sigils into persistent arcane stations. Unlocks the seal workbench and the ambient mana battery.</description>
+    <baseCost>900</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>MOC_Concordance</tab>
+    <prerequisites>
+      <li>MOC_ConcordanceCharter</li>
+    </prerequisites>
+    <researchViewX>1.50</researchViewX>
+    <researchViewY>0.50</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_AcademicAwakening</defName>
+    <label>academic awakening</label>
+    <description>Develop safe, lawful methods to awaken dormant mana cores without attracting Council wrath. Unlocks the awakening cradle, elixir of awakening, and harmony focus.</description>
+    <baseCost>1400</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>MOC_Concordance</tab>
+    <prerequisites>
+      <li>MOC_CircleArchitecture</li>
+      <li>MO_ManaAlchemy</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>0.50</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_CouncilPatents</defName>
+    <label>council patents</label>
+    <description>Master the official seal-work recognized by the Magic Council. Allows drafting Council charters to legally awaken colonists or launder unregistered cores.</description>
+    <baseCost>2200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>MOC_Concordance</tab>
+    <prerequisites>
+      <li>MOC_AcademicAwakening</li>
+    </prerequisites>
+    <researchViewX>4.50</researchViewX>
+    <researchViewY>0.50</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- Branch 2: Non-Lethal Restraint & Containment -->
+  <ResearchProjectDef>
+    <defName>MOC_NonLethalCircuits</defName>
+    <label>non-lethal circuits</label>
+    <description>Design pacifying mana weaves tailored for safe capture instead of slaughter. Unlocks restraint cuffs, the warden's staff, and the warden's coat.</description>
+    <baseCost>650</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>MOC_Concordance</tab>
+    <prerequisites>
+      <li>MOC_ConcordanceCharter</li>
+    </prerequisites>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>2.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_StasisFields</defName>
+    <label>stasis fields</label>
+    <description>Project steady sedative anchors across prison wings and skirmish lines. Unlocks the stasis anchor, capture orb, and slumber scroll.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>MOC_Concordance</tab>
+    <prerequisites>
+      <li>MOC_NonLethalCircuits</li>
+    </prerequisites>
+    <researchViewX>1.50</researchViewX>
+    <researchViewY>2.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_ContainmentVaults</defName>
+    <label>containment vaults</label>
+    <description>Combine stasis fields with insulated masonry to suspend captives safely. Unlocks the stasis pod and memory anchor.</description>
+    <baseCost>1800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>MOC_Concordance</tab>
+    <prerequisites>
+      <li>MOC_StasisFields</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>2.00</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- Branch 3: Magical Furniture & Relics -->
+  <ResearchProjectDef>
+    <defName>MOC_ArcaneInterior</defName>
+    <label>arcane interior</label>
+    <description>Shape mana-infused stone and glass into comforting domestic furnishings. Unlocks the aether lamp and serenity brazier.</description>
+    <baseCost>700</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>MOC_Concordance</tab>
+    <prerequisites>
+      <li>MOC_ConcordanceCharter</li>
+    </prerequisites>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>3.50</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_DreamweavingFurniture</defName>
+    <label>dreamweaving furniture</label>
+    <description>Imbue resting quarters and optics with gentle lucid threads. Unlocks the dreamweave mana bed, lens of runes, and resonance circlet.</description>
+    <baseCost>1250</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>MOC_Concordance</tab>
+    <prerequisites>
+      <li>MOC_ArcaneInterior</li>
+    </prerequisites>
+    <researchViewX>1.50</researchViewX>
+    <researchViewY>3.50</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_ConcordanceRelics</defName>
+    <label>concordance relics</label>
+    <description>Forge signature foci of the Concordance academies. Unlocks the archivist's wand, gravitic lance-staff, and mirage whip.</description>
+    <baseCost>2400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>MOC_Concordance</tab>
+    <prerequisites>
+      <li>MOC_DreamweavingFurniture</li>
+      <li>MOC_CircleArchitecture</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>3.50</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- Branch 4: Shadow / Illegal Awakening -->
+  <ResearchProjectDef>
+    <defName>MOC_BlackManuscripts</defName>
+    <label>black manuscripts</label>
+    <description>Decode illicit pamphlets circulated outside Magic Council oversight. Unlocks the black mana injector and the contraband hood (reduces Council notoriety gain).</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>MOC_Concordance</tab>
+    <prerequisites>
+      <li>MOC_CircleArchitecture</li>
+    </prerequisites>
+    <researchViewX>1.50</researchViewX>
+    <researchViewY>5.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_CoreSurgery</defName>
+    <label>core surgery</label>
+    <description>Forbidden rites to tear mana cores from living captives, mutate dormant bloodlines, or sign debts with the Abyss. Unlocks the core extractor, core mutagen, shadow contract, and siphon sickle.</description>
+    <baseCost>1900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>MOC_Concordance</tab>
+    <prerequisites>
+      <li>MOC_BlackManuscripts</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>5.00</researchViewY>
+  </ResearchProjectDef>
+
+</Defs>

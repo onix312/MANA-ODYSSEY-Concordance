@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Oath</defName>
+    <affinity>Oath</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Mercy</li>
+      <li>Crown</li>
+      <li>Induction</li>
+    </nav>
+    <nodes>
+      <li><id>vowofmercy</id><spell>MOC_Spell_Oath_VowOfMercy</spell><pos>-320,-240</pos></li>
+      <li><id>bannerunity</id><spell>MOC_Spell_Oath_BannerUnity</spell><pos>0,-840</pos></li>
+      <li><id>p_trucesilence</id><passive>Small</passive><path>Mercy</path><pos>-320,-1190</pos><effects><li><stat>Range</stat><value>12</value></li></effects></li>
+      <li><id>trucesilence</id><spell>MOC_Spell_Oath_TruceSilence</spell><pos>-320,-1420</pos></li>
+      <li><id>p_counternull</id><passive>Notable</passive><label>crown focus</label><path>Crown</path><pos>0,-1750</pos><effects><li><stat>Area</stat><value>12</value></li></effects></li>
+      <li><id>counternull</id><spell>MOC_Spell_Oath_CounterNull</spell><pos>0,-1980</pos></li>
+      <li><id>apprenticeawaken</id><spell>MOC_Spell_Oath_ApprenticeAwaken</spell><pos>320,-2540</pos></li>
+      <li><id>p_trialbylaw</id><passive>Small</passive><path>Crown</path><pos>0,-2870</pos><effects><li><stat>Area</stat><value>18</value></li></effects></li>
+      <li><id>trialbylaw</id><spell>MOC_Spell_Oath_TrialByLaw</spell><pos>0,-3100</pos></li>
+      <li><id>p_concordantmandate</id><passive>Small</passive><path>Induction</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>25</value></li></effects></li>
+      <li><id>concordantmandate</id><spell>MOC_Spell_Oath_ConcordantMandate</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>oath concordance</label><path>Crown</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+      <li><id>v2_holdground</id><spell>MOC_Spell_Oath_HoldGround</spell><pos>-560,-900</pos></li>
+      <li><id>v2_workorder</id><spell>MOC_Spell_Oath_WorkOrder</spell><pos>560,-900</pos></li>
+      <li><id>v2_manaloan</id><spell>MOC_Spell_Oath_ManaLoan</spell><pos>-560,-1640</pos></li>
+      <li><id>b4_staybyme</id><spell>MOC_Spell_Oath_StayByMe</spell><pos>-760,-1520</pos></li>
+      <li><id>b4_auditpact</id><spell>MOC_Spell_Oath_AuditPact</spell><pos>760,-2120</pos></li>
+    </nodes>
+    <links>
+      <li>core vowofmercy</li>
+      <li>core bannerunity</li>
+      <li>vowofmercy p_trucesilence</li>
+      <li>p_trucesilence trucesilence</li>
+      <li>bannerunity p_counternull</li>
+      <li>p_counternull counternull</li>
+      <li>core apprenticeawaken</li>
+      <li>counternull p_trialbylaw</li>
+      <li>p_trialbylaw trialbylaw</li>
+      <li>apprenticeawaken p_concordantmandate</li>
+      <li>p_concordantmandate concordantmandate</li>
+      <li>trucesilence ks_mastery</li>
+      <li>trialbylaw ks_mastery</li>
+      <li>ks_mastery concordantmandate</li>
+      <li>core v2_holdground</li>
+      <li>core v2_workorder</li>
+      <li>v2_holdground v2_manaloan</li>
+      <li>core b4_staybyme</li>
+      <li>core b4_auditpact</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

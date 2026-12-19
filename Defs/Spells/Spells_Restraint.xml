@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_TranquilDart</defName>
+    <label>tranquil dart</label>
+    <description>A painless sedative dart that slows and numbs a single hostile target.</description>
+    <affinity>Restraint</affinity>
+    <path>Subdue</path>
+    <tier>Novice</tier>
+    <target>Pawn</target>
+    <range>24</range>
+    <steps>
+      <li><fx>MO_Water_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Water_WaterBolt</fx><id>bolt</id><after>cast</after><to>Target</to><flight>0.35</flight></li>
+      <li><fx>MO_Mana_Bind</fx><after>bolt</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Enemies</who>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <flights><li><step>bolt</step><speed>28</speed></li></flights>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_NonLethalSedate"><on>bolt</on><severity>0.42</severity><stunSeconds>1.2</stunSeconds></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_ShackleSnare</defName>
+    <label>shackle snare</label>
+    <description>Clamps luminous rings onto an enemy, marking them for capture and restricting movement.</description>
+    <affinity>Restraint</affinity>
+    <path>Wardens</path>
+    <tier>Novice</tier>
+    <target>Pawn</target>
+    <range>22</range>
+    <steps>
+      <li><fx>MO_Water_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Enemies</who>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_CaptureMark"><shackleSeconds>35</shackleSeconds></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_DropArms</defName>
+    <label>peaceful disarm</label>
+    <description>Snatches a hostile target's weapon safely from their hands.</description>
+    <affinity>Restraint</affinity>
+    <path>Wardens</path>
+    <tier>Adept</tier>
+    <target>Pawn</target>
+    <range>22</range>
+    <steps>
+      <li><fx>MO_Water_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Enemies</who>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Disarm"><pull>true</pull></li><li Class="ManaOdysseyConcordance.SpellEffect_NonLethalSedate"><severity>0.22</severity><stunSeconds>1.8</stunSeconds></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_SlumberMist</defName>
+    <label>slumber mist</label>
+    <description>Releases a gentle teal mist that sedates enemies in the area without harm.</description>
+    <affinity>Restraint</affinity>
+    <path>Subdue</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li><fx>MO_Water_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_NonLethalSedate"><radius>4.5</radius><severity>0.55</severity><stunSeconds>1.5</stunSeconds></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_CalmMind</defName>
+    <label>soothe fury</label>
+    <description>Ends berserk rages, mental breaks, and social fights while soothing allies.</description>
+    <affinity>Restraint</affinity>
+    <path>Amnesty</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li><fx>MO_Water_Cast_Expert</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_MassPacify"><radius>6.5</radius><hostileSedate>0.35</hostileSedate></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_PacifyGlyph</defName>
+    <label>pacification glyph</label>
+    <description>Inscribes a non-lethal floor glyph that sedates and marks trespassing enemies.</description>
+    <affinity>Restraint</affinity>
+    <path>Wardens</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li><fx>MO_Water_Cast_Expert</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_InscribeRune"><runeDef>MOC_Rune_Pacify</runeDef><durationSeconds>360</durationSeconds></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_CaptiveRecall</defName>
+    <label>evacuate captive</label>
+    <description>Teleports downed or shackled enemies straight onto prison beds, and downed allies to medical beds.</description>
+    <affinity>Restraint</affinity>
+    <path>Amnesty</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Water_Cast_Saint</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_EvacuateCaptive"><radius>5.5</radius><maxCount>4</maxCount><prisonForHostiles>true</prisonForHostiles></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_NetOfMercy</defName>
+    <label>net of mercy</label>
+    <description>Drops a wide non-lethal net that disarms, shackles, sedates, and marks enemies for capture.</description>
+    <affinity>Restraint</affinity>
+    <path>Subdue</path>
+    <tier>King</tier>
+    <target>Cell</target>
+    <range>28</range>
+    <steps>
+      <li><fx>MO_Water_Cast_King</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>75</mana>
+      <cooldown>18.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_NonLethalSedate"><radius>7.5</radius><severity>0.82</severity><stunSeconds>2.5</stunSeconds><disarm>true</disarm><markCapture>true</markCapture></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_TruceDome</defName>
+    <label>sanctuary of truce</label>
+    <description>Raises a wide protective mana dome while pacifying all minds within its ring.</description>
+    <affinity>Restraint</affinity>
+    <path>Amnesty</path>
+    <tier>Emperor</tier>
+    <target>Cell</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Water_Cast_Emperor</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>115</mana>
+      <cooldown>28.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Dome"><thing>MO_ManaDome</thing><radius>8</radius><duration>35</duration></li><li Class="ManaOdysseyConcordance.SpellEffect_MassPacify"><radius>9</radius><hostileSedate>0.70</hostileSedate></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_SovereignAmnesty</defName>
+    <label>sovereign amnesty</label>
+    <description>Blankets the surrounding battlefield in serene amnesty, painlessly downing hostiles for safe capture and calming every ally.</description>
+    <affinity>Restraint</affinity>
+    <path>Amnesty</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Water_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Bind</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>190</mana>
+      <cooldown>65.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_MassPacify"><at>Caster</at><radius>18</radius><hostileSedate>0.95</hostileSedate></li><li Class="ManaOdysseyConcordance.SpellEffect_CaptureMark"><at>Caster</at><radius>18</radius><shackleSeconds>90</shackleSeconds></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+</Defs>

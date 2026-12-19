@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- 10 native MANA ODYSSEY Mana Domains — automatically attached above God spells by MagicTree.AddDomain() -->
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Restraint_ManaDomain</defName>
+    <label>Mana Domain: White Zone</label>
+    <description>The pinnacle of Restraint: a serene truce zone follows the mage. Foes inside suffer -18 Resolve pressure (even healthy raiders can surrender alive!), allies cast faster, and Restraint spells ignore line of sight.</description>
+    <affinity>Restraint</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Water_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Water_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Water_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>13</radius><duration>25</duration></li>
+      </effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Bastion_ManaDomain</defName>
+    <label>Mana Domain: Iron Citadel</label>
+    <description>The pinnacle of Bastion: spreads an unyielding fortress field around the mage. Bastion spells strike anywhere inside with zero line of sight, cast three times faster, and reinforce defenses.</description>
+    <affinity>Bastion</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Earth_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Earth_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Earth_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li>
+      </effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Alchemy_ManaDomain</defName>
+    <label>Mana Domain: Grand Reactor</label>
+    <description>The pinnacle of Alchemy: turns the battlefield around the mage into a controlled reaction chamber with accelerated casting and no line-of-sight limits.</description>
+    <affinity>Alchemy</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Wood_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Wood_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Wood_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li>
+      </effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Gravity_ManaDomain</defName>
+    <label>Mana Domain: Zero Horizon</label>
+    <description>The pinnacle of Gravity: warps mass across a wide moving sphere. Gravity spells ignore cover and fire at triple speed.</description>
+    <affinity>Gravity</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Star_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Star_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Star_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li>
+      </effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Mirage_ManaDomain</defName>
+    <label>Mana Domain: Hall of Mirrors</label>
+    <description>The pinnacle of Mirage: refracts light and illusions across a wide chamber around the mage. Compatible Mirage beams bend effortlessly inside the hall.</description>
+    <affinity>Mirage</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Cloud_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Cloud_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li>
+      </effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Runes_ManaDomain</defName>
+    <label>Mana Domain: Fortress Blueprint</label>
+    <description>The pinnacle of Runes: synchronizes every contour node inside the mage's domain and accelerates rune inscriptions across walls and doors.</description>
+    <affinity>Runes</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Light_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Metal_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Metal_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li>
+      </effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Tether_ManaDomain</defName>
+    <label>Mana Domain: Web of Concord</label>
+    <description>The pinnacle of Tether: wraps the surrounding battlefield in cyan conduits linking allies with accelerated casting and no line-of-sight limits.</description>
+    <affinity>Tether</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Mana_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Lightning_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Lightning_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li>
+      </effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Dream_ManaDomain</defName>
+    <label>Mana Domain: Dream Labyrinth</label>
+    <description>The pinnacle of Dream: unfolds a twilight labyrinth around the mage where Dream spells ignore cover, strike triple fast, and shatter hostile resolve.</description>
+    <affinity>Dream</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Dark_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Dark_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Dark_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>13</radius><duration>25</duration></li>
+      </effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Oath_ManaDomain</defName>
+    <label>Mana Domain: Hall of Witnesses</label>
+    <description>The pinnacle of Oath: illuminates a sworn arena where Oath spells accelerate threefold and uphold conditional pacts everywhere inside.</description>
+    <affinity>Oath</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Light_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Light_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Light_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>13</radius><duration>25</duration></li>
+      </effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Rift_ManaDomain</defName>
+    <label>Mana Domain: Seam of Reality</label>
+    <description>The pinnacle of Rift: shears open the local geometry so Rift spells pierce everywhere without line of sight at blinding speed.</description>
+    <affinity>Rift</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Time_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Time_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Time_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li>
+      </effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li>
+      <li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Magnetism_ManaDomain</defName>
+    <label>Mana Domain: Magnetic Pole</label>
+    <description>The pinnacle of Magnetism magic: spreads Magnetic Pole around the mage, removing line-of-sight limits and accelerating school spells threefold.</description>
+    <affinity>Magnetism</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Metal_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Metal_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Metal_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver>
+      <effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li><li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li><li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Weather_ManaDomain</defName>
+    <label>Mana Domain: Eye of the Storm</label>
+    <description>The pinnacle of Weather magic: spreads Eye of the Storm around the mage, removing line-of-sight limits and accelerating school spells threefold.</description>
+    <affinity>Weather</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Wind_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Wind_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Wind_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver>
+      <effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li><li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li><li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Chronicle_ManaDomain</defName>
+    <label>Mana Domain: Hall of Memory</label>
+    <description>The pinnacle of Chronicle magic: spreads Hall of Memory around the mage, removing line-of-sight limits and accelerating school spells threefold.</description>
+    <affinity>Chronicle</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Time_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Time_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Time_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver>
+      <effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li><li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li><li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Beastcraft_ManaDomain</defName>
+    <label>Mana Domain: Call of the Pack</label>
+    <description>The pinnacle of Beastcraft magic: spreads Call of the Pack around the mage, removing line-of-sight limits and accelerating school spells threefold.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Wood_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Wood_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Wood_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver>
+      <effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li><li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li><li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Astral_ManaDomain</defName>
+    <label>Mana Domain: Starlit Sea</label>
+    <description>The pinnacle of Astral magic: spreads Starlit Sea around the mage, removing line-of-sight limits and accelerating school spells threefold.</description>
+    <affinity>Astral</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Star_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Star_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Star_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver>
+      <effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li><li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li><li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Sanctum_ManaDomain</defName>
+    <label>Mana Domain: Hallowed Temple</label>
+    <description>The pinnacle of Sanctum magic: spreads Hallowed Temple around the mage, removing line-of-sight limits and accelerating school spells threefold.</description>
+    <affinity>Sanctum</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Light_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Light_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
+      <li><fx>MO_Light_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+    </steps>
+    <cast>
+      <aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver>
+      <effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects>
+    </cast>
+    <levels>
+      <li><stat>Area</stat><value>20</value></li><li><stat>Duration</stat><value>50</value></li>
+      <li><stat>Area</stat><value>20</value></li><li><stat>Area</stat><value>30</value></li>
+    </levels>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Steam_ManaDomain</defName>
+    <label>Mana Domain: Boiler Hall</label>
+    <description>The pinnacle of Steam magic: spreads Boiler Hall around the caster.</description>
+    <affinity>Steam</affinity><path>Domain</path><tier>God</tier><target>Self</target>
+    <steps><li><fx>MO_Cloud_Cast_God</fx><id>cast</id></li><li><fx>MO_Cloud_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li><li><fx>MO_Cloud_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li></steps>
+    <cast><aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver><effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MO_Spell_Ink_ManaDomain</defName>
+    <label>Mana Domain: Grand Scriptorium</label>
+    <description>The pinnacle of Ink magic: spreads Grand Scriptorium around the caster.</description>
+    <affinity>Ink</affinity><path>Domain</path><tier>God</tier><target>Self</target>
+    <steps><li><fx>MO_Dark_Cast_God</fx><id>cast</id></li><li><fx>MO_Time_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li><li><fx>MO_Time_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li></steps>
+    <cast><aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver><effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+</Defs>

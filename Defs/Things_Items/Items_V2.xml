@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- === V2 Awakening Items: Guild (Legal), Blood Focus (2nd High-Risk Illegal), Recoil Tonic === -->
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_GuildApprenticePack</defName>
+    <label>guild apprentice packet</label>
+    <description>An affordable legal Mage Guild packet. Awakens an adult colonist into a licensed mage (0 Council stars, registered automatically via RegisteredElsewhere) with +1 bonus spell point.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_GuildApprenticePack</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>280</MarketValue>
+      <Mass>0.4</Mass>
+      <MaxHitPoints>75</MaxHitPoints>
+    </statBases>
+    <stackLimit>10</stackLimit>
+    <thingCategories><li>Items</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Complete guild apprenticeship</useLabel>
+        <useDuration>240</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_GuildApprentice">
+        <bonusPoints>1</bonusPoints>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf"/>
+    </comps>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>MOC_Make_GuildApprenticePack</defName>
+    <label>assemble guild apprentice packet</label>
+    <description>Assemble an affordable legal awakening packet from mana crystals, cloth, and silver.</description>
+    <jobString>Assembling guild packet.</jobString>
+    <workAmount>2200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <researchPrerequisite>MOC_GuildAwakening</researchPrerequisite>
+    <recipeUsers><li>MO_ManaCrucible</li><li>MOC_AcademicLectern</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>20</count></li>
+      <li><filter><thingDefs><li>Silver</li></thingDefs></filter><count>100</count></li>
+    </ingredients>
+    <products><MOC_GuildApprenticePack>1</MOC_GuildApprenticePack></products>
+  </RecipeDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_UnstableBloodFocus</defName>
+    <label>unstable blood focus</label>
+    <description>An elite forbidden awakening focus bound with rare Blood Crystals and chemfuel. Grants a rare affinity, +1 affinity slot, and +4 spell points, but inflicts 3 days of severe Awakening Recoil and +2.2 Magic Council stars.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_UnstableBloodFocus</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>680</MarketValue>
+      <Mass>0.5</Mass>
+      <MaxHitPoints>60</MaxHitPoints>
+    </statBases>
+    <stackLimit>5</stackLimit>
+    <thingCategories><li>Items</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Perform forbidden blood rite (Illegal)</useLabel>
+        <useDuration>300</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_BloodFocus">
+        <bonusPoints>4</bonusPoints>
+        <councilStars>2.2</councilStars>
+        <recoilTicks>180000</recoilTicks>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf"/>
+    </comps>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>MOC_Make_UnstableBloodFocus</defName>
+    <label>bind unstable blood focus</label>
+    <description>Bind a rare forbidden awakening focus using Blood Crystals, mana crystals, and chemfuel.</description>
+    <jobString>Binding unstable blood focus.</jobString>
+    <workAmount>3600</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <researchPrerequisite>MOC_BloodFocusRites</researchPrerequisite>
+    <recipeUsers><li>MO_ManaCrucible</li><li>MOC_SealWorkbench</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>MO_ManaCrystal</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>MO_ManaCrystal_Blood</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>Chemfuel</li></thingDefs></filter><count>10</count></li>
+    </ingredients>
+    <products><MOC_UnstableBloodFocus>1</MOC_UnstableBloodFocus></products>
+  </RecipeDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_RecoilTonic</defName>
+    <label>recoil tonic</label>
+    <description>A soothing herbal infusion brewed from heartmoss and manabloom. Shortens Awakening Recoil backlash by a full game day.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_RecoilTonic</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>120</MarketValue>
+      <Mass>0.2</Mass>
+      <MaxHitPoints>50</MaxHitPoints>
+    </statBases>
+    <stackLimit>25</stackLimit>
+    <thingCategories><li>Medicine</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Drink recoil tonic</useLabel>
+        <useDuration>90</useDuration>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_RecoilTonic">
+        <reduceTicks>60000</reduceTicks>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf"/>
+    </comps>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>MOC_Make_RecoilTonic</defName>
+    <label>brew recoil tonic</label>
+    <description>Brew Recoil Tonic from heartmoss and manabloom at a mana crucible or still.</description>
+    <jobString>Brewing recoil tonic.</jobString>
+    <workAmount>1400</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <researchPrerequisite>MOC_GuildAwakening</researchPrerequisite>
+    <recipeUsers><li>MO_ManaCrucible</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>MO_Heartmoss</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>MO_Manabloom</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <products><MOC_RecoilTonic>1</MOC_RecoilTonic></products>
+  </RecipeDef>
+
+  <!-- Tangible Dream Resource & Empty Ampoule Recycling -->
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_DreamCrystal</defName>
+    <label>recorded dream crystal</label>
+    <description>A luminous lavender shard capturing one restful dream harvested by a Dreamcatcher Headboard.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_DreamCrystal</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>65</MarketValue>
+      <Mass>0.1</Mass>
+      <MaxHitPoints>60</MaxHitPoints>
+    </statBases>
+    <stackLimit>50</stackLimit>
+    <thingCategories><li>Items</li></thingCategories>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MOC_EmptyAmpoule</defName>
+    <label>empty alchemical ampoule</label>
+    <description>Recovered glass phial returned by blood purification and alchemy reactions. Can be recycled into clean mana supplies.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_EmptyAmpoule</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>18</MarketValue>
+      <Mass>0.05</Mass>
+      <MaxHitPoints>40</MaxHitPoints>
+    </statBases>
+    <stackLimit>75</stackLimit>
+    <thingCategories><li>Items</li></thingCategories>
+  </ThingDef>
+
+  <!-- === Native CompProperties_Artefact Duty Wands & Rings (Usable by NON-MAGES too!) === -->
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>MOC_Artefact_WatchWand</defName>
+    <label>watchman's convoy ring</label>
+    <description>A rechargeable duty artefact casting Convoy Shield even when worn by non-mages. Holds 2 charges, recharging naturally over 24 hours or via 1 mana crystal.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_Artefact_WatchWand</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList><Steel>30</Steel><MO_ManaCrystal>4</MO_ManaCrystal></costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_ChargeArtefacts</researchPrerequisite>
+      <recipeUsers><li>MOC_SealWorkbench</li><li>MO_ManaCrucible</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <statBases><MarketValue>460</MarketValue><WorkToMake>6500</WorkToMake><Mass>0.2</Mass><MaxHitPoints>120</MaxHitPoints></statBases>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel>
+      <bodyPartGroups><li>Hands</li></bodyPartGroups>
+      <layers><li>OnSkin</li></layers>
+    </apparel>
+    <comps>
+      <li Class="ManaOdyssey.Artefacts.CompProperties_Artefact">
+        <spells><li>MOC_Spell_Restraint_ConvoyShield</li></spells>
+        <charges>2</charges>
+        <rechargeHours>24</rechargeHours>
+        <ammoDef>MO_ManaCrystal</ammoDef>
+        <ammoPerCharge>1</ammoPerCharge>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>MOC_Artefact_DreamerLocket</defName>
+    <label>dreamer's locket</label>
+    <description>A rechargeable silver locket casting Quiet Night to soothe nightmares and heavy memories, usable even by non-mages.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_Artefact_DreamerLocket</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList><Silver>50</Silver><MO_ManaCrystal>4</MO_ManaCrystal></costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_ChargeArtefacts</researchPrerequisite>
+      <recipeUsers><li>MOC_SealWorkbench</li><li>MO_ManaCrucible</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <statBases><MarketValue>490</MarketValue><WorkToMake>6800</WorkToMake><Mass>0.15</Mass><MaxHitPoints>100</MaxHitPoints></statBases>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel>
+      <bodyPartGroups><li>Neck</li></bodyPartGroups>
+      <layers><li>OnSkin</li></layers>
+    </apparel>
+    <comps>
+      <li Class="ManaOdyssey.Artefacts.CompProperties_Artefact">
+        <spells><li>MOC_Spell_Dream_QuietNight</li></spells>
+        <charges>2</charges>
+        <rechargeHours>24</rechargeHours>
+        <ammoDef>MO_ManaCrystal</ammoDef>
+        <ammoPerCharge>1</ammoPerCharge>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>MOC_Artefact_TruceBell</defName>
+    <label>bell of truce</label>
+    <description>A small brass charm that casts Offer Surrender in emergencies, usable by non-mage wardens.</description>
+    <graphicData>
+      <texPath>Things/Item/MOC_Artefact_TruceBell</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList><Gold>8</Gold><MO_ManaCrystal>5</MO_ManaCrystal></costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_ChargeArtefacts</researchPrerequisite>
+      <recipeUsers><li>MOC_SealWorkbench</li><li>MO_ManaCrucible</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <statBases><MarketValue>560</MarketValue><WorkToMake>7400</WorkToMake><Mass>0.2</Mass><MaxHitPoints>110</MaxHitPoints></statBases>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel>
+      <bodyPartGroups><li>Waist</li></bodyPartGroups>
+      <layers><li>Belt</li></layers>
+    </apparel>
+    <comps>
+      <li Class="ManaOdyssey.Artefacts.CompProperties_Artefact">
+        <spells><li>MOC_Spell_Restraint_OfferSurrender</li></spells>
+        <charges>2</charges>
+        <rechargeHours>24</rechargeHours>
+        <ammoDef>MO_ManaCrystal</ammoDef>
+        <ammoPerCharge>1</ammoPerCharge>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Dream</defName>
+    <affinity>Dream</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Slumber</li>
+      <li>Lucid</li>
+      <li>Reverie</li>
+    </nav>
+    <nodes>
+      <li><id>lullaby</id><spell>MOC_Spell_Dream_Lullaby</spell><pos>-320,-240</pos></li>
+      <li><id>lucidspark</id><spell>MOC_Spell_Dream_LucidSpark</spell><pos>0,-840</pos></li>
+      <li><id>p_eraseworry</id><passive>Small</passive><path>Lucid</path><pos>0,-1190</pos><effects><li><stat>Regen</stat><value>12</value></li></effects></li>
+      <li><id>eraseworry</id><spell>MOC_Spell_Dream_EraseWorry</spell><pos>0,-1420</pos></li>
+      <li><id>p_nightmarepulse</id><passive>Notable</passive><label>slumber focus</label><path>Slumber</path><pos>-320,-1750</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
+      <li><id>nightmarepulse</id><spell>MOC_Spell_Dream_NightmarePulse</spell><pos>-320,-1980</pos></li>
+      <li><id>slumbertide</id><spell>MOC_Spell_Dream_SlumberTide</spell><pos>320,-2540</pos></li>
+      <li><id>p_dreambanquet</id><passive>Small</passive><path>Lucid</path><pos>0,-2870</pos><effects><li><stat>Area</stat><value>20</value></li></effects></li>
+      <li><id>dreambanquet</id><spell>MOC_Spell_Dream_DreamBanquet</spell><pos>0,-3100</pos></li>
+      <li><id>p_eternalreverie</id><passive>Small</passive><path>Reverie</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>25</value></li></effects></li>
+      <li><id>eternalreverie</id><spell>MOC_Spell_Dream_EternalReverie</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>dream concordance</label><path>Lucid</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+      <li><id>v2_readmark</id><spell>MOC_Spell_Dream_ReadMark</spell><pos>-560,-290</pos></li>
+      <li><id>v2_wakingnightmare</id><spell>MOC_Spell_Dream_WakingNightmare</spell><pos>560,-900</pos></li>
+      <li><id>v2_quietnight</id><spell>MOC_Spell_Dream_QuietNight</spell><pos>-560,-1060</pos></li>
+      <li><id>v2_falseshout</id><spell>MOC_Spell_Dream_FalseShout</spell><pos>560,-1640</pos></li>
+      <li><id>v2_borrowwake</id><spell>MOC_Spell_Dream_BorrowWake</spell><pos>-560,-1800</pos></li>
+      <li><id>b4_calmsleepers</id><spell>MOC_Spell_Dream_CalmSleepers</spell><pos>-760,-1520</pos></li>
+      <li><id>b4_massnightmare</id><spell>MOC_Spell_Dream_MassNightmare</spell><pos>760,-2120</pos></li>
+    </nodes>
+    <links>
+      <li>core lullaby</li>
+      <li>core lucidspark</li>
+      <li>lucidspark p_eraseworry</li>
+      <li>p_eraseworry eraseworry</li>
+      <li>lullaby p_nightmarepulse</li>
+      <li>p_nightmarepulse nightmarepulse</li>
+      <li>core slumbertide</li>
+      <li>eraseworry p_dreambanquet</li>
+      <li>p_dreambanquet dreambanquet</li>
+      <li>slumbertide p_eternalreverie</li>
+      <li>p_eternalreverie eternalreverie</li>
+      <li>nightmarepulse ks_mastery</li>
+      <li>dreambanquet ks_mastery</li>
+      <li>ks_mastery eternalreverie</li>
+      <li>core v2_readmark</li>
+      <li>core v2_wakingnightmare</li>
+      <li>v2_readmark v2_quietnight</li>
+      <li>v2_wakingnightmare v2_falseshout</li>
+      <li>v2_quietnight v2_borrowwake</li>
+      <li>core b4_calmsleepers</li>
+      <li>core b4_massnightmare</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Apparel (omitting wornGraphicPath avoids missing multi-angle sprite errors while keeping crisp item icons) -->
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>MOC_Apparel_WardenCoat</defName>
+    <label>warden's peace coat</label>
+    <description>A reinforced teal-trimmed coat worn by non-lethal Restraint wardens. Raises armor, negotiation skill, and mana reserve.</description>
+    <graphicData>
+      <texPath>Things/Item/Apparel/MOC_Apparel_WardenCoat</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList>
+      <Cloth>75</Cloth>
+      <Steel>20</Steel>
+      <MO_ManaCrystal>3</MO_ManaCrystal>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_NonLethalCircuits</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers><li>ElectricTailoringBench</li><li>HandTailoringBench</li><li>MOC_SealWorkbench</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <statBases>
+      <MaxHitPoints>190</MaxHitPoints>
+      <MarketValue>680</MarketValue>
+      <WorkToMake>11000</WorkToMake>
+      <Mass>1.8</Mass>
+      <ArmorRating_Sharp>0.28</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.24</ArmorRating_Blunt>
+      <Insulation_Cold>14</Insulation_Cold>
+      <Insulation_Heat>6</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <MO_ManaReserve>35</MO_ManaReserve>
+      <ArrestSuccessChance>0.20</ArrestSuccessChance>
+      <NegotiationAbility>0.10</NegotiationAbility>
+    </equippedStatOffsets>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel>
+      <bodyPartGroups><li>Torso</li><li>Shoulders</li><li>Arms</li></bodyPartGroups>
+      <layers><li>Shell</li></layers>
+      <tags><li>MOC_Apparel</li></tags>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>MOC_Apparel_ContrabandHood</defName>
+    <label>contraband veil-hood</label>
+    <description>A shadow-woven hood lined with signal-dampening filaments. Cuts Magic Council notoriety gained from the wearer's illegal actions almost in half (configurable in Mod Settings).</description>
+    <graphicData>
+      <texPath>Things/Item/Apparel/MOC_Apparel_ContrabandHood</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList>
+      <Cloth>45</Cloth>
+      <MO_ManaCrystal>3</MO_ManaCrystal>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_BlackManuscripts</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers><li>ElectricTailoringBench</li><li>HandTailoringBench</li><li>MOC_SealWorkbench</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <statBases>
+      <MaxHitPoints>110</MaxHitPoints>
+      <MarketValue>520</MarketValue>
+      <WorkToMake>7500</WorkToMake>
+      <Mass>0.4</Mass>
+      <ArmorRating_Sharp>0.10</ArmorRating_Sharp>
+    </statBases>
+    <equippedStatOffsets>
+      <MO_CooldownFactor>-0.08</MO_CooldownFactor>
+      <PsychicSensitivity>0.10</PsychicSensitivity>
+    </equippedStatOffsets>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel>
+      <bodyPartGroups><li>UpperHead</li></bodyPartGroups>
+      <layers><li>Overhead</li></layers>
+      <tags><li>MOC_Apparel</li></tags>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>MOC_Apparel_ResonanceCirclet</defName>
+    <label>resonance circlet</label>
+    <description>A slender gold-and-crystal headband that amplifies psychic sensitivity, mana regeneration, and meditation speed.</description>
+    <graphicData>
+      <texPath>Things/Item/Apparel/MOC_Apparel_ResonanceCirclet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList>
+      <Gold>12</Gold>
+      <MO_ManaCrystal>4</MO_ManaCrystal>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_DreamweavingFurniture</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers><li>MOC_SealWorkbench</li><li>ElectricSmithy</li><li>FueledSmithy</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <MarketValue>690</MarketValue>
+      <WorkToMake>8500</WorkToMake>
+      <Mass>0.2</Mass>
+    </statBases>
+    <equippedStatOffsets>
+      <PsychicSensitivity>0.25</PsychicSensitivity>
+      <MO_ManaRegen>0.35</MO_ManaRegen>
+      <MeditationFocusGain>0.20</MeditationFocusGain>
+    </equippedStatOffsets>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel>
+      <bodyPartGroups><li>UpperHead</li></bodyPartGroups>
+      <layers><li>Overhead</li></layers>
+      <tags><li>MOC_Apparel</li></tags>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>MOC_Apparel_LensOfRunes</defName>
+    <label>archivist's rune lenses</label>
+    <description>Fine crystal spectacles inscribed with precision glyphs. Boosts research speed, shooting accuracy, and spell range.</description>
+    <graphicData>
+      <texPath>Things/Item/Apparel/MOC_Apparel_LensOfRunes</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList>
+      <Silver>35</Silver>
+      <MO_ManaCrystal>2</MO_ManaCrystal>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_DreamweavingFurniture</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <statBases>
+      <MaxHitPoints>90</MaxHitPoints>
+      <MarketValue>440</MarketValue>
+      <WorkToMake>6000</WorkToMake>
+      <Mass>0.1</Mass>
+    </statBases>
+    <equippedStatOffsets>
+      <ResearchSpeed>0.22</ResearchSpeed>
+      <ShootingAccuracyPawn>3</ShootingAccuracyPawn>
+      <MO_CastRange>0.12</MO_CastRange>
+    </equippedStatOffsets>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel>
+      <bodyPartGroups><li>Eyes</li></bodyPartGroups>
+      <layers><li>Overhead</li></layers>
+      <tags><li>MOC_Apparel</li></tags>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>MOC_Apparel_ConcordanceRobe</defName>
+    <label>concordance grand robe</label>
+    <description>The ceremonial ivory-and-indigo mantle of licensed Concordance masters. Substantially increases mana reserve, cast speed, and diplomacy.</description>
+    <graphicData>
+      <texPath>Things/Item/Apparel/MOC_Apparel_ConcordanceRobe</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList>
+      <Cloth>90</Cloth>
+      <Gold>15</Gold>
+      <MO_ManaCrystal>6</MO_ManaCrystal>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_CouncilPatents</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers><li>ElectricTailoringBench</li><li>HandTailoringBench</li><li>MOC_SealWorkbench</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <MarketValue>1250</MarketValue>
+      <WorkToMake>16000</WorkToMake>
+      <Mass>1.5</Mass>
+      <ArmorRating_Sharp>0.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.18</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.25</ArmorRating_Heat>
+      <Insulation_Cold>18</Insulation_Cold>
+      <Insulation_Heat>10</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <MO_ManaReserve>70</MO_ManaReserve>
+      <MO_ManaRegen>0.45</MO_ManaRegen>
+      <MO_CastSpeed>0.14</MO_CastSpeed>
+      <MO_ManaCostFactor>-0.10</MO_ManaCostFactor>
+      <SocialImpact>0.18</SocialImpact>
+    </equippedStatOffsets>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel>
+      <bodyPartGroups><li>Torso</li><li>Shoulders</li><li>Arms</li></bodyPartGroups>
+      <layers><li>Shell</li></layers>
+      <tags><li>MOC_Apparel</li></tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- Odyssey DLC Tie-in -->
+  <ThingDef ParentName="ApparelBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_Apparel_VoidTravelMantle</defName>
+    <label>odyssey grav-mantle</label>
+    <description>An expedition cloak woven with Gravity and Rift threads for high-altitude and vacuum crossings. Offers broad temperature protection, speed, and spell range.</description>
+    <graphicData>
+      <texPath>Things/Item/Apparel/MOC_Apparel_VoidTravelMantle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costList>
+      <Plasteel>20</Plasteel>
+      <Cloth>60</Cloth>
+      <MO_ManaCrystal>5</MO_ManaCrystal>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_ConcordanceRelics</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <statBases>
+      <MaxHitPoints>210</MaxHitPoints>
+      <MarketValue>1180</MarketValue>
+      <WorkToMake>14500</WorkToMake>
+      <Mass>1.2</Mass>
+      <ArmorRating_Sharp>0.26</ArmorRating_Sharp>
+      <Insulation_Cold>40</Insulation_Cold>
+      <Insulation_Heat>35</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>0.35</MoveSpeed>
+      <MO_CastRange>0.18</MO_CastRange>
+      <MO_ManaReserve>40</MO_ManaReserve>
+    </equippedStatOffsets>
+    <thingCategories><li>Apparel</li></thingCategories>
+    <apparel>
+      <bodyPartGroups><li>Torso</li><li>Shoulders</li><li>Arms</li></bodyPartGroups>
+      <layers><li>Shell</li></layers>
+      <tags><li>MOC_Apparel</li></tags>
+    </apparel>
+  </ThingDef>
+
+</Defs>

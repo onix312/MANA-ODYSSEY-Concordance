@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- #20 Ideology Ritual: Induction Ceremony (lawful Concordance awakening!) -->
+  <RitualOutcomeEffectDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>MOC_RitualOutcome_Induction</defName>
+    <description>Depending on ceremony quality, attendees gain spell points, core legalization, or lawful awakening.</description>
+    <workerClass>ManaOdysseyConcordance.RitualOutcomeEffectWorker_Induction</workerClass>
+    <outcomeChances>
+      <li><label>Modest</label><chance>0.5</chance><positivityIndex>1</positivityIndex><description>Attendees gain calm insight and +1 spell point.</description></li>
+      <li><label>Radiant</label><chance>0.5</chance><positivityIndex>2</positivityIndex><description>Unawakened initiates safely awaken and mages gain +2 spell points.</description></li>
+    </outcomeChances>
+  </RitualOutcomeEffectDef>
+
+  <!-- #10 Concordance Grimoire (uses native AManaOdyssey CompGrimoire) -->
+  <ThingDef>
+    <defName>MOC_Grimoire_Concordance</defName>
+    <label>concordance grimoire</label>
+    <description>A gilded volume encoding a single Concordance or divergent spell. Reading teaches it immediately without spell points.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <selectable>true</selectable>
+    <alwaysHaulable>true</alwaysHaulable>
+    <altitudeLayer>Item</altitudeLayer>
+    <stackLimit>1</stackLimit>
+    <graphicData><texPath>Things/Item/MOC_Grimoire_Concordance</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MarketValue>480</MarketValue><Mass>0.5</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
+    <thingCategories><li>MO_Grimoires</li></thingCategories>
+    <comps>
+      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>Read Concordance grimoire</useLabel><useDuration>120</useDuration></li>
+      <li Class="CompProperties_UseEffect"><compClass>ManaOdyssey.Grimoires.CompGrimoire</compClass></li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+</Defs>

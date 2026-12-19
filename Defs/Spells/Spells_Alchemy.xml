@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_PurgeGas</defName>
+    <label>cleansing breeze</label>
+    <description>Disperses toxic smoke, rot stink, and chemical gases instantly.</description>
+    <affinity>Alchemy</affinity>
+    <path>Salve</path>
+    <tier>Novice</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li><fx>MO_Wood_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ClearGas"><radius>7</radius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_AcidVial</defName>
+    <label>corrosive flask</label>
+    <description>Hurls a bubbling green flask that weakens armor and staggers foes.</description>
+    <affinity>Alchemy</affinity>
+    <path>Reagent</path>
+    <tier>Novice</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li><fx>MO_Wood_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Burst"><radius>2.8</radius><damage>14</damage><armorPenetration>0.55</armorPenetration><damageDef>Burn</damageDef><stun>1</stun></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_SalveCloud</defName>
+    <label>mending salve mist</label>
+    <description>Sprays herbal essence that tends wounds and reduces blood loss.</description>
+    <affinity>Alchemy</affinity>
+    <path>Salve</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li><fx>MO_Wood_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Heal"><radius>4.5</radius><amount>18</amount><tend>true</tend><tendQuality>0.85</tendQuality><bloodLoss>0.25</bloodLoss></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_CropCatalyst</defName>
+    <label>growth catalyst</label>
+    <description>Accelerates crop maturity across an entire field.</description>
+    <affinity>Alchemy</affinity>
+    <path>Transmute</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li><fx>MO_Wood_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Grow"><radius>7</radius><days>2.5</days></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_PreserveSpoils</defName>
+    <label>amber preservative</label>
+    <description>Coats perishable food and organs against rotting.</description>
+    <affinity>Alchemy</affinity>
+    <path>Transmute</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>18</range>
+    <steps>
+      <li><fx>MO_Wood_Cast_Expert</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Preserve"><radius>6</radius><duration>3600</duration></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_StoneToSilver</defName>
+    <label>transmute silver</label>
+    <description>Converts nearby stone chunks into gleaming silver ore!</description>
+    <affinity>Alchemy</affinity>
+    <path>Transmute</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>18</range>
+    <steps>
+      <li><fx>MO_Wood_Cast_Saint</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_TransmuteSilver"><radius>5</radius><countPerChunk>30</countPerChunk></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_PanaceaVapors</defName>
+    <label>panacea mist</label>
+    <description>Bathes nearby colonists in restorative vapors, healing heavy wounds and refreshing mood.</description>
+    <affinity>Alchemy</affinity>
+    <path>Salve</path>
+    <tier>King</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Wood_Cast_King</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>75</mana>
+      <cooldown>18.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Heal"><at>Caster</at><radius>10</radius><amount>45</amount><tend>true</tend><tendQuality>1.0</tendQuality><bloodLoss>0.6</bloodLoss></li><li Class="ManaOdysseyConcordance.SpellEffect_LucidRefresh"><at>Caster</at><radius>10</radius><restGain>0.25</restGain><joyGain>0.25</joyGain></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_PhilosopherBounty</defName>
+    <label>philosopher's catalyst</label>
+    <description>Peak alchemy: transmutes chunks to silver, fully heals nearby allies, and clears every gas on site.</description>
+    <affinity>Alchemy</affinity>
+    <path>Transmute</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li><fx>MO_Wood_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>190</mana>
+      <cooldown>65.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_TransmuteSilver"><radius>12</radius><countPerChunk>55</countPerChunk></li><li Class="ManaOdyssey.SpellEffect_Heal"><at>Caster</at><radius>16</radius><amount>80</amount><tend>true</tend><tendQuality>1.2</tendQuality><bloodLoss>0.9</bloodLoss></li><li Class="ManaOdyssey.SpellEffect_ClearGas"><at>Caster</at><radius>18</radius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+</Defs>

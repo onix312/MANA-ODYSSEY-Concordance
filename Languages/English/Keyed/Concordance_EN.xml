@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MOC_Settings_Category>MANA ODYSSEY: Concordance</MOC_Settings_Category>
+  <MOC_Settings_GrimoireScroll>Enable Grimoire column scrolling</MOC_Settings_GrimoireScroll>
+  <MOC_Settings_GrimoireScroll_Desc>Allows smooth mouse-wheel scrolling across the three affinity columns when more than 7 schools exist.</MOC_Settings_GrimoireScroll_Desc>
+  <MOC_Settings_ContrabandHood>Contraband hood reduces Council heat</MOC_Settings_ContrabandHood>
+  <MOC_Settings_ContrabandHood_Desc>Wearing the Contraband Veil-Hood mitigates Magic Council notoriety gain from illicit acts.</MOC_Settings_ContrabandHood_Desc>
+  <MOC_Settings_LegalDiscount>Full spell-point bonus on legal awakening</MOC_Settings_LegalDiscount>
+  <MOC_Settings_LegalDiscount_Desc>Grants full bonus spell points when awakening colonists via lawful Concordance rites.</MOC_Settings_LegalDiscount_Desc>
+  <MOC_Settings_StarMult>Illegal notoriety multiplier: {0}x</MOC_Settings_StarMult>
+  <MOC_Settings_SedatePower>Non-lethal sedation potency: {0}x</MOC_Settings_SedatePower>
+  <MOC_Settings_HoodFactor>Contraband hood star multiplier: {0}</MOC_Settings_HoodFactor>
+  <MOC_Settings_AbyssalDebtDays>Shadow contract payment interval: {0} days</MOC_Settings_AbyssalDebtDays>
+  <MOC_Msg_LegalAwakened>{PAWN} has legally awakened as a mage ({AFF}) with +{PTS} spell points.</MOC_Msg_LegalAwakened>
+  <MOC_Msg_IllegalAwakened>{PAWN} forcibly awakened ({AFF}) outside Council law!</MOC_Msg_IllegalAwakened>
+  <MOC_Msg_CoreLegalized>{PAWN}'s mana core is now registered and legal with the Magic Council.</MOC_Msg_CoreLegalized>
+  <MOC_Msg_CaptureOrb>Capture orb released! Pacified {N} hostile target(s).</MOC_Msg_CaptureOrb>
+  <MOC_Msg_Restrained>{PAWN} has been non-lethally shackled and marked for capture.</MOC_Msg_Restrained>
+  <MOC_Msg_Evacuated>Teleported {N} downed/restrained pawn(s) to safety or prison beds.</MOC_Msg_Evacuated>
+  <MOC_Msg_DebtPaid>{PAWN} paid the Shadow Contract tribute in mana.</MOC_Msg_DebtPaid>
+  <MOC_Msg_DebtUnpaid>{PAWN} failed to pay the Shadow Contract tribute! Abyssal dread strikes.</MOC_Msg_DebtUnpaid>
+  <MOC_Msg_NoMageNearby>No colonist mage is standing within 10 cells.</MOC_Msg_NoMageNearby>
+  <MOC_Msg_CradleEmpty>Have a non-mage colonist lie in the Awakening Cradle first.</MOC_Msg_CradleEmpty>
+  <MOC_Msg_NeedCrystals>Requires {N} mana crystals in colony stockpiles.</MOC_Msg_NeedCrystals>
+  <MOC_Msg_CradleStarted>Lawful awakening ritual started for {PAWN}.</MOC_Msg_CradleStarted>
+  <MOC_Msg_NoCaptiveMage>Place a downed or captive mage within 6 cells of the Core Extractor.</MOC_Msg_NoCaptiveMage>
+  <MOC_Msg_CoreExtracted>Extracted {AFF} core shard from {VICTIM}! The Magic Council has taken notice.</MOC_Msg_CoreExtracted>
+  <MOC_Err_NoCore>This pawn cannot hold a mana core.</MOC_Err_NoCore>
+  <MOC_Err_NotMage>Only a mage can use this item.</MOC_Err_NotMage>
+  <MOC_Err_AlreadyLicensed>This mage's core is already legally registered.</MOC_Err_AlreadyLicensed>
+  <MOC_Err_AlreadyLicensedMage>Already an awakened mage.</MOC_Err_AlreadyLicensedMage>
+  <MOC_Council_LegalAwaken>Lawful awakening registered for {PAWN}</MOC_Council_LegalAwaken>
+  <MOC_Council_IllegalAwaken>Illegal awakening of {PAWN}</MOC_Council_IllegalAwaken>
+  <MOC_Council_Legalized>Core regularized for {PAWN}</MOC_Council_Legalized>
+  <MOC_Council_CoreExtracted>{PAWN} extracted a living core from {VICTIM}</MOC_Council_CoreExtracted>
+  <MOC_Council_VoidTether>{PAWN} ruptured a void tether ampoule</MOC_Council_VoidTether>
+  <MOC_Inspect_ShardEmpty>Empty core vessel</MOC_Inspect_ShardEmpty>
+  <MOC_Inspect_ShardAffinity>Stored affinity: {AFF} (from {VICTIM})</MOC_Inspect_ShardAffinity>
+  <MOC_Inspect_ManaBattery>Stored mana: {0} / {1}</MOC_Inspect_ManaBattery>
+  <MOC_Inspect_CradleIdle>Awakening cradle idle. Place a non-mage inside to begin.</MOC_Inspect_CradleIdle>
+  <MOC_Inspect_CradleActive>Awakening {PAWN}: {PCT}</MOC_Inspect_CradleActive>
+  <MOC_Gizmo_BatteryAbsorb>Absorb mana</MOC_Gizmo_BatteryAbsorb>
+  <MOC_Gizmo_BatteryAbsorb_Desc>Draw up to {0} mana into the nearest colonist mage.</MOC_Gizmo_BatteryAbsorb_Desc>
+  <MOC_Gizmo_BatteryStore>Store mana</MOC_Gizmo_BatteryStore>
+  <MOC_Gizmo_BatteryStore_Desc>Deposit up to {0} mana from the nearest colonist mage.</MOC_Gizmo_BatteryStore_Desc>
+  <MOC_Gizmo_CradleStart>Begin awakening</MOC_Gizmo_CradleStart>
+  <MOC_Gizmo_CradleStart_Desc>Consumes {0} mana crystals to safely and legally awaken the resting non-mage.</MOC_Gizmo_CradleStart_Desc>
+  <MOC_Gizmo_CradleCancel>Cancel ritual</MOC_Gizmo_CradleCancel>
+  <MOC_Gizmo_ExtractCore>Extract core (Illegal)</MOC_Gizmo_ExtractCore>
+  <MOC_Gizmo_ExtractCore_Desc>Rips the mana core from a nearby captive mage into a Stolen Core Shard (+{0} Council stars).</MOC_Gizmo_ExtractCore_Desc>
+  <MO_Affinity_Restraint>Restraint</MO_Affinity_Restraint>
+  <MO_Grimoire_Role_Restraint>non-lethal control &amp; capture</MO_Grimoire_Role_Restraint>
+  <MO_Grimoire_Line_Restraint>Jade rings of mercy: sedates, disarms, pacifies, and evacuates captives without spilling blood.</MO_Grimoire_Line_Restraint>
+  <MO_Affinity_Bastion>Bastion</MO_Affinity_Bastion>
+  <MO_Grimoire_Role_Bastion>fortifications, cover &amp; armor</MO_Grimoire_Role_Bastion>
+  <MO_Grimoire_Line_Bastion>Brass-bright bulwarks: raises cover mid-fight, mends turrets and walls, and anchors the line.</MO_Grimoire_Line_Bastion>
+  <MO_Affinity_Alchemy>Alchemy</MO_Affinity_Alchemy>
+  <MO_Grimoire_Role_Alchemy>flasks, healing mists &amp; transmutation</MO_Grimoire_Role_Alchemy>
+  <MO_Grimoire_Line_Alchemy>Emerald crucibles: purges toxins, accelerates crops, brews battle salves, and turns stone to silver.</MO_Grimoire_Line_Alchemy>
+  <MO_Affinity_Gravity>Gravity</MO_Affinity_Gravity>
+  <MO_Grimoire_Role_Gravity>vortexes, pinning &amp; levitation</MO_Grimoire_Role_Gravity>
+  <MO_Grimoire_Line_Gravity>Indigo wells: pulls scattered squads together, pins snipers, and levitates threats helplessly.</MO_Grimoire_Line_Gravity>
+  <MO_Affinity_Mirage>Mirage</MO_Affinity_Mirage>
+  <MO_Grimoire_Role_Mirage>decoys, swaps &amp; invisibility</MO_Grimoire_Role_Mirage>
+  <MO_Grimoire_Line_Mirage>Opalescent veils: blinds assailants, conjures distracting decoys, swaps positions, and hides squads.</MO_Grimoire_Line_Mirage>
+  <MO_Affinity_Runes>Runes</MO_Affinity_Runes>
+  <MO_Grimoire_Role_Runes>traps, buffs &amp; chain detonation</MO_Grimoire_Role_Runes>
+  <MO_Grimoire_Line_Runes>Amber glyphs: traps corridors, empowers weapons, drains casters, and detonates entire arrays at once.</MO_Grimoire_Line_Runes>
+  <MO_Affinity_Tether>Tether</MO_Affinity_Tether>
+  <MO_Grimoire_Role_Tether>lifelinks, mana transfer &amp; rescue</MO_Grimoire_Role_Tether>
+  <MO_Grimoire_Line_Tether>Cyan threads: shares damage safely, pumps mana to allies, rescues downed friends, and drains foes.</MO_Grimoire_Line_Tether>
+  <MO_Affinity_Dream>Dream</MO_Affinity_Dream>
+  <MO_Grimoire_Role_Dream>slumber, rest &amp; lucid mind</MO_Grimoire_Role_Dream>
+  <MO_Grimoire_Line_Dream>Primordial twilight: replaces fatigue with sunlit bliss and folds entire raids into painless sleep.</MO_Grimoire_Line_Dream>
+  <MO_Affinity_Oath>Oath</MO_Affinity_Oath>
+  <MO_Grimoire_Role_Oath>mercy law, leadership &amp; legal awakening</MO_Grimoire_Role_Oath>
+  <MO_Grimoire_Line_Oath>Ivory-gold law: turns blows non-lethal, silences rulebreakers, and legally awakens worthy apprentices.</MO_Grimoire_Line_Oath>
+  <MO_Affinity_Rift>Rift</MO_Affinity_Rift>
+  <MO_Grimoire_Role_Rift>space tears, siphons &amp; banishment</MO_Grimoire_Role_Rift>
+  <MO_Grimoire_Line_Rift>Crimson seams in reality: pocket-gathers loot, phases threats out of combat, and tears armor aside.</MO_Grimoire_Line_Rift>
+  <MOC_Msg_Surrendered>{PAWN} laid down arms and surrendered alive! (Resolve: {RES}%)</MOC_Msg_Surrendered>
+  <MOC_Msg_ResolveRead>{PAWN} Resolve: {RES}% | Armed: {WPN} | Faction Word Rep: {REP}</MOC_Msg_ResolveRead>
+  <MOC_Msg_JointSolo>{PAWN} tethered solo — bring a second colonist within 6 cells for Joint Capture.</MOC_Msg_JointSolo>
+  <MOC_Msg_SafeExit>{PAWN} accepted safe exit! Word Reputation with {FACTION} increased.</MOC_Msg_SafeExit>
+  <MOC_Msg_GuildAwakened>{PAWN} completed Guild apprenticeship and is now registered (0 Council stars).</MOC_Msg_GuildAwakened>
+  <MOC_Msg_BloodFocusUsed>{PAWN} survived the forbidden Blood Focus rite ({AFF})! 3 days of heavy recoil.</MOC_Msg_BloodFocusUsed>
+  <MOC_Msg_RecoilEased>{PAWN}'s Awakening Recoil shortened by 1 day.</MOC_Msg_RecoilEased>
+  <MOC_Msg_PanelTriggered>Wall panel pulsed {0} authorised contour node(s).</MOC_Msg_PanelTriggered>
+  <MOC_Msg_NoPrisoner>No prisoner found on this map to parole.</MOC_Msg_NoPrisoner>
+  <MOC_Msg_PrisonerParoled>{PAWN} was paroled alive! Word Reputation with {FACTION} rose.</MOC_Msg_PrisonerParoled>
+  <MOC_Err_NoRecoil>Pawn is not suffering from Awakening Recoil.</MOC_Err_NoRecoil>
+  <MOC_Council_BloodFocus>{PAWN} performed a forbidden blood-focus rite</MOC_Council_BloodFocus>
+  <MOC_Gizmo_CycleFilter>Filter: {0}</MOC_Gizmo_CycleFilter>
+  <MOC_Gizmo_CycleFilter_Desc>Switch which pawns trigger this Rune Contour Node.</MOC_Gizmo_CycleFilter_Desc>
+  <MOC_Gizmo_PulseNode>Manual pulse</MOC_Gizmo_PulseNode>
+  <MOC_Gizmo_PulseNode_Desc>Trigger this Rune Contour Node immediately.</MOC_Gizmo_PulseNode_Desc>
+  <MOC_Gizmo_WallPanelFire>Trigger authorised runes</MOC_Gizmo_WallPanelFire>
+  <MOC_Gizmo_WallPanelFire_Desc>Non-mages can activate every contour node inside radius.</MOC_Gizmo_WallPanelFire_Desc>
+  <MOC_Gizmo_RotateMirror>Rotate: {0}°</MOC_Gizmo_RotateMirror>
+  <MOC_Gizmo_MirrorMode>Mode: {0}</MOC_Gizmo_MirrorMode>
+  <MOC_Gizmo_ParoleCaptive>Parole captive (+Rep)</MOC_Gizmo_ParoleCaptive>
+  <MOC_Gizmo_ParoleCaptive_Desc>Release the nearest prisoner safely to improve faction Word Reputation.</MOC_Gizmo_ParoleCaptive_Desc>
+  <MOC_Gizmo_ConvertBioferrite>Bioferrite -&gt; Crystal</MOC_Gizmo_ConvertBioferrite>
+  <MOC_Gizmo_ConvertBioferrite_Desc>Converts 5 Bioferrite into 1 pure Mana Crystal.</MOC_Gizmo_ConvertBioferrite_Desc>
+  <MOC_Tab_Title>MANA ODYSSEY: Concordance Registry</MOC_Tab_Title>
+  <MOC_Tab_Summary>Active contour nodes: {0}  |  Mirror facets: {1}  |  Council notoriety: {2} stars</MOC_Tab_Summary>
+  <MOC_Tab_MagesHeader>Colony Mages</MOC_Tab_MagesHeader>
+  <MOC_Tab_FactionsHeader>Faction Word Reputation (Surrender Trust)</MOC_Tab_FactionsHeader>
+  <MOC_Tab_Licensed>Licensed</MOC_Tab_Licensed>
+  <MOC_Tab_Illegal>Unregistered / Illegal</MOC_Tab_Illegal>
+  <MOC_Tab_Unregistered>Awakened</MOC_Tab_Unregistered>
+  <MOC_Tab_Recoil>RECOIL</MOC_Tab_Recoil>
+  <MOC_Tab_Debt>ABYSS DEBT</MOC_Tab_Debt>
+  <MOC_Tab_Oath>ACTIVE OATH</MOC_Tab_Oath>
+  <MOC_Tab_Jump>Select</MOC_Tab_Jump>
+  <MOC_Inspect_Resolve>Resolve: {0}%</MOC_Inspect_Resolve>
+  <MOC_Council_AcademyGift>Academy envoy commendation</MOC_Council_AcademyGift>
+  <MOC_Gizmo_RecycleAmpoules>Recycle 3 Ampoules -&gt; Crystal</MOC_Gizmo_RecycleAmpoules>
+  <MOC_Gizmo_RecycleAmpoules_Desc>Purifies 3 Empty Ampoules into 1 pure Mana Crystal.</MOC_Gizmo_RecycleAmpoules_Desc>
+  <MO_Affinity_Magnetism>Magnetism</MO_Affinity_Magnetism>
+  <MO_Grimoire_Role_Magnetism>disarms, rails &amp; mech arcs</MO_Grimoire_Role_Magnetism>
+  <MO_Grimoire_Line_Magnetism>Cobalt poles: rips metal rifles from raiders, launches rail bursts, and repairs friendly mechs.</MO_Grimoire_Line_Magnetism>
+  <MO_Affinity_Weather>Weather</MO_Affinity_Weather>
+  <MO_Grimoire_Role_Weather>rain, tailwinds &amp; tempests</MO_Grimoire_Role_Weather>
+  <MO_Grimoire_Line_Weather>Cerulean skies: extinguishes infernos, sweeps toxic smog, ripens fields, and speeds marching squads.</MO_Grimoire_Line_Weather>
+  <MO_Affinity_Chronicle>Chronicle</MO_Affinity_Chronicle>
+  <MO_Grimoire_Role_Chronicle>training, tactics &amp; heritage</MO_Grimoire_Role_Chronicle>
+  <MO_Grimoire_Line_Chronicle>Parchment gold: transfers combat insight, speeds learning and crafting, and eases heavy memories.</MO_Grimoire_Line_Chronicle>
+  <MO_Affinity_Beastcraft>Beastcraft</MO_Affinity_Beastcraft>
+  <MO_Grimoire_Role_Beastcraft>beasts, herds &amp; healing</MO_Grimoire_Role_Beastcraft>
+  <MO_Grimoire_Line_Beastcraft>Moss green bonds: calms manhunters, mends pets, accelerates pastures, and protects herds.</MO_Grimoire_Line_Beastcraft>
+  <MO_Affinity_Astral>Astral</MO_Affinity_Astral>
+  <MO_Grimoire_Role_Astral>vacuum shields &amp; starlight (Odyssey)</MO_Grimoire_Role_Astral>
+  <MO_Grimoire_Line_Astral>Starlit indigo: shields expeditions from cold/vacuum, blinks across distances, and guides landing zones.</MO_Grimoire_Line_Astral>
+  <MO_Affinity_Sanctum>Sanctum</MO_Affinity_Sanctum>
+  <MO_Grimoire_Role_Sanctum>consecration &amp; anti-anomaly wards</MO_Grimoire_Role_Sanctum>
+  <MO_Grimoire_Line_Sanctum>Gilded temples: cleanses filth, calms dread, shields minds from Anomaly horrors, and upholds peace.</MO_Grimoire_Line_Sanctum>
+  <MOC_Msg_NeedAmpoules>Need 3 Empty Ampoules on the map to recycle into a Mana Crystal.</MOC_Msg_NeedAmpoules>
+  <MO_Affinity_Warden>Iron Warden</MO_Affinity_Warden>
+  <MO_Affinity_Diplomat>Silver Envoy</MO_Affinity_Diplomat>
+  <MO_Affinity_Escort>Bastion Escort</MO_Affinity_Escort>
+  <MO_Affinity_Citadel>Living Citadel</MO_Affinity_Citadel>
+  <MO_Affinity_Breacher>Siege Breaker</MO_Affinity_Breacher>
+  <MO_Affinity_AegisWard>Iron Aegis</MO_Affinity_AegisWard>
+  <MO_Affinity_Venom>Viper Venom</MO_Affinity_Venom>
+  <MO_Affinity_Apothecary>Royal Apothecary</MO_Affinity_Apothecary>
+  <MO_Affinity_Glassblower>Volatile Flask</MO_Affinity_Glassblower>
+  <MO_Affinity_Singularity>Black Well</MO_Affinity_Singularity>
+  <MO_Affinity_Weightless>Zero Drift</MO_Affinity_Weightless>
+  <MO_Affinity_Press>Iron Press</MO_Affinity_Press>
+  <MO_Affinity_Prism>Twin Prism</MO_Affinity_Prism>
+  <MO_Affinity_ShadeStep>Silent Shade</MO_Affinity_ShadeStep>
+  <MO_Affinity_Helios>Solar Guide</MO_Affinity_Helios>
+  <MO_Affinity_PyroGlyph>Pyro Glyph</MO_Affinity_PyroGlyph>
+  <MO_Affinity_EngineerRune>Bolt Engineer</MO_Affinity_EngineerRune>
+  <MO_Affinity_MendRune>Healer Glyph</MO_Affinity_MendRune>
+  <MO_Affinity_BloodCord>Crimson Cord</MO_Affinity_BloodCord>
+  <MO_Affinity_ManaStream>Azure Stream</MO_Affinity_ManaStream>
+  <MO_Affinity_SoulStitch>Soul Stitch</MO_Affinity_SoulStitch>
+  <MO_Affinity_NightTerror>Waking Dread</MO_Affinity_NightTerror>
+  <MO_Affinity_Lucid>Lucid Veil</MO_Affinity_Lucid>
+  <MO_Affinity_Lullaby>Quiet Lullaby</MO_Affinity_Lullaby>
+  <MO_Affinity_InquisitorOath>Sworn Verdict</MO_Affinity_InquisitorOath>
+  <MO_Affinity_MercyOath>Merciful Vow</MO_Affinity_MercyOath>
+  <MO_Affinity_CharterOath>Royal Charter</MO_Affinity_CharterOath>
+  <MO_Affinity_VoidTear>Void Tear</MO_Affinity_VoidTear>
+  <MO_Affinity_Pocket>Amber Pocket</MO_Affinity_Pocket>
+  <MO_Affinity_Doorway>Twin Gate</MO_Affinity_Doorway>
+  <MO_Affinity_Railgun>Cobalt Rail</MO_Affinity_Railgun>
+  <MO_Affinity_EmpStorm>Emp Hunter</MO_Affinity_EmpStorm>
+  <MO_Affinity_ForgeMag>Ferric Smith</MO_Affinity_ForgeMag>
+  <MO_Affinity_Blizzard>White Squall</MO_Affinity_Blizzard>
+  <MO_Affinity_Monsoon>Rich Monsoon</MO_Affinity_Monsoon>
+  <MO_Affinity_Cyclone>Iron Cyclone</MO_Affinity_Cyclone>
+  <MO_Affinity_Archivist>Grand Archivist</MO_Affinity_Archivist>
+  <MO_Affinity_Strategist>War Chronicler</MO_Affinity_Strategist>
+  <MO_Affinity_Confessor>Soft Confessor</MO_Affinity_Confessor>
+  <MO_Affinity_AlphaPack>Alpha Caller</MO_Affinity_AlphaPack>
+  <MO_Affinity_Shepherd>Lush Shepherd</MO_Affinity_Shepherd>
+  <MO_Affinity_Whisperer>Wild Whisperer</MO_Affinity_Whisperer>
+  <MO_Affinity_Pulsar>Blue Pulsar</MO_Affinity_Pulsar>
+  <MO_Affinity_Nebula>Soft Nebula</MO_Affinity_Nebula>
+  <MO_Affinity_Sail>Solar Sail</MO_Affinity_Sail>
+  <MO_Affinity_InquisitionLight>Gilded Purge</MO_Affinity_InquisitionLight>
+  <MO_Affinity_Monastery>Quiet Cloister</MO_Affinity_Monastery>
+  <MO_Affinity_Exorcist>Void Exorcist</MO_Affinity_Exorcist>
+  <MOC_Settings_SmartMagicAI>Autonomous Magic AI</MOC_Settings_SmartMagicAI>
+  <MOC_Settings_SmartMagicAI_Desc>Mages extinguish fires, clear gas, heal allies, disarm shooters, and honor Capture marks.</MOC_Settings_SmartMagicAI_Desc>
+  <MOC_Settings_SmartGeneralAI>Autonomous General Survival AI</MOC_Settings_SmartGeneralAI>
+  <MOC_Settings_SmartGeneralAI_Desc>All colonists flee gas/fire, beat adjacent flames, retreat when hurt, rescue downed allies, self-tend &amp; rest.</MOC_Settings_SmartGeneralAI_Desc>
+  <MOC_Settings_AutoNightWatch>Night Watch Patrol</MOC_Settings_AutoNightWatch>
+  <MOC_Settings_AutoNightWatch_Desc>Balanced-preset pawns patrol near True-Sight lanterns at night.</MOC_Settings_AutoNightWatch_Desc>
+  <MOC_Settings_ResolveBars>Overhead Resolve Bars</MOC_Settings_ResolveBars>
+  <MOC_Settings_ResolveBars_Desc>Draws subtle Resolve % bars above live hostile humanlike enemies.</MOC_Settings_ResolveBars_Desc>
+  <MOC_Settings_Combos>Cross-School Combo Reactions</MOC_Settings_Combos>
+  <MOC_Settings_Combos_Desc>Enables 8 elemental/school combos and discovery tracking.</MOC_Settings_Combos_Desc>
+  <MOC_Settings_Corruption>Ground Mana Corruption</MOC_Settings_Corruption>
+  <MOC_Settings_Corruption_Desc>Forbidden rituals darken soil until cleansed by Sanctum/Alchemy.</MOC_Settings_Corruption_Desc>
+  <MOC_Settings_Sandbox>Enable Sandbox Tab (Testing)</MOC_Settings_Sandbox>
+  <MOC_Settings_Sandbox_Desc>Shows a testing tab inside the Concordance window (off by default).</MOC_Settings_Sandbox_Desc>
+  <MOC_Settings_RecoilMult>Awakening recoil severity: x{0}</MOC_Settings_RecoilMult>
+  <MOC_Settings_DivergentMult>Divergent affinity chance: x{0}</MOC_Settings_DivergentMult>
+  <MOC_Settings_EventMult>Concordance event frequency: x{0}</MOC_Settings_EventMult>
+  <MOC_Msg_ComboUnlocked>Combo unlocked: {0}!</MOC_Msg_ComboUnlocked>
+  <MOC_Msg_LivingStaffLevel>{0} awakened deeper power ({1} casts)!</MOC_Msg_LivingStaffLevel>
+  <MOC_Msg_CurseBroken>{0} broke a conditional curse!</MOC_Msg_CurseBroken>
+  <MOC_Msg_LeaderShock>Raid leader downed! Enemy Resolve collapses!</MOC_Msg_LeaderShock>
+  <MOC_Msg_NoEcho>No battle echo lingers here.</MOC_Msg_NoEcho>
+  <MOC_Msg_LightningCrystal>Lightning rod condensed a Mana Crystal!</MOC_Msg_LightningCrystal>
+  <MOC_Msg_NeedWeaponNear>Place a spare weapon within 5 cells.</MOC_Msg_NeedWeaponNear>
+  <MOC_Msg_NeedCrystals2>Requires 2 Mana Crystals on the map.</MOC_Msg_NeedCrystals2>
+  <MOC_Msg_AgentExposed>{0} exposed as a Council double agent!</MOC_Msg_AgentExposed>
+  <MOC_Gizmo_RecycleMagic>Recycle Weapon -&gt; Crystal</MOC_Gizmo_RecycleMagic>
+  <MOC_Gizmo_RecycleMagic_Desc>Converts a spare weapon within 5 cells into 1 Mana Crystal.</MOC_Gizmo_RecycleMagic_Desc>
+  <MOC_Gizmo_CopyScroll>Copy Spell Scroll (2 Crystals)</MOC_Gizmo_CopyScroll>
+  <MOC_Gizmo_CopyScroll_Desc>Transcribes a single-use spell scroll.</MOC_Gizmo_CopyScroll_Desc>
+  <MOC_Gizmo_PortalRally>Rally Downed Allies</MOC_Gizmo_PortalRally>
+  <MOC_Gizmo_PortalRally_Desc>Teleports downed colonists directly to this beacon.</MOC_Gizmo_PortalRally_Desc>
+  <MOC_Neg_Title>Negotiate / Trial: {0}</MOC_Neg_Title>
+  <MOC_Neg_Release>Honest Release (+Word Rep, +House Rep)</MOC_Neg_Release>
+  <MOC_Neg_Ransom>Accept Ransom (Silver drop)</MOC_Neg_Ransom>
+  <MOC_Neg_CouncilHandover>Turn in to Council (-0.6 Stars, +450 Silver)</MOC_Neg_CouncilHandover>
+  <MOC_Neg_Parole>Colony Probation (Join w/ Parole Collar)</MOC_Neg_Parole>
+  <MOC_Neg_Persuade>Word Persuasion (Lower Resistance)</MOC_Neg_Persuade>
+  <MOC_Neg_ResistanceDrop>{0}'s resistance dropped by {1}.</MOC_Neg_ResistanceDrop>
+  <MOC_Msg_CeremonyDone>Induction Ceremony concluded ({0} quality)!</MOC_Msg_CeremonyDone>
+  <MOC_Site_ExpeditionLabel>Concordance Expedition Cache</MOC_Site_ExpeditionLabel>
+  <MOC_Msg_PrisonerRedeemed>{0} earned full redemption through labor and joined freely!</MOC_Msg_PrisonerRedeemed>
+  <MOC_Msg_Graduated>{0} graduated from the Concordance Academy (+2 spell pts, licensed)!</MOC_Msg_Graduated>
+  <MOC_Msg_MonolithFound>Ancient Concordance Monolith deciphered ({0}/7)!</MOC_Msg_MonolithFound>
+  <MO_Affinity_Steam>Steam</MO_Affinity_Steam>
+  <MO_Grimoire_Role_Steam>pressure, warm mist &amp; pushes</MO_Grimoire_Role_Steam>
+  <MO_Grimoire_Line_Steam>Warm iron mist: blinds corridors, warms winter halls, and pushes incoming squads back with pressure.</MO_Grimoire_Line_Steam>
+  <MO_Affinity_Ink>Ink</MO_Affinity_Ink>
+  <MO_Grimoire_Role_Ink>seals, tattoos &amp; quick scrolls</MO_Grimoire_Role_Ink>
+  <MO_Grimoire_Line_Ink>Calligraphic ink: inscribes lasting warding tattoos, seals contracts, and teaches allies swiftly.</MO_Grimoire_Line_Ink>
+  <MO_Affinity_Geyser>White Geyser</MO_Affinity_Geyser>
+  <MO_Affinity_Sauna>Warm Sauna</MO_Affinity_Sauna>
+  <MO_Affinity_Piston>Iron Piston</MO_Affinity_Piston>
+  <MO_Affinity_Scrollsmith>Scrollsmith</MO_Affinity_Scrollsmith>
+  <MO_Affinity_Tattooist>Sigil Inker</MO_Affinity_Tattooist>
+  <MO_Affinity_CovenantInk>Golden Ink</MO_Affinity_CovenantInk>
+  <MOC_Msg_TitleEarned>{0} earned the title: {1}!</MOC_Msg_TitleEarned>
+  <MOC_Msg_QuietAlarmOn>Quiet Alarm ON — children and non-combatants heading to the safe hall.</MOC_Msg_QuietAlarmOn>
+  <MOC_Msg_QuietAlarmOff>Quiet Alarm cleared.</MOC_Msg_QuietAlarmOff>
+  <MOC_Msg_RepairedDefenses>Restored {0} defense nodes and mirrors!</MOC_Msg_RepairedDefenses>
+  <MOC_Msg_LeaderElected>{0} elected as Head of Concordance!</MOC_Msg_LeaderElected>
+  <MOC_Msg_AmnestyCooldown>Amnesty Day can only be held once every 30 days.</MOC_Msg_AmnestyCooldown>
+  <MOC_Msg_AmnestyDone>Amnesty Day held — trust soared, heat eased, prisoners advanced!</MOC_Msg_AmnestyDone>
+  <MOC_Msg_ReprieveUsed>{0} halted severe bleeding with the Reprieve Watch!</MOC_Msg_ReprieveUsed>
+</LanguageData>

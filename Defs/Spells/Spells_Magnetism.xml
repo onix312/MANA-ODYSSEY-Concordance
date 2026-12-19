@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Magnetism_YankArms</defName>
+    <label>magnetic yank</label>
+    <description>Rips metallic weapons out of hostile hands in a cobalt pulse.</description>
+    <affinity>Magnetism</affinity>
+    <path>Attract</path>
+    <tier>Novice</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li><fx>MO_Metal_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Lightning_ChainLightning_Jump</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_MagnetDisarmPull"><radius>3.5</radius><disarmOnly>true</disarmOnly></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Magnetism_CoilWard</defName>
+    <label>induction ward</label>
+    <description>Wraps an ally in magnetic deflection plating.</description>
+    <affinity>Magnetism</affinity>
+    <path>Shield</path>
+    <tier>Novice</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li><fx>MO_Metal_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Lightning_ChainLightning_Jump</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Allies</who>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Hediff"><hediff>MOC_SwornShield</hediff><duration>45</duration></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Magnetism_EmpArc</defName>
+    <label>rail stun pulse</label>
+    <description>Disarms foes and blasts nearby mechanoids with EMP shock.</description>
+    <affinity>Magnetism</affinity>
+    <path>Rail</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Metal_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Lightning_ChainLightning_Jump</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_MagnetDisarmPull"><radius>4.5</radius><dmg>22</dmg></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Magnetism_MechPatch</defName>
+    <label>ferric mend</label>
+    <description>Repairs steel turrets, walls, and friendly mechanoids.</description>
+    <affinity>Magnetism</affinity>
+    <path>Shield</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li><fx>MO_Metal_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Lightning_ChainLightning_Jump</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Repair"><radius>5</radius><amount>220</amount><buildings>true</buildings><mechs>true</mechs></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Magnetism_PolarityPull</defName>
+    <label>polar vortex</label>
+    <description>Yanks enemies inward while stripping their firearms.</description>
+    <affinity>Magnetism</affinity>
+    <path>Attract</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Metal_Cast_Expert</fx><id>cast</id></li>
+      <li><fx>MO_Lightning_ChainLightning_Jump</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_GravityPull"><radius>7</radius><strength>5</strength><stunSeconds>1.5</stunSeconds></li><li Class="ManaOdysseyConcordance.SpellEffect_MagnetDisarmPull"><radius>7</radius><disarmOnly>true</disarmOnly></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Magnetism_RailLance</defName>
+    <label>railgun lance</label>
+    <description>High-velocity metallic strike piercing heavy armor.</description>
+    <affinity>Magnetism</affinity>
+    <path>Rail</path>
+    <tier>Saint</tier>
+    <target>Pawn</target>
+    <range>30</range>
+    <steps>
+      <li><fx>MO_Metal_Cast_Saint</fx><id>cast</id></li>
+      <li><fx>MO_Lightning_ChainLightning_Jump</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Enemies</who>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Strike"><damage>34</damage><damageDef>Cut</damageDef><armorPenetration>0.9</armorPenetration><stun>1.6</stun></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Magnetism_StormCage</defName>
+    <label>faraday cage</label>
+    <description>Raises an intercepting dome while disabling hostile gear inside.</description>
+    <affinity>Magnetism</affinity>
+    <path>Shield</path>
+    <tier>King</tier>
+    <target>Cell</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Metal_Cast_King</fx><id>cast</id></li>
+      <li><fx>MO_Lightning_ChainLightning_Jump</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>75</mana>
+      <cooldown>18.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Dome"><thing>MO_ManaDome</thing><radius>7.5</radius><duration>35</duration></li><li Class="ManaOdysseyConcordance.SpellEffect_MagnetDisarmPull"><radius>8</radius><dmg>28</dmg></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Magnetism_ApexMagnetar</defName>
+    <label>magnetar surge</label>
+    <description>Massive cobalt field: disarms an entire raid, EMP-stuns mechs, and shields colonists.</description>
+    <affinity>Magnetism</affinity>
+    <path>Rail</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Metal_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Lightning_ChainLightning_Jump</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>190</mana>
+      <cooldown>65.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_MagnetDisarmPull"><at>Caster</at><radius>18</radius><dmg>45</dmg></li><li Class="ManaOdyssey.SpellEffect_Hediff"><at>Caster</at><hediff>MOC_SwornShield</hediff><duration>70</duration><radius>18</radius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+</Defs>

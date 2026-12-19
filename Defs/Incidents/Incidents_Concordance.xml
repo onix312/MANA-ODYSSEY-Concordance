@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <IncidentDef>
+    <defName>MOC_Incident_BlackMarketCaravan</defName>
+    <label>arcane black-market drop</label>
+    <category>Misc</category>
+    <targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_BlackMarketCaravan</workerClass>
+    <letterLabel>Black-Market Arcane Smugglers</letterLabel>
+    <letterText>An anonymous shadow courier has dropped contraband awakening reagents near your colony. Using them risks Magic Council notoriety and Awakening Recoil.</letterText>
+    <letterDef>NeutralEvent</letterDef>
+    <baseChance>1.4</baseChance>
+    <minRefireDays>14</minRefireDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_AcademyDelegation</defName>
+    <label>academy concordance envoy</label>
+    <category>Misc</category>
+    <targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_AcademyDelegation</workerClass>
+    <letterLabel>Concordance Academy Gift</letterLabel>
+    <letterText>An Academy envoy applauds your colony's orderly magic studies, delivering lawful charters, guild packets, and soothing Council scrutiny slightly.</letterText>
+    <letterDef>PositiveEvent</letterDef>
+    <baseChance>1.3</baseChance>
+    <minRefireDays>18</minRefireDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_FugitiveMage</defName>
+    <label>fugitive mage seeking refuge</label>
+    <category>Misc</category>
+    <targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_FugitiveMage</workerClass>
+    <letterLabel>Fugitive Mage Joined</letterLabel>
+    <letterText>An unregistered mage fleeing the Magic Council has joined your settlement. Regularize them quickly with a Council Charter or risk higher scrutiny!</letterText>
+    <letterDef>NeutralEvent</letterDef>
+    <baseChance>0.9</baseChance>
+    <minRefireDays>25</minRefireDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_RiftSurge</defName>
+    <label>rift crystal surge</label>
+    <category>Misc</category>
+    <targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_RiftSurge</workerClass>
+    <letterLabel>Rift Crystal Surge</letterLabel>
+    <letterText>A harmless spatial ripple has rained pure mana crystals and rare dream shards across your colony.</letterText>
+    <letterDef>PositiveEvent</letterDef>
+    <baseChance>1.5</baseChance>
+    <minRefireDays>15</minRefireDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_CouncilInspector</defName>
+    <label>magic council inspector warning</label>
+    <category>Misc</category>
+    <targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_CouncilInspector</workerClass>
+    <letterLabel>Council Inspector Notice</letterLabel>
+    <letterText>A Magic Council observer noted your settlement's unregistered mana activity. Consider legalizing cores via Harmony Focus or Council Charters.</letterText>
+    <letterDef>NegativeEvent</letterDef>
+    <baseChance>1.0</baseChance>
+    <minRefireDays>20</minRefireDays>
+  </IncidentDef>
+
+</Defs>

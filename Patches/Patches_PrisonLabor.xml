@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- #23 Native compatibility patch for Prison Labor (avius.prisonlabor) -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Prison Labor</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <!-- Capture-marked & Parole prisoners stay calm, work faster, and resist rioting -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/HediffDef[defName="MOC_ParoleCollar"]/stages/li/statOffsets</xpath>
+          <value>
+            <WorkSpeedGlobal>0.12</WorkSpeedGlobal>
+            <MentalBreakThreshold>-0.10</MentalBreakThreshold>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/HediffDef[defName="MOC_CaptureMark"]/stages/li/statOffsets</xpath>
+          <value>
+            <WorkSpeedGlobal>0.08</WorkSpeedGlobal>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

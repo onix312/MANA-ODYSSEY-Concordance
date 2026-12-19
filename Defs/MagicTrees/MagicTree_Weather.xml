@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Weather</defName>
+    <affinity>Weather</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Gale</li>
+      <li>Harvest</li>
+      <li>Stormfront</li>
+    </nav>
+    <nodes>
+      <li><id>rainsquall</id><spell>MOC_Spell_Weather_RainSquall</spell><pos>0,-240</pos></li>
+      <li><id>tailwind</id><spell>MOC_Spell_Weather_Tailwind</spell><pos>-320,-240</pos></li>
+      <li><id>p_clearskies</id><passive>Small</passive><path>Gale</path><pos>-320,-610</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
+      <li><id>clearskies</id><spell>MOC_Spell_Weather_ClearSkies</spell><pos>-320,-840</pos></li>
+      <li><id>p_fertilerain</id><passive>Small</passive><path>Harvest</path><pos>0,-610</pos><effects><li><stat>Area</stat><value>12</value></li></effects></li>
+      <li><id>fertilerain</id><spell>MOC_Spell_Weather_FertileRain</spell><pos>0,-840</pos></li>
+      <li><id>galestun</id><spell>MOC_Spell_Weather_GaleStun</spell><pos>320,-1420</pos></li>
+      <li><id>p_hurricanewall</id><passive>Notable</passive><label>gale focus</label><path>Gale</path><pos>-320,-1750</pos><effects><li><stat>Knockback</stat><value>18</value></li></effects></li>
+      <li><id>hurricanewall</id><spell>MOC_Spell_Weather_HurricaneWall</spell><pos>-320,-1980</pos></li>
+      <li><id>p_lightningchain</id><passive>Notable</passive><label>stormfront focus</label><path>Stormfront</path><pos>320,-2310</pos><effects><li><stat>Count</stat><value>1</value></li></effects></li>
+      <li><id>lightningchain</id><spell>MOC_Spell_Weather_LightningChain</spell><pos>320,-2540</pos></li>
+      <li><id>p_sovereigntempest</id><passive>Small</passive><path>Stormfront</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>22</value></li></effects></li>
+      <li><id>sovereigntempest</id><spell>MOC_Spell_Weather_SovereignTempest</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>weather concordance</label><path>Harvest</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+    </nodes>
+    <links>
+      <li>core rainsquall</li>
+      <li>core tailwind</li>
+      <li>tailwind p_clearskies</li>
+      <li>p_clearskies clearskies</li>
+      <li>rainsquall p_fertilerain</li>
+      <li>p_fertilerain fertilerain</li>
+      <li>core galestun</li>
+      <li>clearskies p_hurricanewall</li>
+      <li>p_hurricanewall hurricanewall</li>
+      <li>galestun p_lightningchain</li>
+      <li>p_lightningchain lightningchain</li>
+      <li>lightningchain p_sovereigntempest</li>
+      <li>p_sovereigntempest sovereigntempest</li>
+      <li>hurricanewall ks_mastery</li>
+      <li>fertilerain ks_mastery</li>
+      <li>ks_mastery sovereigntempest</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

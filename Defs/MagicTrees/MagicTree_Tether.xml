@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Tether</defName>
+    <affinity>Tether</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Link</li>
+      <li>Conduit</li>
+      <li>Loom</li>
+    </nav>
+    <nodes>
+      <li><id>managift</id><spell>MOC_Spell_Tether_ManaGift</spell><pos>0,-240</pos></li>
+      <li><id>lifelink</id><spell>MOC_Spell_Tether_Lifelink</spell><pos>-320,-240</pos></li>
+      <li><id>p_siphonthread</id><passive>Small</passive><path>Conduit</path><pos>0,-610</pos><effects><li><stat>Range</stat><value>10</value></li></effects></li>
+      <li><id>siphonthread</id><spell>MOC_Spell_Tether_SiphonThread</spell><pos>0,-840</pos></li>
+      <li><id>rescuereel</id><spell>MOC_Spell_Tether_RescueReel</spell><pos>320,-1420</pos></li>
+      <li><id>p_harmonicchain</id><passive>Notable</passive><label>link focus</label><path>Link</path><pos>-320,-1750</pos><effects><li><stat>Count</stat><value>1</value></li></effects></li>
+      <li><id>harmonicchain</id><spell>MOC_Spell_Tether_HarmonicChain</spell><pos>-320,-1980</pos></li>
+      <li><id>p_squadconduit</id><passive>Notable</passive><label>conduit focus</label><path>Conduit</path><pos>0,-2310</pos><effects><li><stat>Regen</stat><value>15</value></li></effects></li>
+      <li><id>squadconduit</id><spell>MOC_Spell_Tether_SquadConduit</spell><pos>0,-2540</pos></li>
+      <li><id>p_aegisweb</id><passive>Small</passive><path>Loom</path><pos>320,-2870</pos><effects><li><stat>Duration</stat><value>20</value></li></effects></li>
+      <li><id>aegisweb</id><spell>MOC_Spell_Tether_AegisWeb</spell><pos>320,-3100</pos></li>
+      <li><id>p_worldloom</id><passive>Small</passive><path>Loom</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>20</value></li></effects></li>
+      <li><id>worldloom</id><spell>MOC_Spell_Tether_Worldloom</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>tether concordance</label><path>Conduit</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+    </nodes>
+    <links>
+      <li>core managift</li>
+      <li>core lifelink</li>
+      <li>managift p_siphonthread</li>
+      <li>p_siphonthread siphonthread</li>
+      <li>core rescuereel</li>
+      <li>lifelink p_harmonicchain</li>
+      <li>p_harmonicchain harmonicchain</li>
+      <li>siphonthread p_squadconduit</li>
+      <li>p_squadconduit squadconduit</li>
+      <li>rescuereel p_aegisweb</li>
+      <li>p_aegisweb aegisweb</li>
+      <li>aegisweb p_worldloom</li>
+      <li>p_worldloom worldloom</li>
+      <li>harmonicchain ks_mastery</li>
+      <li>squadconduit ks_mastery</li>
+      <li>ks_mastery worldloom</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

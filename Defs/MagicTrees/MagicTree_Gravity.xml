@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Gravity</defName>
+    <affinity>Gravity</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Well</li>
+      <li>Float</li>
+      <li>Horizon</li>
+    </nav>
+    <nodes>
+      <li><id>heavystep</id><spell>MOC_Spell_Gravity_HeavyStep</spell><pos>-320,-240</pos></li>
+      <li><id>zeroglift</id><spell>MOC_Spell_Gravity_ZeroGLift</spell><pos>0,-840</pos></li>
+      <li><id>p_pullvortex</id><passive>Small</passive><path>Well</path><pos>-320,-610</pos><effects><li><stat>Area</stat><value>12</value></li></effects></li>
+      <li><id>pullvortex</id><spell>MOC_Spell_Gravity_PullVortex</spell><pos>-320,-840</pos></li>
+      <li><id>p_repulsewave</id><passive>Small</passive><path>Float</path><pos>0,-1190</pos><effects><li><stat>Knockback</stat><value>15</value></li></effects></li>
+      <li><id>repulsewave</id><spell>MOC_Spell_Gravity_RepulseWave</spell><pos>0,-1420</pos></li>
+      <li><id>p_crushwell</id><passive>Notable</passive><label>well focus</label><path>Well</path><pos>-320,-1750</pos><effects><li><stat>Damage</stat><value>15</value></li></effects></li>
+      <li><id>crushwell</id><spell>MOC_Spell_Gravity_CrushWell</spell><pos>-320,-1980</pos></li>
+      <li><id>p_floatescape</id><passive>Notable</passive><label>float focus</label><path>Float</path><pos>0,-2310</pos><effects><li><stat>Range</stat><value>15</value></li></effects></li>
+      <li><id>floatescape</id><spell>MOC_Spell_Gravity_FloatEscape</spell><pos>0,-2540</pos></li>
+      <li><id>eventhorizon</id><spell>MOC_Spell_Gravity_EventHorizon</spell><pos>320,-3100</pos></li>
+      <li><id>p_stellarcollapse</id><passive>Small</passive><path>Horizon</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>22</value></li></effects></li>
+      <li><id>stellarcollapse</id><spell>MOC_Spell_Gravity_StellarCollapse</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>gravity concordance</label><path>Float</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+    </nodes>
+    <links>
+      <li>core heavystep</li>
+      <li>core zeroglift</li>
+      <li>heavystep p_pullvortex</li>
+      <li>p_pullvortex pullvortex</li>
+      <li>zeroglift p_repulsewave</li>
+      <li>p_repulsewave repulsewave</li>
+      <li>pullvortex p_crushwell</li>
+      <li>p_crushwell crushwell</li>
+      <li>repulsewave p_floatescape</li>
+      <li>p_floatescape floatescape</li>
+      <li>core eventhorizon</li>
+      <li>eventhorizon p_stellarcollapse</li>
+      <li>p_stellarcollapse stellarcollapse</li>
+      <li>crushwell ks_mastery</li>
+      <li>floatescape ks_mastery</li>
+      <li>ks_mastery stellarcollapse</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- #18 Odyssey Biome: Crystal Rift (rich mana climate & exploration frontier) -->
+  <BiomeDef MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_Biome_CrystalRift</defName>
+    <label>crystal rift</label>
+    <description>A luminous frontier scarred by ancient mana fractures, shimmering soils, and drifting arcane dust.</description>
+    <workerClass>BiomeWorker_TemperateForest</workerClass>
+    <animalDensity>2.2</animalDensity>
+    <plantDensity>0.38</plantDensity>
+    <settlementSelectionWeight>0.35</settlementSelectionWeight>
+    <movementDifficulty>1.1</movementDifficulty>
+    <texture>World/Biomes/TemperateForest</texture>
+    <forageability>0.7</forageability>
+    <hasVirtualPlants>true</hasVirtualPlants>
+    <diseaseMtbDays>60</diseaseMtbDays>
+    <terrainsByFertility>
+      <li><terrain>Soil</terrain><min>-999</min><max>0.87</max></li>
+      <li><terrain>SoilRich</terrain><min>0.87</min><max>999</max></li>
+    </terrainsByFertility>
+    <baseWeatherCommonalities>
+      <Clear>18</Clear><Fog>3</Fog><Rain>4</Rain><DryThunderstorm>2</DryThunderstorm>
+    </baseWeatherCommonalities>
+  </BiomeDef>
+
+</Defs>

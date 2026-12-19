@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Ink</defName>
+    <affinity>Ink</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Tattoo</li>
+      <li>Scroll</li>
+      <li>Seal</li>
+    </nav>
+    <nodes>
+      <li><id>wardglyph</id><spell>MOC_Spell_Ink_WardGlyph</spell><pos>-320,-240</pos></li>
+      <li><id>quicknote</id><spell>MOC_Spell_Ink_QuickNote</spell><pos>0,-240</pos></li>
+      <li><id>bindink</id><spell>MOC_Spell_Ink_BindInk</spell><pos>320,-840</pos></li>
+      <li><id>p_tattoosquad</id><passive>Small</passive><path>Tattoo</path><pos>-320,-610</pos><effects><li><stat>Area</stat><value>12</value></li></effects></li>
+      <li><id>tattoosquad</id><spell>MOC_Spell_Ink_TattooSquad</spell><pos>-320,-840</pos></li>
+      <li><id>p_sealrift</id><passive>Small</passive><path>Seal</path><pos>320,-1190</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
+      <li><id>sealrift</id><spell>MOC_Spell_Ink_SealRift</spell><pos>320,-1420</pos></li>
+      <li><id>p_transcribescroll</id><passive>Notable</passive><label>scroll focus</label><path>Scroll</path><pos>0,-1750</pos><effects><li><stat>Cooldown</stat><value>-10</value></li></effects></li>
+      <li><id>transcribescroll</id><spell>MOC_Spell_Ink_TranscribeScroll</spell><pos>0,-1980</pos></li>
+      <li><id>p_sealcharter</id><passive>Notable</passive><label>seal focus</label><path>Seal</path><pos>320,-2310</pos><effects><li><stat>Cost</stat><value>-15</value></li></effects></li>
+      <li><id>sealcharter</id><spell>MOC_Spell_Ink_SealCharter</spell><pos>320,-2540</pos></li>
+      <li><id>p_mastermanuscript</id><passive>Small</passive><path>Scroll</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>24</value></li></effects></li>
+      <li><id>mastermanuscript</id><spell>MOC_Spell_Ink_MasterManuscript</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>ink concordance</label><path>Scroll</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+    </nodes>
+    <links>
+      <li>core wardglyph</li>
+      <li>core quicknote</li>
+      <li>core bindink</li>
+      <li>wardglyph p_tattoosquad</li>
+      <li>p_tattoosquad tattoosquad</li>
+      <li>bindink p_sealrift</li>
+      <li>p_sealrift sealrift</li>
+      <li>quicknote p_transcribescroll</li>
+      <li>p_transcribescroll transcribescroll</li>
+      <li>sealrift p_sealcharter</li>
+      <li>p_sealcharter sealcharter</li>
+      <li>transcribescroll p_mastermanuscript</li>
+      <li>p_mastermanuscript mastermanuscript</li>
+      <li>tattoosquad ks_mastery</li>
+      <li>sealcharter ks_mastery</li>
+      <li>ks_mastery mastermanuscript</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

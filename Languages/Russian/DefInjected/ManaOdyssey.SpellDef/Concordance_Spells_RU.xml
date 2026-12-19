@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MOC_Spell_Restraint_TranquilDart.label>Усыпляющий дротик</MOC_Spell_Restraint_TranquilDart.label>
+  <MOC_Spell_Restraint_TranquilDart.description>Безболезненный усыпляющий дротик, замедляющий и усыпляющий одну цель.</MOC_Spell_Restraint_TranquilDart.description>
+  <MOC_Spell_Restraint_ShackleSnare.label>Хватающие оковы</MOC_Spell_Restraint_ShackleSnare.label>
+  <MOC_Spell_Restraint_ShackleSnare.description>Сжимает светящиеся кольца вокруг врага, помечая его для захвата и сковывая движения.</MOC_Spell_Restraint_ShackleSnare.description>
+  <MOC_Spell_Restraint_DropArms.label>Мирное разоружение</MOC_Spell_Restraint_DropArms.label>
+  <MOC_Spell_Restraint_DropArms.description>Безопасно выбивает оружие из рук врага.</MOC_Spell_Restraint_DropArms.description>
+  <MOC_Spell_Restraint_SlumberMist.label>Дымка покоя</MOC_Spell_Restraint_SlumberMist.label>
+  <MOC_Spell_Restraint_SlumberMist.description>Выпускает нежную нефритовую дымку, безболезненно усыпляющую врагов в зоне.</MOC_Spell_Restraint_SlumberMist.description>
+  <MOC_Spell_Restraint_CalmMind.label>Усмирение ярости</MOC_Spell_Restraint_CalmMind.label>
+  <MOC_Spell_Restraint_CalmMind.description>Мгновенно прекращает срывы, драки и ярость, успокаивая союзников.</MOC_Spell_Restraint_CalmMind.description>
+  <MOC_Spell_Restraint_PacifyGlyph.label>Печать усмирения</MOC_Spell_Restraint_PacifyGlyph.label>
+  <MOC_Spell_Restraint_PacifyGlyph.description>Наносит на пол нелетальную печать, усыпляющую и помечающую нарушителей.</MOC_Spell_Restraint_PacifyGlyph.description>
+  <MOC_Spell_Restraint_CaptiveRecall.label>Эвакуация пленного</MOC_Spell_Restraint_CaptiveRecall.label>
+  <MOC_Spell_Restraint_CaptiveRecall.description>Телепортирует обездвиженных врагов прямо в тюремные койки, а раненых союзников — в лазарет.</MOC_Spell_Restraint_CaptiveRecall.description>
+  <MOC_Spell_Restraint_NetOfMercy.label>Сеть милосердия</MOC_Spell_Restraint_NetOfMercy.label>
+  <MOC_Spell_Restraint_NetOfMercy.description>Накрывает отряд нелетальной сетью: разоружает, сковывает, усыпляет и помечает для захвата.</MOC_Spell_Restraint_NetOfMercy.description>
+  <MOC_Spell_Restraint_TruceDome.label>Купол перемирия</MOC_Spell_Restraint_TruceDome.label>
+  <MOC_Spell_Restraint_TruceDome.description>Возводит широкий защитный купол, усмиряя всех внутри кольца.</MOC_Spell_Restraint_TruceDome.description>
+  <MOC_Spell_Restraint_SovereignAmnesty.label>Державная амнистия</MOC_Spell_Restraint_SovereignAmnesty.label>
+  <MOC_Spell_Restraint_SovereignAmnesty.description>Окутывает поле боя великой амнистией: безболезненно усыпляет врагов для захвата и исцеляет разум союзников.</MOC_Spell_Restraint_SovereignAmnesty.description>
+  <MOC_Spell_Bastion_Barricade.label>Полевая баррикада</MOC_Spell_Bastion_Barricade.label>
+  <MOC_Spell_Bastion_Barricade.description>Возводит временную каменную стену для перекрытия проходов.</MOC_Spell_Bastion_Barricade.description>
+  <MOC_Spell_Bastion_SwornArmor.label>Панцирь твердыни</MOC_Spell_Bastion_SwornArmor.label>
+  <MOC_Spell_Bastion_SwornArmor.description>Покрывает союзника полупрозрачными золотистыми бронепластинами.</MOC_Spell_Bastion_SwornArmor.description>
+  <MOC_Spell_Bastion_FieldRepair.label>Полевая починка</MOC_Spell_Bastion_FieldRepair.label>
+  <MOC_Spell_Bastion_FieldRepair.description>Быстро чинит повреждённые стены, турели, мехов и снаряжение.</MOC_Spell_Bastion_FieldRepair.description>
+  <MOC_Spell_Bastion_ShockBrace.label>Отталкивающий удар</MOC_Spell_Bastion_ShockBrace.label>
+  <MOC_Spell_Bastion_ShockBrace.description>Отбрасывает штурмовиков от позиций обороны и оглушает их.</MOC_Spell_Bastion_ShockBrace.description>
+  <MOC_Spell_Bastion_FortifyPlate.label>Укрепление кладки</MOC_Spell_Bastion_FortifyPlate.label>
+  <MOC_Spell_Bastion_FortifyPlate.description>Усиливает ближайшие постройки защитным полем прочности.</MOC_Spell_Bastion_FortifyPlate.description>
+  <MOC_Spell_Bastion_ShelterRoom.label>Мгновенное укрытие</MOC_Spell_Bastion_ShelterRoom.label>
+  <MOC_Spell_Bastion_ShelterRoom.description>Возводит каменное укрытие с крышей вокруг указанной точки.</MOC_Spell_Bastion_ShelterRoom.description>
+  <MOC_Spell_Bastion_PhalanxAegis.label>Эгида фаланги</MOC_Spell_Bastion_PhalanxAegis.label>
+  <MOC_Spell_Bastion_PhalanxAegis.description>Окутывает всех ближайших союзников мощными щитами твердыни.</MOC_Spell_Bastion_PhalanxAegis.description>
+  <MOC_Spell_Bastion_IronDome.label>Купол бастиона</MOC_Spell_Bastion_IronDome.label>
+  <MOC_Spell_Bastion_IronDome.description>Создаёт непроницаемый купол и восстанавливает постройки внутри.</MOC_Spell_Bastion_IronDome.description>
+  <MOC_Spell_Bastion_CitadelImperium.label>Цитадель империя</MOC_Spell_Bastion_CitadelImperium.label>
+  <MOC_Spell_Bastion_CitadelImperium.description>Превращает позиции колонии в неприступную цитадель со щитами, починкой и боевым подъёмом.</MOC_Spell_Bastion_CitadelImperium.description>
+  <MOC_Spell_Alchemy_PurgeGas.label>Очищающий пары</MOC_Spell_Alchemy_PurgeGas.label>
+  <MOC_Spell_Alchemy_PurgeGas.description>Мгновенно рассеивает токсичный газ, дым и гнилостный туман.</MOC_Spell_Alchemy_PurgeGas.description>
+  <MOC_Spell_Alchemy_AcidVial.label>Едкая склянка</MOC_Spell_Alchemy_AcidVial.label>
+  <MOC_Spell_Alchemy_AcidVial.description>Бросает кипящую склянку, разъедающую броню и оглушающую врагов.</MOC_Spell_Alchemy_AcidVial.description>
+  <MOC_Spell_Alchemy_SalveCloud.label>Целительный аэрозоль</MOC_Spell_Alchemy_SalveCloud.label>
+  <MOC_Spell_Alchemy_SalveCloud.description>Распыляет травяную эссенцию, перевязывая раны и останавливая кровотечение.</MOC_Spell_Alchemy_SalveCloud.description>
+  <MOC_Spell_Alchemy_CropCatalyst.label>Катализатор роста</MOC_Spell_Alchemy_CropCatalyst.label>
+  <MOC_Spell_Alchemy_CropCatalyst.description>Резко ускоряет созревание посевов на целом поле.</MOC_Spell_Alchemy_CropCatalyst.description>
+  <MOC_Spell_Alchemy_PreserveSpoils.label>Янтарная консервация</MOC_Spell_Alchemy_PreserveSpoils.label>
+  <MOC_Spell_Alchemy_PreserveSpoils.description>Покрывает пищу и запасы невидимым слоем, останавливающим порчу.</MOC_Spell_Alchemy_PreserveSpoils.description>
+  <MOC_Spell_Alchemy_StoneToSilver.label>Трансмутация в серебро</MOC_Spell_Alchemy_StoneToSilver.label>
+  <MOC_Spell_Alchemy_StoneToSilver.description>Превращает каменные глыбы поблизости в чистое серебро!</MOC_Spell_Alchemy_StoneToSilver.description>
+  <MOC_Spell_Alchemy_PanaceaVapors.label>Туман панацеи</MOC_Spell_Alchemy_PanaceaVapors.label>
+  <MOC_Spell_Alchemy_PanaceaVapors.description>Окутывает союзников целебным паром, залечивающим тяжёлые раны и поднимающим дух.</MOC_Spell_Alchemy_PanaceaVapors.description>
+  <MOC_Spell_Alchemy_PhilosopherBounty.label>Катализатор философа</MOC_Spell_Alchemy_PhilosopherBounty.label>
+  <MOC_Spell_Alchemy_PhilosopherBounty.description>Вершина алхимии: обращает камни в серебро, исцеляет союзников и очищает воздух.</MOC_Spell_Alchemy_PhilosopherBounty.description>
+  <MOC_Spell_Gravity_HeavyStep.label>Тяжёлая поступь</MOC_Spell_Gravity_HeavyStep.label>
+  <MOC_Spell_Gravity_HeavyStep.description>Утроенный вес прижимает врага к земле, ломая скорость и точность.</MOC_Spell_Gravity_HeavyStep.description>
+  <MOC_Spell_Gravity_ZeroGLift.label>Невесомость</MOC_Spell_Gravity_ZeroGLift.label>
+  <MOC_Spell_Gravity_ZeroGLift.description>Подвешивает цель в воздухе, лишая опоры и точности.</MOC_Spell_Gravity_ZeroGLift.description>
+  <MOC_Spell_Gravity_PullVortex.label>Гравитационная воронка</MOC_Spell_Gravity_PullVortex.label>
+  <MOC_Spell_Gravity_PullVortex.description>Стягивает разбросанных врагов в плотную кучу и сбивает их с толку.</MOC_Spell_Gravity_PullVortex.description>
+  <MOC_Spell_Gravity_RepulseWave.label>Волна отталкивания</MOC_Spell_Gravity_RepulseWave.label>
+  <MOC_Spell_Gravity_RepulseWave.description>Отшвыривает всех окружающих врагов мощным импульсом.</MOC_Spell_Gravity_RepulseWave.description>
+  <MOC_Spell_Gravity_CrushWell.label>Давящий колодец</MOC_Spell_Gravity_CrushWell.label>
+  <MOC_Spell_Gravity_CrushWell.description>Втягивает врагов внутрь и обрушивает на них колоссальное давление.</MOC_Spell_Gravity_CrushWell.description>
+  <MOC_Spell_Gravity_FloatEscape.label>Прыжок невесомости</MOC_Spell_Gravity_FloatEscape.label>
+  <MOC_Spell_Gravity_FloatEscape.description>Лёгкий прыжок в безопасное место с левитацией оставшихся врагов.</MOC_Spell_Gravity_FloatEscape.description>
+  <MOC_Spell_Gravity_EventHorizon.label>Горизонт событий</MOC_Spell_Gravity_EventHorizon.label>
+  <MOC_Spell_Gravity_EventHorizon.description>Открывает сингулярность, затягивающую врагов с половины поля в беспомощную невесомость.</MOC_Spell_Gravity_EventHorizon.description>
+  <MOC_Spell_Gravity_StellarCollapse.label>Орбитальный коллапс</MOC_Spell_Gravity_StellarCollapse.label>
+  <MOC_Spell_Gravity_StellarCollapse.description>Искажает гравитацию над огромной зоной, прибивая врагов к земле и ломая сопротивление.</MOC_Spell_Gravity_StellarCollapse.description>
+  <MOC_Spell_Mirage_DazzleFlash.label>Призматическая вспышка</MOC_Spell_Mirage_DazzleFlash.label>
+  <MOC_Spell_Mirage_DazzleFlash.description>Ослепляет врагов мерцающими бликами и сбивает прицел.</MOC_Spell_Mirage_DazzleFlash.description>
+  <MOC_Spell_Mirage_MirrorShroud.label>Покров миража</MOC_Spell_Mirage_MirrorShroud.label>
+  <MOC_Spell_Mirage_MirrorShroud.description>Окутывает союзника невидимой оптической завесой.</MOC_Spell_Mirage_MirrorShroud.description>
+  <MOC_Spell_Mirage_PhantomDecoy.label>Фантомный двойник</MOC_Spell_Mirage_PhantomDecoy.label>
+  <MOC_Spell_Mirage_PhantomDecoy.description>Создаёт светящегося двойника, взрывающегося ослепительной вспышкой.</MOC_Spell_Mirage_PhantomDecoy.description>
+  <MOC_Spell_Mirage_TrickSwap.label>Обмен отражений</MOC_Spell_Mirage_TrickSwap.label>
+  <MOC_Spell_Mirage_TrickSwap.description>Мгновенно меняет мага местами с целью, ослепляя врага.</MOC_Spell_Mirage_TrickSwap.description>
+  <MOC_Spell_Mirage_FogRetreat.label>Дымовой отход</MOC_Spell_Mirage_FogRetreat.label>
+  <MOC_Spell_Mirage_FogRetreat.description>Накрывает отряд дымом и дарит невидимость для безопасного отхода.</MOC_Spell_Mirage_FogRetreat.description>
+  <MOC_Spell_Mirage_HallucinationMist.label>Туман галлюцинаций</MOC_Spell_Mirage_HallucinationMist.label>
+  <MOC_Spell_Mirage_HallucinationMist.description>Создаёт фантомов и полностью дезориентирует врагов в облаке.</MOC_Spell_Mirage_HallucinationMist.description>
+  <MOC_Spell_Mirage_ShatteredVeil.label>Разбитый покров</MOC_Spell_Mirage_ShatteredVeil.label>
+  <MOC_Spell_Mirage_ShatteredVeil.description>Взрывает зеркальные осколки среди врагов и скрывает союзников.</MOC_Spell_Mirage_ShatteredVeil.description>
+  <MOC_Spell_Mirage_GrandMasquerade.label>Великий маскарад</MOC_Spell_Mirage_GrandMasquerade.label>
+  <MOC_Spell_Mirage_GrandMasquerade.description>Делает весь отряд невидимым и усыпает поле боя ослепляющими фантомами.</MOC_Spell_Mirage_GrandMasquerade.description>
+  <MOC_Spell_Runes_StunGlyph.label>Руна оглушения</MOC_Spell_Runes_StunGlyph.label>
+  <MOC_Spell_Runes_StunGlyph.description>Наносит на пол руну, оглушающую подошедших врагов.</MOC_Spell_Runes_StunGlyph.description>
+  <MOC_Spell_Runes_EmpowerBlade.label>Зачарование оружия</MOC_Spell_Runes_EmpowerBlade.label>
+  <MOC_Spell_Runes_EmpowerBlade.description>Зачаровывает оружие союзника, усиливая точность, пробитие и слегка чиня его.</MOC_Spell_Runes_EmpowerBlade.description>
+  <MOC_Spell_Runes_DrainGlyph.label>Руна истощения</MOC_Spell_Runes_DrainGlyph.label>
+  <MOC_Spell_Runes_DrainGlyph.description>Наносит руну, осушающую ману и накладывающую немоту на вражеских магов.</MOC_Spell_Runes_DrainGlyph.description>
+  <MOC_Spell_Runes_SealRecall.label>Якорь писца</MOC_Spell_Runes_SealRecall.label>
+  <MOC_Spell_Runes_SealRecall.description>Устанавливает рунический якорь возврата для быстрого манёвра.</MOC_Spell_Runes_SealRecall.description>
+  <MOC_Spell_Runes_DetonateAll.label>Детонация печатей</MOC_Spell_Runes_DetonateAll.label>
+  <MOC_Spell_Runes_DetonateAll.description>Мгновенно активирует все активные руны-ловушки на поле боя!</MOC_Spell_Runes_DetonateAll.description>
+  <MOC_Spell_Runes_ForgeAura.label>Руническая оружейня</MOC_Spell_Runes_ForgeAura.label>
+  <MOC_Spell_Runes_ForgeAura.description>Одновременно зачаровывает и чинит оружие всего ближайшего отряда.</MOC_Spell_Runes_ForgeAura.description>
+  <MOC_Spell_Runes_RuneSealWall.label>Запирающая печать</MOC_Spell_Runes_RuneSealWall.label>
+  <MOC_Spell_Runes_RuneSealWall.description>Запечатывает проход долговечным руническим барьером.</MOC_Spell_Runes_RuneSealWall.description>
+  <MOC_Spell_Runes_GrandArray.label>Великий круг гримуара</MOC_Spell_Runes_GrandArray.label>
+  <MOC_Spell_Runes_GrandArray.description>Начертает великий круг: зачаровывает и чинит отряд, одновременно подрывая все ловушки!</MOC_Spell_Runes_GrandArray.description>
+  <MOC_Spell_Tether_ManaGift.label>Передача маны</MOC_Spell_Tether_ManaGift.label>
+  <MOC_Spell_Tether_ManaGift.description>Передаёт запас маны напрямую союзному магу.</MOC_Spell_Tether_ManaGift.description>
+  <MOC_Spell_Tether_Lifelink.label>Нить жизни</MOC_Spell_Tether_Lifelink.label>
+  <MOC_Spell_Tether_Lifelink.description>Связывает союзника с магом, переводя 45% входящего урона в ману.</MOC_Spell_Tether_Lifelink.description>
+  <MOC_Spell_Tether_SiphonThread.label>Осушение нити</MOC_Spell_Tether_SiphonThread.label>
+  <MOC_Spell_Tether_SiphonThread.description>Вытягивает ману из вражеского мага и ослабляет его концентрацию.</MOC_Spell_Tether_SiphonThread.description>
+  <MOC_Spell_Tether_RescueReel.label>Спасательная нить</MOC_Spell_Tether_RescueReel.label>
+  <MOC_Spell_Tether_RescueReel.description>Мгновенно подтягивает раненых союзников и ценные припасы прямо к магу.</MOC_Spell_Tether_RescueReel.description>
+  <MOC_Spell_Tether_HarmonicChain.label>Гармонический импульс</MOC_Spell_Tether_HarmonicChain.label>
+  <MOC_Spell_Tether_HarmonicChain.description>Перепрыгивающий нелетальный импульс оглушает целую группу врагов.</MOC_Spell_Tether_HarmonicChain.description>
+  <MOC_Spell_Tether_SquadConduit.label>Канал отряда</MOC_Spell_Tether_SquadConduit.label>
+  <MOC_Spell_Tether_SquadConduit.description>Перераспределяет ману сразу всем ближайшим союзным магам.</MOC_Spell_Tether_SquadConduit.description>
+  <MOC_Spell_Tether_AegisWeb.label>Паутина согласия</MOC_Spell_Tether_AegisWeb.label>
+  <MOC_Spell_Tether_AegisWeb.description>Связывает весь ближайший отряд общей защитной сетью жизни.</MOC_Spell_Tether_AegisWeb.description>
+  <MOC_Spell_Tether_Worldloom.label>Мировой ткацкий станок</MOC_Spell_Tether_Worldloom.label>
+  <MOC_Spell_Tether_Worldloom.description>Объединяет колонию нитями: заливает ману, распределяет урон и вдохновляет каждого.</MOC_Spell_Tether_Worldloom.description>
+  <MOC_Spell_Dream_Lullaby.label>Тихая колыбельная</MOC_Spell_Dream_Lullaby.label>
+  <MOC_Spell_Dream_Lullaby.description>Мягко усыпляет одного врага без боли и ран.</MOC_Spell_Dream_Lullaby.description>
+  <MOC_Spell_Dream_LucidSpark.label>Ясное пробуждение</MOC_Spell_Dream_LucidSpark.label>
+  <MOC_Spell_Dream_LucidSpark.description>Мгновенно восстанавливает бодрость, досуг и настроение союзника.</MOC_Spell_Dream_LucidSpark.description>
+  <MOC_Spell_Dream_EraseWorry.label>Стирание тревог</MOC_Spell_Dream_EraseWorry.label>
+  <MOC_Spell_Dream_EraseWorry.description>Прерывает нервный срыв и дарует безмятежность.</MOC_Spell_Dream_EraseWorry.description>
+  <MOC_Spell_Dream_NightmarePulse.label>Кошмарная завеса</MOC_Spell_Dream_NightmarePulse.label>
+  <MOC_Spell_Dream_NightmarePulse.description>Обрушивает на врагов кошмары, усыпляя и оглушая их.</MOC_Spell_Dream_NightmarePulse.description>
+  <MOC_Spell_Dream_SlumberTide.label>Прилив сна</MOC_Spell_Dream_SlumberTide.label>
+  <MOC_Spell_Dream_SlumberTide.description>Залечивает раны союзников и одновременно погружает врагов в сон.</MOC_Spell_Dream_SlumberTide.description>
+  <MOC_Spell_Dream_DreamBanquet.label>Пир грёз</MOC_Spell_Dream_DreamBanquet.label>
+  <MOC_Spell_Dream_DreamBanquet.description>Восстанавливает сон, досуг и радость сразу всему отряду поблизости!</MOC_Spell_Dream_DreamBanquet.description>
+  <MOC_Spell_Dream_EternalReverie.label>Вечные грёзы</MOC_Spell_Dream_EternalReverie.label>
+  <MOC_Spell_Dream_EternalReverie.description>Погружает весь сектор в мир грёз: враги засыпают без ран, а колонисты исцеляются и отдыхают.</MOC_Spell_Dream_EternalReverie.description>
+  <MOC_Spell_Oath_VowOfMercy.label>Обет милосердия</MOC_Spell_Oath_VowOfMercy.label>
+  <MOC_Spell_Oath_VowOfMercy.description>Превращает атаки мага в нелетальные оглушающие удары без убийств.</MOC_Spell_Oath_VowOfMercy.description>
+  <MOC_Spell_Oath_BannerUnity.label>Знамя единства</MOC_Spell_Oath_BannerUnity.label>
+  <MOC_Spell_Oath_BannerUnity.description>Вдохновляет ближайших союзников: скорость, меткость и стойкость духа.</MOC_Spell_Oath_BannerUnity.description>
+  <MOC_Spell_Oath_TruceSilence.label>Печать молчания</MOC_Spell_Oath_TruceSilence.label>
+  <MOC_Spell_Oath_TruceSilence.description>Лишает врага голоса и резко снижает его чувствительность к мане.</MOC_Spell_Oath_TruceSilence.description>
+  <MOC_Spell_Oath_CounterNull.label>Очищение нарушений</MOC_Spell_Oath_CounterNull.label>
+  <MOC_Spell_Oath_CounterNull.description>Снимает проклятия и вражеские магические усиления золотой вспышкой.</MOC_Spell_Oath_CounterNull.description>
+  <MOC_Spell_Oath_ApprenticeAwaken.label>Посвящение ученика</MOC_Spell_Oath_ApprenticeAwaken.label>
+  <MOC_Spell_Oath_ApprenticeAwaken.description>ЛЕГАЛЬНО пробуждает не-мага в лицензированного мага с +2 очками заклинаний и снижением розыска Совета!</MOC_Spell_Oath_ApprenticeAwaken.description>
+  <MOC_Spell_Oath_TrialByLaw.label>Суд закона</MOC_Spell_Oath_TrialByLaw.label>
+  <MOC_Spell_Oath_TrialByLaw.description>Разоружает, сковывает и лишает магии всех нарушителей порядка в зоне.</MOC_Spell_Oath_TrialByLaw.description>
+  <MOC_Spell_Oath_ConcordantMandate.label>Мандат Конкорданса</MOC_Spell_Oath_ConcordantMandate.label>
+  <MOC_Spell_Oath_ConcordantMandate.description>Высший указ: усыпляет врагов, щитует всех союзников и способен законно пробудить спящий дар.</MOC_Spell_Oath_ConcordantMandate.description>
+  <MOC_Spell_Rift_TearStep.label>Шаг разлома</MOC_Spell_Rift_TearStep.label>
+  <MOC_Spell_Rift_TearStep.description>Мгновенный скачок сквозь узкий разлом пространства.</MOC_Spell_Rift_TearStep.description>
+  <MOC_Spell_Rift_PocketVault.label>Карманный сбор</MOC_Spell_Rift_PocketVault.label>
+  <MOC_Spell_Rift_PocketVault.description>Телепортирует добычу и раненых союзников прямо к ногам мага!</MOC_Spell_Rift_PocketVault.description>
+  <MOC_Spell_Rift_SpatialRend.label>Разрыв пространства</MOC_Spell_Rift_SpatialRend.label>
+  <MOC_Spell_Rift_SpatialRend.description>Пространственный разрез, игнорирующий броню и щиты.</MOC_Spell_Rift_SpatialRend.description>
+  <MOC_Spell_Rift_BreachSiphon.label>Разломное истощение</MOC_Spell_Rift_BreachSiphon.label>
+  <MOC_Spell_Rift_BreachSiphon.description>Вырывает ману прямо из вражеского мага и заливает её в себя.</MOC_Spell_Rift_BreachSiphon.description>
+  <MOC_Spell_Rift_PhaseBanish.label>Фазовое изгнание</MOC_Spell_Rift_PhaseBanish.label>
+  <MOC_Spell_Rift_PhaseBanish.description>Выбивает опасного врага из реальности, полностью парализуя его.</MOC_Spell_Rift_PhaseBanish.description>
+  <MOC_Spell_Rift_WormholeGate.label>Врата червоточины</MOC_Spell_Rift_WormholeGate.label>
+  <MOC_Spell_Rift_WormholeGate.description>Открывает двусторонние пространственные врата для быстрой переброски отряда.</MOC_Spell_Rift_WormholeGate.description>
+  <MOC_Spell_Rift_SeamCataclysm.label>Катаклизм шва</MOC_Spell_Rift_SeamCataclysm.label>
+  <MOC_Spell_Rift_SeamCataclysm.description>Разрывает ткань реальности: изгоняет отряд врагов из фазы, гасит снаряды и дезориентирует уцелевших.</MOC_Spell_Rift_SeamCataclysm.description>
+  <MO_Spell_Restraint_ManaDomain.label>Домен Маны: Белая зона</MO_Spell_Restraint_ManaDomain.label>
+  <MO_Spell_Bastion_ManaDomain.label>Домен Маны: Железная цитадель</MO_Spell_Bastion_ManaDomain.label>
+  <MO_Spell_Alchemy_ManaDomain.label>Домен Маны: Великий реактор</MO_Spell_Alchemy_ManaDomain.label>
+  <MO_Spell_Gravity_ManaDomain.label>Домен Маны: Нулевой горизонт</MO_Spell_Gravity_ManaDomain.label>
+  <MO_Spell_Mirage_ManaDomain.label>Домен Маны: Зал зеркал</MO_Spell_Mirage_ManaDomain.label>
+  <MO_Spell_Runes_ManaDomain.label>Домен Маны: Крепость на чертеже</MO_Spell_Runes_ManaDomain.label>
+  <MO_Spell_Tether_ManaDomain.label>Домен Маны: Паутина согласия</MO_Spell_Tether_ManaDomain.label>
+  <MO_Spell_Dream_ManaDomain.label>Домен Маны: Лабиринт грёз</MO_Spell_Dream_ManaDomain.label>
+  <MO_Spell_Oath_ManaDomain.label>Домен Маны: Зал свидетелей</MO_Spell_Oath_ManaDomain.label>
+  <MO_Spell_Rift_ManaDomain.label>Домен Маны: Шов реальности</MO_Spell_Rift_ManaDomain.label>
+  <MOC_Spell_Restraint_ReadResolve.label>прочесть решимость</MOC_Spell_Restraint_ReadResolve.label>
+  <MOC_Spell_Restraint_WeaponJam.label>узел на оружии</MOC_Spell_Restraint_WeaponJam.label>
+  <MOC_Spell_Restraint_TetherAnchor.label>удерживающий фал</MOC_Spell_Restraint_TetherAnchor.label>
+  <MOC_Spell_Restraint_OfferSurrender.label>предложить сдачу</MOC_Spell_Restraint_OfferSurrender.label>
+  <MOC_Spell_Restraint_JointCapture.label>захват вдвоём</MOC_Spell_Restraint_JointCapture.label>
+  <MOC_Spell_Restraint_ConvoyShield.label>щит конвоя</MOC_Spell_Restraint_ConvoyShield.label>
+  <MOC_Spell_Restraint_FieldTriage.label>перевязка на ходу</MOC_Spell_Restraint_FieldTriage.label>
+  <MOC_Spell_Restraint_SafeExit.label>безопасный выход</MOC_Spell_Restraint_SafeExit.label>
+  <MOC_Spell_Runes_NodeDoorBolt.label>узел-затвор двери</MOC_Spell_Runes_NodeDoorBolt.label>
+  <MOC_Spell_Runes_NodeFireRing.label>пожарное кольцо</MOC_Spell_Runes_NodeFireRing.label>
+  <MOC_Spell_Runes_NodeQuarantine.label>карантинный порог</MOC_Spell_Runes_NodeQuarantine.label>
+  <MOC_Spell_Runes_ManualContourPulse.label>ручной пуск контура</MOC_Spell_Runes_ManualContourPulse.label>
+  <MOC_Spell_Mirage_PlaceMirror.label>поставить зеркальную грань</MOC_Spell_Mirage_PlaceMirror.label>
+  <MOC_Spell_Mirage_RefractedBeam.label>преломлённый луч</MOC_Spell_Mirage_RefractedBeam.label>
+  <MOC_Spell_Mirage_SplitPrism.label>расщепление луча</MOC_Spell_Mirage_SplitPrism.label>
+  <MOC_Spell_Mirage_MatteScreen.label>матовая грань</MOC_Spell_Mirage_MatteScreen.label>
+  <MOC_Spell_Alchemy_TarStrip.label>смоляная полоса</MOC_Spell_Alchemy_TarStrip.label>
+  <MOC_Spell_Alchemy_TarEvaporate.label>испарение смолы</MOC_Spell_Alchemy_TarEvaporate.label>
+  <MOC_Spell_Alchemy_TarHarden.label>отвердитель смолы</MOC_Spell_Alchemy_TarHarden.label>
+  <MOC_Spell_Alchemy_AntidoteDepot.label>депо-антидот</MOC_Spell_Alchemy_AntidoteDepot.label>
+  <MOC_Spell_Alchemy_Coagulant.label>коагулянт</MOC_Spell_Alchemy_Coagulant.label>
+  <MOC_Spell_Alchemy_BloodPurify.label>очистка крови</MOC_Spell_Alchemy_BloodPurify.label>
+  <MOC_Spell_Alchemy_AcidPaste.label>едкая паста</MOC_Spell_Alchemy_AcidPaste.label>
+  <MOC_Spell_Dream_ReadMark.label>сонная метка</MOC_Spell_Dream_ReadMark.label>
+  <MOC_Spell_Dream_WakingNightmare.label>кошмар наяву</MOC_Spell_Dream_WakingNightmare.label>
+  <MOC_Spell_Dream_FalseShout.label>ложный окрик</MOC_Spell_Dream_FalseShout.label>
+  <MOC_Spell_Dream_QuietNight.label>тихая ночь</MOC_Spell_Dream_QuietNight.label>
+  <MOC_Spell_Dream_BorrowWake.label>бессонная вахта</MOC_Spell_Dream_BorrowWake.label>
+  <MOC_Spell_Oath_HoldGround.label>обет: держать рубеж</MOC_Spell_Oath_HoldGround.label>
+  <MOC_Spell_Oath_WorkOrder.label>обет: руки мастера</MOC_Spell_Oath_WorkOrder.label>
+  <MOC_Spell_Oath_ManaLoan.label>обет: аванс маны</MOC_Spell_Oath_ManaLoan.label>
+  <MOC_Spell_Bastion_MechConduit.label>подпитка механоидов</MOC_Spell_Bastion_MechConduit.label>
+  <MOC_Spell_Magnetism_YankArms.label>Магнитный рывок</MOC_Spell_Magnetism_YankArms.label>
+  <MOC_Spell_Magnetism_YankArms.description>Вырывает оружие из рук врагов кобальтовым импульсом.</MOC_Spell_Magnetism_YankArms.description>
+  <MOC_Spell_Magnetism_CoilWard.label>Индукционный щит</MOC_Spell_Magnetism_CoilWard.label>
+  <MOC_Spell_Magnetism_CoilWard.description>Покрывает союзника отражающим магнитным полем.</MOC_Spell_Magnetism_CoilWard.description>
+  <MOC_Spell_Magnetism_EmpArc.label>Рельсовый импульс</MOC_Spell_Magnetism_EmpArc.label>
+  <MOC_Spell_Magnetism_EmpArc.description>Разоружает врагов и поражает мехов ЭМИ-ударом.</MOC_Spell_Magnetism_EmpArc.description>
+  <MOC_Spell_Magnetism_MechPatch.label>Ферромагнитная починка</MOC_Spell_Magnetism_MechPatch.label>
+  <MOC_Spell_Magnetism_MechPatch.description>Чинит стальные турели, стены и дружественных мехов.</MOC_Spell_Magnetism_MechPatch.description>
+  <MOC_Spell_Magnetism_PolarityPull.label>Полярная воронка</MOC_Spell_Magnetism_PolarityPull.label>
+  <MOC_Spell_Magnetism_PolarityPull.description>Стягивает врагов в точку, срывая оружие.</MOC_Spell_Magnetism_PolarityPull.description>
+  <MOC_Spell_Magnetism_RailLance.label>Рельсовое копьё</MOC_Spell_Magnetism_RailLance.label>
+  <MOC_Spell_Magnetism_RailLance.description>Сверхскоростной бронебойный рельсовый удар.</MOC_Spell_Magnetism_RailLance.description>
+  <MOC_Spell_Magnetism_StormCage.label>Клетка Фарадея</MOC_Spell_Magnetism_StormCage.label>
+  <MOC_Spell_Magnetism_StormCage.description>Возводит купол перехвата и отключает вражескую технику внутри.</MOC_Spell_Magnetism_StormCage.description>
+  <MOC_Spell_Magnetism_ApexMagnetar.label>Всплеск магнетара</MOC_Spell_Magnetism_ApexMagnetar.label>
+  <MOC_Spell_Magnetism_ApexMagnetar.description>Гигантский импульс: разоружает весь рейд, глушит мехов и щитует союзников.</MOC_Spell_Magnetism_ApexMagnetar.description>
+  <MO_Spell_Magnetism_ManaDomain.label>Домен Маны: Магнитный полюс</MO_Spell_Magnetism_ManaDomain.label>
+  <MOC_Spell_Weather_RainSquall.label>Локальный ливень</MOC_Spell_Weather_RainSquall.label>
+  <MOC_Spell_Weather_RainSquall.description>Мгновенно тушит все пожары проливным дождём.</MOC_Spell_Weather_RainSquall.description>
+  <MOC_Spell_Weather_Tailwind.label>Попутный ветер</MOC_Spell_Weather_Tailwind.label>
+  <MOC_Spell_Weather_Tailwind.description>Ускоряет движение и устойчивость отряда.</MOC_Spell_Weather_Tailwind.description>
+  <MOC_Spell_Weather_ClearSkies.label>Сдуть смог</MOC_Spell_Weather_ClearSkies.label>
+  <MOC_Spell_Weather_ClearSkies.description>Полностью разгоняет газы, дым и гниль.</MOC_Spell_Weather_ClearSkies.description>
+  <MOC_Spell_Weather_FertileRain.label>Муссонный рост</MOC_Spell_Weather_FertileRain.label>
+  <MOC_Spell_Weather_FertileRain.description>Орошает и ускоряет созревание полей.</MOC_Spell_Weather_FertileRain.description>
+  <MOC_Spell_Weather_GaleStun.label>Шквальный удар</MOC_Spell_Weather_GaleStun.label>
+  <MOC_Spell_Weather_GaleStun.description>Оглушает врагов внезапным грозовым шквалом.</MOC_Spell_Weather_GaleStun.description>
+  <MOC_Spell_Weather_HurricaneWall.label>Стена ветров</MOC_Spell_Weather_HurricaneWall.label>
+  <MOC_Spell_Weather_HurricaneWall.description>Отбрасывает штурмующих врагов мощным ветром.</MOC_Spell_Weather_HurricaneWall.description>
+  <MOC_Spell_Weather_LightningChain.label>Грозовая дуга</MOC_Spell_Weather_LightningChain.label>
+  <MOC_Spell_Weather_LightningChain.description>Оглушает молнией до 6 противников подряд.</MOC_Spell_Weather_LightningChain.description>
+  <MOC_Spell_Weather_SovereignTempest.label>Царская буря</MOC_Spell_Weather_SovereignTempest.label>
+  <MOC_Spell_Weather_SovereignTempest.description>Тушит огонь, чистит воздух, глушит врагов и ускоряет союзников над всем полем.</MOC_Spell_Weather_SovereignTempest.description>
+  <MO_Spell_Weather_ManaDomain.label>Домен Маны: Глаз бури</MO_Spell_Weather_ManaDomain.label>
+  <MOC_Spell_Chronicle_StudyPulse.label>Искра архивариуса</MOC_Spell_Chronicle_StudyPulse.label>
+  <MOC_Spell_Chronicle_StudyPulse.description>Даёт +1400 опыта в любимом навыке и поднимает досуг.</MOC_Spell_Chronicle_StudyPulse.description>
+  <MOC_Spell_Chronicle_ReadFoe.label>Тактическая запись</MOC_Spell_Chronicle_ReadFoe.label>
+  <MOC_Spell_Chronicle_ReadFoe.description>Фиксирует решимость, оружие и репутацию слова врага.</MOC_Spell_Chronicle_ReadFoe.description>
+  <MOC_Spell_Chronicle_RecallLesson.label>Урок мастера</MOC_Spell_Chronicle_RecallLesson.label>
+  <MOC_Spell_Chronicle_RecallLesson.description>Передаёт 2800 опыта и успокаивает учеников.</MOC_Spell_Chronicle_RecallLesson.description>
+  <MOC_Spell_Chronicle_BattleOrder.label>Боевой указ</MOC_Spell_Chronicle_BattleOrder.label>
+  <MOC_Spell_Chronicle_BattleOrder.description>Вдохновляет защитников на точный и спокойный бой.</MOC_Spell_Chronicle_BattleOrder.description>
+  <MOC_Spell_Chronicle_EraseTrauma.label>Стереть травму</MOC_Spell_Chronicle_EraseTrauma.label>
+  <MOC_Spell_Chronicle_EraseTrauma.description>Стирает одно тяжёлое воспоминание из памяти.</MOC_Spell_Chronicle_EraseTrauma.description>
+  <MOC_Spell_Chronicle_GrandSeminar.label>Семинар академии</MOC_Spell_Chronicle_GrandSeminar.label>
+  <MOC_Spell_Chronicle_GrandSeminar.description>Обучает всех союзников рядом и дарит ясное блаженство.</MOC_Spell_Chronicle_GrandSeminar.description>
+  <MOC_Spell_Chronicle_CodexInduction.label>Посвящение кодекса</MOC_Spell_Chronicle_CodexInduction.label>
+  <MOC_Spell_Chronicle_CodexInduction.description>Законно пробуждает ученика через кодекс Конкорданса.</MOC_Spell_Chronicle_CodexInduction.description>
+  <MOC_Spell_Chronicle_LivingArchive.label>Живой архив</MOC_Spell_Chronicle_LivingArchive.label>
+  <MOC_Spell_Chronicle_LivingArchive.description>Озаряет колонию знаниями, единством и исцелением духа.</MOC_Spell_Chronicle_LivingArchive.description>
+  <MO_Spell_Chronicle_ManaDomain.label>Домен Маны: Зал памяти</MO_Spell_Chronicle_ManaDomain.label>
+  <MOC_Spell_Beastcraft_CalmBeast.label>Успокоить зверя</MOC_Spell_Beastcraft_CalmBeast.label>
+  <MOC_Spell_Beastcraft_CalmBeast.description>Снимает бешенство зверей и лечит питомцев рядом.</MOC_Spell_Beastcraft_CalmBeast.description>
+  <MOC_Spell_Beastcraft_PastureBloom.label>Пышный луг</MOC_Spell_Beastcraft_PastureBloom.label>
+  <MOC_Spell_Beastcraft_PastureBloom.description>Мгновенно растит траву, сено и пастбища.</MOC_Spell_Beastcraft_PastureBloom.description>
+  <MOC_Spell_Beastcraft_PackHaste.label>Бег стаи</MOC_Spell_Beastcraft_PackHaste.label>
+  <MOC_Spell_Beastcraft_PackHaste.description>Ускоряет отряд и боевых животных.</MOC_Spell_Beastcraft_PackHaste.description>
+  <MOC_Spell_Beastcraft_MendHerd.label>Зелёный бальзам</MOC_Spell_Beastcraft_MendHerd.label>
+  <MOC_Spell_Beastcraft_MendHerd.description>Перевязывает раны питомцам, стаду и погонщикам.</MOC_Spell_Beastcraft_MendHerd.description>
+  <MOC_Spell_Beastcraft_HerdWard.label>Каменная шкура</MOC_Spell_Beastcraft_HerdWard.label>
+  <MOC_Spell_Beastcraft_HerdWard.description>Укрывает питомцев и союзников защитным барьером.</MOC_Spell_Beastcraft_HerdWard.description>
+  <MOC_Spell_Beastcraft_PurgeStink.label>Свежий загон</MOC_Spell_Beastcraft_PurgeStink.label>
+  <MOC_Spell_Beastcraft_PurgeStink.description>Очищает воздух от гнили и ядов вокруг загонов.</MOC_Spell_Beastcraft_PurgeStink.description>
+  <MOC_Spell_Beastcraft_MassPacifyFauna.label>Царь диких земель</MOC_Spell_Beastcraft_MassPacifyFauna.label>
+  <MOC_Spell_Beastcraft_MassPacifyFauna.description>Усмиряет целую стаю хищников и лечит животных.</MOC_Spell_Beastcraft_MassPacifyFauna.description>
+  <MOC_Spell_Beastcraft_PrimalSanctuary.label>Первозданное убежище</MOC_Spell_Beastcraft_PrimalSanctuary.label>
+  <MOC_Spell_Beastcraft_PrimalSanctuary.description>Усмиряет зверей, взращивает поля и щитует весь лагерь.</MOC_Spell_Beastcraft_PrimalSanctuary.description>
+  <MO_Spell_Beastcraft_ManaDomain.label>Домен Маны: Зов стаи</MO_Spell_Beastcraft_ManaDomain.label>
+  <MOC_Spell_Astral_StarStep.label>Астральный шаг</MOC_Spell_Astral_StarStep.label>
+  <MOC_Spell_Astral_StarStep.description>Чёткий звёздный скачок в безопасную клетку.</MOC_Spell_Astral_StarStep.description>
+  <MOC_Spell_Astral_StarlightGlow.label>Астральный фонарь</MOC_Spell_Astral_StarlightGlow.label>
+  <MOC_Spell_Astral_StarlightGlow.description>Восстанавливает бодрость и ясность экипажа.</MOC_Spell_Astral_StarlightGlow.description>
+  <MOC_Spell_Astral_VoidShell.label>Вакуум-оболочка</MOC_Spell_Astral_VoidShell.label>
+  <MOC_Spell_Astral_VoidShell.description>Укрывает отряд защитными щитами в суровых условиях.</MOC_Spell_Astral_VoidShell.description>
+  <MOC_Spell_Astral_StarGather.label>Орбитальный сбор</MOC_Spell_Astral_StarGather.label>
+  <MOC_Spell_Astral_StarGather.description>Телепортирует припасы и раненых союзников прямо к магу.</MOC_Spell_Astral_StarGather.description>
+  <MOC_Spell_Astral_MeteorFlare.label>Астральное копьё</MOC_Spell_Astral_MeteorFlare.label>
+  <MOC_Spell_Astral_MeteorFlare.description>Обрушивает бронебойный луч звезды сквозь любую броню.</MOC_Spell_Astral_MeteorFlare.description>
+  <MOC_Spell_Astral_StarGate.label>Звёздные врата</MOC_Spell_Astral_StarGate.label>
+  <MOC_Spell_Astral_StarGate.description>Открывает двусторонний звёздный портал.</MOC_Spell_Astral_StarGate.description>
+  <MOC_Spell_Astral_OrbitCollapse.label>Купол зенита</MOC_Spell_Astral_OrbitCollapse.label>
+  <MOC_Spell_Astral_OrbitCollapse.description>Накрывает лагерь непроницаемым звёздным куполом.</MOC_Spell_Astral_OrbitCollapse.description>
+  <MOC_Spell_Astral_CelestialOdyssey.label>Небесная одиссея</MOC_Spell_Astral_CelestialOdyssey.label>
+  <MOC_Spell_Astral_CelestialOdyssey.description>Высшее чудо экспедиции: щиты, лечение, бодрость и отмена вражеских снарядов.</MOC_Spell_Astral_CelestialOdyssey.description>
+  <MO_Spell_Astral_ManaDomain.label>Домен Маны: Звёздное море</MO_Spell_Astral_ManaDomain.label>
+  <MOC_Spell_Sanctum_ConsecrateFloor.label>Освящение зала</MOC_Spell_Sanctum_ConsecrateFloor.label>
+  <MOC_Spell_Sanctum_ConsecrateFloor.description>Смывает скверну и дарует колонистам безмятежность.</MOC_Spell_Sanctum_ConsecrateFloor.description>
+  <MOC_Spell_Sanctum_MindWard.label>Оберег от ужаса</MOC_Spell_Sanctum_MindWard.label>
+  <MOC_Spell_Sanctum_MindWard.description>Укрепляет рассудок и зрение против тёмных сущностей.</MOC_Spell_Sanctum_MindWard.description>
+  <MOC_Spell_Sanctum_PurgeCurses.label>Изгнание проклятий</MOC_Spell_Sanctum_PurgeCurses.label>
+  <MOC_Spell_Sanctum_PurgeCurses.description>Снимает проклятия, усиления врага и снаряды.</MOC_Spell_Sanctum_PurgeCurses.description>
+  <MOC_Spell_Sanctum_SanctuaryMend.label>Храмовое исцеление</MOC_Spell_Sanctum_SanctuaryMend.label>
+  <MOC_Spell_Sanctum_SanctuaryMend.description>Мягко залечивает раны и останавливает кровь.</MOC_Spell_Sanctum_SanctuaryMend.description>
+  <MOC_Spell_Sanctum_HallowPacify.label>Храмовое перемирие</MOC_Spell_Sanctum_HallowPacify.label>
+  <MOC_Spell_Sanctum_HallowPacify.description>Усмиряет ярость и мягко усыпляет вторгшихся.</MOC_Spell_Sanctum_HallowPacify.description>
+  <MOC_Spell_Sanctum_WardDome.label>Священный купол</MOC_Spell_Sanctum_WardDome.label>
+  <MOC_Spell_Sanctum_WardDome.description>Возводит священный купол и очищает всех внутри.</MOC_Spell_Sanctum_WardDome.description>
+  <MOC_Spell_Sanctum_BlessedCharter.label>Благословенное посвящение</MOC_Spell_Sanctum_BlessedCharter.label>
+  <MOC_Spell_Sanctum_BlessedCharter.description>Законно пробуждает достойного колониста без гнева Совета.</MOC_Spell_Sanctum_BlessedCharter.description>
+  <MOC_Spell_Sanctum_GrandBasilica.label>Великая базилика</MOC_Spell_Sanctum_GrandBasilica.label>
+  <MOC_Spell_Sanctum_GrandBasilica.description>Освящает колонию: убирает скверну, исцеляет, усмиряет врагов и защищает разум.</MOC_Spell_Sanctum_GrandBasilica.description>
+  <MO_Spell_Sanctum_ManaDomain.label>Домен Маны: Неприкосновенный храм</MO_Spell_Sanctum_ManaDomain.label>
+  <MOC_Spell_Restraint_ParoleEcho.label>Дипломатическая отсрочка</MOC_Spell_Restraint_ParoleEcho.label>
+  <MOC_Spell_Restraint_SafeCorridor.label>Коридор мира</MOC_Spell_Restraint_SafeCorridor.label>
+  <MOC_Spell_Bastion_BreachWall.label>Лом баррикад</MOC_Spell_Bastion_BreachWall.label>
+  <MOC_Spell_Bastion_RepairLine.label>Восстановление линии</MOC_Spell_Bastion_RepairLine.label>
+  <MOC_Spell_Runes_FeedNode.label>Узел подпитки контура</MOC_Spell_Runes_FeedNode.label>
+  <MOC_Spell_Runes_HealNode.label>Узел исцеления контура</MOC_Spell_Runes_HealNode.label>
+  <MOC_Spell_Mirage_SolarMirror.label>Солнечная грань</MOC_Spell_Mirage_SolarMirror.label>
+  <MOC_Spell_Mirage_PeriscopeFacet.label>Перископическая грань</MOC_Spell_Mirage_PeriscopeFacet.label>
+  <MOC_Spell_Alchemy_NeutralizeField.label>Нейтрализатор реакции</MOC_Spell_Alchemy_NeutralizeField.label>
+  <MOC_Spell_Alchemy_MassCoagulate.label>Полевой коагулянт</MOC_Spell_Alchemy_MassCoagulate.label>
+  <MOC_Spell_Dream_CalmSleepers.label>Сон без тревог</MOC_Spell_Dream_CalmSleepers.label>
+  <MOC_Spell_Dream_MassNightmare.label>Волна кошмара</MOC_Spell_Dream_MassNightmare.label>
+  <MOC_Spell_Oath_StayByMe.label>обет: плечом к плечу</MOC_Spell_Oath_StayByMe.label>
+  <MOC_Spell_Oath_AuditPact.label>обет: проверка долга</MOC_Spell_Oath_AuditPact.label>
+  <MOC_Spell_Oath_RitualCircle.label>ритуальный круг</MOC_Spell_Oath_RitualCircle.label>
+  <MOC_Spell_Beastcraft_Familiar.label>призвать фамильяра</MOC_Spell_Beastcraft_Familiar.label>
+  <MOC_Spell_Magnetism_HijackMech.label>перехват меха</MOC_Spell_Magnetism_HijackMech.label>
+  <MOC_Spell_Chronicle_ReadEcho.label>читать эхо битвы</MOC_Spell_Chronicle_ReadEcho.label>
+  <MOC_Spell_Dream_SleeplessCurse.label>проклятие бессонницы</MOC_Spell_Dream_SleeplessCurse.label>
+  <MOC_Spell_Steam_MistVeil.label>Завеса пара</MOC_Spell_Steam_MistVeil.label>
+  <MOC_Spell_Steam_MistVeil.description>Заполняет коридор плотным ослепляющим паром.</MOC_Spell_Steam_MistVeil.description>
+  <MOC_Spell_Steam_WarmBreath.label>Тёплое дыхание</MOC_Spell_Steam_WarmBreath.label>
+  <MOC_Spell_Steam_WarmBreath.description>Согревает колонистов и снимает усталость.</MOC_Spell_Steam_WarmBreath.description>
+  <MOC_Spell_Steam_PistonPush.label>Удар давления</MOC_Spell_Steam_PistonPush.label>
+  <MOC_Spell_Steam_PistonPush.description>Отбрасывает врагов мощным выбросом пара.</MOC_Spell_Steam_PistonPush.description>
+  <MOC_Spell_Steam_CleanFog.label>Парная очистка</MOC_Spell_Steam_CleanFog.label>
+  <MOC_Spell_Steam_CleanFog.description>Сдувает токсины и мягко очищает раны.</MOC_Spell_Steam_CleanFog.description>
+  <MOC_Spell_Steam_BoilerBurst.label>Прорыв клапана</MOC_Spell_Steam_BoilerBurst.label>
+  <MOC_Spell_Steam_BoilerBurst.description>Облако пара ослепляет целый отряд врагов.</MOC_Spell_Steam_BoilerBurst.description>
+  <MOC_Spell_Steam_ThermalDome.label>Паровой купол</MOC_Spell_Steam_ThermalDome.label>
+  <MOC_Spell_Steam_ThermalDome.description>Укрывает защитников тёплым куполом перехвата.</MOC_Spell_Steam_ThermalDome.description>
+  <MOC_Spell_Steam_CycloneSteam.label>Турбинный вихрь</MOC_Spell_Steam_CycloneSteam.label>
+  <MOC_Spell_Steam_CycloneSteam.description>Разбрасывает строй врага и слепит стрелков.</MOC_Spell_Steam_CycloneSteam.description>
+  <MOC_Spell_Steam_ApexBoiler.label>Великий гейзер</MOC_Spell_Steam_ApexBoiler.label>
+  <MOC_Spell_Steam_ApexBoiler.description>Великий гейзер слепит врагов, чистит воздух, лечит и щитует союзников.</MOC_Spell_Steam_ApexBoiler.description>
+  <MO_Spell_Steam_ManaDomain.label>Домен Маны: Паровой зал</MO_Spell_Steam_ManaDomain.label>
+  <MOC_Spell_Ink_WardGlyph.label>Татуировка-оберег</MOC_Spell_Ink_WardGlyph.label>
+  <MOC_Spell_Ink_WardGlyph.description>Наносит вечную защитную татуировку с регеном маны.</MOC_Spell_Ink_WardGlyph.description>
+  <MOC_Spell_Ink_QuickNote.label>Росчерк писца</MOC_Spell_Ink_QuickNote.label>
+  <MOC_Spell_Ink_QuickNote.description>Передаёт знания и успокаивает разум.</MOC_Spell_Ink_QuickNote.description>
+  <MOC_Spell_Ink_BindInk.label>Связующий росчерк</MOC_Spell_Ink_BindInk.label>
+  <MOC_Spell_Ink_BindInk.description>Замедляет и склоняет цель к мирной сдаче.</MOC_Spell_Ink_BindInk.description>
+  <MOC_Spell_Ink_TattooSquad.label>Печать гильдии</MOC_Spell_Ink_TattooSquad.label>
+  <MOC_Spell_Ink_TattooSquad.description>Покрывает союзников рядом защитными печатями.</MOC_Spell_Ink_TattooSquad.description>
+  <MOC_Spell_Ink_SealRift.label>Зачеркнуть скверну</MOC_Spell_Ink_SealRift.label>
+  <MOC_Spell_Ink_SealRift.description>Стирает скверну и тёмные проклятия с земли.</MOC_Spell_Ink_SealRift.description>
+  <MOC_Spell_Ink_TranscribeScroll.label>Живая строка</MOC_Spell_Ink_TranscribeScroll.label>
+  <MOC_Spell_Ink_TranscribeScroll.description>Ускоряет обучение и стирает травмы памяти.</MOC_Spell_Ink_TranscribeScroll.description>
+  <MOC_Spell_Ink_SealCharter.label>Чернильный завет</MOC_Spell_Ink_SealCharter.label>
+  <MOC_Spell_Ink_SealCharter.description>Законно пробуждает ученика через золотую хартию.</MOC_Spell_Ink_SealCharter.description>
+  <MOC_Spell_Ink_MasterManuscript.label>Живой манускрипт</MOC_Spell_Ink_MasterManuscript.label>
+  <MOC_Spell_Ink_MasterManuscript.description>Высшая печать: щиты, татуировки, опыт и безмятежность на всю колонию.</MOC_Spell_Ink_MasterManuscript.description>
+  <MO_Spell_Ink_ManaDomain.label>Домен Маны: Великий скрипторий</MO_Spell_Ink_ManaDomain.label>
+</LanguageData>

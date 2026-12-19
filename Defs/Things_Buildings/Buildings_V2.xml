@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- === Active Tactical Nodes / Mirror / Tar (spawned by spells or built) === -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_ContourNode</defName>
+    <label>rune contour node</label>
+    <description>A programmable rune node supporting Fire, Snare, Heal, Feed, Signal (door bolt), FireRing, and Quarantine filters. Can be triggered remotely by a Wall Control Panel.</description>
+    <thingClass>Building</thingClass>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <passability>Standable</passability>
+    <selectable>true</selectable>
+    <useHitPoints>true</useHitPoints>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/MOC_ContourNode</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases><MaxHitPoints>80</MaxHitPoints></statBases>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_RuneContourNode">
+        <linkRange>12</linkRange>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_TarPatch</defName>
+    <label>alchemical tar strip</label>
+    <description>Sticky flammable resin slowing foes heavily. Can be ignited or transformed via Evaporation (smoke) or Hardener (stone wall).</description>
+    <thingClass>Building</thingClass>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <passability>Standable</passability>
+    <selectable>true</selectable>
+    <useHitPoints>true</useHitPoints>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/MOC_TarPatch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases><MaxHitPoints>35</MaxHitPoints><Flammability>1.8</Flammability></statBases>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_TarPatch">
+        <lifeTicks>3600</lifeTicks>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_MirrorFacet</defName>
+    <label>rotatable mirror facet</label>
+    <description>An optical crystal mirror rotatable in 45° steps. Switches between Refract (bends Mirage beams around corners), Matte (intercepts incoming shots), Solar (indoor light), and Periscope modes.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_MirrorFacet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>110</MaxHitPoints><WorkToBuild>1200</WorkToBuild><Mass>6</Mass></statBases>
+    <costList><Steel>15</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_OpticalMirrorcraft</li></researchPrerequisites>
+    <designationCategory>Furniture</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_MirrorFacet">
+        <interceptChance>0.55</interceptChance>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(235,215,255,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- === Rune Control & Utility Infrastructure === -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_RuneWallPanel</defName>
+    <label>rune control panel</label>
+    <description>Allows even NON-MAGE colonists to safely trigger every authorised Rune Contour Node inside its radius.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_RuneWallPanel</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Standable</passability>
+    <statBases><MaxHitPoints>90</MaxHitPoints><WorkToBuild>1800</WorkToBuild></statBases>
+    <costList><Steel>25</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_ContourEngineering</li></researchPrerequisites>
+    <designationCategory>Security</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_RuneWallPanel">
+        <scanRadius>35</scanRadius>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_NegotiationTable</defName>
+    <label>negotiation table</label>
+    <description>A formal truce desk. Parole prisoners alive here to gain faction Word Reputation, lowering hostile Resolve in future raids.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_NegotiationTable</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,1)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>150</MaxHitPoints><WorkToBuild>3200</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><WoodLog>60</WoodLog><Cloth>30</Cloth><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_ConvoyInfrastructure</li></researchPrerequisites>
+    <designationCategory>Furniture</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_NegotiationTable">
+        <repGainPerRelease>12</repGainPerRelease>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_BindingPost</defName>
+    <label>binding post</label>
+    <description>A teal-ringed restraint post where wardens secure tethered captives awaiting escort.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_BindingPost</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>180</MaxHitPoints><WorkToBuild>1600</WorkToBuild></statBases>
+    <costList><Steel>30</Steel><MO_ManaCrystal>1</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_ConvoyInfrastructure</li></researchPrerequisites>
+    <designationCategory>Security</designationCategory>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_OathLectern</defName>
+    <label>oath lectern</label>
+    <description>An ivory lectern amplifying Oath covenants: mages casting conditional Hold Ground or Stay By Caster oaths near it gain +1 cell of radius.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_OathLectern</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>120</MaxHitPoints><WorkToBuild>2400</WorkToBuild><Beauty>10</Beauty></statBases>
+    <costList><Steel>20</Steel><Cloth>30</Cloth><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_GrimoireHeritage</li></researchPrerequisites>
+    <designationCategory>Furniture</designationCategory>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_DreamcatcherHeadboard</defName>
+    <label>dreamcatcher headboard</label>
+    <description>Place beside any bed to passively condense tangible Recorded Dream Crystals while colonists enjoy restful sleep.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_DreamcatcherHeadboard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Standable</passability>
+    <statBases><MaxHitPoints>85</MaxHitPoints><WorkToBuild>2000</WorkToBuild><Beauty>12</Beauty></statBases>
+    <costList><WoodLog>25</WoodLog><Cloth>25</Cloth><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_DreamcraftPractice</li></researchPrerequisites>
+    <designationCategory>Furniture</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_Dreamcatcher">
+        <radius>3.5</radius>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_DreamCanopy</defName>
+    <label>dream canopy</label>
+    <description>A lavender canopy draped over beds: amplifies sleep comfort and boosts Dream restorative spells by 1.3x within 3 cells.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_DreamCanopy</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>110</MaxHitPoints><WorkToBuild>2500</WorkToBuild><Beauty>16</Beauty></statBases>
+    <costList><Steel>20</Steel><Cloth>30</Cloth><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_DreamcraftPractice</li></researchPrerequisites>
+    <designationCategory>Furniture</designationCategory>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>5</glowRadius><glowColor>(195,165,255,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_LightGuide</defName>
+    <label>optical light guide</label>
+    <description>A crystal sun-tube guiding bright natural daylight cleanly into subterranean workshops and labs without power.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_LightGuide</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>90</MaxHitPoints><WorkToBuild>1800</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Silver>20</Silver><Steel>15</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_OpticalMirrorcraft</li></researchPrerequisites>
+    <designationCategory>Furniture</designationCategory>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>11</glowRadius><glowColor>(255,250,230,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_MemoryMirror</defName>
+    <label>mirror of memory</label>
+    <description>A soothing polished glass frame helping Dream mages inspect trauma memories and calm room mood.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_MemoryMirror</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>110</MaxHitPoints><WorkToBuild>2200</WorkToBuild><Beauty>14</Beauty></statBases>
+    <costList><Silver>35</Silver><MO_ManaCrystal>3</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_DreamcraftPractice</li></researchPrerequisites>
+    <designationCategory>Furniture</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_SerenityBrazier">
+        <radius>6</radius>
+        <manaRegenBonus>0.4</manaRegenBonus>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_StillBench</defName>
+    <label>alchemical still</label>
+    <description>Compact distillation coil accelerating Recoil Tonic and binder preparation.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_StillBench</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>130</MaxHitPoints><WorkToBuild>2400</WorkToBuild><Beauty>4</Beauty></statBases>
+    <costList><Steel>45</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_FieldAlchemyV2</li></researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- #17 Native Anti-Magic Wild Tribes using AManaOdyssey's AntiMagic status effects -->
+  <FactionDef ParentName="TribeRoughBase">
+    <defName>MOC_Faction_AntiMagicTribe</defName>
+    <label>null-bound wild tribe</label>
+    <description>Nomadic hunters who despise spellcasters and carry silence charms, iron wards, and mana-sealing traps.</description>
+    <pawnSingular>null-hunter</pawnSingular>
+    <pawnsPlural>null-hunters</pawnsPlural>
+    <settlementGenerationWeight>0.4</settlementGenerationWeight>
+    <colorSpectrum><li>(0.55,0.58,0.65)</li><li>(0.28,0.32,0.38)</li></colorSpectrum>
+    <permanentEnemy>false</permanentEnemy>
+    <naturalEnemy>true</naturalEnemy>
+  </FactionDef>
+
+  <!-- #6 Anti-Magic Suppressor Building (prison ward / anti-caster trap) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_AntiMagic_Suppressor</defName>
+    <label>anti-magic suppressor pylon</label>
+    <description>Broadcasts native AManaOdyssey AntiMagic silence across 8 cells, stopping captive or hostile mages from casting.</description>
+    <graphicData><texPath>Things/Building/MOC_AntiMagic_Suppressor</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>180</MaxHitPoints><WorkToBuild>2600</WorkToBuild></statBases>
+    <costList><Steel>40</Steel><MO_ManaCrystal>3</MO_ManaCrystal></costList>
+    <designationCategory>Security</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_AntiMagicSuppressor"><radius>8</radius></li></comps>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- === Missing V2 Production/Security Benches from design === -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_DraftingTable</defName>
+    <label>rune drafting table</label>
+    <description>Stores contour blueprints and speeds rune engraving work at nearby workbenches.</description>
+    <graphicData><texPath>Things/Building/MOC_DraftingTable</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2,1)</drawSize></graphicData>
+    <size>(2,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>150</MaxHitPoints><WorkToBuild>2800</WorkToBuild><Beauty>6</Beauty></statBases>
+    <costList><WoodLog>50</WoodLog><Steel>20</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_ContourEngineering</li></researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_OpticsBench</defName>
+    <label>optics lens bench</label>
+    <description>Precision crystal table for grinding Mirror Facets, Light Guides, and True-Sight lenses.</description>
+    <graphicData><texPath>Things/Building/MOC_OpticsBench</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2,1)</drawSize></graphicData>
+    <size>(2,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><WorkToBuild>3000</WorkToBuild><Beauty>8</Beauty></statBases>
+    <costList><Steel>40</Steel><Silver>25</Silver><MO_ManaCrystal>3</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_OpticalMirrorcraft</li></researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_ReactionTable</defName>
+    <label>alchemical reaction table</label>
+    <description>Multi-reagent bench producing volatile tar flasks, coagulants, and Recoil Tonic quickly.</description>
+    <graphicData><texPath>Things/Building/MOC_ReactionTable</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2,1)</drawSize></graphicData>
+    <size>(2,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>150</MaxHitPoints><WorkToBuild>2900</WorkToBuild><Beauty>4</Beauty></statBases>
+    <costList><Steel>45</Steel><MO_ManaCrystal>3</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_FieldAlchemyV2</li></researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_FumeHood</defName>
+    <label>alchemical fume hood</label>
+    <description>Safely vents hazardous vapours and recycles 3 Empty Ampoules back into 1 pure Mana Crystal.</description>
+    <graphicData><texPath>Things/Building/MOC_FumeHood</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>130</MaxHitPoints><WorkToBuild>2400</WorkToBuild></statBases>
+    <costList><Steel>35</Steel><MO_ManaCrystal>2</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_FieldAlchemyV2</li></researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_FumeHoodRecycler"/></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_GuardPost</defName>
+    <label>convoy guard post</label>
+    <description>Designates convoy shift changes and automatically tags nearby prisoners as protected capture targets.</description>
+    <graphicData><texPath>Things/Building/MOC_GuardPost</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>180</MaxHitPoints><WorkToBuild>2000</WorkToBuild></statBases>
+    <costList><Steel>30</Steel><WoodLog>20</WoodLog><MO_ManaCrystal>1</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_ConvoyInfrastructure</li></researchPrerequisites>
+    <designationCategory>Security</designationCategory>
+    <comps><li Class="ManaOdysseyConcordance.CompProperties_GuardPost"><radius>9</radius></li></comps>
+  </ThingDef>
+
+  <!-- === Deep ODYSSEY Buildings: Vacuum Dome & Rift Surveyor === -->
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_Odyssey_VacuumDome</defName>
+    <label>odyssey vacuum dome generator</label>
+    <description>Projects an Astral-Grav bubble across 14 cells stabilizing temperatures and lowering mana costs on grav-ships, frozen reefs, and orbital stations.</description>
+    <graphicData><texPath>Things/Building/MOC_Odyssey_VacuumDome</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2,2)</drawSize></graphicData>
+    <size>(2,2)</size>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>300</MaxHitPoints><WorkToBuild>5200</WorkToBuild><Beauty>12</Beauty></statBases>
+    <costList><Plasteel>40</Plasteel><Steel>40</Steel><MO_ManaCrystal>7</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_Odyssey_AetherHull</li></researchPrerequisites>
+    <designationCategory>Misc</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_OdysseyVacuumDome"><radius>14</radius></li>
+      <li Class="CompProperties_Glower"><glowRadius>12</glowRadius><glowColor>(135,195,255,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_Odyssey_RiftSurveyor</defName>
+    <label>rift cartographer array</label>
+    <description>Charts distant spatial anomalies and passively harvests rare Rift, Gravity, Astral, and Dream crystal shards over time.</description>
+    <graphicData><texPath>Things/Building/MOC_Odyssey_RiftSurveyor</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2,2)</drawSize></graphicData>
+    <size>(2,2)</size>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>250</MaxHitPoints><WorkToBuild>4900</WorkToBuild><Beauty>10</Beauty></statBases>
+    <costList><Plasteel>30</Plasteel><Gold>12</Gold><MO_ManaCrystal>8</MO_ManaCrystal></costList>
+    <researchPrerequisites><li>MOC_Odyssey_StarwardForge</li></researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_OdysseyRiftSurveyor"><ticksPerSurvey>90000</ticksPerSurvey></li>
+      <li Class="CompProperties_Glower"><glowRadius>8</glowRadius><glowColor>(185,145,255,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+
+</Defs>

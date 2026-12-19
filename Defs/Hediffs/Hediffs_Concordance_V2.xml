@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Legal Guild registration & Underground awakening recoil -->
+  <HediffDef>
+    <defName>MOC_GuildRegistered</defName>
+    <label>guild apprentice</label>
+    <description>Registered through the Mage Guild apprenticeship packet. The Magic Council treats this mage as licensed, so their core stage alone no longer raises passive notoriety.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.55, 0.88, 0.72)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MO_ManaRegen>0.12</MO_ManaRegen>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_AwakeningRecoil</defName>
+    <label>awakening recoil</label>
+    <description>Painful mana backlash after an illegal or unstable awakening rite. Can be eased with Recoil Tonic brewed from heartmoss and manabloom.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.90, 0.34, 0.38)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>120000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <painOffset>0.18</painOffset>
+        <capMods>
+          <li><capacity>Moving</capacity><offset>-0.18</offset></li>
+          <li><capacity>Manipulation</capacity><offset>-0.16</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Restraint full capture cycle -->
+  <HediffDef>
+    <defName>MOC_WeaponJam</defName>
+    <label>bound trigger</label>
+    <description>Luminous cord jams the trigger and bowstring for several seconds without hurting the wielder.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.37, 0.76, 0.72)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>720</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statFactors>
+          <ShootingAccuracyPawn>0.10</ShootingAccuracyPawn>
+          <RangedCooldownFactor>4.0</RangedCooldownFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_Tethered</defName>
+    <label>tethered line</label>
+    <description>Tied to a ground anchor or post with elastic mana cord. Severely restricts movement until broken or released.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.37, 0.76, 0.72)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1200</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Moving</capacity><offset>-0.55</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_SurrenderOffer</defName>
+    <label>truce offer</label>
+    <description>A formal invitation to lay down arms safely. When Resolve drops below the threshold, the target surrenders alive.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.72, 0.94, 0.88)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2400</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_Surrendering</defName>
+    <label>surrendering</label>
+    <description>Has laid down arms and awaits a convoy to a prison bed. Harming them breaks the truce and lowers faction Word Reputation.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.88, 0.94, 0.62)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1800</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Moving</capacity><setMax>0.12</setMax></li>
+          <li><capacity>Manipulation</capacity><setMax>0.15</setMax></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_JointRestraint</defName>
+    <label>joint restraint</label>
+    <description>Pinned safely by a mage and an escort colonist together without wounding them.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.42, 0.82, 0.78)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1500</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Moving</capacity><setMax>0.05</setMax></li>
+          <li><capacity>Manipulation</capacity><setMax>0.05</setMax></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_ConvoyShield</defName>
+    <label>convoy shield</label>
+    <description>Absorbs the next ranged hit arriving from the guarded direction while escorting a captive.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.55, 0.92, 0.90)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>3000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_ConvoyPace</defName>
+    <label>convoy pace</label>
+    <description>Steady escorted march: faster movement and tougher guard against stray fire.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.46, 0.82, 0.78)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1500</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.75</MoveSpeed>
+          <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.12</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mirage / Mirror Refraction -->
+  <HediffDef>
+    <defName>MOC_RefractionWindow</defName>
+    <label>refraction window</label>
+    <description>The mage's next compatible spell can bend around a corner via a placed Mirror Facet, checking line of sight on both legs.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.90, 0.62, 0.88)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1200</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- Alchemy reactions & field medicine -->
+  <HediffDef>
+    <defName>MOC_AntidoteDepot</defName>
+    <label>antidote depot</label>
+    <description>Pre-dosed emerald salve that automatically triggers when toxic buildup appears, purging toxins rapidly.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.45, 0.85, 0.35)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>15000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_Coagulant</defName>
+    <label>coagulant film</label>
+    <description>Seals capillaries temporarily, halving blood loss until proper tending arrives.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.45, 0.85, 0.35)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>3600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <totalBleedFactor>0.40</totalBleedFactor>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_TarSlow</defName>
+    <label>alchemical tar</label>
+    <description>Sticky flammable resin slowing movement heavily.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.34, 0.28, 0.20)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>480</disappearsAfterTicks>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Moving</capacity><offset>-0.45</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Dream nightmares & borrowed wakefulness -->
+  <HediffDef>
+    <defName>MOC_NightmareWaking</defName>
+    <label>waking nightmare</label>
+    <description>Exhaustion turns shadows into phantom guns. Shooting accuracy drops sharply and False Shout can interrupt current firing.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.64, 0.45, 1.00)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1200</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statFactors>
+          <ShootingAccuracyPawn>0.72</ShootingAccuracyPawn>
+          <AimingDelayFactor>1.30</AimingDelayFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_BorrowedWake</defName>
+    <label>borrowed wakefulness</label>
+    <description>Grants emergency rest right now to finish an evacuation or defense, then collects the fatigue debt when it expires.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.72, 0.56, 1.00)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2100</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- Conditional Oaths -->
+  <HediffDef>
+    <defName>MOC_OathHold</defName>
+    <label>oath: hold the line</label>
+    <description>Reduces incoming damage while remaining inside the sworn ground circle. Leaving breaks the oath.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.96, 0.92, 0.72)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1800</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_OathWork</defName>
+    <label>oath: craftsperson's vow</label>
+    <description>Boosts work speed while continuing the sworn job type (crafting, construction, repair, sowing, or harvesting).</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.96, 0.92, 0.72)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2400</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <WorkSpeedGlobal>0.22</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_OathManaLoan</defName>
+    <label>oath: mana advance</label>
+    <description>Borrowed mana that must be repaid when the timer ends; shortfall drains reserve and inflicts Broken Oath.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.96, 0.92, 0.72)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1800</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MOC_BrokenOath</defName>
+    <label>broken oath</label>
+    <description>Slowed movement and blocked from signing new oaths briefly after breaking or defaulting on a sworn pact.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.92, 0.44, 0.36)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>900</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Moving</capacity><offset>-0.25</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Cross-DLC Hediffs -->
+  <HediffDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>MOC_PsyConcordHarmony</defName>
+    <label>psy-mana harmony</label>
+    <description>Psylink and mana core oscillate in unison, boosting both meditation focus and mana recovery.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.78, 0.86, 1.00)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>15000</disappearsAfterTicks>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeditationFocusGain>0.25</MeditationFocusGain>
+          <MO_ManaRegen>0.30</MO_ManaRegen>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>MOC_VoidMindAegis</defName>
+    <label>void mind aegis</label>
+    <description>Shields the wearer's psyche from Anomaly entities and lifts sight to detect hidden threats.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.76, 0.40, 0.94)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>15000</disappearsAfterTicks>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statFactors>
+          <MentalBreakThreshold>0.75</MentalBreakThreshold>
+        </statFactors>
+        <capMods>
+          <li><capacity>Sight</capacity><offset>0.20</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>MOC_OdysseyStabilized</defName>
+    <label>grav-stabilized</label>
+    <description>Protected by a Grav-Anchor Pylon: lower mana expenditure and extreme temperature comfort on expeditions.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.58, 0.72, 1.00)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>6000</disappearsAfterTicks>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MO_ManaCostFactor>-0.12</MO_ManaCostFactor>
+          <ComfyTemperatureMin>-18</ComfyTemperatureMin>
+          <ComfyTemperatureMax>18</ComfyTemperatureMax>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

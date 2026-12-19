@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="MO_StaffCrafted">
+    <defName>MOC_Staff_Warden</defName>
+    <label>warden's restraint staff</label>
+    <description>A jade-capped staff balanced for non-lethal subjugation. Boosts spell range and cooldown recovery while gently incapacitating enemies in melee.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapons/MOC_Staff_Warden</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <equippedAngleOffset>-90</equippedAngleOffset>
+    <weaponTags><li>MO_Staff</li><li>MOC_Staff</li></weaponTags>
+    <costList>
+      <Steel>35</Steel>
+      <MO_ManaCrystal>3</MO_ManaCrystal>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_NonLethalCircuits</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
+      <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+    </recipeMaker>
+    <statBases>
+      <MarketValue>460</MarketValue>
+      <WorkToMake>8500</WorkToMake>
+      <Mass>1.4</Mass>
+      <MaxHitPoints>170</MaxHitPoints>
+    </statBases>
+    <equippedStatOffsets>
+      <MO_CastRange>0.18</MO_CastRange>
+      <MO_CooldownFactor>-0.10</MO_CooldownFactor>
+      <ArrestSuccessChance>0.25</ArrestSuccessChance>
+    </equippedStatOffsets>
+    <tools>
+      <li>
+        <label>jade head</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>8</power>
+        <cooldownTime>1.8</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="MO_StaffCrafted">
+    <defName>MOC_Staff_Archivist</defName>
+    <label>archivist's focus wand</label>
+    <description>A slender ivory-and-gold conductor favored by Concordance scholars. Lowers mana costs and sharpens spell casting speed.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapons/MOC_Staff_Archivist</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.2,1.2)</drawSize>
+    </graphicData>
+    <equippedAngleOffset>-85</equippedAngleOffset>
+    <weaponTags><li>MO_Staff</li><li>MOC_Staff</li></weaponTags>
+    <costList>
+      <Gold>15</Gold>
+      <MO_ManaCrystal>5</MO_ManaCrystal>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_ConcordanceRelics</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
+      <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+    </recipeMaker>
+    <statBases>
+      <MarketValue>820</MarketValue>
+      <WorkToMake>12000</WorkToMake>
+      <Mass>0.8</Mass>
+      <MaxHitPoints>140</MaxHitPoints>
+    </statBases>
+    <equippedStatOffsets>
+      <MO_CastSpeed>0.18</MO_CastSpeed>
+      <MO_ManaCostFactor>-0.14</MO_ManaCostFactor>
+      <ResearchSpeed>0.12</ResearchSpeed>
+    </equippedStatOffsets>
+    <tools>
+      <li>
+        <label>tip</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>6</power>
+        <cooldownTime>1.9</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="MO_StaffCrafted">
+    <defName>MOC_Staff_Gravitic</defName>
+    <label>gravitic anchor-lance</label>
+    <description>A heavy indigo spire with orbiting ring-weights. Greatly expands spell potency and casting range for battlefield control.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapons/MOC_Staff_Gravitic</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.45,1.45)</drawSize>
+    </graphicData>
+    <equippedAngleOffset>-95</equippedAngleOffset>
+    <weaponTags><li>MO_Staff</li><li>MOC_Staff</li></weaponTags>
+    <costList>
+      <Plasteel>25</Plasteel>
+      <MO_ManaCrystal>6</MO_ManaCrystal>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_ConcordanceRelics</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
+      <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+    </recipeMaker>
+    <statBases>
+      <MarketValue>980</MarketValue>
+      <WorkToMake>14500</WorkToMake>
+      <Mass>2.2</Mass>
+      <MaxHitPoints>210</MaxHitPoints>
+    </statBases>
+    <equippedStatOffsets>
+      <MO_SpellPotency>0.22</MO_SpellPotency>
+      <MO_CastRange>0.22</MO_CastRange>
+    </equippedStatOffsets>
+    <tools>
+      <li>
+        <label>weighted crown</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>16</power>
+        <cooldownTime>2.3</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="MO_StaffCrafted">
+    <defName>MOC_Staff_Mirage</defName>
+    <label>mirage veil-whip</label>
+    <description>A shimmering prismatic filament lashed to a silver handle. Grants agile movement, cooldown reduction, and evasive reflexes.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapons/MOC_Staff_Mirage</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <equippedAngleOffset>-80</equippedAngleOffset>
+    <weaponTags><li>MO_Staff</li><li>MOC_Staff</li></weaponTags>
+    <costList>
+      <Silver>90</Silver>
+      <MO_ManaCrystal>5</MO_ManaCrystal>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_ConcordanceRelics</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
+      <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+    </recipeMaker>
+    <statBases>
+      <MarketValue>890</MarketValue>
+      <WorkToMake>11500</WorkToMake>
+      <Mass>0.9</Mass>
+      <MaxHitPoints>150</MaxHitPoints>
+    </statBases>
+    <equippedStatOffsets>
+      <MO_CooldownFactor>-0.16</MO_CooldownFactor>
+      <MeleeDodgeChance>10</MeleeDodgeChance>
+      <MoveSpeed>0.25</MoveSpeed>
+    </equippedStatOffsets>
+    <tools>
+      <li>
+        <label>prism lash</label>
+        <capacities><li>Cut</li></capacities>
+        <power>11</power>
+        <cooldownTime>1.6</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="MO_StaffCrafted">
+    <defName>MOC_Staff_Siphon</defName>
+    <label>soul-surgeon's sickle</label>
+    <description>An illicit crimson sickle forged for aggressive mana harvesting. Delivers high magic damage and mana regeneration, yet unsettles onlookers.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapons/MOC_Staff_Siphon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <equippedAngleOffset>-90</equippedAngleOffset>
+    <weaponTags><li>MO_Staff</li><li>MOC_Staff</li></weaponTags>
+    <costList>
+      <Plasteel>20</Plasteel>
+      <Steel>30</Steel>
+      <MO_ManaCrystal>6</MO_ManaCrystal>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>MOC_CoreSurgery</researchPrerequisite>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
+      <recipeUsers><li>MOC_SealWorkbench</li></recipeUsers>
+    </recipeMaker>
+    <statBases>
+      <MarketValue>1120</MarketValue>
+      <WorkToMake>15000</WorkToMake>
+      <Mass>1.3</Mass>
+      <MaxHitPoints>160</MaxHitPoints>
+    </statBases>
+    <equippedStatOffsets>
+      <MO_MagicDamage>0.26</MO_MagicDamage>
+      <MO_ManaRegen>0.40</MO_ManaRegen>
+      <SocialImpact>-0.15</SocialImpact>
+    </equippedStatOffsets>
+    <tools>
+      <li>
+        <label>siphon blade</label>
+        <capacities><li>Cut</li></capacities>
+        <power>15</power>
+        <cooldownTime>1.7</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+</Defs>

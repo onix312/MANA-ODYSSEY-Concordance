@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Runes</defName>
+    <affinity>Runes</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Trap</li>
+      <li>Smith</li>
+      <li>Array</li>
+    </nav>
+    <nodes>
+      <li><id>stunglyph</id><spell>MOC_Spell_Runes_StunGlyph</spell><pos>-320,-240</pos></li>
+      <li><id>empowerblade</id><spell>MOC_Spell_Runes_EmpowerBlade</spell><pos>0,-240</pos></li>
+      <li><id>p_drainglyph</id><passive>Small</passive><path>Trap</path><pos>-320,-610</pos><effects><li><stat>Cooldown</stat><value>-10</value></li></effects></li>
+      <li><id>drainglyph</id><spell>MOC_Spell_Runes_DrainGlyph</spell><pos>-320,-840</pos></li>
+      <li><id>sealrecall</id><spell>MOC_Spell_Runes_SealRecall</spell><pos>320,-1420</pos></li>
+      <li><id>p_detonateall</id><passive>Small</passive><path>Trap</path><pos>-320,-1190</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
+      <li><id>detonateall</id><spell>MOC_Spell_Runes_DetonateAll</spell><pos>-320,-1420</pos></li>
+      <li><id>p_forgeaura</id><passive>Notable</passive><label>smith focus</label><path>Smith</path><pos>0,-1750</pos><effects><li><stat>Duration</stat><value>18</value></li></effects></li>
+      <li><id>forgeaura</id><spell>MOC_Spell_Runes_ForgeAura</spell><pos>0,-1980</pos></li>
+      <li><id>p_runesealwall</id><passive>Notable</passive><label>array focus</label><path>Array</path><pos>320,-2310</pos><effects><li><stat>Duration</stat><value>20</value></li></effects></li>
+      <li><id>runesealwall</id><spell>MOC_Spell_Runes_RuneSealWall</spell><pos>320,-2540</pos></li>
+      <li><id>p_grandarray</id><passive>Small</passive><path>Array</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>20</value></li></effects></li>
+      <li><id>grandarray</id><spell>MOC_Spell_Runes_GrandArray</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>runes concordance</label><path>Smith</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+      <li><id>v2_nodefirering</id><spell>MOC_Spell_Runes_NodeFireRing</spell><pos>-560,-290</pos></li>
+      <li><id>v2_nodedoorbolt</id><spell>MOC_Spell_Runes_NodeDoorBolt</spell><pos>560,-900</pos></li>
+      <li><id>v2_nodequarantine</id><spell>MOC_Spell_Runes_NodeQuarantine</spell><pos>-560,-1060</pos></li>
+      <li><id>v2_manualcontourpulse</id><spell>MOC_Spell_Runes_ManualContourPulse</spell><pos>560,-1060</pos></li>
+      <li><id>b4_feednode</id><spell>MOC_Spell_Runes_FeedNode</spell><pos>-760,-1520</pos></li>
+      <li><id>b4_healnode</id><spell>MOC_Spell_Runes_HealNode</spell><pos>760,-2120</pos></li>
+    </nodes>
+    <links>
+      <li>core stunglyph</li>
+      <li>core empowerblade</li>
+      <li>stunglyph p_drainglyph</li>
+      <li>p_drainglyph drainglyph</li>
+      <li>core sealrecall</li>
+      <li>drainglyph p_detonateall</li>
+      <li>p_detonateall detonateall</li>
+      <li>empowerblade p_forgeaura</li>
+      <li>p_forgeaura forgeaura</li>
+      <li>sealrecall p_runesealwall</li>
+      <li>p_runesealwall runesealwall</li>
+      <li>runesealwall p_grandarray</li>
+      <li>p_grandarray grandarray</li>
+      <li>detonateall ks_mastery</li>
+      <li>forgeaura ks_mastery</li>
+      <li>ks_mastery grandarray</li>
+      <li>core v2_nodefirering</li>
+      <li>core v2_nodedoorbolt</li>
+      <li>v2_nodefirering v2_nodequarantine</li>
+      <li>v2_nodedoorbolt v2_manualcontourpulse</li>
+      <li>core b4_feednode</li>
+      <li>core b4_healnode</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

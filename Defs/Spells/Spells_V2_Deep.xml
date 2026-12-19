@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- === RESTRAINT: Full Capture Cycle (Resolve, Weapon Jam, Tether, Surrender, Joint Capture, Convoy Shield, Triage, Safe Exit) === -->
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_ReadResolve</defName>
+    <label>read resolve</label>
+    <description>Inspects a hostile pawn's current Resolve (0-100%), weapon status, and faction Word Reputation.</description>
+    <affinity>Restraint</affinity><path>Subdue</path><tier>Novice</tier><target>Pawn</target><range>30</range>
+    <steps><li><fx>MO_Water_Cast_Novice</fx><id>cast</id></li><li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Enemies</who><mana>6</mana><cooldown>1.0</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_ReadResolve"/></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_WeaponJam</defName>
+    <label>bound trigger</label>
+    <description>Seals an enemy's weapon trigger and bowstring with jade cord for 12 seconds without hurting them, dropping their Resolve.</description>
+    <affinity>Restraint</affinity><path>Wardens</path><tier>Novice</tier><target>Pawn</target><range>26</range>
+    <steps><li><fx>MO_Water_Cast_Novice</fx><id>cast</id></li><li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Enemies</who><mana>14</mana><cooldown>4</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_WeaponJam"><durationSeconds>12</durationSeconds></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_TetherAnchor</defName>
+    <label>tethering cord</label>
+    <description>Pins a target to their ground anchor with elastic mana rope; attempting to flee snaps them back inside the leash.</description>
+    <affinity>Restraint</affinity><path>Wardens</path><tier>Adept</tier><target>Pawn</target><range>24</range>
+    <steps><li><fx>MO_Water_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Enemies</who><mana>20</mana><cooldown>6</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_TetherAnchor"><durationSeconds>22</durationSeconds><leashRadius>3.5</leashRadius></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_OfferSurrender</defName>
+    <label>offer surrender</label>
+    <description>Invites even HEALTHY enemies under pressure (flanked, disarmed, tethered, or inside White Zone) to lay down arms safely and enter RimWorld's Capture escort.</description>
+    <affinity>Restraint</affinity><path>Amnesty</path><tier>Adept</tier><target>Cell</target><range>26</range>
+    <steps><li><fx>MO_Water_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Point</aim><mana>20</mana><cooldown>5</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_OfferSurrender"><radius>4.5</radius><threshold>46</threshold><offerSeconds>45</offerSeconds><allowHealthy>true</allowHealthy></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_JointCapture</defName>
+    <label>joint capture</label>
+    <description>A mage holds the enemy while the nearest colonist within 6 cells binds them non-lethally and escorts them straight toward a prison bed.</description>
+    <affinity>Restraint</affinity><path>Wardens</path><tier>Expert</tier><target>Pawn</target><range>22</range>
+    <steps><li><fx>MO_Water_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Enemies</who><mana>28</mana><cooldown>9</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_JointCapture"><durationSeconds>26</durationSeconds></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_ConvoyShield</defName>
+    <label>convoy shield</label>
+    <description>Projects a directional ward onto an escort or captive, absorbing the next ranged shot from the chosen angle.</description>
+    <affinity>Restraint</affinity><path>Amnesty</path><tier>Adept</tier><target>Pawn</target><range>24</range>
+    <steps><li><fx>MO_Water_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Allies</who><mana>18</mana><cooldown>8</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_ConvoyShield"><durationSeconds>45</durationSeconds></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_FieldTriage</defName>
+    <label>convoy triage</label>
+    <description>Spends one medicine from inventory or nearby to immediately tend the worst bleeding wound and speed up convoy march.</description>
+    <affinity>Restraint</affinity><path>Amnesty</path><tier>Adept</tier><target>Pawn</target><range>18</range>
+    <steps><li><fx>MO_Water_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Anyone</who><mana>14</mana><cooldown>5</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_FieldTriage"/></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_SafeExit</defName>
+    <label>offer safe exit</label>
+    <description>Grants a shaken foe safe passage off the map. Increases their faction's Word Reputation, lowering Resolve in future raids.</description>
+    <affinity>Restraint</affinity><path>Amnesty</path><tier>Expert</tier><target>Pawn</target><range>26</range>
+    <steps><li><fx>MO_Water_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Enemies</who><mana>22</mana><cooldown>10</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_SafeExitOffer"/></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <!-- === RUNES: Contour Network (Door Bolt, Fire Ring, Quarantine, Manual Pulse) === -->
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_NodeDoorBolt</defName>
+    <label>signal door-bolt node</label>
+    <description>Places a smart contour node closing nearby open doors cleanly; holds its charge with a feedback warning if debris blocks the door.</description>
+    <affinity>Runes</affinity><path>Array</path><tier>Adept</tier><target>Cell</target><range>22</range>
+    <steps><li><fx>MO_Light_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Mana_Seal</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Point</aim><mana>18</mana><cooldown>4</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_PlaceContourNode"><nodeKind>Signal</nodeKind><filterMode>Hostiles</filterMode><maxNodes>5</maxNodes><durationSeconds>180</durationSeconds></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_NodeFireRing</defName>
+    <label>fire-extinguish node</label>
+    <description>Inscribes an emergency contour node that automatically extinguishes fires inside 3.5 cells.</description>
+    <affinity>Runes</affinity><path>Array</path><tier>Novice</tier><target>Cell</target><range>22</range>
+    <steps><li><fx>MO_Light_Cast_Novice</fx><id>cast</id></li><li><fx>MO_Mana_Seal</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Point</aim><mana>14</mana><cooldown>3</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_PlaceContourNode"><nodeKind>FireRing</nodeKind><filterMode>All</filterMode><maxNodes>5</maxNodes><durationSeconds>240</durationSeconds></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_NodeQuarantine</defName>
+    <label>quarantine threshold</label>
+    <description>Inscribes a cleaning contour node collecting dirt and blood from passersby automatically.</description>
+    <affinity>Runes</affinity><path>Array</path><tier>Adept</tier><target>Cell</target><range>22</range>
+    <steps><li><fx>MO_Light_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Mana_Seal</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Point</aim><mana>16</mana><cooldown>4</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_PlaceContourNode"><nodeKind>Quarantine</nodeKind><filterMode>All</filterMode><maxNodes>5</maxNodes><durationSeconds>240</durationSeconds></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_ManualContourPulse</defName>
+    <label>manual contour trigger</label>
+    <description>Remotely triggers every active Rune Contour Node owned by the caster simultaneously.</description>
+    <affinity>Runes</affinity><path>Trap</path><tier>Adept</tier><target>Self</target>
+    <steps><li><fx>MO_Light_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Mana_Seal</fx><after>cast</after><at>Caster</at></li></steps>
+    <cast><aim>Self</aim><mana>12</mana><cooldown>3</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_TriggerContour"/></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <!-- === MIRAGE: Manual Mirror Facets & Line-of-Sight Refracted Beams === -->
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Mirage_PlaceMirror</defName>
+    <label>place mirror facet</label>
+    <description>Summons a rotatable Mirror Facet at the target cell (Refract, Matte intercept, Solar light, or Periscope).</description>
+    <affinity>Mirage</affinity><path>Veil</path><tier>Novice</tier><target>Cell</target><range>22</range>
+    <steps><li><fx>MO_Cloud_Cast_Novice</fx><id>cast</id></li><li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Point</aim><mana>14</mana><cooldown>3</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_PlaceMirrorFacet"><mode>Refract</mode></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Mirage_RefractedBeam</defName>
+    <label>refracted beam</label>
+    <description>Fires a luminous beam checking LOS directly OR bouncing off a placed Mirror Facet around corners for +15% power!</description>
+    <affinity>Mirage</affinity><path>Trick</path><tier>Adept</tier><target>Cell</target><range>28</range>
+    <steps><li><fx>MO_Cloud_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Light_RadiantLance_Hit</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Point</aim><mana>22</mana><cooldown>4</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_RefractedBeam"><damage>24</damage><splitCount>1</splitCount></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Mirage_SplitPrism</defName>
+    <label>split prism beam</label>
+    <description>Bounces a prismatic beam through a Mirror Facet and splits it across up to 3 enemies behind cover.</description>
+    <affinity>Mirage</affinity><path>Trick</path><tier>Saint</tier><target>Cell</target><range>30</range>
+    <steps><li><fx>MO_Cloud_Cast_Saint</fx><id>cast</id></li><li><fx>MO_Light_RadiantLance_Hit</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Point</aim><mana>42</mana><cooldown>8</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_RefractedBeam"><damage>56</damage><splitCount>3</splitCount></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Mirage_MatteScreen</defName>
+    <label>matte intercept facet</label>
+    <description>Places a Matte mirror facet that can intercept incoming ranged gunfire within 3 cells.</description>
+    <affinity>Mirage</affinity><path>Veil</path><tier>Expert</tier><target>Cell</target><range>20</range>
+    <steps><li><fx>MO_Cloud_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Point</aim><mana>26</mana><cooldown>7</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_PlaceMirrorFacet"><mode>Matte</mode></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <!-- === ALCHEMY: Field Reactions (Tar -> Smoke / Wall), Antidote Depot, Coagulant, Blood Purify, Acid Paste === -->
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_TarStrip</defName>
+    <label>tar strip</label>
+    <description>Coats ground cells with sticky flammable resin that slows enemies and primes Evaporation or Hardener reactions.</description>
+    <affinity>Alchemy</affinity><path>Reagent</path><tier>Novice</tier><target>Cell</target><range>24</range>
+    <steps><li><fx>MO_Wood_Cast_Novice</fx><id>cast</id></li><li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Point</aim><mana>14</mana><cooldown>3</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_TarStrip"><length>3.8</length></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_TarEvaporate</defName>
+    <label>evaporate tar</label>
+    <description>Vaporizes alchemical tar patches in range into thick blind smoke cover.</description>
+    <affinity>Alchemy</affinity><path>Reagent</path><tier>Adept</tier><target>Cell</target><range>24</range>
+    <steps><li><fx>MO_Wood_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Point</aim><mana>18</mana><cooldown>5</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_TarTransform"><radius>5.5</radius><mode>Smoke</mode></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_TarHarden</defName>
+    <label>harden resin wall</label>
+    <description>Solidifies tar patches instantly into protective stone cover walls.</description>
+    <affinity>Alchemy</affinity><path>Transmute</path><tier>Expert</tier><target>Cell</target><range>24</range>
+    <steps><li><fx>MO_Wood_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Earth_StoneWall</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Point</aim><mana>26</mana><cooldown>7</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_TarTransform"><radius>5.0</radius><mode>Harden</mode></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_AntidoteDepot</defName>
+    <label>antidote depot</label>
+    <description>Pre-doses an ally with an antidote reserve that triggers automatically as soon as toxic buildup begins.</description>
+    <affinity>Alchemy</affinity><path>Salve</path><tier>Adept</tier><target>Pawn</target><range>20</range>
+    <steps><li><fx>MO_Wood_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Allies</who><mana>16</mana><cooldown>6</cooldown><effects><li Class="ManaOdyssey.SpellEffect_Hediff"><hediff>MOC_AntidoteDepot</hediff><duration>250</duration></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_Coagulant</defName>
+    <label>coagulant film</label>
+    <description>Slows severe blood loss by 60% until proper medical tending arrives.</description>
+    <affinity>Alchemy</affinity><path>Salve</path><tier>Novice</tier><target>Pawn</target><range>20</range>
+    <steps><li><fx>MO_Wood_Cast_Novice</fx><id>cast</id></li><li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Anyone</who><mana>12</mana><cooldown>4</cooldown><effects><li Class="ManaOdyssey.SpellEffect_Hediff"><hediff>MOC_Coagulant</hediff><duration>60</duration></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_BloodPurify</defName>
+    <label>blood purify</label>
+    <description>Clears heavy toxic buildup from a patient and returns an Empty Ampoule for colony recycling.</description>
+    <affinity>Alchemy</affinity><path>Salve</path><tier>Expert</tier><target>Pawn</target><range>18</range>
+    <steps><li><fx>MO_Wood_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Allies</who><mana>24</mana><cooldown>8</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_BloodPurify"/> </effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_AcidPaste</defName>
+    <label>corrosive door paste</label>
+    <description>Softens enemy doors, barricades, and walls with fast-acting alchemical paste.</description>
+    <affinity>Alchemy</affinity><path>Reagent</path><tier>Expert</tier><target>Cell</target><range>20</range>
+    <steps><li><fx>MO_Wood_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Wood_SeedPod_Burst</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Point</aim><mana>24</mana><cooldown>6</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_AcidPaste"><radius>2.5</radius><dmgFactor>0.65</dmgFactor></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <!-- === DREAM: Dream Mark, Waking Nightmare, False Shout, Quiet Night, Borrowed Wake === -->
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Dream_ReadMark</defName>
+    <label>dream mark</label>
+    <description>Reads a target's current Rest percentage to time Waking Nightmares cleanly.</description>
+    <affinity>Dream</affinity><path>Slumber</path><tier>Novice</tier><target>Pawn</target><range>28</range>
+    <steps><li><fx>MO_Dark_Cast_Novice</fx><id>cast</id></li><li><fx>MO_Wood_SlumberBloom</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Enemies</who><mana>6</mana><cooldown>1</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_ReadDreamMark"/></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Dream_WakingNightmare</defName>
+    <label>waking nightmare</label>
+    <description>Drains enemy Rest and inflicts a shooting-accuracy penalty (0.72x) when their Rest drops to 65% or below.</description>
+    <affinity>Dream</affinity><path>Slumber</path><tier>Adept</tier><target>Pawn</target><range>26</range>
+    <steps><li><fx>MO_Dark_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Wood_SlumberBloom</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Enemies</who><mana>18</mana><cooldown>5</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_NightmareStrike"><drainRest>0.16</drainRest><threshold>0.65</threshold><durationSeconds>22</durationSeconds></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Dream_FalseShout</defName>
+    <label>false shout</label>
+    <description>Interrupts an enemy's firing or route and sends them backing away from the spot of their last wound.</description>
+    <affinity>Dream</affinity><path>Reverie</path><tier>Expert</tier><target>Pawn</target><range>26</range>
+    <steps><li><fx>MO_Dark_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Wood_SlumberBloom</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Enemies</who><mana>22</mana><cooldown>7</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_FalseShout"/></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Dream_QuietNight</defName>
+    <label>quiet night</label>
+    <description>Erases one lingering bad memory (corpse sight, cold/heat sleep, ground sleep) from a colonist.</description>
+    <affinity>Dream</affinity><path>Lucid</path><tier>Adept</tier><target>Pawn</target><range>18</range>
+    <steps><li><fx>MO_Dark_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Wood_SlumberBloom</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Allies</who><mana>16</mana><cooldown>6</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_QuietNight"/></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Dream_BorrowWake</defName>
+    <label>borrowed wakefulness</label>
+    <description>Grants emergency Rest (+28%) right now so an exhausted colonist finishes evacuation, then reclaims that rest debt later.</description>
+    <affinity>Dream</affinity><path>Lucid</path><tier>Expert</tier><target>Pawn</target><range>20</range>
+    <steps><li><fx>MO_Dark_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Wood_SlumberBloom</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Allies</who><mana>18</mana><cooldown>12</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_BorrowWake"><restGain>0.28</restGain><durationSeconds>45</durationSeconds></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <!-- === OATH: Conditional Pacts (Hold Ground, Stay By Caster, Work Order, Mana Loan) === -->
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_HoldGround</defName>
+    <label>oath: hold the line</label>
+    <description>Reduces incoming damage by 20% while the ally remains in their sworn circle (+1 cell radius near an Oath Lectern). Stepping out inflicts Broken Oath.</description>
+    <affinity>Oath</affinity><path>Crown</path><tier>Adept</tier><target>Pawn</target><range>22</range>
+    <steps><li><fx>MO_Light_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Allies</who><mana>18</mana><cooldown>6</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_ConditionalOath"><oathKind>HoldGround</oathKind><checkRadius>3.0</checkRadius><durationSeconds>35</durationSeconds></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_WorkOrder</defName>
+    <label>oath: master's hands</label>
+    <description>Grants +22% global work speed as long as the colonist continues the same job type; abandoning it triggers Broken Oath.</description>
+    <affinity>Oath</affinity><path>Induction</path><tier>Adept</tier><target>Pawn</target><range>20</range>
+    <steps><li><fx>MO_Light_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Allies</who><mana>16</mana><cooldown>8</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_ConditionalOath"><oathKind>WorkOrder</oathKind><durationSeconds>45</durationSeconds></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_ManaLoan</defName>
+    <label>oath: mana advance</label>
+    <description>Lends 30 mana urgently to an allied mage. They must hold 30 mana to repay when the contract expires or suffer Broken Oath.</description>
+    <affinity>Oath</affinity><path>Induction</path><tier>Expert</tier><target>Pawn</target><range>24</range>
+    <steps><li><fx>MO_Light_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Thing</aim><who>Allies</who><mana>32</mana><cooldown>10</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_ManaLoan"><loanAmount>30</loanAmount><durationSeconds>35</durationSeconds></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+  <!-- === BIOTECH Artefact Spell === -->
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Bastion_MechConduit</defName>
+    <label>mechanoid mana repair</label>
+    <description>Mends hull wounds and tops up energy on friendly mechanoids inside 4.5 cells.</description>
+    <affinity>Bastion</affinity><path>Mason</path><tier>Expert</tier><target>Cell</target><range>22</range>
+    <steps><li><fx>MO_Earth_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Earth_StoneWall</fx><after>cast</after><at>Target</at></li></steps>
+    <cast><aim>Point</aim><mana>24</mana><cooldown>6</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_MechManaCharge"><radius>4.5</radius><healAmount>45</healAmount></li></effects></cast>
+  </ManaOdyssey.SpellDef>
+
+</Defs>

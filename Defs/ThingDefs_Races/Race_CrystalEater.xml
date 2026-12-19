@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="AnimalThingBase">
+    <defName>MOC_CrystalEater</defName><label>crystal-eater</label>
+    <description>A gentle arcane beast feeding on mana shards and accompanying mages.</description>
+    <statBases><MoveSpeed>4.6</MoveSpeed><MarketValue>480</MarketValue><ComfyTemperatureMin>-40</ComfyTemperatureMin></statBases>
+    <race><bodySize>0.6</bodySize><baseHealthScale>0.9</baseHealthScale><trainability>Advanced</trainability><petness>0.9</petness><wildness>0.2</wildness></race>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>MOC_CrystalEaterKind</defName><label>crystal-eater</label><race>MOC_CrystalEater</race><combatPower>65</combatPower>
+    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Animal/Muffalo/Muffalo</texPath><color>(140,210,255)</color></bodyGraphicData></li></lifeStages>
+  </PawnKindDef>
+</Defs>

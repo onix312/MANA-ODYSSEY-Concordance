@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MOC_LicensedMage.label>лицензированный маг</MOC_LicensedMage.label>
+  <MOC_UnregisteredCore.label>нелегальное ядро</MOC_UnregisteredCore.label>
+  <MOC_AwakeningRest.label>адаптация после пробуждения</MOC_AwakeningRest.label>
+  <MOC_CoreFracture.label>трещина ядра</MOC_CoreFracture.label>
+  <MOC_AbyssalDebt.label>долг Бездне</MOC_AbyssalDebt.label>
+  <MOC_ManaJitter.label>мутагенный всплеск</MOC_ManaJitter.label>
+  <MOC_HollowedCore.label>вырванное ядро</MOC_HollowedCore.label>
+  <MOC_Sedated.label>спокойный сон</MOC_Sedated.label>
+  <MOC_Shackled.label>магические оковы</MOC_Shackled.label>
+  <MOC_CaptureMark.label>метка захвата</MOC_CaptureMark.label>
+  <MOC_VowOfMercy.label>обет милосердия</MOC_VowOfMercy.label>
+  <MOC_Lifelinked.label>нить жизни</MOC_Lifelinked.label>
+  <MOC_SerenityAura.label>аура безмятежности</MOC_SerenityAura.label>
+  <MOC_WeaponEmpower.label>руническое усиление</MOC_WeaponEmpower.label>
+  <MOC_PhaseBanished.label>фазовое изгнание</MOC_PhaseBanished.label>
+  <MOC_MirageShroud.label>покров миража</MOC_MirageShroud.label>
+  <MOC_ZeroG.label>невесомость</MOC_ZeroG.label>
+  <MOC_HeavyField.label>сокрушающая гравитация</MOC_HeavyField.label>
+  <MOC_TruceSilence.label>печать перемирия</MOC_TruceSilence.label>
+  <MOC_LucidBliss.label>ясное блаженство</MOC_LucidBliss.label>
+  <MOC_SwornShield.label>щит клятвы</MOC_SwornShield.label>
+  <MOC_BannerUnity.label>знамя единства</MOC_BannerUnity.label>
+  <MOC_ManaSiphoned.label>истощённая мана</MOC_ManaSiphoned.label>
+  <MOC_Dazzled.label>ослепление миражом</MOC_Dazzled.label>
+  <MOC_GuildRegistered.label>ученик Гильдии</MOC_GuildRegistered.label>
+  <MOC_AwakeningRecoil.label>отдача пробуждения</MOC_AwakeningRecoil.label>
+  <MOC_WeaponJam.label>заблокированный спуск</MOC_WeaponJam.label>
+  <MOC_Tethered.label>удерживающий фал</MOC_Tethered.label>
+  <MOC_SurrenderOffer.label>предложение сдачи</MOC_SurrenderOffer.label>
+  <MOC_Surrendering.label>сдаётся живьём</MOC_Surrendering.label>
+  <MOC_JointRestraint.label>захват вдвоём</MOC_JointRestraint.label>
+  <MOC_ConvoyShield.label>щит конвоя</MOC_ConvoyShield.label>
+  <MOC_ConvoyPace.label>шаг конвоира</MOC_ConvoyPace.label>
+  <MOC_RefractionWindow.label>окно преломления</MOC_RefractionWindow.label>
+  <MOC_AntidoteDepot.label>депо-антидот</MOC_AntidoteDepot.label>
+  <MOC_Coagulant.label>коагулянт</MOC_Coagulant.label>
+  <MOC_TarSlow.label>алхимическая смола</MOC_TarSlow.label>
+  <MOC_NightmareWaking.label>кошмар наяву</MOC_NightmareWaking.label>
+  <MOC_BorrowedWake.label>бодрость в долг</MOC_BorrowedWake.label>
+  <MOC_OathHold.label>обет: держать рубеж</MOC_OathHold.label>
+  <MOC_OathWork.label>обет: руки мастера</MOC_OathWork.label>
+  <MOC_OathManaLoan.label>обет: аванс маны</MOC_OathManaLoan.label>
+  <MOC_BrokenOath.label>сорванный обет</MOC_BrokenOath.label>
+  <MOC_PsyConcordHarmony.label>пси-мана гармония</MOC_PsyConcordHarmony.label>
+  <MOC_VoidMindAegis.label>пустотная эгида разума</MOC_VoidMindAegis.label>
+  <MOC_OdysseyStabilized.label>грав-стабилизация</MOC_OdysseyStabilized.label>
+</LanguageData>

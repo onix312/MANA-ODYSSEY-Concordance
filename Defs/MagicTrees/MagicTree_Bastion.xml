@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Bastion</defName>
+    <affinity>Bastion</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Bulwark</li>
+      <li>Mason</li>
+      <li>Aegis</li>
+    </nav>
+    <nodes>
+      <li><id>barricade</id><spell>MOC_Spell_Bastion_Barricade</spell><pos>-320,-240</pos></li>
+      <li><id>swornarmor</id><spell>MOC_Spell_Bastion_SwornArmor</spell><pos>320,-240</pos></li>
+      <li><id>fieldrepair</id><spell>MOC_Spell_Bastion_FieldRepair</spell><pos>0,-840</pos></li>
+      <li><id>p_shockbrace</id><passive>Small</passive><path>Bulwark</path><pos>-320,-610</pos><effects><li><stat>Knockback</stat><value>15</value></li></effects></li>
+      <li><id>shockbrace</id><spell>MOC_Spell_Bastion_ShockBrace</spell><pos>-320,-840</pos></li>
+      <li><id>p_fortifyplate</id><passive>Small</passive><path>Mason</path><pos>0,-1190</pos><effects><li><stat>Ward</stat><value>15</value></li></effects></li>
+      <li><id>fortifyplate</id><spell>MOC_Spell_Bastion_FortifyPlate</spell><pos>0,-1420</pos></li>
+      <li><id>p_shelterroom</id><passive>Notable</passive><label>mason focus</label><path>Mason</path><pos>0,-1750</pos><effects><li><stat>Duration</stat><value>15</value></li></effects></li>
+      <li><id>shelterroom</id><spell>MOC_Spell_Bastion_ShelterRoom</spell><pos>0,-1980</pos></li>
+      <li><id>p_phalanxaegis</id><passive>Notable</passive><label>aegis focus</label><path>Aegis</path><pos>320,-2310</pos><effects><li><stat>MaxMana</stat><value>15</value></li></effects></li>
+      <li><id>phalanxaegis</id><spell>MOC_Spell_Bastion_PhalanxAegis</spell><pos>320,-2540</pos></li>
+      <li><id>p_irondome</id><passive>Small</passive><path>Bulwark</path><pos>-320,-2870</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
+      <li><id>irondome</id><spell>MOC_Spell_Bastion_IronDome</spell><pos>-320,-3100</pos></li>
+      <li><id>p_citadelimperium</id><passive>Small</passive><path>Aegis</path><pos>0,-3390</pos><effects><li><stat>Ward</stat><value>25</value></li></effects></li>
+      <li><id>citadelimperium</id><spell>MOC_Spell_Bastion_CitadelImperium</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>bastion concordance</label><path>Mason</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+      <li><id>v2_mechconduit</id><spell>MOC_Spell_Bastion_MechConduit</spell><pos>-560,-1480</pos></li>
+      <li><id>b4_breachwall</id><spell>MOC_Spell_Bastion_BreachWall</spell><pos>-760,-1520</pos></li>
+      <li><id>b4_repairline</id><spell>MOC_Spell_Bastion_RepairLine</spell><pos>760,-2120</pos></li>
+    </nodes>
+    <links>
+      <li>core barricade</li>
+      <li>core swornarmor</li>
+      <li>core fieldrepair</li>
+      <li>barricade p_shockbrace</li>
+      <li>p_shockbrace shockbrace</li>
+      <li>fieldrepair p_fortifyplate</li>
+      <li>p_fortifyplate fortifyplate</li>
+      <li>fortifyplate p_shelterroom</li>
+      <li>p_shelterroom shelterroom</li>
+      <li>swornarmor p_phalanxaegis</li>
+      <li>p_phalanxaegis phalanxaegis</li>
+      <li>shockbrace p_irondome</li>
+      <li>p_irondome irondome</li>
+      <li>phalanxaegis p_citadelimperium</li>
+      <li>p_citadelimperium citadelimperium</li>
+      <li>irondome ks_mastery</li>
+      <li>shelterroom ks_mastery</li>
+      <li>ks_mastery citadelimperium</li>
+      <li>core v2_mechconduit</li>
+      <li>core b4_breachwall</li>
+      <li>core b4_repairline</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Rift</defName>
+    <affinity>Rift</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Seam</li>
+      <li>Void</li>
+      <li>Gate</li>
+    </nav>
+    <nodes>
+      <li><id>tearstep</id><spell>MOC_Spell_Rift_TearStep</spell><pos>320,-240</pos></li>
+      <li><id>p_pocketvault</id><passive>Small</passive><path>Gate</path><pos>320,-610</pos><effects><li><stat>Range</stat><value>12</value></li></effects></li>
+      <li><id>pocketvault</id><spell>MOC_Spell_Rift_PocketVault</spell><pos>320,-840</pos></li>
+      <li><id>spatialrend</id><spell>MOC_Spell_Rift_SpatialRend</spell><pos>-320,-1420</pos></li>
+      <li><id>breachsiphon</id><spell>MOC_Spell_Rift_BreachSiphon</spell><pos>0,-1980</pos></li>
+      <li><id>p_phasebanish</id><passive>Notable</passive><label>void focus</label><path>Void</path><pos>0,-2310</pos><effects><li><stat>Duration</stat><value>15</value></li></effects></li>
+      <li><id>phasebanish</id><spell>MOC_Spell_Rift_PhaseBanish</spell><pos>0,-2540</pos></li>
+      <li><id>p_wormholegate</id><passive>Small</passive><path>Gate</path><pos>320,-2870</pos><effects><li><stat>Duration</stat><value>20</value></li></effects></li>
+      <li><id>wormholegate</id><spell>MOC_Spell_Rift_WormholeGate</spell><pos>320,-3100</pos></li>
+      <li><id>p_seamcataclysm</id><passive>Small</passive><path>Seam</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>22</value></li></effects></li>
+      <li><id>seamcataclysm</id><spell>MOC_Spell_Rift_SeamCataclysm</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>rift concordance</label><path>Void</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+    </nodes>
+    <links>
+      <li>core tearstep</li>
+      <li>tearstep p_pocketvault</li>
+      <li>p_pocketvault pocketvault</li>
+      <li>core spatialrend</li>
+      <li>core breachsiphon</li>
+      <li>breachsiphon p_phasebanish</li>
+      <li>p_phasebanish phasebanish</li>
+      <li>pocketvault p_wormholegate</li>
+      <li>p_wormholegate wormholegate</li>
+      <li>spatialrend p_seamcataclysm</li>
+      <li>p_seamcataclysm seamcataclysm</li>
+      <li>phasebanish ks_mastery</li>
+      <li>wormholegate ks_mastery</li>
+      <li>ks_mastery seamcataclysm</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

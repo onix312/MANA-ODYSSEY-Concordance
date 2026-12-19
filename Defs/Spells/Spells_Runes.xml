@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_StunGlyph</defName>
+    <label>inscribe stun glyph</label>
+    <description>Carves a proximity glyph that stuns approaching enemies.</description>
+    <affinity>Runes</affinity>
+    <path>Trap</path>
+    <tier>Novice</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li><fx>MO_Light_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Seal</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_InscribeRune"><runeDef>MOC_Rune_Stun</runeDef><durationSeconds>360</durationSeconds></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_EmpowerBlade</defName>
+    <label>empower weapon</label>
+    <description>Inscribes amber runes onto an ally's weapon, boosting accuracy, AP, and repairing wear.</description>
+    <affinity>Runes</affinity>
+    <path>Smith</path>
+    <tier>Novice</tier>
+    <target>Pawn</target>
+    <range>18</range>
+    <steps>
+      <li><fx>MO_Light_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Seal</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Allies</who>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_WeaponEmpower"><durationSeconds>75</durationSeconds><repairAmount>30</repairAmount></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_DrainGlyph</defName>
+    <label>inscribe drain glyph</label>
+    <description>Carves a glyph that drains hostile mana and silences enemy casters.</description>
+    <affinity>Runes</affinity>
+    <path>Trap</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li><fx>MO_Light_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Seal</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_InscribeRune"><runeDef>MOC_Rune_Drain</runeDef><durationSeconds>360</durationSeconds></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_SealRecall</defName>
+    <label>scribe's recall</label>
+    <description>Places an arcane recall anchor for swift repositioning.</description>
+    <affinity>Runes</affinity>
+    <path>Array</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li><fx>MO_Light_Cast_Expert</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Seal</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Recall"><thing>MO_ManaAnchor</thing><duration>600</duration></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_DetonateAll</defName>
+    <label>detonate sigils</label>
+    <description>Triggers every active Concordance glyph across the battlefield at once!</description>
+    <affinity>Runes</affinity>
+    <path>Trap</path>
+    <tier>Expert</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Light_Cast_Expert</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Seal</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_DetonateRunes"><at>Caster</at><mapWideRadius>45</mapWideRadius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_ForgeAura</defName>
+    <label>runic armory</label>
+    <description>Empowers and repairs the gear of every nearby colonist simultaneously.</description>
+    <affinity>Runes</affinity>
+    <path>Smith</path>
+    <tier>Saint</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Light_Cast_Saint</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Seal</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_WeaponEmpower"><at>Caster</at><radius>9</radius><durationSeconds>90</durationSeconds><repairAmount>50</repairAmount></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_RuneSealWall</defName>
+    <label>seal chamber</label>
+    <description>Seals a passage with an enduring warded barrier.</description>
+    <affinity>Runes</affinity>
+    <path>Array</path>
+    <tier>King</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li><fx>MO_Light_Cast_King</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Seal</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>75</mana>
+      <cooldown>18.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Seal"><thing>MO_ManaSeal</thing><duration>90</duration></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_GrandArray</defName>
+    <label>grand grimoire array</label>
+    <description>Inscribes an army-wide enhancement array while detonating traps and repairing gear!</description>
+    <affinity>Runes</affinity>
+    <path>Array</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Light_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Mana_Seal</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>190</mana>
+      <cooldown>65.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_WeaponEmpower"><at>Caster</at><radius>20</radius><durationSeconds>120</durationSeconds><repairAmount>90</repairAmount></li><li Class="ManaOdysseyConcordance.SpellEffect_DetonateRunes"><at>Caster</at><mapWideRadius>65</mapWideRadius></li><li Class="ManaOdyssey.SpellEffect_Hediff"><at>Caster</at><hediff>MOC_SwornShield</hediff><duration>60</duration><radius>18</radius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+</Defs>

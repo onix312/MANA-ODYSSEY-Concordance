@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Steam_MistVeil</defName>
+    <label>scalding veil</label>
+    <description>Fills a corridor with dense blinding steam.</description>
+    <affinity>Steam</affinity>
+    <path>Mist</path>
+    <tier>Novice</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li><fx>MO_Cloud_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_SteamPush"><radius>5</radius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Steam_WarmBreath</defName>
+    <label>warm hall steam</label>
+    <description>Refreshes chilled colonists and lifts fatigue.</description>
+    <affinity>Steam</affinity>
+    <path>Bath</path>
+    <tier>Novice</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Cloud_Cast_Novice</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>12</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_LucidRefresh"><at>Caster</at><radius>8</radius><restGain>0.2</restGain><joyGain>0.2</joyGain></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Steam_PistonPush</defName>
+    <label>pressure blast</label>
+    <description>Blasts nearby enemies back in clouds of steam.</description>
+    <affinity>Steam</affinity>
+    <path>Pressure</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li><fx>MO_Cloud_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Knockback"><flyer>MO_SpellShove</flyer><toward>Out</toward><radius>6</radius><distance>5</distance><wallStun>1.2</wallStun></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Steam_CleanFog</defName>
+    <label>sauna purge</label>
+    <description>Sweeps toxic gas and gently cleanses wounds.</description>
+    <affinity>Steam</affinity>
+    <path>Bath</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li><fx>MO_Cloud_Cast_Adept</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ClearGas"><radius>9</radius></li><li Class="ManaOdyssey.SpellEffect_Heal"><radius>6</radius><amount>16</amount><tend>true</tend></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Steam_BoilerBurst</defName>
+    <label>valve rupture</label>
+    <description>Wide blind steam cloud dazzling an entire assault group.</description>
+    <affinity>Steam</affinity>
+    <path>Pressure</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Cloud_Cast_Expert</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_SteamPush"><radius>8</radius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Steam_ThermalDome</defName>
+    <label>steam sanctuary</label>
+    <description>Shields defenders behind a warm intercepting dome.</description>
+    <affinity>Steam</affinity>
+    <path>Bath</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li><fx>MO_Cloud_Cast_Saint</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Dome"><thing>MO_ManaDome</thing><radius>8</radius><duration>35</duration></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Steam_CycloneSteam</defName>
+    <label>turbine vortex</label>
+    <description>Scatters enemy ranks while blinding every shooter inside.</description>
+    <affinity>Steam</affinity>
+    <path>Mist</path>
+    <tier>King</tier>
+    <target>Cell</target>
+    <range>26</range>
+    <steps>
+      <li><fx>MO_Cloud_Cast_King</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>75</mana>
+      <cooldown>18.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_SteamPush"><radius>10</radius></li><li Class="ManaOdyssey.SpellEffect_Knockback"><flyer>MO_SpellShove</flyer><toward>Out</toward><radius>8</radius><distance>7</distance><wallStun>1.8</wallStun></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Steam_ApexBoiler</defName>
+    <label>grand geyser</label>
+    <description>Massive geyser blinds hostiles, clears gas, heals wounds, and shields colonists across 18 cells.</description>
+    <affinity>Steam</affinity>
+    <path>Pressure</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li><fx>MO_Cloud_Cast_God</fx><id>cast</id></li>
+      <li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Caster</at></li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>190</mana>
+      <cooldown>65.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_SteamPush"><at>Caster</at><radius>18</radius></li><li Class="ManaOdyssey.SpellEffect_Heal"><at>Caster</at><radius>16</radius><amount>35</amount><tend>true</tend></li><li Class="ManaOdyssey.SpellEffect_Hediff"><at>Caster</at><hediff>MOC_SwornShield</hediff><duration>60</duration><radius>18</radius></li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+</Defs>

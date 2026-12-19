@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <IncidentDef>
+    <defName>MOC_Incident_InquisitionRaid</defName><label>council inquisition raid</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_CouncilInquisitionRaid</workerClass>
+    <baseChance>0.7</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>council inquisition raid</letterLabel><letterText>The Magic Council dispatched hunter mages against your colony!</letterText><letterDef>ThreatBig</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_AstralObservatory</defName><label>astral observatory cache</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_AstralObservatory</workerClass>
+    <baseChance>0.9</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>astral observatory cache</letterLabel><letterText>Rare relics recovered from an abandoned Astral observatory.</letterText><letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_GravSatellite</defName><label>fallen grav satellite</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_GravSatellite</workerClass>
+    <baseChance>0.8</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>fallen grav satellite</letterLabel><letterText>An Odyssey satellite dropped salvage nearby.</letterText><letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_GhostCity</defName><label>ghost city cleansed</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_GhostCityCleanse</workerClass>
+    <baseChance>0.7</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>ghost city cleansed</letterLabel><letterText>Sanctum expedition cleared dark taint and returned treasures.</letterText><letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_UndergroundAuction</defName><label>underground auction drop</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_UndergroundAuction</workerClass>
+    <baseChance>0.9</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>underground auction drop</letterLabel><letterText>Illegal goods delivered by an underground broker.</letterText><letterDef>NeutralEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_RuneLabyrinth</defName><label>rune labyrinth haul</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_RuneLabyrinth</workerClass>
+    <baseChance>0.8</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>rune labyrinth haul</letterLabel><letterText>Mirror puzzles unlocked ancient Rune artifacts.</letterText><letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_SleepingForest</defName><label>sleeping forest harvest</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_SleepingForest</workerClass>
+    <baseChance>0.9</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>sleeping forest harvest</letterLabel><letterText>Dream crystals and soothing herbs gathered.</letterText><letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_MagePilgrimage</defName><label>mage pilgrimage</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_MagePilgrimage</workerClass>
+    <baseChance>1.1</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>mage pilgrimage</letterLabel><letterText>Wandering mages pay respects to your Domain and leave gifts.</letterText><letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_MageTournament</defName><label>peaceful mage tournament</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_MageTournament</workerClass>
+    <baseChance>0.9</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>peaceful mage tournament</letterLabel><letterText>Friendly non-lethal duels sharpen colony skill and renown.</letterText><letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_WanderingMentor</defName><label>wandering sage mentor</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_WanderingMentor</workerClass>
+    <baseChance>0.8</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>wandering sage mentor</letterLabel><letterText>A travelling sage teaches one colonist bonus spell points.</letterText><letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_SeasonShift</defName><label>arcane season shift</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_SeasonShift</workerClass>
+    <baseChance>1.0</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>arcane season shift</letterLabel><letterText>Ambient mana currents shift across the world.</letterText><letterDef>NeutralEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_AncientGolem</defName><label>ancient crystal guardian</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_AncientGolemAwakens</workerClass>
+    <baseChance>0.6</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>ancient crystal guardian</letterLabel><letterText>An ancient crystal-eating guardian pledges itself to you.</letterText><letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_DoubleAgent</defName><label>council mole suspicion</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_DoubleAgentRevealed</workerClass>
+    <baseChance>0.7</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>council mole suspicion</letterLabel><letterText>One colonist may be feeding reports to the Magic Council!</letterText><letterDef>ThreatSmall</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_PrisonerExchange</defName><label>prisoner exchange envoy</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_PrisonerExchangeCaravan</workerClass>
+    <baseChance>0.9</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>prisoner exchange envoy</letterLabel><letterText>An envoy arrived to negotiate for your prisoners.</letterText><letterDef>NeutralEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_RefugeeVillage</defName><label>refugee mage village</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_RefugeeMageVillage</workerClass>
+    <baseChance>0.5</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>refugee mage village</letterLabel><letterText>Rescued mages founded a grateful nearby settlement.</letterText><letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>MOC_Incident_WeatherSiege</defName><label>weather siege warning</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>ManaOdysseyConcordance.IncidentWorker_WeatherSiegeWarning</workerClass>
+    <baseChance>0.8</baseChance><minRefireDays>14</minRefireDays>
+    <letterLabel>weather siege warning</letterLabel><letterText>Storm front gathers; Weather magic can scatter the cover!</letterText><letterDef>NeutralEvent</letterDef>
+  </IncidentDef>
+</Defs>

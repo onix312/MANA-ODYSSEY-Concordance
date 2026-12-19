@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Beastcraft</defName>
+    <affinity>Beastcraft</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Bond</li>
+      <li>Pack</li>
+      <li>Herd</li>
+    </nav>
+    <nodes>
+      <li><id>calmbeast</id><spell>MOC_Spell_Beastcraft_CalmBeast</spell><pos>-320,-240</pos></li>
+      <li><id>pasturebloom</id><spell>MOC_Spell_Beastcraft_PastureBloom</spell><pos>320,-240</pos></li>
+      <li><id>packhaste</id><spell>MOC_Spell_Beastcraft_PackHaste</spell><pos>0,-840</pos></li>
+      <li><id>p_mendherd</id><passive>Small</passive><path>Herd</path><pos>320,-610</pos><effects><li><stat>Healing</stat><value>15</value></li></effects></li>
+      <li><id>mendherd</id><spell>MOC_Spell_Beastcraft_MendHerd</spell><pos>320,-840</pos></li>
+      <li><id>p_herdward</id><passive>Small</passive><path>Pack</path><pos>0,-1190</pos><effects><li><stat>Ward</stat><value>15</value></li></effects></li>
+      <li><id>herdward</id><spell>MOC_Spell_Beastcraft_HerdWard</spell><pos>0,-1420</pos></li>
+      <li><id>p_purgestink</id><passive>Notable</passive><label>herd focus</label><path>Herd</path><pos>320,-1750</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
+      <li><id>purgestink</id><spell>MOC_Spell_Beastcraft_PurgeStink</spell><pos>320,-1980</pos></li>
+      <li><id>p_masspacifyfauna</id><passive>Notable</passive><label>bond focus</label><path>Bond</path><pos>-320,-2310</pos><effects><li><stat>Area</stat><value>20</value></li></effects></li>
+      <li><id>masspacifyfauna</id><spell>MOC_Spell_Beastcraft_MassPacifyFauna</spell><pos>-320,-2540</pos></li>
+      <li><id>p_primalsanctuary</id><passive>Small</passive><path>Bond</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>24</value></li></effects></li>
+      <li><id>primalsanctuary</id><spell>MOC_Spell_Beastcraft_PrimalSanctuary</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>beastcraft concordance</label><path>Pack</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+    </nodes>
+    <links>
+      <li>core calmbeast</li>
+      <li>core pasturebloom</li>
+      <li>core packhaste</li>
+      <li>pasturebloom p_mendherd</li>
+      <li>p_mendherd mendherd</li>
+      <li>packhaste p_herdward</li>
+      <li>p_herdward herdward</li>
+      <li>mendherd p_purgestink</li>
+      <li>p_purgestink purgestink</li>
+      <li>calmbeast p_masspacifyfauna</li>
+      <li>p_masspacifyfauna masspacifyfauna</li>
+      <li>masspacifyfauna p_primalsanctuary</li>
+      <li>p_primalsanctuary primalsanctuary</li>
+      <li>herdward ks_mastery</li>
+      <li>purgestink ks_mastery</li>
+      <li>ks_mastery primalsanctuary</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>

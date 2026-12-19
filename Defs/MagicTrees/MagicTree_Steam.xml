@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ManaOdyssey.MagicTreeDef>
+    <defName>MO_Tree_Steam</defName>
+    <affinity>Steam</affinity>
+    <tierHeight>560</tierHeight>
+    <core>0,336</core>
+    <nav>
+      <li>Mist</li>
+      <li>Pressure</li>
+      <li>Bath</li>
+    </nav>
+    <nodes>
+      <li><id>mistveil</id><spell>MOC_Spell_Steam_MistVeil</spell><pos>-320,-240</pos></li>
+      <li><id>warmbreath</id><spell>MOC_Spell_Steam_WarmBreath</spell><pos>320,-240</pos></li>
+      <li><id>pistonpush</id><spell>MOC_Spell_Steam_PistonPush</spell><pos>0,-840</pos></li>
+      <li><id>p_cleanfog</id><passive>Small</passive><path>Bath</path><pos>320,-610</pos><effects><li><stat>Area</stat><value>12</value></li></effects></li>
+      <li><id>cleanfog</id><spell>MOC_Spell_Steam_CleanFog</spell><pos>320,-840</pos></li>
+      <li><id>p_boilerburst</id><passive>Small</passive><path>Pressure</path><pos>0,-1190</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
+      <li><id>boilerburst</id><spell>MOC_Spell_Steam_BoilerBurst</spell><pos>0,-1420</pos></li>
+      <li><id>p_thermaldome</id><passive>Notable</passive><label>bath focus</label><path>Bath</path><pos>320,-1750</pos><effects><li><stat>Duration</stat><value>20</value></li></effects></li>
+      <li><id>thermaldome</id><spell>MOC_Spell_Steam_ThermalDome</spell><pos>320,-1980</pos></li>
+      <li><id>p_cyclonesteam</id><passive>Notable</passive><label>mist focus</label><path>Mist</path><pos>-320,-2310</pos><effects><li><stat>Knockback</stat><value>20</value></li></effects></li>
+      <li><id>cyclonesteam</id><spell>MOC_Spell_Steam_CycloneSteam</spell><pos>-320,-2540</pos></li>
+      <li><id>p_apexboiler</id><passive>Small</passive><path>Pressure</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>24</value></li></effects></li>
+      <li><id>apexboiler</id><spell>MOC_Spell_Steam_ApexBoiler</spell><pos>0,-3620</pos></li>
+      <li><id>ks_mastery</id><passive>Keystone</passive><label>steam concordance</label><path>Pressure</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+    </nodes>
+    <links>
+      <li>core mistveil</li>
+      <li>core warmbreath</li>
+      <li>core pistonpush</li>
+      <li>warmbreath p_cleanfog</li>
+      <li>p_cleanfog cleanfog</li>
+      <li>pistonpush p_boilerburst</li>
+      <li>p_boilerburst boilerburst</li>
+      <li>cleanfog p_thermaldome</li>
+      <li>p_thermaldome thermaldome</li>
+      <li>mistveil p_cyclonesteam</li>
+      <li>p_cyclonesteam cyclonesteam</li>
+      <li>boilerburst p_apexboiler</li>
+      <li>p_apexboiler apexboiler</li>
+      <li>cyclonesteam ks_mastery</li>
+      <li>thermaldome ks_mastery</li>
+      <li>ks_mastery apexboiler</li>
+    </links>
+  </ManaOdyssey.MagicTreeDef>
+</Defs>
