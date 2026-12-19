@@ -11,113 +11,116 @@ echo Root: %ROOT_DIR%
 echo Log:  %LOG_FILE%
 echo.
 
-> "%LOG_FILE%" echo === MANA ODYSSEY: Concordance build ===
->> "%LOG_FILE%" echo Root: %ROOT_DIR%
+echo === MANA ODYSSEY: Concordance build ===> "%LOG_FILE%"
+echo Root: %ROOT_DIR%>> "%LOG_FILE%"
 
+echo [1/5] Checking dotnet SDK...
+echo [1/5] Checking dotnet SDK...>> "%LOG_FILE%"
 where dotnet >nul 2>nul
 if %errorlevel% neq 0 goto :no_dotnet
->> "%LOG_FILE%" dotnet --version
+dotnet --version >> "%LOG_FILE%" 2>&1
 if not exist "%CSPROJ%" goto :no_csproj
 
-REM Strip trailing backslashes from user-supplied env vars
-if defined RIMWORLD_PATH if "%RIMWORLD_PATH:~-1%"=="\" set "RIMWORLD_PATH=%RIMWORLD_PATH:~0,-1%"
-if defined MANA_ODYSSEY_PATH if "%MANA_ODYSSEY_PATH:~-1%"=="\" set "MANA_ODYSSEY_PATH=%MANA_ODYSSEY_PATH:~0,-1%"
+echo [2/5] Checking environment variables...
+echo [2/5] Checking environment variables...>> "%LOG_FILE%"
+if defined RIMWORLD_PATH call :strip_rw
+if defined MANA_ODYSSEY_PATH call :strip_mo
 
-REM Auto-detect RimWorld if not passed via environment variable
-if defined RIMWORLD_PATH goto :detect_mo
-for %%P in (
-  "C:\Program Files (x86)\Steam\steamapps\common\RimWorld"
-  "C:\Program Files\Steam\steamapps\common\RimWorld"
-  "D:\SteamLibrary\steamapps\common\RimWorld"
-  "D:\Steam\steamapps\common\RimWorld"
-  "E:\SteamLibrary\steamapps\common\RimWorld"
-) do (
-  if not defined RIMWORLD_PATH if exist "%%~P\RimWorldWin64_Data\Managed\Assembly-CSharp.dll" set "RIMWORLD_PATH=%%~P"
-)
+echo [3/5] Searching for RimWorld...
+echo [3/5] Searching for RimWorld...>> "%LOG_FILE%"
+if not defined RIMWORLD_PATH call :check_rw "C:\Program Files (x86)\Steam\steamapps\common\RimWorld"
+if not defined RIMWORLD_PATH call :check_rw "C:\Program Files\Steam\steamapps\common\RimWorld"
+if not defined RIMWORLD_PATH call :check_rw "D:\SteamLibrary\steamapps\common\RimWorld"
+if not defined RIMWORLD_PATH call :check_rw "D:\Steam\steamapps\common\RimWorld"
+if not defined RIMWORLD_PATH call :check_rw "E:\SteamLibrary\steamapps\common\RimWorld"
 
-:detect_mo
-REM Auto-detect MANA ODYSSEY (Workshop / Mods / sibling folder)
-if defined MANA_ODYSSEY_PATH goto :check_mo
-for %%W in (
-  "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"
-  "C:\Program Files\Steam\steamapps\workshop\content\294100"
-  "D:\SteamLibrary\steamapps\workshop\content\294100"
-  "D:\Steam\steamapps\workshop\content\294100"
-  "E:\SteamLibrary\steamapps\workshop\content\294100"
-) do (
-  if not defined MANA_ODYSSEY_PATH if exist "%%~W\3846855664\Assemblies\AManaOdyssey.dll" set "MANA_ODYSSEY_PATH=%%~W\3846855664"
-)
-if defined MANA_ODYSSEY_PATH goto :check_mo
-if not defined RIMWORLD_PATH goto :detect_mo_static
-if exist "%RIMWORLD_PATH%\Mods" for /d %%D in ("%RIMWORLD_PATH%\Mods\*") do (
-  if not defined MANA_ODYSSEY_PATH if exist "%%~fD\Assemblies\AManaOdyssey.dll" set "MANA_ODYSSEY_PATH=%%~fD"
-)
+echo [4/5] Searching for MANA ODYSSEY...
+echo [4/5] Searching for MANA ODYSSEY...>> "%LOG_FILE%"
+if not defined MANA_ODYSSEY_PATH call :check_mo_dir "D:\SteamLibrary\steamapps\workshop\content\294100\3846855664"
+if not defined MANA_ODYSSEY_PATH call :check_mo_dir "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3846855664"
+if not defined MANA_ODYSSEY_PATH call :check_mo_dir "C:\Program Files\Steam\steamapps\workshop\content\294100\3846855664"
+if not defined MANA_ODYSSEY_PATH call :check_mo_dir "D:\Steam\steamapps\workshop\content\294100\3846855664"
+if not defined MANA_ODYSSEY_PATH call :check_mo_dir "E:\SteamLibrary\steamapps\workshop\content\294100\3846855664"
+if not defined MANA_ODYSSEY_PATH if defined RIMWORLD_PATH call :scan_dir "%RIMWORLD_PATH%\Mods"
+if not defined MANA_ODYSSEY_PATH call :scan_dir "D:\SteamLibrary\steamapps\common\RimWorld\Mods"
+if not defined MANA_ODYSSEY_PATH call :scan_dir "C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods"
+if not defined MANA_ODYSSEY_PATH call :scan_dir "%ROOT_DIR%\.."
 
-:detect_mo_static
-if defined MANA_ODYSSEY_PATH goto :check_mo
-for %%M in (
-  "D:\SteamLibrary\steamapps\common\RimWorld\Mods"
-  "C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods"
-) do (
-  if not defined MANA_ODYSSEY_PATH if exist "%%~M" (
-    for /d %%D in ("%%~M\*") do (
-      if not defined MANA_ODYSSEY_PATH if exist "%%~fD\Assemblies\AManaOdyssey.dll" set "MANA_ODYSSEY_PATH=%%~fD"
-    )
-  )
-)
-if defined MANA_ODYSSEY_PATH goto :check_mo
-for /d %%D in ("%ROOT_DIR%\..\*") do (
-  if not defined MANA_ODYSSEY_PATH if exist "%%~fD\Assemblies\AManaOdyssey.dll" set "MANA_ODYSSEY_PATH=%%~fD"
-)
-
-:check_mo
 if defined MANA_ODYSSEY_PATH goto :has_mo
 if exist "%ROOT_DIR%\Libs\AManaOdyssey.dll" goto :has_libs
 goto :no_mo
 
 :has_mo
 echo MANA ODYSSEY: %MANA_ODYSSEY_PATH%
->> "%LOG_FILE%" echo MANA ODYSSEY: %MANA_ODYSSEY_PATH%
+echo MANA ODYSSEY: %MANA_ODYSSEY_PATH%>> "%LOG_FILE%"
 if defined RIMWORLD_PATH goto :build_mo_local
 goto :build_mo_nuget
 
 :build_mo_local
 echo RimWorld:     %RIMWORLD_PATH%
->> "%LOG_FILE%" echo RimWorld: %RIMWORLD_PATH%
-echo Building... please wait.
+echo RimWorld: %RIMWORLD_PATH%>> "%LOG_FILE%"
+echo [5/5] Building... please wait.
+echo [5/5] dotnet build (local RimWorld + MANA ODYSSEY)>> "%LOG_FILE%"
 dotnet build "%CSPROJ%" -c Release "-p:RimWorldPath=%RIMWORLD_PATH%" "-p:ManaOdysseyPath=%MANA_ODYSSEY_PATH%" >> "%LOG_FILE%" 2>&1
 set "BUILD_EXIT=%errorlevel%"
 goto :done
 
 :build_mo_nuget
 echo RimWorld DLLs not found locally - using Krafs.Rimworld.Ref 1.6 from NuGet...
->> "%LOG_FILE%" echo RimWorld: Krafs.Rimworld.Ref 1.6 (NuGet)
-echo Building... please wait.
+echo RimWorld: Krafs.Rimworld.Ref 1.6 NuGet>> "%LOG_FILE%"
+echo [5/5] Building... please wait.
+echo [5/5] dotnet build (NuGet Rimworld.Ref + MANA ODYSSEY)>> "%LOG_FILE%"
 dotnet build "%CSPROJ%" -c Release "-p:ManaOdysseyPath=%MANA_ODYSSEY_PATH%" >> "%LOG_FILE%" 2>&1
 set "BUILD_EXIT=%errorlevel%"
 goto :done
 
 :has_libs
 echo MANA ODYSSEY: %ROOT_DIR%\Libs\AManaOdyssey.dll
->> "%LOG_FILE%" echo MANA ODYSSEY: %ROOT_DIR%\Libs\AManaOdyssey.dll
+echo MANA ODYSSEY: %ROOT_DIR%\Libs\AManaOdyssey.dll>> "%LOG_FILE%"
 if defined RIMWORLD_PATH goto :build_libs_local
 goto :build_libs_nuget
 
 :build_libs_local
 echo RimWorld:     %RIMWORLD_PATH%
->> "%LOG_FILE%" echo RimWorld: %RIMWORLD_PATH%
-echo Building... please wait.
+echo RimWorld: %RIMWORLD_PATH%>> "%LOG_FILE%"
+echo [5/5] Building... please wait.
+echo [5/5] dotnet build (local RimWorld + Libs)>> "%LOG_FILE%"
 dotnet build "%CSPROJ%" -c Release "-p:RimWorldPath=%RIMWORLD_PATH%" >> "%LOG_FILE%" 2>&1
 set "BUILD_EXIT=%errorlevel%"
 goto :done
 
 :build_libs_nuget
 echo RimWorld DLLs not found locally - using Krafs.Rimworld.Ref 1.6 from NuGet...
->> "%LOG_FILE%" echo RimWorld: Krafs.Rimworld.Ref 1.6 (NuGet)
-echo Building... please wait.
+echo RimWorld: Krafs.Rimworld.Ref 1.6 NuGet>> "%LOG_FILE%"
+echo [5/5] Building... please wait.
+echo [5/5] dotnet build (NuGet Rimworld.Ref + Libs)>> "%LOG_FILE%"
 dotnet build "%CSPROJ%" -c Release >> "%LOG_FILE%" 2>&1
 set "BUILD_EXIT=%errorlevel%"
 goto :done
+
+:strip_rw
+if "%RIMWORLD_PATH:~-1%"=="\" set "RIMWORLD_PATH=%RIMWORLD_PATH:~0,-1%"
+exit /b 0
+
+:strip_mo
+if "%MANA_ODYSSEY_PATH:~-1%"=="\" set "MANA_ODYSSEY_PATH=%MANA_ODYSSEY_PATH:~0,-1%"
+exit /b 0
+
+:check_rw
+if defined RIMWORLD_PATH exit /b 0
+if exist "%~1\RimWorldWin64_Data\Managed\Assembly-CSharp.dll" set "RIMWORLD_PATH=%~1"
+exit /b 0
+
+:check_mo_dir
+if defined MANA_ODYSSEY_PATH exit /b 0
+if exist "%~1\Assemblies\AManaOdyssey.dll" set "MANA_ODYSSEY_PATH=%~1"
+exit /b 0
+
+:scan_dir
+if defined MANA_ODYSSEY_PATH exit /b 0
+if not exist "%~1" exit /b 0
+for /d %%D in ("%~1\*") do call :check_mo_dir "%%~fD"
+exit /b 0
 
 :done
 echo.
@@ -132,7 +135,7 @@ exit /b 0
 
 :no_dotnet
 echo ERROR: dotnet SDK not found! Install .NET 8.0 SDK from https://dotnet.microsoft.com/download/dotnet/8.0
->> "%LOG_FILE%" echo ERROR: dotnet SDK not found!
+echo ERROR: dotnet SDK not found!>> "%LOG_FILE%"
 echo.
 pause
 exit /b 1
@@ -140,21 +143,21 @@ exit /b 1
 :no_csproj
 echo ERROR: Not found: %CSPROJ%
 echo Put build.bat directly inside the mod folder (next to About and Source).
->> "%LOG_FILE%" echo ERROR: Not found: %CSPROJ%
+echo ERROR: Not found: %CSPROJ%>> "%LOG_FILE%"
 echo.
 pause
 exit /b 1
 
 :no_mo
 echo ERROR: AManaOdyssey.dll not found. Set MANA_ODYSSEY_PATH or place AManaOdyssey.dll in %ROOT_DIR%\Libs\
->> "%LOG_FILE%" echo ERROR: AManaOdyssey.dll not found.
+echo ERROR: AManaOdyssey.dll not found.>> "%LOG_FILE%"
 echo.
 pause
 exit /b 1
 
 :failed
 echo.
-echo ERROR: dotnet build failed (exit code %BUILD_EXIT%).
+echo ERROR: dotnet build failed with exit code %BUILD_EXIT%.
 echo Full log saved to: %LOG_FILE%
 echo Open build_log.txt or send it to me.
 echo.
