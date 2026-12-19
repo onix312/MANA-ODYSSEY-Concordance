@@ -8,6 +8,7 @@ using ManaOdyssey.Council;
 using RimWorld;
 using UnityEngine;
 using Verse;
+using Verse.AI;
 
 namespace ManaOdysseyConcordance
 {
