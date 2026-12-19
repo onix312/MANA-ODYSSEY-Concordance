@@ -448,7 +448,7 @@ namespace ManaOdysseyConcordance
             if (map == null) return;
             var runes = map.listerThings.AllThings
                 .Where(t => t.Spawned && t.TryGetComp<CompConcordanceRune>() != null)
-                .Where(t => (t.Position.ToVector3Shifted() - PosOf(run, moment).MagnitudeHorizontal()) <= mapWideRadius)
+                .Where(t => (t.Position.ToVector3Shifted() - PosOf(run, moment)).MagnitudeHorizontal() <= mapWideRadius)
                 .ToList();
             foreach (Thing t in runes)
             {
