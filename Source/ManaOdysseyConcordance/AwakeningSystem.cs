@@ -8,6 +8,7 @@ using ManaOdyssey.Council;
 using RimWorld;
 using UnityEngine;
 using Verse;
+using Verse.AI;
 
 namespace ManaOdysseyConcordance
 {
@@ -104,6 +105,12 @@ namespace ManaOdysseyConcordance
 
         public static void GrantBonusSpellPoints(CompManaCore core, int pts)
         {
+            if (core != null && pts > 0) core.DevAddPoints(pts);
+        }
+
+        public static void GrantBonusSpellPoints(Pawn pawn, int pts)
+        {
+            CompManaCore core = pawn?.TryGetComp<CompManaCore>();
             if (core != null && pts > 0) core.DevAddPoints(pts);
         }
 

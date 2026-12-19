@@ -130,10 +130,10 @@ namespace ManaOdysseyConcordance
             int count = Mathf.Clamp(Mathf.RoundToInt(stars * 1.4f), 2, 7);
             for (int i = 0; i < count; i++)
             {
-                PawnKindDef pk = DefDatabase<PawnKindDef>.GetNamedSilentFail("AncientSoldier") ?? PawnKindDefOf.Mercenary_Gunner;
+                PawnKindDef pk = DefDatabase<PawnKindDef>.GetNamedSilentFail("AncientSoldier") ?? DefDatabase<PawnKindDef>.GetNamedSilentFail("Mercenary_Gunner") ?? PawnKindDefOf.Colonist;
                 Pawn p = PawnGenerator.GeneratePawn(pk, enemy);
                 GenSpawn.Spawn(p, cell, map);
-                AwakeningAndControlUtil.IllegalAwaken(p, 2, 0.3f, 0f, 0f, ConcordanceAffinities.All[Rand.Range(0, ConcordanceAffinities.All.Length)].Key, false, "inquisition");
+                AwakeningAndControlUtil.IllegalAwaken(p, 2, 0.3f, 0f, false, false, ConcordanceAffinities.All[Rand.Range(0, ConcordanceAffinities.All.Length)].Key, null, 0f, "inquisition");
             }
             GameComponent_ConcordanceV4.Self?.AddLog($"Прибыла облава Инквизиции Совета ({count} охотников)!");
             SendStandardLetter(parms, new TargetInfo(cell, map));
@@ -272,7 +272,7 @@ namespace ManaOdysseyConcordance
             gc.seasonEndTick = Find.TickManager.TicksGame + 300000; // 5 days
             string[] names = { "Обычный", "Неделя тихой маны", "Буря разломов", "Праздник Академии" };
             gc.AddLog($"Наступило сезонное явление: {names[next]}.");
-            SendStandardLetter(parms, null);
+            SendStandardLetter(parms, LookTargets.Invalid);
             return true;
         }
     }
@@ -340,7 +340,7 @@ namespace ManaOdysseyConcordance
                 DropPodUtility.DropThingsNear(DropCellFinder.TradeDropSpot(map), map, new[] { crys }, 100, false, false, false);
             }
             gc.AddLog($"Поселение беженцев-магов #{gc.refugeeSettlements} вырасло рядом и прислало благодарность!");
-            SendStandardLetter(parms, null);
+            SendStandardLetter(parms, LookTargets.Invalid);
             return true;
         }
     }

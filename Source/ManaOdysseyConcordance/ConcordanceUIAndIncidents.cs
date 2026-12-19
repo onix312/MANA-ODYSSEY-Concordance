@@ -71,7 +71,7 @@ namespace ManaOdysseyConcordance
             GenSpawn.Spawn(p, cell, map);
             string[] pool = ConcordanceAffinities.All.Select(a => a.Key).ToArray();
             string aff = pool[Rand.Range(0, pool.Length)];
-            AwakeningAndControlUtil.IllegalAwaken(p, 2, 0.55f, 0.25f, 0.5f, aff, false, "fugitive");
+            AwakeningAndControlUtil.IllegalAwaken(p, 2, 0.55f, 0.25f, false, false, aff, null, 0.5f, "fugitive");
             SendStandardLetter(parms, p);
             return true;
         }
@@ -233,7 +233,7 @@ namespace ManaOdysseyConcordance
         {
             if (run.map == null) return;
             float r = radius > 0.1f ? radius : 3.5f;
-            foreach (Pawn p in run.map.mapPawns.AllPawnsSpawned.Where(x => !x.Dead && x.HostileTo(Faction.OfPlayer) && x.Position.DistanceTo(moment.cell) <= r).ToList())
+            foreach (Pawn p in run.map.mapPawns.AllPawnsSpawned.Where(x => !x.Dead && x.HostileTo(Faction.OfPlayer) && x.Position.DistanceTo(moment.pos.ToIntVec3()) <= r).ToList())
             {
                 if (p.equipment?.Primary != null && (p.equipment.Primary.def.IsRangedWeapon || p.equipment.Primary.def.IsMeleeWeapon))
                 {
@@ -259,12 +259,12 @@ namespace ManaOdysseyConcordance
             float r = radius > 0.1f ? radius : 9f;
             if (action == "Extinguish")
             {
-                foreach (Fire f in GenRadial.RadialDistinctThingsAround(moment.cell, run.map, r, true).OfType<Fire>().ToList())
+                foreach (Fire f in GenRadial.RadialDistinctThingsAround(moment.pos.ToIntVec3(), run.map, r, true).OfType<Fire>().ToList())
                     f.Destroy();
             }
             else if (action == "ClearGas")
             {
-                foreach (IntVec3 c in GenRadial.RadialCellsAround(moment.cell, r, true))
+                foreach (IntVec3 c in GenRadial.RadialCellsAround(moment.pos.ToIntVec3(), r, true))
                 {
                     if (c.InBounds(run.map) && run.map.gasGrid.AnyGasAt(c))
                         run.map.gasGrid.SetDirect(c, 0, 0, 0, 0);
@@ -272,12 +272,12 @@ namespace ManaOdysseyConcordance
             }
             else if (action == "StormStun")
             {
-                foreach (Pawn p in run.map.mapPawns.AllPawnsSpawned.Where(x => x.HostileTo(Faction.OfPlayer) && x.Position.DistanceTo(moment.cell) <= r).ToList())
+                foreach (Pawn p in run.map.mapPawns.AllPawnsSpawned.Where(x => x.HostileTo(Faction.OfPlayer) && x.Position.DistanceTo(moment.pos.ToIntVec3()) <= r).ToList())
                     p.TakeDamage(new DamageInfo(DamageDefOf.Stun, 12f, 0f, -1f, run.caster));
             }
             else if (action == "Tailwind")
             {
-                foreach (Pawn p in run.map.mapPawns.FreeColonistsSpawned.Where(x => x.Position.DistanceTo(moment.cell) <= r))
+                foreach (Pawn p in run.map.mapPawns.FreeColonistsSpawned.Where(x => x.Position.DistanceTo(moment.pos.ToIntVec3()) <= r))
                     AwakeningAndControlUtil.AddTimedHediff(p, ConcordanceDefOf.MOC_ConvoyPace, 60f, 1f);
             }
             EffectUtil.HitThing(run, moment);
@@ -299,7 +299,7 @@ namespace ManaOdysseyConcordance
             else
             {
                 float r = radius > 0.1f ? radius : 10f;
-                foreach (Pawn p in run.map.mapPawns.FreeColonistsSpawned.Where(x => x.Position.DistanceTo(moment.cell) <= r))
+                foreach (Pawn p in run.map.mapPawns.FreeColonistsSpawned.Where(x => x.Position.DistanceTo(moment.pos.ToIntVec3()) <= r))
                     GrantInsight(p);
             }
             EffectUtil.HitThing(run, moment);
@@ -323,7 +323,7 @@ namespace ManaOdysseyConcordance
         {
             if (run.map == null) return;
             float r = radius > 0.1f ? radius : 8f;
-            foreach (Pawn p in run.map.mapPawns.AllPawnsSpawned.Where(x => !x.Dead && x.RaceProps.Animal && x.Position.DistanceTo(moment.cell) <= r).ToList())
+            foreach (Pawn p in run.map.mapPawns.AllPawnsSpawned.Where(x => !x.Dead && x.RaceProps.Animal && x.Position.DistanceTo(moment.pos.ToIntVec3()) <= r).ToList())
             {
                 if (p.mindState?.mentalStateHandler?.InMentalState == true)
                     p.mindState.mentalStateHandler.Reset();
@@ -344,10 +344,10 @@ namespace ManaOdysseyConcordance
         {
             if (run.map == null) return;
             float r = radius > 0.1f ? radius : 10f;
-            foreach (Filth f in GenRadial.RadialDistinctThingsAround(moment.cell, run.map, r, true).OfType<Filth>().ToList())
+            foreach (Filth f in GenRadial.RadialDistinctThingsAround(moment.pos.ToIntVec3(), run.map, r, true).OfType<Filth>().ToList())
                 f.Destroy();
             HediffDef aegis = DefDatabase<HediffDef>.GetNamedSilentFail("MOC_VoidMindAegis");
-            foreach (Pawn p in run.map.mapPawns.FreeColonistsSpawned.Where(x => x.Position.DistanceTo(moment.cell) <= r))
+            foreach (Pawn p in run.map.mapPawns.FreeColonistsSpawned.Where(x => x.Position.DistanceTo(moment.pos.ToIntVec3()) <= r))
             {
                 AwakeningAndControlUtil.AddTimedHediff(p, ConcordanceDefOf.MOC_SerenityAura, 75f, 1f);
                 if (aegis != null && !p.health.hediffSet.HasHediff(aegis)) p.health.AddHediff(aegis);

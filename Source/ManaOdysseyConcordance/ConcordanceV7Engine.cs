@@ -1347,8 +1347,8 @@ namespace ManaOdysseyConcordance
         {
             if (run.map == null) return;
             float r = radius > 0.1f ? radius : 5f;
-            GasUtility.AddGas(moment.cell, run.map, GasType.BlindSmoke, r);
-            foreach (Pawn f in run.map.mapPawns.AllPawnsSpawned.Where(x => x.HostileTo(Faction.OfPlayer) && x.Position.DistanceTo(moment.cell) <= r))
+            GasUtility.AddGas(moment.pos.ToIntVec3(), run.map, GasType.BlindSmoke, r);
+            foreach (Pawn f in run.map.mapPawns.AllPawnsSpawned.Where(x => x.HostileTo(Faction.OfPlayer) && x.Position.DistanceTo(moment.pos.ToIntVec3()) <= r))
                 if (ConcordanceDefOf.MOC_Dazzled != null)
                     AwakeningAndControlUtil.AddTimedHediff(f, ConcordanceDefOf.MOC_Dazzled, 18f, 1f);
             EffectUtil.HitThing(run, moment);

@@ -448,12 +448,23 @@ namespace ManaOdysseyConcordance
             return known.FirstOrDefault(s => s != null && predicate(s));
         }
 
+        private static System.Reflection.MethodInfo m_CanAim;
+        private static bool initCanAim;
+
         private bool TryCastNative(Pawn pawn, SpellDef spell, LocalTargetInfo target)
         {
             if (spell == null || !ManaCastUtility.CanCast(pawn, spell, out _)) return false;
             SpellContext ctx = ManaCastUtility.ContextFor(pawn, spell);
             LocalTargetInfo resolved = spell.cast.aim == SpellAim.Self ? new LocalTargetInfo(pawn) : target;
-            if (!ManaAim.CanAim(ctx, resolved)) return false;
+            if (!initCanAim)
+            {
+                initCanAim = true;
+                m_CanAim = HarmonyLib.AccessTools.Method(typeof(ManaAim), "CanAim");
+            }
+            bool canAim = m_CanAim != null
+                ? (bool)m_CanAim.Invoke(null, new object[] { ctx, resolved })
+                : resolved.IsValid && (spell.cast.aim == SpellAim.Self || (resolved.Cell.InBounds(map) && pawn.Position.DistanceTo(resolved.Cell) <= ctx.Range));
+            if (!canAim) return false;
             CompManaCast comp = pawn.TryGetComp<CompManaCast>();
             if (comp == null) return false;
             JobDef castJobDef = DefDatabase<JobDef>.GetNamedSilentFail("MO_ManaCast");

@@ -157,7 +157,7 @@ namespace ManaOdysseyConcordance
             if (map == null) return;
             float effThreshold = threshold + (run.level - 1) * 4f;
             IEnumerable<Pawn> targets = radius > 0.1f
-                ? map.mapPawns.AllPawnsSpawned.Where(p => p.Position.DistanceTo(moment.cell) <= radius)
+                ? map.mapPawns.AllPawnsSpawned.Where(p => p.Position.DistanceTo(moment.pos.ToIntVec3()) <= radius)
                 : (moment.thing is Pawn tp ? new[] { tp } : Array.Empty<Pawn>());
 
             int offered = 0;
@@ -261,7 +261,7 @@ namespace ManaOdysseyConcordance
             if (d != null) d.ticksToDisappear = Mathf.RoundToInt(durationSeconds * 60f);
             target.health.AddHediff(h);
             // Record direction from caster toward aimed cell so first ranged shot from that arc is deflected!
-            Vector3 dir = moment.cell.ToVector3Shifted() - target.DrawPos;
+            Vector3 dir = moment.pos - target.DrawPos;
             dir.y = 0f;
             float angle = dir.sqrMagnitude > 0.1f ? dir.AngleFlat() : target.Rotation.AsAngle;
             GameComponent_Concordance.Self?.RegisterConvoyShield(target, angle);
@@ -331,8 +331,8 @@ namespace ManaOdysseyConcordance
         public override void Apply(SpellRun run, SpellMoment moment)
         {
             ThingDef td = DefDatabase<ThingDef>.GetNamedSilentFail("MOC_ContourNode");
-            if (td == null || run.map == null || !moment.cell.InBounds(run.map)) return;
-            Thing t = GenSpawn.Spawn(td, moment.cell, run.map);
+            if (td == null || run.map == null || !moment.pos.ToIntVec3().InBounds(run.map)) return;
+            Thing t = GenSpawn.Spawn(td, moment.pos.ToIntVec3(), run.map);
             CompRuneContourNode c = t.TryGetComp<CompRuneContourNode>();
             if (c != null)
             {
@@ -376,8 +376,8 @@ namespace ManaOdysseyConcordance
         public override void Apply(SpellRun run, SpellMoment moment)
         {
             ThingDef td = DefDatabase<ThingDef>.GetNamedSilentFail("MOC_MirrorFacet");
-            if (td == null || run.map == null || !moment.cell.InBounds(run.map)) return;
-            Thing t = GenSpawn.Spawn(td, moment.cell, run.map);
+            if (td == null || run.map == null || !moment.pos.ToIntVec3().InBounds(run.map)) return;
+            Thing t = GenSpawn.Spawn(td, moment.pos.ToIntVec3(), run.map);
             t.SetFaction(Faction.OfPlayer);
             CompMirrorFacet mf = t.TryGetComp<CompMirrorFacet>();
             if (mf != null) mf.mode = mode;
@@ -403,12 +403,12 @@ namespace ManaOdysseyConcordance
                 bestMirror = map.listerThings.ThingsOfDef(mirrorDef)
                     .Where(m => !m.Destroyed && m.Position.DistanceTo(run.caster.Position) <= 18f
                         && GenSight.LineOfSight(run.caster.Position, m.Position, map)
-                        && GenSight.LineOfSight(m.Position, moment.cell, map))
-                    .OrderBy(m => m.Position.DistanceTo(moment.cell))
+                        && GenSight.LineOfSight(m.Position, moment.pos.ToIntVec3(), map))
+                    .OrderBy(m => m.Position.DistanceTo(moment.pos.ToIntVec3()))
                     .FirstOrDefault();
             }
 
-            bool hasDirectLos = GenSight.LineOfSight(run.caster.Position, moment.cell, map);
+            bool hasDirectLos = GenSight.LineOfSight(run.caster.Position, moment.pos.ToIntVec3(), map);
             if (!hasDirectLos && bestMirror == null)
             {
                 MoteMaker.ThrowText(run.caster.DrawPos, map, "No LOS / Mirror", Color.red, 3f);
@@ -416,19 +416,20 @@ namespace ManaOdysseyConcordance
             }
 
             // Draw luminous laser segment(s)
-            if (bestMirror != null)
+            FleckDef lineEmp = DefDatabase<FleckDef>.GetNamedSilentFail("LineEmp");
+            if (bestMirror != null && lineEmp != null)
             {
-                FleckMaker.ConnectingLine(run.caster.DrawPos, bestMirror.DrawPos, FleckDefOf.LineEmp, map, 1.4f);
-                FleckMaker.ConnectingLine(bestMirror.DrawPos, moment.cell.ToVector3Shifted(), FleckDefOf.LineEmp, map, 1.4f);
+                FleckMaker.ConnectingLine(run.caster.DrawPos, bestMirror.DrawPos, lineEmp, map, 1.4f);
+                FleckMaker.ConnectingLine(bestMirror.DrawPos, moment.pos, lineEmp, map, 1.4f);
             }
-            else
+            else if (lineEmp != null)
             {
-                FleckMaker.ConnectingLine(run.caster.DrawPos, moment.cell.ToVector3Shifted(), FleckDefOf.LineEmp, map, 1.2f);
+                FleckMaker.ConnectingLine(run.caster.DrawPos, moment.pos, lineEmp, map, 1.2f);
             }
 
             if (healAllies > 0f)
             {
-                foreach (Pawn p in map.mapPawns.AllPawnsSpawned.Where(p => !p.Dead && p.Faction == Faction.OfPlayer && p.Position.DistanceTo(moment.cell) <= 3f))
+                foreach (Pawn p in map.mapPawns.AllPawnsSpawned.Where(p => !p.Dead && p.Faction == Faction.OfPlayer && p.Position.DistanceTo(moment.pos.ToIntVec3()) <= 3f))
                 {
                     Hediff_Injury inj = p.health.hediffSet.hediffs.OfType<Hediff_Injury>().FirstOrDefault();
                     if (inj != null) inj.Heal(healAllies);
@@ -437,7 +438,7 @@ namespace ManaOdysseyConcordance
             }
 
             var targets = map.mapPawns.AllPawnsSpawned
-                .Where(p => !p.Dead && p.HostileTo(Faction.OfPlayer) && p.Position.DistanceTo(moment.cell) <= (splitCount > 1 ? 4.5f : 1.5f))
+                .Where(p => !p.Dead && p.HostileTo(Faction.OfPlayer) && p.Position.DistanceTo(moment.pos.ToIntVec3()) <= (splitCount > 1 ? 4.5f : 1.5f))
                 .Take(Mathf.Max(1, splitCount))
                 .ToList();
             float perDmg = damage * (bestMirror != null ? 1.15f : 1f) / Mathf.Max(1, targets.Count);
@@ -461,7 +462,7 @@ namespace ManaOdysseyConcordance
         {
             ThingDef td = DefDatabase<ThingDef>.GetNamedSilentFail("MOC_TarPatch");
             if (td == null || run.map == null) return;
-            foreach (IntVec3 c in GenRadial.RadialCellsAround(moment.cell, length * 0.6f, true))
+            foreach (IntVec3 c in GenRadial.RadialCellsAround(moment.pos.ToIntVec3(), length * 0.6f, true))
             {
                 if (!c.InBounds(run.map) || !c.Walkable(run.map)) continue;
                 if (c.GetFirstThing(run.map, td) == null)
@@ -488,7 +489,7 @@ namespace ManaOdysseyConcordance
             if (tarDef == null || run.map == null) return;
 
             int count = 0;
-            foreach (IntVec3 c in GenRadial.RadialCellsAround(moment.cell, radius > 0.1f ? radius : 5f, true))
+            foreach (IntVec3 c in GenRadial.RadialCellsAround(moment.pos.ToIntVec3(), radius > 0.1f ? radius : 5f, true))
             {
                 if (!c.InBounds(run.map)) continue;
                 Thing tar = c.GetFirstThing(run.map, tarDef);
@@ -517,7 +518,7 @@ namespace ManaOdysseyConcordance
         {
             if (run.map == null) return;
             DamageDef acidDef = DefDatabase<DamageDef>.GetNamedSilentFail("AcidBurn") ?? DamageDefOf.Burn;
-            foreach (Thing t in GenRadial.RadialDistinctThingsAround(moment.cell, run.map, radius > 0.1f ? radius : 2f, true).ToList())
+            foreach (Thing t in GenRadial.RadialDistinctThingsAround(moment.pos.ToIntVec3(), run.map, radius > 0.1f ? radius : 2f, true).ToList())
             {
                 if (t is Building && t.def.useHitPoints)
                 {
@@ -727,7 +728,7 @@ namespace ManaOdysseyConcordance
         {
             if (run.map == null) return;
             NeedDef mechEnergy = DefDatabase<NeedDef>.GetNamedSilentFail("MechEnergy");
-            foreach (Pawn p in run.map.mapPawns.AllPawnsSpawned.Where(p => p.RaceProps.IsMechanoid && p.Faction == Faction.OfPlayer && p.Position.DistanceTo(moment.cell) <= (radius > 0.1f ? radius : 4f)))
+            foreach (Pawn p in run.map.mapPawns.AllPawnsSpawned.Where(p => p.RaceProps.IsMechanoid && p.Faction == Faction.OfPlayer && p.Position.DistanceTo(moment.pos.ToIntVec3()) <= (radius > 0.1f ? radius : 4f)))
             {
                 Need en = mechEnergy != null ? p.needs?.TryGetNeed(mechEnergy) : null;
                 if (en != null) en.CurLevel = Mathf.Min(en.MaxLevel, en.CurLevel + 0.35f);
