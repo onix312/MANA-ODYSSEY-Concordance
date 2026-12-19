@@ -5,3 +5,4 @@
 *.user
 *.suo
 .DS_Store
+build_log.txt
