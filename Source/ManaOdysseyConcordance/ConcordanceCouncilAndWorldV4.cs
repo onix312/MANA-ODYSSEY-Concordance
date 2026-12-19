@@ -43,7 +43,7 @@ namespace ManaOdysseyConcordance
             if (Widgets.ButtonText(new Rect(0f, y, inRect.width, 36f), "MOC_Neg_Release".Translate()))
             {
                 if (prisoner.Faction != null && !prisoner.Faction.IsPlayer)
-                    GameComponent_Concordance.Self?.AddWordRep(prisoner.Faction, 8f);
+                    GameComponent_Concordance.Self?.AdjustWordRep(prisoner.Faction, 8f);
                 GameComponent_ConcordanceV4.Self.houseReputation = Mathf.Clamp(GameComponent_ConcordanceV4.Self.houseReputation + 5f, -100f, 100f);
                 GameComponent_ConcordanceV4.Self.capturedAliveCount++;
                 GameComponent_ConcordanceV4.Self.AddLog($"Честно отпущен пленный {prisoner.LabelShortCap} (+Репутация слова).");
@@ -351,7 +351,8 @@ namespace ManaOdysseyConcordance
         {
             Map map = (Map)parms.target;
             if (map == null) return false;
-            map.weatherManager?.TransitionTo(WeatherDefOf.Rain);
+            WeatherDef rainDef = DefDatabase<WeatherDef>.GetNamedSilentFail("Rain");
+            if (rainDef != null) map.weatherManager?.TransitionTo(rainDef);
             GameComponent_ConcordanceV4.Self?.AddLog("Погодная осада: враг выжидает непогоду — можно разогнать шторм школой Погоды!");
             SendStandardLetter(parms, new TargetInfo(map.Center, map));
             return true;

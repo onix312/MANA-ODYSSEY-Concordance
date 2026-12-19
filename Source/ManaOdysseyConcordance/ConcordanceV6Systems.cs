@@ -157,9 +157,10 @@ namespace ManaOdysseyConcordance
             if (val >= 100f && p.IsPrisonerOfColony)
             {
                 redemption.Remove(p.thingIDNumber);
+                Faction prevFaction = p.Faction;
                 p.SetFaction(Faction.OfPlayer);
                 p.guest?.SetGuestStatus(null);
-                if (p.Faction != null) GameComponent_Concordance.Self?.AddWordRep(p.Faction, 12f);
+                if (prevFaction != null && !prevFaction.IsPlayer) GameComponent_Concordance.Self?.AdjustWordRep(prevFaction, 12f);
                 GameComponent_ConcordanceV4.Self?.AddLog($"{p.LabelShortCap} полностью искупил вину (Prison Labor) и добровольно вступил в колонию!");
                 Messages.Message("MOC_Msg_PrisonerRedeemed".Translate(p.LabelShortCap), p, MessageTypeDefOf.PositiveEvent, true);
             }
@@ -208,7 +209,7 @@ namespace ManaOdysseyConcordance
             if (shadyBetray)
             {
                 orderSyndicate = Mathf.Clamp(orderSyndicate + 8f, 0f, 100f);
-                GameComponent_Notoriety.Self?.Raise(0.5f, null);
+                GameComponent_Notoriety.Raise(null, 0.5f, "Syndicate betrayal");
                 GameComponent_ConcordanceV4.Self?.AddLog($"Дело «{c.title}» тайно продано Чёрному Синдикату (+{pay} сер., +0.5 зв.).");
             }
             else

@@ -335,7 +335,7 @@ namespace ManaOdysseyConcordance
                 if (bankDebtSilver > 1500f)
                 {
                     AddLog($"Просрочка перед Магическим банком ({bankDebtSilver:F0} серебра) — розыск Совета вырос!");
-                    GameComponent_Notoriety.Self?.Raise(0.35f, null);
+                    GameComponent_Notoriety.Raise(null, 0.35f, "Magic bank debt");
                 }
             }
 
@@ -494,7 +494,7 @@ namespace ManaOdysseyConcordance
                     case "DreamRestraint":
                         AwakeningAndControlUtil.AddTimedHediff(target, ConcordanceDefOf.MOC_Sedated, 35f, 0.85f);
                         if (target.Faction != null && !target.Faction.IsPlayer)
-                            GameComponent_Concordance.Self?.AddWordRep(target.Faction, 4f);
+                            GameComponent_Concordance.Self?.AdjustWordRep(target.Faction, 4f);
                         break;
                     case "SanctumBastion":
                         GameComponent_ConcordanceV4.Self?.CleanseCorruption(target.Map, target.Position, 6f);

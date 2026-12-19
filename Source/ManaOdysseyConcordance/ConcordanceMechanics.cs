@@ -60,7 +60,8 @@ namespace ManaOdysseyConcordance
             }
 
             // Active White Zone (Restraint Mana Domain)
-            if (ManaDomain.Active.Any(d => d.affinity == "Restraint" && d.Mage != null && d.Mage.Faction == Faction.OfPlayer && d.Covers(p.Position)))
+            var activeDomains = HarmonyLib.AccessTools.Field(typeof(ManaDomain), "Active")?.GetValue(null) as IEnumerable<HediffComp_ManaDomain>;
+            if (activeDomains != null && activeDomains.Any(d => d != null && d.affinity == "Restraint" && d.Mage != null && d.Mage.Faction == Faction.OfPlayer && d.Covers(p.Position)))
             {
                 r -= 18f;
             }
