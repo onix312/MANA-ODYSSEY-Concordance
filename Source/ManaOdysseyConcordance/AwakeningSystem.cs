@@ -107,6 +107,12 @@ namespace ManaOdysseyConcordance
             if (core != null && pts > 0) core.DevAddPoints(pts);
         }
 
+        public static void GrantBonusSpellPoints(Pawn pawn, int pts)
+        {
+            CompManaCore core = pawn?.TryGetComp<CompManaCore>();
+            if (core != null && pts > 0) core.DevAddPoints(pts);
+        }
+
         public static bool SetCoreAffinity(CompManaCore core, string affinity, bool grantExtraSlot = false)
         {
             if (core == null) return false;

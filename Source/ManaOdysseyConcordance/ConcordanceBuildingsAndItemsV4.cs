@@ -179,7 +179,8 @@ namespace ManaOdysseyConcordance
             if (parent.Map == null) return;
             foreach (Pawn p in parent.Map.mapPawns.AllPawnsSpawned.Where(x => x.HostileTo(Faction.OfPlayer) && x.Position.DistanceTo(parent.Position) <= Props.radius))
             {
-                Hediff inv = p.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.PsychicInvisibility);
+                HediffDef invDef = DefDatabase<HediffDef>.GetNamedSilentFail("PsychicInvisibility");
+                Hediff inv = invDef != null ? p.health.hediffSet.GetFirstHediffOfDef(invDef) : null;
                 if (inv != null) p.health.RemoveHediff(inv);
             }
         }
@@ -306,7 +307,7 @@ namespace ManaOdysseyConcordance
                     if (mc != null) mc.SetMana(mc.MaxMana);
                     break;
                 case "ForbiddenTome":
-                    AwakeningAndControlUtil.IllegalAwaken(user, 3, 1.1f, 0.35f, 0.6f, ConcordanceAffinities.All[Rand.Range(0, ConcordanceAffinities.All.Length)].Key, true, "tome");
+                    AwakeningAndControlUtil.IllegalAwaken(user, 3, 1.1f, 0.35f, true, false, ConcordanceAffinities.All[Rand.Range(0, ConcordanceAffinities.All.Length)].Key, null, 0.6f, "tome");
                     GameComponent_ConcordanceV4.Self?.SetCurse(user, "Sleepless");
                     GameComponent_ConcordanceV4.Self?.AddCorruption(user.Map, user.Position, 12f);
                     break;

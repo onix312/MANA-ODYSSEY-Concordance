@@ -543,7 +543,7 @@ namespace ManaOdysseyConcordance
                 GameComponent_ConcordanceV4.Self?.AddLog($"Ритуальный круг ({mages.Count} магов) усилен!");
                 MoteMaker.ThrowText(run.caster.DrawPos, run.map, $"CIRCLE x{mages.Count}!", Color.cyan, 2.5f);
             }
-            foreach (Pawn a in run.map.mapPawns.FreeColonistsSpawned.Where(x => x.Position.DistanceTo(moment.cell) <= 12f))
+            foreach (Pawn a in run.map.mapPawns.FreeColonistsSpawned.Where(x => x.Position.DistanceTo(moment.pos.ToIntVec3()) <= 12f))
             {
                 AwakeningAndControlUtil.AddTimedHediff(a, ConcordanceDefOf.MOC_SwornShield, 60f * power, 1f);
                 CompManaCast mc = a.TryGetComp<CompManaCast>();
@@ -564,7 +564,7 @@ namespace ManaOdysseyConcordance
                 ?? DefDatabase<PawnKindDef>.GetNamedSilentFail("MOC_CrystalEaterKind");
             if (kd == null) return;
             Pawn fam = PawnGenerator.GeneratePawn(kd, Faction.OfPlayer);
-            GenSpawn.Spawn(fam, moment.cell.IsValid ? moment.cell : run.caster.Position, run.map);
+            GenSpawn.Spawn(fam, moment.pos.ToIntVec3().IsValid ? moment.pos.ToIntVec3() : run.caster.Position, run.map);
             GameComponent_ConcordanceV4.Self?.AddLog($"{run.caster.LabelShortCap} призвал фамильяра {fam.LabelShortCap}.");
             EffectUtil.HitThing(run, moment);
         }
@@ -590,7 +590,7 @@ namespace ManaOdysseyConcordance
         public override void Apply(SpellRun run, SpellMoment moment)
         {
             if (run.map == null || run.caster?.skills == null) return;
-            float val = GameComponent_ConcordanceV4.Self?.ConsumeNearestEcho(run.map, moment.cell, 10f) ?? 0f;
+            float val = GameComponent_ConcordanceV4.Self?.ConsumeNearestEcho(run.map, moment.pos.ToIntVec3(), 10f) ?? 0f;
             if (val <= 0f)
             {
                 Messages.Message("MOC_Msg_NoEcho".Translate(), run.caster, MessageTypeDefOf.NeutralEvent, false);
