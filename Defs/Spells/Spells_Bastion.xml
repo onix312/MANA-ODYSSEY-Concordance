@@ -15,7 +15,7 @@
       <li><fx>MO_Earth_StoneWall</fx><after>cast</after><at>Target</at></li>
     </steps>
     <cast>
-      <aim>Line</aim>
+      <aim>Line</aim><length>6</length>
       <mana>12</mana>
       <cooldown>2.0</cooldown>
       <effects>

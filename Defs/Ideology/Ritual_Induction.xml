@@ -25,7 +25,7 @@
     <stackLimit>1</stackLimit>
     <graphicData><texPath>Things/Item/MOC_Grimoire_Concordance</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
     <statBases><MarketValue>480</MarketValue><Mass>0.5</Mass><MaxHitPoints>80</MaxHitPoints></statBases>
-    <thingCategories><li>MO_Grimoires</li></thingCategories>
+    <thingCategories><li>MO_ManaGoods</li></thingCategories>
     <comps>
       <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>Read Concordance grimoire</useLabel><useDuration>120</useDuration></li>
       <li Class="CompProperties_UseEffect"><compClass>ManaOdyssey.Grimoires.CompGrimoire</compClass></li>

@@ -100,7 +100,7 @@
     <equippedStatOffsets><SocialImpact>0.1</SocialImpact></equippedStatOffsets>
     <thingCategories><li>Apparel</li></thingCategories>
     <apparel><bodyPartGroups><li>Waist</li></bodyPartGroups><layers><li>Belt</li></layers></apparel>
-  </ThingDef>
+  <smeltable>false</smeltable></ThingDef>
 
   <ThingDef ParentName="ApparelBase">
     <defName>MOC_MagneticBoots</defName>
@@ -111,7 +111,7 @@
     <equippedStatOffsets><MoveSpeed>0.35</MoveSpeed><CarryingCapacity>15</CarryingCapacity></equippedStatOffsets>
     <thingCategories><li>Apparel</li></thingCategories>
     <apparel><bodyPartGroups><li>Feet</li></bodyPartGroups><layers><li>OnSkin</li></layers></apparel>
-  </ThingDef>
+  <smeltable>false</smeltable></ThingDef>
 
   <ThingDef ParentName="ApparelBase">
     <defName>MOC_MirrorShield</defName>
@@ -122,7 +122,7 @@
     <equippedStatOffsets><ArmorRating_Sharp>0.22</ArmorRating_Sharp><ArmorRating_Heat>0.25</ArmorRating_Heat></equippedStatOffsets>
     <thingCategories><li>Apparel</li></thingCategories>
     <apparel><bodyPartGroups><li>Waist</li></bodyPartGroups><layers><li>Belt</li></layers></apparel>
-  </ThingDef>
+  <smeltable>false</smeltable></ThingDef>
 
   <ThingDef ParentName="ApparelBase">
     <defName>MOC_ArchivistRobe</defName>
@@ -133,7 +133,7 @@
     <equippedStatOffsets><ResearchSpeed>0.28</ResearchSpeed><MO_ManaReserve>45</MO_ManaReserve></equippedStatOffsets>
     <thingCategories><li>Apparel</li></thingCategories>
     <apparel><bodyPartGroups><li>Torso</li></bodyPartGroups><layers><li>Shell</li></layers></apparel>
-  </ThingDef>
+  <smeltable>false</smeltable></ThingDef>
 
   <ThingDef ParentName="BaseMeleeWeapon_Blunt_Quality">
     <defName>MOC_LivingConcordanceStaff</defName>
@@ -142,5 +142,5 @@
     <graphicData><texPath>Things/Item/Weapon/MOC_LivingConcordanceStaff</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
     <statBases><MarketValue>980</MarketValue><Mass>1.8</Mass><MaxHitPoints>160</MaxHitPoints></statBases>
     <equippedStatOffsets><MO_ManaReserve>50</MO_ManaReserve><MO_ManaRegen>0.25</MO_ManaRegen></equippedStatOffsets>
-  </ThingDef>
+  <costList><Steel>60</Steel><MO_ManaCrystal>8</MO_ManaCrystal></costList><tools><li><label>shaft</label><capacities><li>Blunt</li></capacities><power>9</power><cooldownTime>2</cooldownTime></li></tools></ThingDef>
 </Defs>

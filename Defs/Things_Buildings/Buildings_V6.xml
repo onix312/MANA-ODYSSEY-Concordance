@@ -64,7 +64,7 @@
     <label>ancient concordance monolith</label>
     <description>A weathered obelisk holding 1 of 7 forgotten truths from the Age of Concordance.</description>
     <graphicData><texPath>Things/Building/MOC_AncientMonolith</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
-    <altitudeLayer>Building</altitudeLayer><passability>Impassable</passability>
+    <altitudeLayer>Building</altitudeLayer><passability>Impassable</passability><fillPercent>1</fillPercent>
     <statBases><MaxHitPoints>600</MaxHitPoints><WorkToBuild>4000</WorkToBuild><Beauty>18</Beauty></statBases>
     <costList><Steel>40</Steel><MO_ManaCrystal>5</MO_ManaCrystal></costList>
     <designationCategory>Misc</designationCategory>

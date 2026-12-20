@@ -1,0 +1,1 @@
+<Defs><ThingDef Name="MOC_ManaCrystalBase" ParentName="ResourceBase" Abstract="True"><stackLimit>75</stackLimit><statBases><MarketValue>45</MarketValue><Mass>0.1</Mass></statBases><thingCategories><li>MO_ManaGoods</li></thingCategories><tradeTags><li>MO_ManaCrystal</li><li>MO_AffinityCrystal</li></tradeTags></ThingDef></Defs>

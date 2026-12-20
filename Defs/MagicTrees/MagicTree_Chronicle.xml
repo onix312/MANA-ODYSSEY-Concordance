@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
   <ManaOdyssey.MagicTreeDef>
     <defName>MO_Tree_Chronicle</defName>
@@ -11,38 +11,913 @@
       <li>Heritage</li>
     </nav>
     <nodes>
-      <li><id>studypulse</id><spell>MOC_Spell_Chronicle_StudyPulse</spell><pos>-320,-240</pos></li>
-      <li><id>readfoe</id><spell>MOC_Spell_Chronicle_ReadFoe</spell><pos>0,-240</pos></li>
-      <li><id>recalllesson</id><spell>MOC_Spell_Chronicle_RecallLesson</spell><pos>320,-840</pos></li>
-      <li><id>p_battleorder</id><passive>Small</passive><path>Tactics</path><pos>0,-610</pos><effects><li><stat>Area</stat><value>12</value></li></effects></li>
-      <li><id>battleorder</id><spell>MOC_Spell_Chronicle_BattleOrder</spell><pos>0,-840</pos></li>
-      <li><id>p_erasetrauma</id><passive>Small</passive><path>Archive</path><pos>-320,-1190</pos><effects><li><stat>Cooldown</stat><value>-10</value></li></effects></li>
-      <li><id>erasetrauma</id><spell>MOC_Spell_Chronicle_EraseTrauma</spell><pos>-320,-1420</pos></li>
-      <li><id>p_grandseminar</id><passive>Notable</passive><label>heritage focus</label><path>Heritage</path><pos>320,-1750</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
-      <li><id>grandseminar</id><spell>MOC_Spell_Chronicle_GrandSeminar</spell><pos>320,-1980</pos></li>
-      <li><id>p_codexinduction</id><passive>Notable</passive><label>heritage focus</label><path>Heritage</path><pos>320,-2310</pos><effects><li><stat>Cost</stat><value>-15</value></li></effects></li>
-      <li><id>codexinduction</id><spell>MOC_Spell_Chronicle_CodexInduction</spell><pos>320,-2540</pos></li>
-      <li><id>p_livingarchive</id><passive>Small</passive><path>Archive</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>22</value></li></effects></li>
-      <li><id>livingarchive</id><spell>MOC_Spell_Chronicle_LivingArchive</spell><pos>0,-3620</pos></li>
-      <li><id>ks_mastery</id><passive>Keystone</passive><label>chronicle concordance</label><path>Tactics</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+      <li>
+        <id>studypulse</id>
+        <spell>MOC_Spell_Chronicle_StudyPulse</spell>
+        <pos>-675,-442</pos>
+      </li>
+      <li>
+        <id>readfoe</id>
+        <spell>MOC_Spell_Chronicle_ReadFoe</spell>
+        <pos>132,-470</pos>
+      </li>
+      <li>
+        <id>recalllesson</id>
+        <spell>MOC_Spell_Chronicle_RecallLesson</spell>
+        <pos>505,-1002</pos>
+      </li>
+      <li>
+        <id>p_battleorder</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <pos>-112,-1002</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>12</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>battleorder</id>
+        <spell>MOC_Spell_Chronicle_BattleOrder</spell>
+        <pos>112,-1030</pos>
+      </li>
+      <li>
+        <id>p_erasetrauma</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <pos>-438,-1460</pos>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>erasetrauma</id>
+        <spell>MOC_Spell_Chronicle_EraseTrauma</spell>
+        <pos>-590,-1562</pos>
+      </li>
+      <li>
+        <id>p_grandseminar</id>
+        <passive>Notable</passive>
+        <label>heritage focus</label>
+        <path>Heritage</path>
+        <pos>478,-1927</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>grandseminar</id>
+        <spell>MOC_Spell_Chronicle_GrandSeminar</spell>
+        <pos>702,-1955</pos>
+      </li>
+      <li>
+        <id>p_codexinduction</id>
+        <passive>Notable</passive>
+        <label>heritage focus</label>
+        <path>Heritage</path>
+        <pos>478,-2682</pos>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>codexinduction</id>
+        <spell>MOC_Spell_Chronicle_CodexInduction</spell>
+        <pos>702,-2710</pos>
+      </li>
+      <li>
+        <id>p_livingarchive</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <pos>-742,-3412</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>22</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>livingarchive</id>
+        <spell>MOC_Spell_Chronicle_LivingArchive</spell>
+        <pos>-438,-3440</pos>
+      </li>
+      <li>
+        <id>ks_mastery</id>
+        <passive>Keystone</passive>
+        <label>chronicle concordance</label>
+        <path>Tactics</path>
+        <pos>-85,-3242</pos>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>18</value>
+          </li>
+          <li>
+            <stat>Cost</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>concordance_growth_2</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Tactics</path>
+          </li>
+        </effects>
+        <pos>112,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_4</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-478,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_5</id>
+        <spell>MOC_Spell_Chronicle_ReadEcho</spell>
+        <pos>-458,-275</pos>
+      </li>
+      <li>
+        <id>concordance_growth_6</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Tactics</path>
+          </li>
+        </effects>
+        <pos>-132,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_7</id>
+        <passive>Small</passive>
+        <path>Heritage</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Heritage</path>
+          </li>
+        </effects>
+        <pos>702,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_8</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-722,-247</pos>
+      </li>
+      <li>
+        <id>concordance_growth_10</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Tactics</path>
+          </li>
+        </effects>
+        <pos>-112,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_11</id>
+        <passive>Small</passive>
+        <path>Heritage</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Heritage</path>
+          </li>
+        </effects>
+        <pos>478,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_12</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-702,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_13</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-702,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_14</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Tactics</path>
+          </li>
+        </effects>
+        <pos>-152,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_15</id>
+        <passive>Small</passive>
+        <path>Heritage</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Heritage</path>
+          </li>
+        </effects>
+        <pos>458,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_16</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-478,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_17</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-722,-807</pos>
+      </li>
+      <li>
+        <id>concordance_growth_18</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Tactics</path>
+          </li>
+        </effects>
+        <pos>152,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_19</id>
+        <passive>Small</passive>
+        <path>Heritage</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Heritage</path>
+          </li>
+        </effects>
+        <pos>722,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_20</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-458,-835</pos>
+      </li>
+      <li>
+        <id>concordance_growth_21</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-702,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_22</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Tactics</path>
+          </li>
+        </effects>
+        <pos>-132,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_23</id>
+        <passive>Small</passive>
+        <path>Heritage</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Heritage</path>
+          </li>
+        </effects>
+        <pos>478,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_24</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-478,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_25</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-722,-1302</pos>
+      </li>
+      <li>
+        <id>concordance_growth_26</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Tactics</path>
+          </li>
+        </effects>
+        <pos>132,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_27</id>
+        <passive>Small</passive>
+        <path>Heritage</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Heritage</path>
+          </li>
+        </effects>
+        <pos>702,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_28</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-458,-1330</pos>
+      </li>
+      <li>
+        <id>concordance_growth_29</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-742,-1432</pos>
+      </li>
+      <li>
+        <id>concordance_growth_30</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Tactics</path>
+          </li>
+        </effects>
+        <pos>-112,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_31</id>
+        <passive>Small</passive>
+        <path>Heritage</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Heritage</path>
+          </li>
+        </effects>
+        <pos>505,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_32</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-722,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_33</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-458,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_34</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Tactics</path>
+          </li>
+        </effects>
+        <pos>112,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_35</id>
+        <passive>Small</passive>
+        <path>Heritage</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Heritage</path>
+          </li>
+        </effects>
+        <pos>438,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_36</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-742,-1927</pos>
+      </li>
+      <li>
+        <id>concordance_growth_37</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-438,-1955</pos>
+      </li>
+      <li>
+        <id>concordance_growth_38</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Tactics</path>
+          </li>
+        </effects>
+        <pos>85,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_39</id>
+        <passive>Small</passive>
+        <path>Heritage</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Heritage</path>
+          </li>
+        </effects>
+        <pos>742,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_40</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-590,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_41</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-722,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_42</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Tactics</path>
+          </li>
+        </effects>
+        <pos>-152,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_43</id>
+        <passive>Small</passive>
+        <path>Heritage</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Heritage</path>
+          </li>
+        </effects>
+        <pos>438,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_44</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-458,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_45</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-742,-2682</pos>
+      </li>
+      <li>
+        <id>concordance_growth_46</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Tactics</path>
+          </li>
+        </effects>
+        <pos>152,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_47</id>
+        <passive>Small</passive>
+        <path>Heritage</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Heritage</path>
+          </li>
+        </effects>
+        <pos>742,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_48</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-438,-2710</pos>
+      </li>
+      <li>
+        <id>concordance_growth_49</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-702,-2852</pos>
+      </li>
+      <li>
+        <id>concordance_growth_50</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Tactics</path>
+          </li>
+        </effects>
+        <pos>-112,-2852</pos>
+      </li>
+      <li>
+        <id>concordance_growth_51</id>
+        <passive>Small</passive>
+        <path>Heritage</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Heritage</path>
+          </li>
+        </effects>
+        <pos>458,-2852</pos>
+      </li>
+      <li>
+        <id>concordance_growth_52</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-478,-2880</pos>
+      </li>
+      <li>
+        <id>concordance_growth_53</id>
+        <passive>Small</passive>
+        <path>Archive</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Archive</path>
+          </li>
+        </effects>
+        <pos>-675,-3242</pos>
+      </li>
+      <li>
+        <id>concordance_growth_54</id>
+        <passive>Small</passive>
+        <path>Tactics</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Tactics</path>
+          </li>
+        </effects>
+        <pos>112,-2880</pos>
+      </li>
+      <li>
+        <id>concordance_growth_55</id>
+        <passive>Small</passive>
+        <path>Heritage</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Heritage</path>
+          </li>
+        </effects>
+        <pos>722,-2880</pos>
+      </li>
+      <li>
+        <id>technique_recordwounds</id>
+        <spell>MOC_Spell_Chronicle_TechniqueRecordWounds</spell>
+        <pos>-505,-1002</pos>
+      </li>
+      <li>
+        <id>technique_mentor</id>
+        <spell>MOC_Spell_Chronicle_TechniqueMentor</spell>
+        <pos>85,-1562</pos>
+      </li>
+      <li>
+        <id>technique_studycircle</id>
+        <spell>MOC_Spell_Chronicle_TechniqueStudyCircle</spell>
+        <pos>675,-2122</pos>
+      </li>
+      <li>
+        <id>capstone_shareddiscipline</id>
+        <spell>MOC_Spell_Chronicle_CapstoneSharedDiscipline</spell>
+        <pos>85,-3412</pos>
+      </li>
+      <li>
+        <id>capstone_legacylesson</id>
+        <spell>MOC_Spell_Chronicle_CapstoneLegacyLesson</spell>
+        <pos>675,-3412</pos>
+      </li>
     </nodes>
     <links>
-      <li>core studypulse</li>
-      <li>core readfoe</li>
-      <li>core recalllesson</li>
-      <li>readfoe p_battleorder</li>
-      <li>p_battleorder battleorder</li>
-      <li>studypulse p_erasetrauma</li>
+      <li>core concordance_growth_12</li>
+      <li>core concordance_growth_4</li>
+      <li>concordance_growth_12 concordance_growth_8</li>
+      <li>concordance_growth_4 concordance_growth_5</li>
+      <li>concordance_growth_8 studypulse</li>
+      <li>concordance_growth_5 studypulse</li>
+      <li>studypulse concordance_growth_13</li>
+      <li>studypulse concordance_growth_16</li>
+      <li>concordance_growth_13 concordance_growth_17</li>
+      <li>concordance_growth_16 concordance_growth_20</li>
+      <li>concordance_growth_20 technique_recordwounds</li>
+      <li>concordance_growth_17 technique_recordwounds</li>
+      <li>technique_recordwounds concordance_growth_21</li>
+      <li>technique_recordwounds concordance_growth_24</li>
+      <li>concordance_growth_21 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_28</li>
+      <li>concordance_growth_25 concordance_growth_29</li>
+      <li>concordance_growth_28 p_erasetrauma</li>
+      <li>concordance_growth_29 erasetrauma</li>
       <li>p_erasetrauma erasetrauma</li>
-      <li>recalllesson p_grandseminar</li>
-      <li>p_grandseminar grandseminar</li>
-      <li>grandseminar p_codexinduction</li>
-      <li>p_codexinduction codexinduction</li>
-      <li>erasetrauma p_livingarchive</li>
-      <li>p_livingarchive livingarchive</li>
-      <li>battleorder ks_mastery</li>
-      <li>codexinduction ks_mastery</li>
-      <li>ks_mastery livingarchive</li>
+      <li>erasetrauma concordance_growth_32</li>
+      <li>erasetrauma concordance_growth_33</li>
+      <li>concordance_growth_32 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_37</li>
+      <li>concordance_growth_36 concordance_growth_40</li>
+      <li>concordance_growth_37 concordance_growth_40</li>
+      <li>concordance_growth_40 concordance_growth_41</li>
+      <li>concordance_growth_40 concordance_growth_44</li>
+      <li>concordance_growth_41 concordance_growth_45</li>
+      <li>concordance_growth_44 concordance_growth_48</li>
+      <li>concordance_growth_45 concordance_growth_49</li>
+      <li>concordance_growth_48 concordance_growth_49</li>
+      <li>concordance_growth_48 concordance_growth_52</li>
+      <li>concordance_growth_45 concordance_growth_52</li>
+      <li>concordance_growth_49 concordance_growth_53</li>
+      <li>concordance_growth_52 concordance_growth_53</li>
+      <li>concordance_growth_53 p_livingarchive</li>
+      <li>concordance_growth_53 livingarchive</li>
+      <li>core concordance_growth_10</li>
+      <li>core concordance_growth_2</li>
+      <li>concordance_growth_10 concordance_growth_6</li>
+      <li>concordance_growth_2 readfoe</li>
+      <li>concordance_growth_6 concordance_growth_14</li>
+      <li>readfoe concordance_growth_18</li>
+      <li>concordance_growth_14 p_battleorder</li>
+      <li>concordance_growth_18 p_battleorder</li>
+      <li>concordance_growth_18 battleorder</li>
+      <li>concordance_growth_14 battleorder</li>
+      <li>p_battleorder concordance_growth_22</li>
+      <li>battleorder concordance_growth_26</li>
+      <li>concordance_growth_26 technique_mentor</li>
+      <li>concordance_growth_22 technique_mentor</li>
+      <li>technique_mentor concordance_growth_30</li>
+      <li>technique_mentor concordance_growth_34</li>
+      <li>concordance_growth_34 concordance_growth_38</li>
+      <li>concordance_growth_30 concordance_growth_38</li>
+      <li>concordance_growth_38 concordance_growth_42</li>
+      <li>concordance_growth_38 concordance_growth_46</li>
+      <li>concordance_growth_42 concordance_growth_50</li>
+      <li>concordance_growth_46 concordance_growth_50</li>
+      <li>concordance_growth_46 concordance_growth_54</li>
+      <li>concordance_growth_42 concordance_growth_54</li>
+      <li>concordance_growth_50 ks_mastery</li>
+      <li>concordance_growth_54 ks_mastery</li>
+      <li>ks_mastery capstone_shareddiscipline</li>
+      <li>core concordance_growth_11</li>
+      <li>core concordance_growth_7</li>
+      <li>concordance_growth_11 concordance_growth_15</li>
+      <li>concordance_growth_7 concordance_growth_19</li>
+      <li>concordance_growth_15 recalllesson</li>
+      <li>concordance_growth_19 recalllesson</li>
+      <li>recalllesson concordance_growth_23</li>
+      <li>recalllesson concordance_growth_27</li>
+      <li>concordance_growth_23 concordance_growth_31</li>
+      <li>concordance_growth_27 concordance_growth_31</li>
+      <li>concordance_growth_31 concordance_growth_35</li>
+      <li>concordance_growth_31 concordance_growth_39</li>
+      <li>concordance_growth_35 p_grandseminar</li>
+      <li>concordance_growth_39 p_grandseminar</li>
+      <li>concordance_growth_39 grandseminar</li>
+      <li>concordance_growth_35 grandseminar</li>
+      <li>grandseminar technique_studycircle</li>
+      <li>p_grandseminar technique_studycircle</li>
+      <li>technique_studycircle concordance_growth_43</li>
+      <li>technique_studycircle concordance_growth_47</li>
+      <li>concordance_growth_43 p_codexinduction</li>
+      <li>concordance_growth_47 p_codexinduction</li>
+      <li>concordance_growth_47 codexinduction</li>
+      <li>concordance_growth_43 codexinduction</li>
+      <li>p_codexinduction concordance_growth_51</li>
+      <li>codexinduction concordance_growth_55</li>
+      <li>concordance_growth_55 capstone_legacylesson</li>
+      <li>concordance_growth_51 capstone_legacylesson</li>
     </links>
   </ManaOdyssey.MagicTreeDef>
 </Defs>

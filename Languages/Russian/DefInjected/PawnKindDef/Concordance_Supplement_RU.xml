@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MOC_Summon_WardenSpiritKind.label>дух миража</MOC_Summon_WardenSpiritKind.label>
+  <MOC_Summon_MirageTwinKind.label>хранитель святилища</MOC_Summon_MirageTwinKind.label>
+  <MOC_Summon_StormWispKind.label>дух миража</MOC_Summon_StormWispKind.label>
+  <MOC_Summon_SanctumKeeperKind.label>хранитель святилища</MOC_Summon_SanctumKeeperKind.label>
+  <MOC_Mech_StunnerKind.label>боевой мех-оглушитель</MOC_Mech_StunnerKind.label>
+  <MOC_Mech_ConvoyShieldKind.label>мех со щитом</MOC_Mech_ConvoyShieldKind.label>
+  <MOC_CrystalEaterKind.label>кристаллоед</MOC_CrystalEaterKind.label>
+</LanguageData>

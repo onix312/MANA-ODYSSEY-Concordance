@@ -1,145 +1,465 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
-
   <ManaOdyssey.SpellDef>
     <defName>MOC_Spell_Restraint_ParoleEcho</defName>
     <label>diplomatic reprieve</label>
     <description>Concordance specialization (Negotiation) spell for Restraint.</description>
-    <affinity>Restraint</affinity><path>Negotiation</path><tier>Adept</tier><target>Cell</target>
+    <affinity>Restraint</affinity>
+    <path>Amnesty</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
     <range>26</range>
-    <steps><li><fx>MO_Water_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Mana_Bind</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Point</aim><mana>22</mana><cooldown>4.0</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_OfferSurrender"><radius>6</radius><threshold>52</threshold><offerSeconds>55</offerSeconds><allowHealthy>true</allowHealthy></li></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Water_Cast_Adept</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Mana_Bind</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>22</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_OfferSurrender">
+          <radius>6</radius>
+          <threshold>52</threshold>
+          <offerSeconds>55</offerSeconds>
+          <allowHealthy>true</allowHealthy>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MOC_Spell_Restraint_SafeCorridor</defName>
     <label>corridor of peace</label>
     <description>Concordance specialization (Negotiation) spell for Restraint.</description>
-    <affinity>Restraint</affinity><path>Negotiation</path><tier>Saint</tier><target>Cell</target>
+    <affinity>Restraint</affinity>
+    <path>Amnesty</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
     <range>26</range>
-    <steps><li><fx>MO_Water_Cast_Saint</fx><id>cast</id></li><li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Point</aim><mana>50</mana><cooldown>11.0</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_MassPacify"><radius>10</radius><hostileSedate>0.45</hostileSedate></li><li Class="ManaOdysseyConcordance.SpellEffect_SafeExitOffer"/></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Water_Cast_Saint</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Light_BindingLight</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_MassPacify">
+          <radius>10</radius>
+          <hostileSedate>0.45</hostileSedate>
+        </li>
+        <li Class="ManaOdysseyConcordance.SpellEffect_SafeExitOffer" />
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MOC_Spell_Bastion_BreachWall</defName>
     <label>breach breaker</label>
     <description>Concordance specialization (Siege) spell for Bastion.</description>
-    <affinity>Bastion</affinity><path>Siege</path><tier>Expert</tier><target>Cell</target>
+    <affinity>Bastion</affinity>
+    <path>Bulwark</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
     <range>26</range>
-    <steps><li><fx>MO_Earth_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Earth_StoneWall</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Point</aim><mana>34</mana><cooldown>7.0</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_AcidPaste"><radius>3</radius><dmgFactor>0.75</dmgFactor></li></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Earth_Cast_Expert</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Earth_StoneWall</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_AcidPaste">
+          <radius>3</radius>
+          <dmgFactor>0.75</dmgFactor>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MOC_Spell_Bastion_RepairLine</defName>
     <label>siege restoration</label>
     <description>Concordance specialization (Siege) spell for Bastion.</description>
-    <affinity>Bastion</affinity><path>Siege</path><tier>Saint</tier><target>Cell</target>
+    <affinity>Bastion</affinity>
+    <path>Bulwark</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
     <range>26</range>
-    <steps><li><fx>MO_Earth_Cast_Saint</fx><id>cast</id></li><li><fx>MO_Earth_StoneWall</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Point</aim><mana>50</mana><cooldown>11.0</cooldown><effects><li Class="ManaOdyssey.SpellEffect_Repair"><radius>8</radius><amount>350</amount><buildings>true</buildings><mechs>true</mechs></li></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Earth_Cast_Saint</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Earth_StoneWall</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Repair">
+          <radius>8</radius>
+          <amount>350</amount>
+          <buildings>true</buildings>
+          <mechs>true</mechs>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MOC_Spell_Runes_FeedNode</defName>
     <label>relay conduit node</label>
     <description>Concordance specialization (Relays) spell for Runes.</description>
-    <affinity>Runes</affinity><path>Relays</path><tier>Expert</tier><target>Cell</target>
+    <affinity>Runes</affinity>
+    <path>Array</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
     <range>26</range>
-    <steps><li><fx>MO_Light_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Mana_Seal</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Point</aim><mana>34</mana><cooldown>7.0</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_PlaceContourNode"><nodeKind>Feed</nodeKind><filterMode>Allies</filterMode><maxNodes>5</maxNodes><durationSeconds>240</durationSeconds></li></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Light_Cast_Expert</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Mana_Seal</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_PlaceContourNode">
+          <nodeKind>Feed</nodeKind>
+          <filterMode>Allies</filterMode>
+          <maxNodes>5</maxNodes>
+          <durationSeconds>240</durationSeconds>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MOC_Spell_Runes_HealNode</defName>
     <label>relay mending node</label>
     <description>Concordance specialization (Relays) spell for Runes.</description>
-    <affinity>Runes</affinity><path>Relays</path><tier>Saint</tier><target>Cell</target>
+    <affinity>Runes</affinity>
+    <path>Array</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
     <range>26</range>
-    <steps><li><fx>MO_Light_Cast_Saint</fx><id>cast</id></li><li><fx>MO_Mana_Seal</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Point</aim><mana>50</mana><cooldown>11.0</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_PlaceContourNode"><nodeKind>Heal</nodeKind><filterMode>Allies</filterMode><maxNodes>5</maxNodes><durationSeconds>240</durationSeconds></li></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Light_Cast_Saint</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Mana_Seal</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_PlaceContourNode">
+          <nodeKind>Heal</nodeKind>
+          <filterMode>Allies</filterMode>
+          <maxNodes>5</maxNodes>
+          <durationSeconds>240</durationSeconds>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MOC_Spell_Mirage_SolarMirror</defName>
     <label>solar daylight facet</label>
     <description>Concordance specialization (Optics) spell for Mirage.</description>
-    <affinity>Mirage</affinity><path>Optics</path><tier>Expert</tier><target>Cell</target>
+    <affinity>Mirage</affinity>
+    <path>Veil</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
     <range>26</range>
-    <steps><li><fx>MO_Cloud_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Point</aim><mana>34</mana><cooldown>7.0</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_PlaceMirrorFacet"><mode>Solar</mode></li></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Cloud_Cast_Expert</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Cloud_FogBank</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_PlaceMirrorFacet">
+          <mode>Solar</mode>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MOC_Spell_Mirage_PeriscopeFacet</defName>
     <label>periscope vantage</label>
     <description>Concordance specialization (Optics) spell for Mirage.</description>
-    <affinity>Mirage</affinity><path>Optics</path><tier>Saint</tier><target>Cell</target>
+    <affinity>Mirage</affinity>
+    <path>Veil</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
     <range>26</range>
-    <steps><li><fx>MO_Cloud_Cast_Saint</fx><id>cast</id></li><li><fx>MO_Cloud_FogBank</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Point</aim><mana>50</mana><cooldown>11.0</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_PlaceMirrorFacet"><mode>Periscope</mode></li></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Cloud_Cast_Saint</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Cloud_FogBank</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_PlaceMirrorFacet">
+          <mode>Periscope</mode>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MOC_Spell_Alchemy_NeutralizeField</defName>
     <label>neutralize reaction</label>
     <description>Concordance specialization (Distillation) spell for Alchemy.</description>
-    <affinity>Alchemy</affinity><path>Distillation</path><tier>Expert</tier><target>Cell</target>
+    <affinity>Alchemy</affinity>
+    <path>Transmute</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
     <range>26</range>
-    <steps><li><fx>MO_Wood_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Point</aim><mana>34</mana><cooldown>7.0</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_TarTransform"><radius>8</radius><mode>Clear</mode></li><li Class="ManaOdyssey.SpellEffect_ClearGas"><radius>10</radius></li></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Wood_Cast_Expert</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wood_HealingSap</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_TarTransform">
+          <radius>8</radius>
+          <mode>Clear</mode>
+        </li>
+        <li Class="ManaOdyssey.SpellEffect_ClearGas">
+          <radius>10</radius>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MOC_Spell_Alchemy_MassCoagulate</defName>
     <label>field coagulant mist</label>
     <description>Concordance specialization (Distillation) spell for Alchemy.</description>
-    <affinity>Alchemy</affinity><path>Distillation</path><tier>Saint</tier><target>Cell</target>
+    <affinity>Alchemy</affinity>
+    <path>Transmute</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
     <range>26</range>
-    <steps><li><fx>MO_Wood_Cast_Saint</fx><id>cast</id></li><li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Point</aim><mana>50</mana><cooldown>11.0</cooldown><effects><li Class="ManaOdyssey.SpellEffect_Hediff"><hediff>MOC_Coagulant</hediff><duration>90</duration><radius>7</radius></li></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Wood_Cast_Saint</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wood_HealingSap</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Hediff">
+          <hediff>MOC_Coagulant</hediff>
+          <duration>90</duration>
+          <radius>7</radius>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MOC_Spell_Dream_CalmSleepers</defName>
     <label>lullaby of peace</label>
     <description>Concordance specialization (Memory) spell for Dream.</description>
-    <affinity>Dream</affinity><path>Memory</path><tier>Expert</tier><target>Self</target>
-    <steps><li><fx>MO_Dark_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Wood_SlumberBloom</fx><after>cast</after><at>Caster</at></li></steps>
-    <cast><aim>Self</aim><mana>34</mana><cooldown>7.0</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_LucidRefresh"><at>Caster</at><radius>12</radius><restGain>0.40</restGain><joyGain>0.35</joyGain></li></effects></cast>
+    <affinity>Dream</affinity>
+    <path>Reverie</path>
+    <tier>Expert</tier>
+    <target>Self</target>
+    <steps>
+      <li>
+        <fx>MO_Dark_Cast_Expert</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wood_SlumberBloom</fx>
+        <after>cast</after>
+        <at>Caster</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_LucidRefresh">
+          <at>Caster</at>
+          <radius>12</radius>
+          <restGain>0.40</restGain>
+          <joyGain>0.35</joyGain>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MOC_Spell_Dream_MassNightmare</defName>
     <label>wave of dread</label>
     <description>Concordance specialization (Memory) spell for Dream.</description>
-    <affinity>Dream</affinity><path>Memory</path><tier>Saint</tier><target>Pawn</target>
+    <affinity>Dream</affinity>
+    <path>Reverie</path>
+    <tier>Saint</tier>
+    <target>Pawn</target>
     <range>26</range>
-    <steps><li><fx>MO_Dark_Cast_Saint</fx><id>cast</id></li><li><fx>MO_Wood_SlumberBloom</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Thing</aim>
-      <who>Enemies</who><mana>50</mana><cooldown>11.0</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_NightmareStrike"><drainRest>0.22</drainRest><threshold>0.75</threshold><durationSeconds>28</durationSeconds></li></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Dark_Cast_Saint</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wood_SlumberBloom</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Enemies</who>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_NightmareStrike">
+          <drainRest>0.22</drainRest>
+          <threshold>0.75</threshold>
+          <durationSeconds>28</durationSeconds>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MOC_Spell_Oath_StayByMe</defName>
     <label>oath: shoulder to shoulder</label>
     <description>Concordance specialization (Sanction) spell for Oath.</description>
-    <affinity>Oath</affinity><path>Sanction</path><tier>Expert</tier><target>Pawn</target>
+    <affinity>Oath</affinity>
+    <path>Crown</path>
+    <tier>Expert</tier>
+    <target>Pawn</target>
     <range>26</range>
-    <steps><li><fx>MO_Light_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Thing</aim>
-      <who>Allies</who><mana>34</mana><cooldown>7.0</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_ConditionalOath"><oathKind>StayByCaster</oathKind><checkRadius>4.5</checkRadius><durationSeconds>40</durationSeconds></li></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Light_Cast_Expert</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Light_BindingLight</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Allies</who>
+      <mana>34</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConditionalOath">
+          <oathKind>StayByCaster</oathKind>
+          <checkRadius>4.5</checkRadius>
+          <durationSeconds>40</durationSeconds>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MOC_Spell_Oath_AuditPact</defName>
     <label>oath: audit resolve</label>
     <description>Concordance specialization (Sanction) spell for Oath.</description>
-    <affinity>Oath</affinity><path>Sanction</path><tier>Saint</tier><target>Pawn</target>
+    <affinity>Oath</affinity>
+    <path>Crown</path>
+    <tier>Saint</tier>
+    <target>Pawn</target>
     <range>26</range>
-    <steps><li><fx>MO_Light_Cast_Saint</fx><id>cast</id></li><li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Thing</aim>
-      <who>Allies</who><mana>50</mana><cooldown>11.0</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_ReadResolve"/></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Light_Cast_Saint</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Light_BindingLight</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Allies</who>
+      <mana>50</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ReadResolve" />
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
 </Defs>

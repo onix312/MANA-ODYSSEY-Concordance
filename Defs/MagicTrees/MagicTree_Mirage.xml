@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
   <ManaOdyssey.MagicTreeDef>
     <defName>MO_Tree_Mirage</defName>
@@ -11,50 +11,889 @@
       <li>Trick</li>
     </nav>
     <nodes>
-      <li><id>dazzleflash</id><spell>MOC_Spell_Mirage_DazzleFlash</spell><pos>-320,-240</pos></li>
-      <li><id>p_mirrorshroud</id><passive>Small</passive><path>Veil</path><pos>-320,-610</pos><effects><li><stat>Duration</stat><value>12</value></li></effects></li>
-      <li><id>mirrorshroud</id><spell>MOC_Spell_Mirage_MirrorShroud</spell><pos>-320,-840</pos></li>
-      <li><id>phantomdecoy</id><spell>MOC_Spell_Mirage_PhantomDecoy</spell><pos>0,-840</pos></li>
-      <li><id>trickswap</id><spell>MOC_Spell_Mirage_TrickSwap</spell><pos>320,-1420</pos></li>
-      <li><id>p_fogretreat</id><passive>Notable</passive><label>veil focus</label><path>Veil</path><pos>-320,-1750</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
-      <li><id>fogretreat</id><spell>MOC_Spell_Mirage_FogRetreat</spell><pos>-320,-1980</pos></li>
-      <li><id>p_hallucinationmist</id><passive>Notable</passive><label>phantom focus</label><path>Phantom</path><pos>0,-2310</pos><effects><li><stat>Duration</stat><value>15</value></li></effects></li>
-      <li><id>hallucinationmist</id><spell>MOC_Spell_Mirage_HallucinationMist</spell><pos>0,-2540</pos></li>
-      <li><id>p_shatteredveil</id><passive>Small</passive><path>Trick</path><pos>320,-2870</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
-      <li><id>shatteredveil</id><spell>MOC_Spell_Mirage_ShatteredVeil</spell><pos>320,-3100</pos></li>
-      <li><id>p_grandmasquerade</id><passive>Small</passive><path>Phantom</path><pos>0,-3390</pos><effects><li><stat>Duration</stat><value>25</value></li></effects></li>
-      <li><id>grandmasquerade</id><spell>MOC_Spell_Mirage_GrandMasquerade</spell><pos>0,-3620</pos></li>
-      <li><id>ks_mastery</id><passive>Keystone</passive><label>mirage concordance</label><path>Phantom</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
-      <li><id>v2_placemirror</id><spell>MOC_Spell_Mirage_PlaceMirror</spell><pos>-560,-290</pos></li>
-      <li><id>v2_refractedbeam</id><spell>MOC_Spell_Mirage_RefractedBeam</spell><pos>560,-900</pos></li>
-      <li><id>v2_mattescreen</id><spell>MOC_Spell_Mirage_MatteScreen</spell><pos>-560,-1640</pos></li>
-      <li><id>v2_splitprism</id><spell>MOC_Spell_Mirage_SplitPrism</spell><pos>560,-2210</pos></li>
-      <li><id>b4_solarmirror</id><spell>MOC_Spell_Mirage_SolarMirror</spell><pos>-760,-1520</pos></li>
-      <li><id>b4_periscopefacet</id><spell>MOC_Spell_Mirage_PeriscopeFacet</spell><pos>760,-2120</pos></li>
+      <li>
+        <id>dazzleflash</id>
+        <spell>MOC_Spell_Mirage_DazzleFlash</spell>
+        <pos>-438,-340</pos>
+      </li>
+      <li>
+        <id>p_mirrorshroud</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <pos>-702,-872</pos>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>12</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>mirrorshroud</id>
+        <spell>MOC_Spell_Mirage_MirrorShroud</spell>
+        <pos>-478,-900</pos>
+      </li>
+      <li>
+        <id>phantomdecoy</id>
+        <spell>MOC_Spell_Mirage_PhantomDecoy</spell>
+        <pos>0,-1002</pos>
+      </li>
+      <li>
+        <id>trickswap</id>
+        <spell>MOC_Spell_Mirage_TrickSwap</spell>
+        <pos>742,-1590</pos>
+      </li>
+      <li>
+        <id>p_fogretreat</id>
+        <passive>Notable</passive>
+        <label>veil focus</label>
+        <path>Veil</path>
+        <pos>-438,-2020</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>fogretreat</id>
+        <spell>MOC_Spell_Mirage_FogRetreat</spell>
+        <pos>-478,-2150</pos>
+      </li>
+      <li>
+        <id>p_hallucinationmist</id>
+        <passive>Notable</passive>
+        <label>phantom focus</label>
+        <path>Phantom</path>
+        <pos>-112,-2682</pos>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>hallucinationmist</id>
+        <spell>MOC_Spell_Mirage_HallucinationMist</spell>
+        <pos>112,-2710</pos>
+      </li>
+      <li>
+        <id>p_shatteredveil</id>
+        <passive>Small</passive>
+        <path>Trick</path>
+        <pos>478,-2852</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>shatteredveil</id>
+        <spell>MOC_Spell_Mirage_ShatteredVeil</spell>
+        <pos>702,-2880</pos>
+      </li>
+      <li>
+        <id>p_grandmasquerade</id>
+        <passive>Small</passive>
+        <path>Phantom</path>
+        <pos>-152,-3412</pos>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>25</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>grandmasquerade</id>
+        <spell>MOC_Spell_Mirage_GrandMasquerade</spell>
+        <pos>152,-3440</pos>
+      </li>
+      <li>
+        <id>ks_mastery</id>
+        <passive>Keystone</passive>
+        <label>mirage concordance</label>
+        <path>Phantom</path>
+        <pos>-85,-2852</pos>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>18</value>
+          </li>
+          <li>
+            <stat>Cost</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>v2_placemirror</id>
+        <spell>MOC_Spell_Mirage_PlaceMirror</spell>
+        <pos>-590,-442</pos>
+      </li>
+      <li>
+        <id>v2_refractedbeam</id>
+        <spell>MOC_Spell_Mirage_RefractedBeam</spell>
+        <pos>590,-1002</pos>
+      </li>
+      <li>
+        <id>v2_mattescreen</id>
+        <spell>MOC_Spell_Mirage_MatteScreen</spell>
+        <pos>-505,-1562</pos>
+      </li>
+      <li>
+        <id>v2_splitprism</id>
+        <spell>MOC_Spell_Mirage_SplitPrism</spell>
+        <pos>722,-2150</pos>
+      </li>
+      <li>
+        <id>b4_solarmirror</id>
+        <spell>MOC_Spell_Mirage_SolarMirror</spell>
+        <pos>-458,-1460</pos>
+      </li>
+      <li>
+        <id>b4_periscopefacet</id>
+        <spell>MOC_Spell_Mirage_PeriscopeFacet</spell>
+        <pos>-702,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_1</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-702,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_2</id>
+        <passive>Small</passive>
+        <path>Phantom</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Phantom</path>
+          </li>
+        </effects>
+        <pos>112,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_3</id>
+        <passive>Small</passive>
+        <path>Trick</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Trick</path>
+          </li>
+        </effects>
+        <pos>702,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_4</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-722,-182</pos>
+      </li>
+      <li>
+        <id>concordance_growth_6</id>
+        <passive>Small</passive>
+        <path>Phantom</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Phantom</path>
+          </li>
+        </effects>
+        <pos>85,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_7</id>
+        <passive>Small</passive>
+        <path>Trick</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Trick</path>
+          </li>
+        </effects>
+        <pos>675,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_8</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-458,-210</pos>
+      </li>
+      <li>
+        <id>concordance_growth_9</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-742,-312</pos>
+      </li>
+      <li>
+        <id>concordance_growth_10</id>
+        <passive>Small</passive>
+        <path>Phantom</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Phantom</path>
+          </li>
+        </effects>
+        <pos>-112,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_11</id>
+        <passive>Small</passive>
+        <path>Trick</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Trick</path>
+          </li>
+        </effects>
+        <pos>478,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_12</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-478,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_13</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-722,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_14</id>
+        <passive>Small</passive>
+        <path>Phantom</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Phantom</path>
+          </li>
+        </effects>
+        <pos>-152,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_15</id>
+        <passive>Small</passive>
+        <path>Trick</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Trick</path>
+          </li>
+        </effects>
+        <pos>438,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_16</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-458,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_17</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-742,-742</pos>
+      </li>
+      <li>
+        <id>concordance_growth_18</id>
+        <passive>Small</passive>
+        <path>Phantom</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Phantom</path>
+          </li>
+        </effects>
+        <pos>152,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_19</id>
+        <passive>Small</passive>
+        <path>Trick</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Trick</path>
+          </li>
+        </effects>
+        <pos>742,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_20</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-438,-770</pos>
+      </li>
+      <li>
+        <id>concordance_growth_21</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-742,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_22</id>
+        <passive>Small</passive>
+        <path>Phantom</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Phantom</path>
+          </li>
+        </effects>
+        <pos>-132,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_23</id>
+        <passive>Small</passive>
+        <path>Trick</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Trick</path>
+          </li>
+        </effects>
+        <pos>458,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_24</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-438,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_25</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-702,-1302</pos>
+      </li>
+      <li>
+        <id>concordance_growth_26</id>
+        <passive>Small</passive>
+        <path>Phantom</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Phantom</path>
+          </li>
+        </effects>
+        <pos>132,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_27</id>
+        <passive>Small</passive>
+        <path>Trick</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Trick</path>
+          </li>
+        </effects>
+        <pos>722,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_28</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-478,-1330</pos>
+      </li>
+      <li>
+        <id>concordance_growth_29</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-722,-1432</pos>
+      </li>
+      <li>
+        <id>concordance_growth_30</id>
+        <passive>Small</passive>
+        <path>Phantom</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Phantom</path>
+          </li>
+        </effects>
+        <pos>-112,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_31</id>
+        <passive>Small</passive>
+        <path>Trick</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Trick</path>
+          </li>
+        </effects>
+        <pos>438,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_32</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-702,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_33</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-478,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_34</id>
+        <passive>Small</passive>
+        <path>Phantom</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Phantom</path>
+          </li>
+        </effects>
+        <pos>112,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_35</id>
+        <passive>Small</passive>
+        <path>Trick</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Trick</path>
+          </li>
+        </effects>
+        <pos>478,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_36</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-722,-1862</pos>
+      </li>
+      <li>
+        <id>concordance_growth_37</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-458,-1890</pos>
+      </li>
+      <li>
+        <id>concordance_growth_38</id>
+        <passive>Small</passive>
+        <path>Phantom</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Phantom</path>
+          </li>
+        </effects>
+        <pos>85,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_39</id>
+        <passive>Small</passive>
+        <path>Trick</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Trick</path>
+          </li>
+        </effects>
+        <pos>702,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_40</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-742,-1992</pos>
+      </li>
+      <li>
+        <id>concordance_growth_41</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-722,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_42</id>
+        <passive>Small</passive>
+        <path>Phantom</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Phantom</path>
+          </li>
+        </effects>
+        <pos>-152,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_43</id>
+        <passive>Small</passive>
+        <path>Trick</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Trick</path>
+          </li>
+        </effects>
+        <pos>438,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_44</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-458,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_45</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-742,-2682</pos>
+      </li>
+      <li>
+        <id>concordance_growth_46</id>
+        <passive>Small</passive>
+        <path>Phantom</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Phantom</path>
+          </li>
+        </effects>
+        <pos>152,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_47</id>
+        <passive>Small</passive>
+        <path>Trick</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Trick</path>
+          </li>
+        </effects>
+        <pos>742,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_48</id>
+        <passive>Small</passive>
+        <path>Veil</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Veil</path>
+          </li>
+        </effects>
+        <pos>-438,-2710</pos>
+      </li>
+      <li>
+        <id>technique_breakpursuit</id>
+        <spell>MOC_Spell_Mirage_TechniqueBreakPursuit</spell>
+        <pos>-505,-1002</pos>
+      </li>
+      <li>
+        <id>technique_exchange</id>
+        <spell>MOC_Spell_Mirage_TechniqueExchange</spell>
+        <pos>85,-1562</pos>
+      </li>
+      <li>
+        <id>technique_falsetrail</id>
+        <spell>MOC_Spell_Mirage_TechniqueFalseTrail</spell>
+        <pos>458,-2122</pos>
+      </li>
+      <li>
+        <id>capstone_veilescape</id>
+        <spell>MOC_Spell_Mirage_CapstoneVeilEscape</spell>
+        <pos>-590,-3412</pos>
+      </li>
+      <li>
+        <id>capstone_falseexchange</id>
+        <spell>MOC_Spell_Mirage_CapstoneFalseExchange</spell>
+        <pos>505,-3412</pos>
+      </li>
     </nodes>
     <links>
-      <li>core dazzleflash</li>
-      <li>dazzleflash p_mirrorshroud</li>
-      <li>p_mirrorshroud mirrorshroud</li>
-      <li>core phantomdecoy</li>
-      <li>core trickswap</li>
-      <li>mirrorshroud p_fogretreat</li>
+      <li>core concordance_growth_1</li>
+      <li>core concordance_growth_12</li>
+      <li>concordance_growth_1 concordance_growth_4</li>
+      <li>concordance_growth_12 concordance_growth_8</li>
+      <li>concordance_growth_4 concordance_growth_9</li>
+      <li>concordance_growth_8 dazzleflash</li>
+      <li>concordance_growth_9 v2_placemirror</li>
+      <li>dazzleflash v2_placemirror</li>
+      <li>v2_placemirror concordance_growth_13</li>
+      <li>v2_placemirror concordance_growth_16</li>
+      <li>concordance_growth_13 concordance_growth_17</li>
+      <li>concordance_growth_16 concordance_growth_20</li>
+      <li>concordance_growth_17 p_mirrorshroud</li>
+      <li>concordance_growth_20 p_mirrorshroud</li>
+      <li>concordance_growth_20 mirrorshroud</li>
+      <li>concordance_growth_17 mirrorshroud</li>
+      <li>mirrorshroud technique_breakpursuit</li>
+      <li>p_mirrorshroud technique_breakpursuit</li>
+      <li>technique_breakpursuit concordance_growth_21</li>
+      <li>technique_breakpursuit concordance_growth_24</li>
+      <li>concordance_growth_21 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_28</li>
+      <li>concordance_growth_21 concordance_growth_28</li>
+      <li>concordance_growth_25 concordance_growth_29</li>
+      <li>concordance_growth_28 b4_solarmirror</li>
+      <li>b4_solarmirror v2_mattescreen</li>
+      <li>concordance_growth_29 v2_mattescreen</li>
+      <li>v2_mattescreen concordance_growth_32</li>
+      <li>v2_mattescreen concordance_growth_33</li>
+      <li>concordance_growth_32 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_37</li>
+      <li>concordance_growth_36 concordance_growth_40</li>
+      <li>concordance_growth_37 p_fogretreat</li>
+      <li>concordance_growth_40 b4_periscopefacet</li>
+      <li>p_fogretreat b4_periscopefacet</li>
       <li>p_fogretreat fogretreat</li>
-      <li>phantomdecoy p_hallucinationmist</li>
-      <li>p_hallucinationmist hallucinationmist</li>
-      <li>trickswap p_shatteredveil</li>
-      <li>p_shatteredveil shatteredveil</li>
-      <li>hallucinationmist p_grandmasquerade</li>
-      <li>p_grandmasquerade grandmasquerade</li>
-      <li>fogretreat ks_mastery</li>
-      <li>shatteredveil ks_mastery</li>
+      <li>concordance_growth_40 fogretreat</li>
+      <li>b4_periscopefacet concordance_growth_41</li>
+      <li>fogretreat concordance_growth_44</li>
+      <li>concordance_growth_41 concordance_growth_45</li>
+      <li>concordance_growth_44 concordance_growth_48</li>
+      <li>concordance_growth_45 capstone_veilescape</li>
+      <li>concordance_growth_48 capstone_veilescape</li>
+      <li>core concordance_growth_10</li>
+      <li>core concordance_growth_2</li>
+      <li>concordance_growth_2 concordance_growth_6</li>
+      <li>concordance_growth_10 concordance_growth_6</li>
+      <li>concordance_growth_6 concordance_growth_14</li>
+      <li>concordance_growth_6 concordance_growth_18</li>
+      <li>concordance_growth_14 phantomdecoy</li>
+      <li>concordance_growth_18 phantomdecoy</li>
+      <li>phantomdecoy concordance_growth_22</li>
+      <li>phantomdecoy concordance_growth_26</li>
+      <li>concordance_growth_26 technique_exchange</li>
+      <li>concordance_growth_22 technique_exchange</li>
+      <li>technique_exchange concordance_growth_30</li>
+      <li>technique_exchange concordance_growth_34</li>
+      <li>concordance_growth_34 concordance_growth_38</li>
+      <li>concordance_growth_30 concordance_growth_38</li>
+      <li>concordance_growth_38 concordance_growth_42</li>
+      <li>concordance_growth_38 concordance_growth_46</li>
+      <li>concordance_growth_42 p_hallucinationmist</li>
+      <li>concordance_growth_46 p_hallucinationmist</li>
+      <li>concordance_growth_46 hallucinationmist</li>
+      <li>concordance_growth_42 hallucinationmist</li>
+      <li>p_hallucinationmist ks_mastery</li>
+      <li>hallucinationmist ks_mastery</li>
+      <li>ks_mastery p_grandmasquerade</li>
       <li>ks_mastery grandmasquerade</li>
-      <li>core v2_placemirror</li>
-      <li>core v2_refractedbeam</li>
-      <li>v2_placemirror v2_mattescreen</li>
-      <li>v2_refractedbeam v2_splitprism</li>
-      <li>core b4_solarmirror</li>
-      <li>core b4_periscopefacet</li>
+      <li>core concordance_growth_11</li>
+      <li>core concordance_growth_3</li>
+      <li>concordance_growth_3 concordance_growth_7</li>
+      <li>concordance_growth_11 concordance_growth_7</li>
+      <li>concordance_growth_7 concordance_growth_15</li>
+      <li>concordance_growth_7 concordance_growth_19</li>
+      <li>concordance_growth_15 v2_refractedbeam</li>
+      <li>concordance_growth_19 v2_refractedbeam</li>
+      <li>v2_refractedbeam concordance_growth_23</li>
+      <li>v2_refractedbeam concordance_growth_27</li>
+      <li>concordance_growth_23 concordance_growth_31</li>
+      <li>concordance_growth_27 trickswap</li>
+      <li>concordance_growth_31 concordance_growth_35</li>
+      <li>trickswap concordance_growth_35</li>
+      <li>trickswap concordance_growth_39</li>
+      <li>concordance_growth_31 concordance_growth_39</li>
+      <li>concordance_growth_35 technique_falsetrail</li>
+      <li>concordance_growth_39 v2_splitprism</li>
+      <li>technique_falsetrail concordance_growth_43</li>
+      <li>v2_splitprism concordance_growth_47</li>
+      <li>concordance_growth_43 p_shatteredveil</li>
+      <li>concordance_growth_47 p_shatteredveil</li>
+      <li>concordance_growth_47 shatteredveil</li>
+      <li>concordance_growth_43 shatteredveil</li>
+      <li>p_shatteredveil capstone_falseexchange</li>
+      <li>shatteredveil capstone_falseexchange</li>
     </links>
   </ManaOdyssey.MagicTreeDef>
 </Defs>

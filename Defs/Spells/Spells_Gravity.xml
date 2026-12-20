@@ -129,13 +129,13 @@
     <steps>
       <li><fx>MO_Star_Cast_King</fx><id>cast</id></li>
       <li><fx>MO_Dark_BlackVortex</fx><after>cast</after><at>Target</at></li>
-    </steps>
+    <li><id>mocLeap</id><fx>MO_Water_WaterBolt</fx><after>cast</after><to>Target</to><flight>0.35</flight></li></steps>
     <cast>
       <aim>Point</aim>
       <mana>75</mana>
       <cooldown>18.0</cooldown>
       <effects>
-        <li Class="ManaOdyssey.SpellEffect_Leap"><flyer>MO_SpellShove</flyer></li><li Class="ManaOdysseyConcordance.SpellEffect_GravityPull"><at>Caster</at><radius>6</radius><strength>-4</strength><applyZeroG>true</applyZeroG></li>
+        <li Class="ManaOdyssey.SpellEffect_Leap"><flyer>MO_SpellShove</flyer><step>mocLeap</step></li><li Class="ManaOdysseyConcordance.SpellEffect_GravityPull"><at>Caster</at><radius>6</radius><strength>-4</strength><applyZeroG>true</applyZeroG></li>
       </effects>
     </cast>
   </ManaOdyssey.SpellDef>

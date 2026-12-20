@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
   <ManaOdyssey.MagicTreeDef>
     <defName>MO_Tree_Alchemy</defName>
@@ -11,56 +11,758 @@
       <li>Transmute</li>
     </nav>
     <nodes>
-      <li><id>purgegas</id><spell>MOC_Spell_Alchemy_PurgeGas</spell><pos>0,-240</pos></li>
-      <li><id>acidvial</id><spell>MOC_Spell_Alchemy_AcidVial</spell><pos>-320,-240</pos></li>
-      <li><id>p_salvecloud</id><passive>Small</passive><path>Salve</path><pos>0,-610</pos><effects><li><stat>Healing</stat><value>15</value></li></effects></li>
-      <li><id>salvecloud</id><spell>MOC_Spell_Alchemy_SalveCloud</spell><pos>0,-840</pos></li>
-      <li><id>cropcatalyst</id><spell>MOC_Spell_Alchemy_CropCatalyst</spell><pos>320,-840</pos></li>
-      <li><id>p_preservespoils</id><passive>Small</passive><path>Transmute</path><pos>320,-1190</pos><effects><li><stat>Duration</stat><value>15</value></li></effects></li>
-      <li><id>preservespoils</id><spell>MOC_Spell_Alchemy_PreserveSpoils</spell><pos>320,-1420</pos></li>
-      <li><id>p_stonetosilver</id><passive>Notable</passive><label>transmute focus</label><path>Transmute</path><pos>320,-1750</pos><effects><li><stat>Cost</stat><value>-12</value></li></effects></li>
-      <li><id>stonetosilver</id><spell>MOC_Spell_Alchemy_StoneToSilver</spell><pos>320,-1980</pos></li>
-      <li><id>p_panaceavapors</id><passive>Notable</passive><label>salve focus</label><path>Salve</path><pos>0,-2310</pos><effects><li><stat>Healing</stat><value>20</value></li></effects></li>
-      <li><id>panaceavapors</id><spell>MOC_Spell_Alchemy_PanaceaVapors</spell><pos>0,-2540</pos></li>
-      <li><id>p_philosopherbounty</id><passive>Small</passive><path>Transmute</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>20</value></li></effects></li>
-      <li><id>philosopherbounty</id><spell>MOC_Spell_Alchemy_PhilosopherBounty</spell><pos>0,-3620</pos></li>
-      <li><id>ks_mastery</id><passive>Keystone</passive><label>alchemy concordance</label><path>Salve</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
-      <li><id>v2_tarstrip</id><spell>MOC_Spell_Alchemy_TarStrip</spell><pos>-560,-290</pos></li>
-      <li><id>v2_coagulant</id><spell>MOC_Spell_Alchemy_Coagulant</spell><pos>560,-290</pos></li>
-      <li><id>v2_tarevaporate</id><spell>MOC_Spell_Alchemy_TarEvaporate</spell><pos>-560,-1060</pos></li>
-      <li><id>v2_antidotedepot</id><spell>MOC_Spell_Alchemy_AntidoteDepot</spell><pos>560,-1060</pos></li>
-      <li><id>v2_tarharden</id><spell>MOC_Spell_Alchemy_TarHarden</spell><pos>-560,-1800</pos></li>
-      <li><id>v2_bloodpurify</id><spell>MOC_Spell_Alchemy_BloodPurify</spell><pos>560,-1800</pos></li>
-      <li><id>v2_acidpaste</id><spell>MOC_Spell_Alchemy_AcidPaste</spell><pos>-560,-1960</pos></li>
-      <li><id>b4_neutralizefield</id><spell>MOC_Spell_Alchemy_NeutralizeField</spell><pos>-760,-1520</pos></li>
-      <li><id>b4_masscoagulate</id><spell>MOC_Spell_Alchemy_MassCoagulate</spell><pos>760,-2120</pos></li>
+      <li>
+        <id>purgegas</id>
+        <spell>MOC_Spell_Alchemy_PurgeGas</spell>
+        <pos>132,-275</pos>
+      </li>
+      <li>
+        <id>acidvial</id>
+        <spell>MOC_Spell_Alchemy_AcidVial</spell>
+        <pos>-742,-442</pos>
+      </li>
+      <li>
+        <id>p_salvecloud</id>
+        <passive>Small</passive>
+        <path>Salve</path>
+        <pos>-132,-807</pos>
+        <effects>
+          <li>
+            <stat>Healing</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>salvecloud</id>
+        <spell>MOC_Spell_Alchemy_SalveCloud</spell>
+        <pos>132,-835</pos>
+      </li>
+      <li>
+        <id>cropcatalyst</id>
+        <spell>MOC_Spell_Alchemy_CropCatalyst</spell>
+        <pos>505,-1002</pos>
+      </li>
+      <li>
+        <id>p_preservespoils</id>
+        <passive>Small</passive>
+        <path>Transmute</path>
+        <pos>722,-1330</pos>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>preservespoils</id>
+        <spell>MOC_Spell_Alchemy_PreserveSpoils</spell>
+        <pos>742,-1460</pos>
+      </li>
+      <li>
+        <id>p_stonetosilver</id>
+        <passive>Notable</passive>
+        <label>transmute focus</label>
+        <path>Transmute</path>
+        <pos>438,-1927</pos>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-12</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>stonetosilver</id>
+        <spell>MOC_Spell_Alchemy_StoneToSilver</spell>
+        <pos>478,-2122</pos>
+      </li>
+      <li>
+        <id>p_panaceavapors</id>
+        <passive>Notable</passive>
+        <label>salve focus</label>
+        <path>Salve</path>
+        <pos>-132,-2292</pos>
+        <effects>
+          <li>
+            <stat>Healing</stat>
+            <value>20</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>panaceavapors</id>
+        <spell>MOC_Spell_Alchemy_PanaceaVapors</spell>
+        <pos>132,-2320</pos>
+      </li>
+      <li>
+        <id>p_philosopherbounty</id>
+        <passive>Small</passive>
+        <path>Transmute</path>
+        <pos>458,-3412</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>20</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>philosopherbounty</id>
+        <spell>MOC_Spell_Alchemy_PhilosopherBounty</spell>
+        <pos>722,-3440</pos>
+      </li>
+      <li>
+        <id>ks_mastery</id>
+        <passive>Keystone</passive>
+        <label>alchemy concordance</label>
+        <path>Salve</path>
+        <pos>85,-2852</pos>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>18</value>
+          </li>
+          <li>
+            <stat>Cost</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>v2_tarstrip</id>
+        <spell>MOC_Spell_Alchemy_TarStrip</spell>
+        <pos>-438,-470</pos>
+      </li>
+      <li>
+        <id>v2_coagulant</id>
+        <spell>MOC_Spell_Alchemy_Coagulant</spell>
+        <pos>-85,-442</pos>
+      </li>
+      <li>
+        <id>v2_tarevaporate</id>
+        <spell>MOC_Spell_Alchemy_TarEvaporate</spell>
+        <pos>-438,-1030</pos>
+      </li>
+      <li>
+        <id>v2_antidotedepot</id>
+        <spell>MOC_Spell_Alchemy_AntidoteDepot</spell>
+        <pos>85,-1002</pos>
+      </li>
+      <li>
+        <id>v2_tarharden</id>
+        <spell>MOC_Spell_Alchemy_TarHarden</spell>
+        <pos>590,-1562</pos>
+      </li>
+      <li>
+        <id>v2_bloodpurify</id>
+        <spell>MOC_Spell_Alchemy_BloodPurify</spell>
+        <pos>132,-1590</pos>
+      </li>
+      <li>
+        <id>v2_acidpaste</id>
+        <spell>MOC_Spell_Alchemy_AcidPaste</spell>
+        <pos>-438,-1590</pos>
+      </li>
+      <li>
+        <id>b4_neutralizefield</id>
+        <spell>MOC_Spell_Alchemy_NeutralizeField</spell>
+        <pos>438,-1432</pos>
+      </li>
+      <li>
+        <id>b4_masscoagulate</id>
+        <spell>MOC_Spell_Alchemy_MassCoagulate</spell>
+        <pos>742,-1955</pos>
+      </li>
+      <li>
+        <id>concordance_growth_2</id>
+        <passive>Small</passive>
+        <path>Salve</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Salve</path>
+          </li>
+        </effects>
+        <pos>112,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_4</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-478,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_6</id>
+        <passive>Small</passive>
+        <path>Salve</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Salve</path>
+          </li>
+        </effects>
+        <pos>-132,-247</pos>
+      </li>
+      <li>
+        <id>concordance_growth_7</id>
+        <passive>Small</passive>
+        <path>Transmute</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Transmute</path>
+          </li>
+        </effects>
+        <pos>702,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_8</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-722,-247</pos>
+      </li>
+      <li>
+        <id>concordance_growth_9</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-458,-275</pos>
+      </li>
+      <li>
+        <id>concordance_growth_10</id>
+        <passive>Small</passive>
+        <path>Salve</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Salve</path>
+          </li>
+        </effects>
+        <pos>-112,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_11</id>
+        <passive>Small</passive>
+        <path>Transmute</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Transmute</path>
+          </li>
+        </effects>
+        <pos>478,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_12</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-702,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_13</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-702,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_14</id>
+        <passive>Small</passive>
+        <path>Salve</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Salve</path>
+          </li>
+        </effects>
+        <pos>-112,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_15</id>
+        <passive>Small</passive>
+        <path>Transmute</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Transmute</path>
+          </li>
+        </effects>
+        <pos>458,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_16</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-478,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_17</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-722,-807</pos>
+      </li>
+      <li>
+        <id>concordance_growth_18</id>
+        <passive>Small</passive>
+        <path>Salve</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Salve</path>
+          </li>
+        </effects>
+        <pos>112,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_19</id>
+        <passive>Small</passive>
+        <path>Transmute</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Transmute</path>
+          </li>
+        </effects>
+        <pos>722,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_20</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-458,-835</pos>
+      </li>
+      <li>
+        <id>concordance_growth_21</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-702,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_22</id>
+        <passive>Small</passive>
+        <path>Salve</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Salve</path>
+          </li>
+        </effects>
+        <pos>-112,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_23</id>
+        <passive>Small</passive>
+        <path>Transmute</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Transmute</path>
+          </li>
+        </effects>
+        <pos>478,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_24</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-478,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_25</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-722,-1367</pos>
+      </li>
+      <li>
+        <id>concordance_growth_26</id>
+        <passive>Small</passive>
+        <path>Salve</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Salve</path>
+          </li>
+        </effects>
+        <pos>112,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_27</id>
+        <passive>Small</passive>
+        <path>Transmute</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Transmute</path>
+          </li>
+        </effects>
+        <pos>702,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_28</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-458,-1395</pos>
+      </li>
+      <li>
+        <id>concordance_growth_29</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-742,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_30</id>
+        <passive>Small</passive>
+        <path>Salve</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Salve</path>
+          </li>
+        </effects>
+        <pos>-152,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_31</id>
+        <passive>Small</passive>
+        <path>Transmute</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Transmute</path>
+          </li>
+        </effects>
+        <pos>458,-1302</pos>
+      </li>
+      <li>
+        <id>concordance_growth_32</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-702,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_33</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-478,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_34</id>
+        <passive>Small</passive>
+        <path>Salve</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Salve</path>
+          </li>
+        </effects>
+        <pos>152,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_35</id>
+        <passive>Small</passive>
+        <path>Transmute</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Transmute</path>
+          </li>
+        </effects>
+        <pos>458,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_36</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-722,-1927</pos>
+      </li>
+      <li>
+        <id>concordance_growth_37</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-458,-1955</pos>
+      </li>
+      <li>
+        <id>concordance_growth_38</id>
+        <passive>Small</passive>
+        <path>Salve</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Salve</path>
+          </li>
+        </effects>
+        <pos>0,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_39</id>
+        <passive>Small</passive>
+        <path>Transmute</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Transmute</path>
+          </li>
+        </effects>
+        <pos>722,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_40</id>
+        <passive>Small</passive>
+        <path>Reagent</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Reagent</path>
+          </li>
+        </effects>
+        <pos>-505,-2122</pos>
+      </li>
+      <li>
+        <id>technique_detox</id>
+        <spell>MOC_Spell_Alchemy_TechniqueDetox</spell>
+        <pos>-742,-1002</pos>
+      </li>
+      <li>
+        <id>technique_coagulate</id>
+        <spell>MOC_Spell_Alchemy_TechniqueCoagulate</spell>
+        <pos>-132,-1562</pos>
+      </li>
+      <li>
+        <id>technique_distill</id>
+        <spell>MOC_Spell_Alchemy_TechniqueDistill</spell>
+        <pos>702,-2150</pos>
+      </li>
+      <li>
+        <id>capstone_toxinstill</id>
+        <spell>MOC_Spell_Alchemy_CapstoneToxinStill</spell>
+        <pos>-590,-3412</pos>
+      </li>
+      <li>
+        <id>capstone_lastsalve</id>
+        <spell>MOC_Spell_Alchemy_CapstoneLastSalve</spell>
+        <pos>0,-3412</pos>
+      </li>
     </nodes>
     <links>
-      <li>core purgegas</li>
-      <li>core acidvial</li>
-      <li>purgegas p_salvecloud</li>
-      <li>p_salvecloud salvecloud</li>
-      <li>core cropcatalyst</li>
-      <li>cropcatalyst p_preservespoils</li>
-      <li>p_preservespoils preservespoils</li>
-      <li>preservespoils p_stonetosilver</li>
-      <li>p_stonetosilver stonetosilver</li>
-      <li>salvecloud p_panaceavapors</li>
-      <li>p_panaceavapors panaceavapors</li>
-      <li>stonetosilver p_philosopherbounty</li>
-      <li>p_philosopherbounty philosopherbounty</li>
-      <li>acidvial ks_mastery</li>
+      <li>core concordance_growth_12</li>
+      <li>core concordance_growth_4</li>
+      <li>concordance_growth_12 concordance_growth_8</li>
+      <li>concordance_growth_4 concordance_growth_9</li>
+      <li>concordance_growth_8 acidvial</li>
+      <li>concordance_growth_9 v2_tarstrip</li>
+      <li>acidvial concordance_growth_13</li>
+      <li>v2_tarstrip concordance_growth_13</li>
+      <li>v2_tarstrip concordance_growth_16</li>
+      <li>acidvial concordance_growth_16</li>
+      <li>concordance_growth_13 concordance_growth_17</li>
+      <li>concordance_growth_16 concordance_growth_20</li>
+      <li>concordance_growth_17 technique_detox</li>
+      <li>concordance_growth_20 v2_tarevaporate</li>
+      <li>technique_detox concordance_growth_21</li>
+      <li>v2_tarevaporate concordance_growth_21</li>
+      <li>v2_tarevaporate concordance_growth_24</li>
+      <li>technique_detox concordance_growth_24</li>
+      <li>concordance_growth_21 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_28</li>
+      <li>concordance_growth_25 concordance_growth_29</li>
+      <li>concordance_growth_28 v2_acidpaste</li>
+      <li>concordance_growth_29 concordance_growth_32</li>
+      <li>v2_acidpaste concordance_growth_32</li>
+      <li>v2_acidpaste concordance_growth_33</li>
+      <li>concordance_growth_29 concordance_growth_33</li>
+      <li>concordance_growth_32 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_37</li>
+      <li>concordance_growth_37 concordance_growth_40</li>
+      <li>concordance_growth_36 concordance_growth_40</li>
+      <li>concordance_growth_40 capstone_toxinstill</li>
+      <li>core concordance_growth_10</li>
+      <li>core concordance_growth_2</li>
+      <li>concordance_growth_10 concordance_growth_6</li>
+      <li>concordance_growth_2 purgegas</li>
+      <li>concordance_growth_6 v2_coagulant</li>
+      <li>purgegas v2_coagulant</li>
+      <li>v2_coagulant concordance_growth_14</li>
+      <li>v2_coagulant concordance_growth_18</li>
+      <li>concordance_growth_14 p_salvecloud</li>
+      <li>concordance_growth_18 salvecloud</li>
+      <li>salvecloud v2_antidotedepot</li>
+      <li>p_salvecloud v2_antidotedepot</li>
+      <li>v2_antidotedepot concordance_growth_22</li>
+      <li>v2_antidotedepot concordance_growth_26</li>
+      <li>concordance_growth_22 technique_coagulate</li>
+      <li>concordance_growth_26 v2_bloodpurify</li>
+      <li>technique_coagulate concordance_growth_30</li>
+      <li>v2_bloodpurify concordance_growth_34</li>
+      <li>concordance_growth_30 concordance_growth_38</li>
+      <li>concordance_growth_34 concordance_growth_38</li>
+      <li>concordance_growth_38 p_panaceavapors</li>
+      <li>concordance_growth_38 panaceavapors</li>
       <li>panaceavapors ks_mastery</li>
-      <li>ks_mastery philosopherbounty</li>
-      <li>core v2_tarstrip</li>
-      <li>core v2_coagulant</li>
-      <li>v2_tarstrip v2_tarevaporate</li>
-      <li>v2_coagulant v2_antidotedepot</li>
-      <li>v2_tarevaporate v2_tarharden</li>
-      <li>v2_antidotedepot v2_bloodpurify</li>
-      <li>v2_tarharden v2_acidpaste</li>
-      <li>core b4_neutralizefield</li>
-      <li>core b4_masscoagulate</li>
+      <li>p_panaceavapors ks_mastery</li>
+      <li>ks_mastery capstone_lastsalve</li>
+      <li>core concordance_growth_11</li>
+      <li>core concordance_growth_7</li>
+      <li>concordance_growth_11 concordance_growth_15</li>
+      <li>concordance_growth_7 concordance_growth_19</li>
+      <li>concordance_growth_15 cropcatalyst</li>
+      <li>concordance_growth_19 cropcatalyst</li>
+      <li>cropcatalyst concordance_growth_23</li>
+      <li>cropcatalyst concordance_growth_27</li>
+      <li>concordance_growth_23 concordance_growth_31</li>
+      <li>concordance_growth_27 p_preservespoils</li>
+      <li>concordance_growth_31 b4_neutralizefield</li>
+      <li>p_preservespoils preservespoils</li>
+      <li>b4_neutralizefield v2_tarharden</li>
+      <li>preservespoils v2_tarharden</li>
+      <li>v2_tarharden concordance_growth_35</li>
+      <li>v2_tarharden concordance_growth_39</li>
+      <li>concordance_growth_35 p_stonetosilver</li>
+      <li>concordance_growth_39 b4_masscoagulate</li>
+      <li>p_stonetosilver stonetosilver</li>
+      <li>b4_masscoagulate stonetosilver</li>
+      <li>b4_masscoagulate technique_distill</li>
+      <li>p_stonetosilver technique_distill</li>
+      <li>stonetosilver p_philosopherbounty</li>
+      <li>technique_distill philosopherbounty</li>
     </links>
   </ManaOdyssey.MagicTreeDef>
 </Defs>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
   <ManaOdyssey.MagicTreeDef>
     <defName>MO_Tree_Ink</defName>
@@ -11,38 +11,847 @@
       <li>Seal</li>
     </nav>
     <nodes>
-      <li><id>wardglyph</id><spell>MOC_Spell_Ink_WardGlyph</spell><pos>-320,-240</pos></li>
-      <li><id>quicknote</id><spell>MOC_Spell_Ink_QuickNote</spell><pos>0,-240</pos></li>
-      <li><id>bindink</id><spell>MOC_Spell_Ink_BindInk</spell><pos>320,-840</pos></li>
-      <li><id>p_tattoosquad</id><passive>Small</passive><path>Tattoo</path><pos>-320,-610</pos><effects><li><stat>Area</stat><value>12</value></li></effects></li>
-      <li><id>tattoosquad</id><spell>MOC_Spell_Ink_TattooSquad</spell><pos>-320,-840</pos></li>
-      <li><id>p_sealrift</id><passive>Small</passive><path>Seal</path><pos>320,-1190</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
-      <li><id>sealrift</id><spell>MOC_Spell_Ink_SealRift</spell><pos>320,-1420</pos></li>
-      <li><id>p_transcribescroll</id><passive>Notable</passive><label>scroll focus</label><path>Scroll</path><pos>0,-1750</pos><effects><li><stat>Cooldown</stat><value>-10</value></li></effects></li>
-      <li><id>transcribescroll</id><spell>MOC_Spell_Ink_TranscribeScroll</spell><pos>0,-1980</pos></li>
-      <li><id>p_sealcharter</id><passive>Notable</passive><label>seal focus</label><path>Seal</path><pos>320,-2310</pos><effects><li><stat>Cost</stat><value>-15</value></li></effects></li>
-      <li><id>sealcharter</id><spell>MOC_Spell_Ink_SealCharter</spell><pos>320,-2540</pos></li>
-      <li><id>p_mastermanuscript</id><passive>Small</passive><path>Scroll</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>24</value></li></effects></li>
-      <li><id>mastermanuscript</id><spell>MOC_Spell_Ink_MasterManuscript</spell><pos>0,-3620</pos></li>
-      <li><id>ks_mastery</id><passive>Keystone</passive><label>ink concordance</label><path>Scroll</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+      <li>
+        <id>wardglyph</id>
+        <spell>MOC_Spell_Ink_WardGlyph</spell>
+        <pos>-438,-470</pos>
+      </li>
+      <li>
+        <id>quicknote</id>
+        <spell>MOC_Spell_Ink_QuickNote</spell>
+        <pos>132,-470</pos>
+      </li>
+      <li>
+        <id>bindink</id>
+        <spell>MOC_Spell_Ink_BindInk</spell>
+        <pos>590,-1002</pos>
+      </li>
+      <li>
+        <id>p_tattoosquad</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <pos>-742,-872</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>12</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>tattoosquad</id>
+        <spell>MOC_Spell_Ink_TattooSquad</spell>
+        <pos>-438,-900</pos>
+      </li>
+      <li>
+        <id>p_sealrift</id>
+        <passive>Small</passive>
+        <path>Seal</path>
+        <pos>742,-1395</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>sealrift</id>
+        <spell>MOC_Spell_Ink_SealRift</spell>
+        <pos>590,-1562</pos>
+      </li>
+      <li>
+        <id>p_transcribescroll</id>
+        <passive>Notable</passive>
+        <label>scroll focus</label>
+        <path>Scroll</path>
+        <pos>112,-1955</pos>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>transcribescroll</id>
+        <spell>MOC_Spell_Ink_TranscribeScroll</spell>
+        <pos>85,-2122</pos>
+      </li>
+      <li>
+        <id>p_sealcharter</id>
+        <passive>Notable</passive>
+        <label>seal focus</label>
+        <path>Seal</path>
+        <pos>458,-2682</pos>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>sealcharter</id>
+        <spell>MOC_Spell_Ink_SealCharter</spell>
+        <pos>722,-2710</pos>
+      </li>
+      <li>
+        <id>p_mastermanuscript</id>
+        <passive>Small</passive>
+        <path>Scroll</path>
+        <pos>-132,-3412</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>24</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>mastermanuscript</id>
+        <spell>MOC_Spell_Ink_MasterManuscript</spell>
+        <pos>132,-3440</pos>
+      </li>
+      <li>
+        <id>ks_mastery</id>
+        <passive>Keystone</passive>
+        <label>ink concordance</label>
+        <path>Scroll</path>
+        <pos>0,-2852</pos>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>18</value>
+          </li>
+          <li>
+            <stat>Cost</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>concordance_growth_1</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-702,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_2</id>
+        <passive>Small</passive>
+        <path>Scroll</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Scroll</path>
+          </li>
+        </effects>
+        <pos>112,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_3</id>
+        <passive>Small</passive>
+        <path>Seal</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Seal</path>
+          </li>
+        </effects>
+        <pos>702,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_4</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-722,-247</pos>
+      </li>
+      <li>
+        <id>concordance_growth_6</id>
+        <passive>Small</passive>
+        <path>Scroll</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Scroll</path>
+          </li>
+        </effects>
+        <pos>-132,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_7</id>
+        <passive>Small</passive>
+        <path>Seal</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Seal</path>
+          </li>
+        </effects>
+        <pos>675,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_8</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-458,-275</pos>
+      </li>
+      <li>
+        <id>concordance_growth_9</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-742,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_10</id>
+        <passive>Small</passive>
+        <path>Scroll</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Scroll</path>
+          </li>
+        </effects>
+        <pos>-112,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_11</id>
+        <passive>Small</passive>
+        <path>Seal</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Seal</path>
+          </li>
+        </effects>
+        <pos>478,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_12</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-478,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_13</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-702,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_14</id>
+        <passive>Small</passive>
+        <path>Scroll</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Scroll</path>
+          </li>
+        </effects>
+        <pos>-152,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_15</id>
+        <passive>Small</passive>
+        <path>Seal</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Seal</path>
+          </li>
+        </effects>
+        <pos>438,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_16</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-478,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_17</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-722,-742</pos>
+      </li>
+      <li>
+        <id>concordance_growth_18</id>
+        <passive>Small</passive>
+        <path>Scroll</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Scroll</path>
+          </li>
+        </effects>
+        <pos>152,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_19</id>
+        <passive>Small</passive>
+        <path>Seal</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Seal</path>
+          </li>
+        </effects>
+        <pos>742,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_20</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-458,-770</pos>
+      </li>
+      <li>
+        <id>concordance_growth_21</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-722,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_22</id>
+        <passive>Small</passive>
+        <path>Scroll</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Scroll</path>
+          </li>
+        </effects>
+        <pos>-112,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_23</id>
+        <passive>Small</passive>
+        <path>Seal</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Seal</path>
+          </li>
+        </effects>
+        <pos>458,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_24</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-458,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_25</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-742,-1367</pos>
+      </li>
+      <li>
+        <id>concordance_growth_26</id>
+        <passive>Small</passive>
+        <path>Scroll</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Scroll</path>
+          </li>
+        </effects>
+        <pos>112,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_27</id>
+        <passive>Small</passive>
+        <path>Seal</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Seal</path>
+          </li>
+        </effects>
+        <pos>722,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_28</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-438,-1395</pos>
+      </li>
+      <li>
+        <id>concordance_growth_29</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-590,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_30</id>
+        <passive>Small</passive>
+        <path>Scroll</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Scroll</path>
+          </li>
+        </effects>
+        <pos>-152,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_31</id>
+        <passive>Small</passive>
+        <path>Seal</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Seal</path>
+          </li>
+        </effects>
+        <pos>438,-1367</pos>
+      </li>
+      <li>
+        <id>concordance_growth_32</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-722,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_33</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-458,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_34</id>
+        <passive>Small</passive>
+        <path>Scroll</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Scroll</path>
+          </li>
+        </effects>
+        <pos>152,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_35</id>
+        <passive>Small</passive>
+        <path>Seal</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Seal</path>
+          </li>
+        </effects>
+        <pos>458,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_36</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-742,-1927</pos>
+      </li>
+      <li>
+        <id>concordance_growth_37</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-438,-1955</pos>
+      </li>
+      <li>
+        <id>concordance_growth_38</id>
+        <passive>Small</passive>
+        <path>Scroll</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Scroll</path>
+          </li>
+        </effects>
+        <pos>-112,-1927</pos>
+      </li>
+      <li>
+        <id>concordance_growth_39</id>
+        <passive>Small</passive>
+        <path>Seal</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Seal</path>
+          </li>
+        </effects>
+        <pos>722,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_40</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-590,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_41</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-722,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_42</id>
+        <passive>Small</passive>
+        <path>Scroll</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Scroll</path>
+          </li>
+        </effects>
+        <pos>-152,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_43</id>
+        <passive>Small</passive>
+        <path>Seal</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Seal</path>
+          </li>
+        </effects>
+        <pos>478,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_44</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-458,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_45</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-742,-2682</pos>
+      </li>
+      <li>
+        <id>concordance_growth_46</id>
+        <passive>Small</passive>
+        <path>Scroll</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Scroll</path>
+          </li>
+        </effects>
+        <pos>152,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_47</id>
+        <passive>Small</passive>
+        <path>Seal</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Seal</path>
+          </li>
+        </effects>
+        <pos>702,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_48</id>
+        <passive>Small</passive>
+        <path>Tattoo</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Tattoo</path>
+          </li>
+        </effects>
+        <pos>-438,-2710</pos>
+      </li>
+      <li>
+        <id>technique_inkrestoration</id>
+        <spell>MOC_Spell_Ink_TechniqueInkRestoration</spell>
+        <pos>-590,-1002</pos>
+      </li>
+      <li>
+        <id>technique_inkmasonry</id>
+        <spell>MOC_Spell_Ink_TechniqueInkMasonry</spell>
+        <pos>-85,-1562</pos>
+      </li>
+      <li>
+        <id>technique_inkalarm</id>
+        <spell>MOC_Spell_Ink_TechniqueInkAlarm</spell>
+        <pos>505,-2122</pos>
+      </li>
+      <li>
+        <id>capstone_livingink</id>
+        <spell>MOC_Spell_Ink_CapstoneLivingInk</spell>
+        <pos>-590,-3412</pos>
+      </li>
+      <li>
+        <id>capstone_sealrestoration</id>
+        <spell>MOC_Spell_Ink_CapstoneSealRestoration</spell>
+        <pos>675,-3412</pos>
+      </li>
     </nodes>
     <links>
-      <li>core wardglyph</li>
-      <li>core quicknote</li>
-      <li>core bindink</li>
-      <li>wardglyph p_tattoosquad</li>
-      <li>p_tattoosquad tattoosquad</li>
-      <li>bindink p_sealrift</li>
-      <li>p_sealrift sealrift</li>
-      <li>quicknote p_transcribescroll</li>
+      <li>core concordance_growth_1</li>
+      <li>core concordance_growth_12</li>
+      <li>concordance_growth_1 concordance_growth_4</li>
+      <li>concordance_growth_12 concordance_growth_8</li>
+      <li>concordance_growth_4 concordance_growth_9</li>
+      <li>concordance_growth_8 wardglyph</li>
+      <li>concordance_growth_9 concordance_growth_13</li>
+      <li>wardglyph concordance_growth_13</li>
+      <li>wardglyph concordance_growth_16</li>
+      <li>concordance_growth_9 concordance_growth_16</li>
+      <li>concordance_growth_13 concordance_growth_17</li>
+      <li>concordance_growth_16 concordance_growth_20</li>
+      <li>concordance_growth_17 p_tattoosquad</li>
+      <li>concordance_growth_20 tattoosquad</li>
+      <li>p_tattoosquad technique_inkrestoration</li>
+      <li>tattoosquad technique_inkrestoration</li>
+      <li>technique_inkrestoration concordance_growth_21</li>
+      <li>technique_inkrestoration concordance_growth_24</li>
+      <li>concordance_growth_21 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_28</li>
+      <li>concordance_growth_25 concordance_growth_29</li>
+      <li>concordance_growth_28 concordance_growth_29</li>
+      <li>concordance_growth_29 concordance_growth_32</li>
+      <li>concordance_growth_29 concordance_growth_33</li>
+      <li>concordance_growth_32 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_37</li>
+      <li>concordance_growth_36 concordance_growth_40</li>
+      <li>concordance_growth_37 concordance_growth_40</li>
+      <li>concordance_growth_40 concordance_growth_41</li>
+      <li>concordance_growth_40 concordance_growth_44</li>
+      <li>concordance_growth_41 concordance_growth_45</li>
+      <li>concordance_growth_44 concordance_growth_48</li>
+      <li>concordance_growth_45 capstone_livingink</li>
+      <li>concordance_growth_48 capstone_livingink</li>
+      <li>core concordance_growth_10</li>
+      <li>core concordance_growth_2</li>
+      <li>concordance_growth_10 concordance_growth_6</li>
+      <li>concordance_growth_2 quicknote</li>
+      <li>concordance_growth_6 concordance_growth_14</li>
+      <li>quicknote concordance_growth_18</li>
+      <li>concordance_growth_14 concordance_growth_22</li>
+      <li>concordance_growth_18 concordance_growth_22</li>
+      <li>concordance_growth_18 concordance_growth_26</li>
+      <li>concordance_growth_14 concordance_growth_26</li>
+      <li>concordance_growth_22 technique_inkmasonry</li>
+      <li>concordance_growth_26 technique_inkmasonry</li>
+      <li>technique_inkmasonry concordance_growth_30</li>
+      <li>technique_inkmasonry concordance_growth_34</li>
+      <li>concordance_growth_30 concordance_growth_38</li>
+      <li>concordance_growth_34 concordance_growth_38</li>
+      <li>concordance_growth_34 p_transcribescroll</li>
+      <li>concordance_growth_30 p_transcribescroll</li>
       <li>p_transcribescroll transcribescroll</li>
-      <li>sealrift p_sealcharter</li>
-      <li>p_sealcharter sealcharter</li>
-      <li>transcribescroll p_mastermanuscript</li>
-      <li>p_mastermanuscript mastermanuscript</li>
-      <li>tattoosquad ks_mastery</li>
-      <li>sealcharter ks_mastery</li>
+      <li>concordance_growth_38 transcribescroll</li>
+      <li>transcribescroll concordance_growth_42</li>
+      <li>transcribescroll concordance_growth_46</li>
+      <li>concordance_growth_42 ks_mastery</li>
+      <li>concordance_growth_46 ks_mastery</li>
+      <li>ks_mastery p_mastermanuscript</li>
       <li>ks_mastery mastermanuscript</li>
+      <li>core concordance_growth_11</li>
+      <li>core concordance_growth_3</li>
+      <li>concordance_growth_3 concordance_growth_7</li>
+      <li>concordance_growth_11 concordance_growth_7</li>
+      <li>concordance_growth_7 concordance_growth_15</li>
+      <li>concordance_growth_7 concordance_growth_19</li>
+      <li>concordance_growth_15 bindink</li>
+      <li>concordance_growth_19 bindink</li>
+      <li>bindink concordance_growth_23</li>
+      <li>bindink concordance_growth_27</li>
+      <li>concordance_growth_23 concordance_growth_31</li>
+      <li>concordance_growth_27 p_sealrift</li>
+      <li>concordance_growth_31 sealrift</li>
+      <li>p_sealrift sealrift</li>
+      <li>sealrift concordance_growth_35</li>
+      <li>sealrift concordance_growth_39</li>
+      <li>concordance_growth_35 technique_inkalarm</li>
+      <li>concordance_growth_39 technique_inkalarm</li>
+      <li>technique_inkalarm concordance_growth_43</li>
+      <li>technique_inkalarm concordance_growth_47</li>
+      <li>concordance_growth_43 p_sealcharter</li>
+      <li>concordance_growth_47 sealcharter</li>
+      <li>sealcharter capstone_sealrestoration</li>
+      <li>p_sealcharter capstone_sealrestoration</li>
     </links>
   </ManaOdyssey.MagicTreeDef>
 </Defs>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
   <ManaOdyssey.MagicTreeDef>
     <defName>MO_Tree_Rift</defName>
@@ -11,34 +11,873 @@
       <li>Gate</li>
     </nav>
     <nodes>
-      <li><id>tearstep</id><spell>MOC_Spell_Rift_TearStep</spell><pos>320,-240</pos></li>
-      <li><id>p_pocketvault</id><passive>Small</passive><path>Gate</path><pos>320,-610</pos><effects><li><stat>Range</stat><value>12</value></li></effects></li>
-      <li><id>pocketvault</id><spell>MOC_Spell_Rift_PocketVault</spell><pos>320,-840</pos></li>
-      <li><id>spatialrend</id><spell>MOC_Spell_Rift_SpatialRend</spell><pos>-320,-1420</pos></li>
-      <li><id>breachsiphon</id><spell>MOC_Spell_Rift_BreachSiphon</spell><pos>0,-1980</pos></li>
-      <li><id>p_phasebanish</id><passive>Notable</passive><label>void focus</label><path>Void</path><pos>0,-2310</pos><effects><li><stat>Duration</stat><value>15</value></li></effects></li>
-      <li><id>phasebanish</id><spell>MOC_Spell_Rift_PhaseBanish</spell><pos>0,-2540</pos></li>
-      <li><id>p_wormholegate</id><passive>Small</passive><path>Gate</path><pos>320,-2870</pos><effects><li><stat>Duration</stat><value>20</value></li></effects></li>
-      <li><id>wormholegate</id><spell>MOC_Spell_Rift_WormholeGate</spell><pos>320,-3100</pos></li>
-      <li><id>p_seamcataclysm</id><passive>Small</passive><path>Seam</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>22</value></li></effects></li>
-      <li><id>seamcataclysm</id><spell>MOC_Spell_Rift_SeamCataclysm</spell><pos>0,-3620</pos></li>
-      <li><id>ks_mastery</id><passive>Keystone</passive><label>rift concordance</label><path>Void</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+      <li>
+        <id>tearstep</id>
+        <spell>MOC_Spell_Rift_TearStep</spell>
+        <pos>722,-470</pos>
+      </li>
+      <li>
+        <id>p_pocketvault</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <pos>478,-1002</pos>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>12</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>pocketvault</id>
+        <spell>MOC_Spell_Rift_PocketVault</spell>
+        <pos>702,-1030</pos>
+      </li>
+      <li>
+        <id>spatialrend</id>
+        <spell>MOC_Spell_Rift_SpatialRend</spell>
+        <pos>-438,-1590</pos>
+      </li>
+      <li>
+        <id>breachsiphon</id>
+        <spell>MOC_Spell_Rift_BreachSiphon</spell>
+        <pos>112,-2150</pos>
+      </li>
+      <li>
+        <id>p_phasebanish</id>
+        <passive>Notable</passive>
+        <label>void focus</label>
+        <path>Void</path>
+        <pos>-152,-2682</pos>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>phasebanish</id>
+        <spell>MOC_Spell_Rift_PhaseBanish</spell>
+        <pos>152,-2710</pos>
+      </li>
+      <li>
+        <id>p_wormholegate</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <pos>702,-2880</pos>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>20</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>wormholegate</id>
+        <spell>MOC_Spell_Rift_WormholeGate</spell>
+        <pos>505,-3242</pos>
+      </li>
+      <li>
+        <id>p_seamcataclysm</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <pos>-702,-3412</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>22</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>seamcataclysm</id>
+        <spell>MOC_Spell_Rift_SeamCataclysm</spell>
+        <pos>-478,-3440</pos>
+      </li>
+      <li>
+        <id>ks_mastery</id>
+        <passive>Keystone</passive>
+        <label>rift concordance</label>
+        <path>Void</path>
+        <pos>112,-2880</pos>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>18</value>
+          </li>
+          <li>
+            <stat>Cost</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>concordance_growth_1</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-702,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_2</id>
+        <passive>Small</passive>
+        <path>Void</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Void</path>
+          </li>
+        </effects>
+        <pos>112,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_3</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Gate</path>
+          </li>
+        </effects>
+        <pos>702,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_4</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-722,-247</pos>
+      </li>
+      <li>
+        <id>concordance_growth_6</id>
+        <passive>Small</passive>
+        <path>Void</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Void</path>
+          </li>
+        </effects>
+        <pos>85,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_7</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Gate</path>
+          </li>
+        </effects>
+        <pos>458,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_8</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-458,-275</pos>
+      </li>
+      <li>
+        <id>concordance_growth_9</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-675,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_10</id>
+        <passive>Small</passive>
+        <path>Void</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Void</path>
+          </li>
+        </effects>
+        <pos>-112,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_11</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Gate</path>
+          </li>
+        </effects>
+        <pos>478,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_12</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-478,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_13</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-702,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_14</id>
+        <passive>Small</passive>
+        <path>Void</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Void</path>
+          </li>
+        </effects>
+        <pos>-152,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_15</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Gate</path>
+          </li>
+        </effects>
+        <pos>438,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_16</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-478,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_17</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-722,-807</pos>
+      </li>
+      <li>
+        <id>concordance_growth_18</id>
+        <passive>Small</passive>
+        <path>Void</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Void</path>
+          </li>
+        </effects>
+        <pos>152,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_19</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Gate</path>
+          </li>
+        </effects>
+        <pos>742,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_20</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-458,-835</pos>
+      </li>
+      <li>
+        <id>concordance_growth_21</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-702,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_22</id>
+        <passive>Small</passive>
+        <path>Void</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Void</path>
+          </li>
+        </effects>
+        <pos>-112,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_23</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Gate</path>
+          </li>
+        </effects>
+        <pos>458,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_24</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-478,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_25</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-722,-1367</pos>
+      </li>
+      <li>
+        <id>concordance_growth_26</id>
+        <passive>Small</passive>
+        <path>Void</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Void</path>
+          </li>
+        </effects>
+        <pos>112,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_27</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Gate</path>
+          </li>
+        </effects>
+        <pos>722,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_28</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-458,-1395</pos>
+      </li>
+      <li>
+        <id>concordance_growth_29</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-742,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_30</id>
+        <passive>Small</passive>
+        <path>Void</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Void</path>
+          </li>
+        </effects>
+        <pos>-152,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_31</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Gate</path>
+          </li>
+        </effects>
+        <pos>675,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_32</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-702,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_33</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-478,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_34</id>
+        <passive>Small</passive>
+        <path>Void</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Void</path>
+          </li>
+        </effects>
+        <pos>152,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_35</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Gate</path>
+          </li>
+        </effects>
+        <pos>478,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_36</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-722,-1927</pos>
+      </li>
+      <li>
+        <id>concordance_growth_37</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-458,-1955</pos>
+      </li>
+      <li>
+        <id>concordance_growth_38</id>
+        <passive>Small</passive>
+        <path>Void</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Void</path>
+          </li>
+        </effects>
+        <pos>-112,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_39</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Gate</path>
+          </li>
+        </effects>
+        <pos>702,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_40</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-505,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_41</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-702,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_42</id>
+        <passive>Small</passive>
+        <path>Void</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Void</path>
+          </li>
+        </effects>
+        <pos>-132,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_43</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Gate</path>
+          </li>
+        </effects>
+        <pos>438,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_44</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-478,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_45</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-722,-2682</pos>
+      </li>
+      <li>
+        <id>concordance_growth_46</id>
+        <passive>Small</passive>
+        <path>Void</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Void</path>
+          </li>
+        </effects>
+        <pos>132,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_47</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Gate</path>
+          </li>
+        </effects>
+        <pos>742,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_48</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-458,-2710</pos>
+      </li>
+      <li>
+        <id>concordance_growth_49</id>
+        <passive>Small</passive>
+        <path>Seam</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Seam</path>
+          </li>
+        </effects>
+        <pos>-675,-2852</pos>
+      </li>
+      <li>
+        <id>concordance_growth_50</id>
+        <passive>Small</passive>
+        <path>Void</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Void</path>
+          </li>
+        </effects>
+        <pos>-112,-2852</pos>
+      </li>
+      <li>
+        <id>concordance_growth_51</id>
+        <passive>Small</passive>
+        <path>Gate</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Gate</path>
+          </li>
+        </effects>
+        <pos>478,-2852</pos>
+      </li>
+      <li>
+        <id>technique_returngate</id>
+        <spell>MOC_Spell_Rift_TechniqueReturnGate</spell>
+        <pos>-505,-1002</pos>
+      </li>
+      <li>
+        <id>technique_extraction</id>
+        <spell>MOC_Spell_Rift_TechniqueExtraction</spell>
+        <pos>-85,-1562</pos>
+      </li>
+      <li>
+        <id>technique_gatelanding</id>
+        <spell>MOC_Spell_Rift_TechniqueGateLanding</spell>
+        <pos>675,-2122</pos>
+      </li>
+      <li>
+        <id>capstone_voideject</id>
+        <spell>MOC_Spell_Rift_CapstoneVoidEject</spell>
+        <pos>-85,-3412</pos>
+      </li>
+      <li>
+        <id>capstone_twowaygate</id>
+        <spell>MOC_Spell_Rift_CapstoneTwoWayGate</spell>
+        <pos>675,-3412</pos>
+      </li>
     </nodes>
     <links>
-      <li>core tearstep</li>
-      <li>tearstep p_pocketvault</li>
-      <li>p_pocketvault pocketvault</li>
-      <li>core spatialrend</li>
-      <li>core breachsiphon</li>
-      <li>breachsiphon p_phasebanish</li>
-      <li>p_phasebanish phasebanish</li>
-      <li>pocketvault p_wormholegate</li>
-      <li>p_wormholegate wormholegate</li>
-      <li>spatialrend p_seamcataclysm</li>
-      <li>p_seamcataclysm seamcataclysm</li>
+      <li>core concordance_growth_1</li>
+      <li>core concordance_growth_12</li>
+      <li>concordance_growth_1 concordance_growth_4</li>
+      <li>concordance_growth_12 concordance_growth_8</li>
+      <li>concordance_growth_4 concordance_growth_9</li>
+      <li>concordance_growth_8 concordance_growth_9</li>
+      <li>concordance_growth_9 concordance_growth_13</li>
+      <li>concordance_growth_9 concordance_growth_16</li>
+      <li>concordance_growth_13 concordance_growth_17</li>
+      <li>concordance_growth_16 concordance_growth_20</li>
+      <li>concordance_growth_20 technique_returngate</li>
+      <li>concordance_growth_17 technique_returngate</li>
+      <li>technique_returngate concordance_growth_21</li>
+      <li>technique_returngate concordance_growth_24</li>
+      <li>concordance_growth_21 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_28</li>
+      <li>concordance_growth_25 concordance_growth_29</li>
+      <li>concordance_growth_28 spatialrend</li>
+      <li>concordance_growth_29 concordance_growth_32</li>
+      <li>spatialrend concordance_growth_32</li>
+      <li>spatialrend concordance_growth_33</li>
+      <li>concordance_growth_29 concordance_growth_33</li>
+      <li>concordance_growth_32 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_37</li>
+      <li>concordance_growth_37 concordance_growth_40</li>
+      <li>concordance_growth_36 concordance_growth_40</li>
+      <li>concordance_growth_40 concordance_growth_41</li>
+      <li>concordance_growth_40 concordance_growth_44</li>
+      <li>concordance_growth_41 concordance_growth_45</li>
+      <li>concordance_growth_44 concordance_growth_48</li>
+      <li>concordance_growth_45 concordance_growth_49</li>
+      <li>concordance_growth_48 concordance_growth_49</li>
+      <li>concordance_growth_49 p_seamcataclysm</li>
+      <li>concordance_growth_49 seamcataclysm</li>
+      <li>core concordance_growth_10</li>
+      <li>core concordance_growth_2</li>
+      <li>concordance_growth_2 concordance_growth_6</li>
+      <li>concordance_growth_10 concordance_growth_6</li>
+      <li>concordance_growth_6 concordance_growth_14</li>
+      <li>concordance_growth_6 concordance_growth_18</li>
+      <li>concordance_growth_14 concordance_growth_22</li>
+      <li>concordance_growth_18 concordance_growth_22</li>
+      <li>concordance_growth_18 concordance_growth_26</li>
+      <li>concordance_growth_14 concordance_growth_26</li>
+      <li>concordance_growth_22 technique_extraction</li>
+      <li>concordance_growth_26 technique_extraction</li>
+      <li>technique_extraction concordance_growth_30</li>
+      <li>technique_extraction concordance_growth_34</li>
+      <li>concordance_growth_30 concordance_growth_38</li>
+      <li>concordance_growth_34 concordance_growth_38</li>
+      <li>concordance_growth_34 breachsiphon</li>
+      <li>concordance_growth_30 breachsiphon</li>
+      <li>concordance_growth_38 concordance_growth_42</li>
+      <li>breachsiphon concordance_growth_46</li>
+      <li>concordance_growth_42 p_phasebanish</li>
+      <li>concordance_growth_46 phasebanish</li>
+      <li>p_phasebanish concordance_growth_50</li>
+      <li>phasebanish concordance_growth_50</li>
       <li>phasebanish ks_mastery</li>
-      <li>wormholegate ks_mastery</li>
-      <li>ks_mastery seamcataclysm</li>
+      <li>p_phasebanish ks_mastery</li>
+      <li>concordance_growth_50 capstone_voideject</li>
+      <li>ks_mastery capstone_voideject</li>
+      <li>core concordance_growth_11</li>
+      <li>core concordance_growth_3</li>
+      <li>concordance_growth_11 concordance_growth_7</li>
+      <li>concordance_growth_3 tearstep</li>
+      <li>concordance_growth_7 concordance_growth_15</li>
+      <li>tearstep concordance_growth_19</li>
+      <li>concordance_growth_15 p_pocketvault</li>
+      <li>concordance_growth_19 p_pocketvault</li>
+      <li>concordance_growth_19 pocketvault</li>
+      <li>concordance_growth_15 pocketvault</li>
+      <li>p_pocketvault concordance_growth_23</li>
+      <li>pocketvault concordance_growth_27</li>
+      <li>concordance_growth_27 concordance_growth_31</li>
+      <li>concordance_growth_23 concordance_growth_31</li>
+      <li>concordance_growth_31 concordance_growth_35</li>
+      <li>concordance_growth_31 concordance_growth_39</li>
+      <li>concordance_growth_39 technique_gatelanding</li>
+      <li>concordance_growth_35 technique_gatelanding</li>
+      <li>technique_gatelanding concordance_growth_43</li>
+      <li>technique_gatelanding concordance_growth_47</li>
+      <li>concordance_growth_43 concordance_growth_51</li>
+      <li>concordance_growth_47 concordance_growth_51</li>
+      <li>concordance_growth_47 p_wormholegate</li>
+      <li>concordance_growth_43 p_wormholegate</li>
+      <li>concordance_growth_51 wormholegate</li>
+      <li>p_wormholegate wormholegate</li>
+      <li>wormholegate capstone_twowaygate</li>
     </links>
   </ManaOdyssey.MagicTreeDef>
 </Defs>

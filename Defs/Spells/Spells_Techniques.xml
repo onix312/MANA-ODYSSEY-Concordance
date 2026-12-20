@@ -1,0 +1,2449 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_TechniqueIsolated</defName>
+    <label>Isolated pulse</label>
+    <description>Stuns hostile pawns with no ally within three cells. Rank III: Interrupts the isolated enemy’s current action.</description>
+    <affinity>Restraint</affinity>
+    <path>Subdue</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Isolated</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_TechniqueCrossfire</defName>
+    <label>Custodial triangle</label>
+    <description>Interrupts enemy actions near at least two friendly humans. Rank III: Moves one surrounded enemy toward the center.</description>
+    <affinity>Restraint</affinity>
+    <path>Wardens</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Crossfire</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_TechniqueCustody</defName>
+    <label>Prisoner calm</label>
+    <description>Ends the selected colony prisoner’s mental break. Rank III: Also lowers the resistance of calm colony prisoners.</description>
+    <affinity>Restraint</affinity>
+    <path>Amnesty</path>
+    <tier>Saint</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <who>Allies</who>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Custody</technique>
+          <radius>4</radius>
+          <single>true</single>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_CapstoneQuietCordon</defName>
+    <label>Quiet cordon</label>
+    <description>Interrupts isolated enemies and moves the nearest one toward the chosen point.</description>
+    <affinity>Restraint</affinity>
+    <path>Subdue</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>QuietCordon</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Restraint_CapstoneCustodyRelay</defName>
+    <label>Custody relay</label>
+    <description>Moves up to three downed enemies toward the caster for rescue or capture.</description>
+    <affinity>Restraint</affinity>
+    <path>Wardens</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>CustodyRelay</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Bastion_TechniqueLoadShare</defName>
+    <label>Load transfer</label>
+    <description>Transfers structural hit points from a strong building to the weakest one. Rank III: Redistributes a second share of integrity between damaged structures.</description>
+    <affinity>Bastion</affinity>
+    <path>Bulwark</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>LoadShare</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Bastion_TechniqueMasonry</defName>
+    <label>Mason pulse</label>
+    <description>Repairs up to three damaged buildings, weakest first. Rank III: Extinguishes fires next to damaged structures.</description>
+    <affinity>Bastion</affinity>
+    <path>Mason</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Masonry</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Bastion_TechniqueFirebreak</defName>
+    <label>Firebreak seal</label>
+    <description>Extinguishes up to five fires in the area. Rank III: Repairs the weakest structure if fire was present.</description>
+    <affinity>Bastion</affinity>
+    <path>Aegis</path>
+    <tier>Saint</tier>
+    <target>Self</target>
+    <range>0</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Firebreak</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Bastion_CapstoneFortressCircuit</defName>
+    <label>Fortress circuit</label>
+    <description>Redistributes the existing integrity of nearby structures toward a common percentage.</description>
+    <affinity>Bastion</affinity>
+    <path>Bulwark</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>FortressCircuit</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Bastion_CapstoneSalvageRepair</defName>
+    <label>Salvage repair</label>
+    <description>Consumes up to three nearby steel to repair the weakest structures.</description>
+    <affinity>Bastion</affinity>
+    <path>Mason</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>SalvageRepair</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_TechniqueDetox</defName>
+    <label>Toxin separation</label>
+    <description>Removes part of toxic buildup from allies. Rank III: Allies with remaining toxin buildup also receive a little healing.</description>
+    <affinity>Alchemy</affinity>
+    <path>Reagent</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Detox</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_TechniqueCoagulate</defName>
+    <label>Coagulation circle</label>
+    <description>Heals the worst bleeding injury of each ally slightly. Rank III: Brings one downed ally close to the caster.</description>
+    <affinity>Alchemy</affinity>
+    <path>Salve</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Coagulate</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_TechniqueDistill</defName>
+    <label>Filth distillation</label>
+    <description>Consumes five patches of filth to create one herbal medicine. Rank III: Can distill a second batch of five filth.</description>
+    <affinity>Alchemy</affinity>
+    <path>Transmute</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Distill</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_CapstoneToxinStill</defName>
+    <label>Toxin still</label>
+    <description>Draws toxins from allies. Every 0.3 removed produces one herbal medicine.</description>
+    <affinity>Alchemy</affinity>
+    <path>Reagent</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>ToxinStill</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Alchemy_CapstoneLastSalve</defName>
+    <label>Last salve</label>
+    <description>Consumes nearby herbal medicine to treat bleeding allies, most severe first.</description>
+    <affinity>Alchemy</affinity>
+    <path>Salve</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>LastSalve</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Astral_TechniqueAstralOrbit</defName>
+    <label>Constellation rotation</label>
+    <description>Rotates the positions of three or four standing allies in the area. Rank III: Allows a two-person exchange when only two allies are present.</description>
+    <affinity>Astral</affinity>
+    <path>Orbit</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>AstralOrbit</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Astral_TechniqueAstralPair</defName>
+    <label>Binary orbit</label>
+    <description>Swaps the two nearest standing allies other than the caster. Rank III: Calms one nearby human ally in a mental break.</description>
+    <affinity>Astral</affinity>
+    <path>Vacuum</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>AstralPair</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Astral_TechniqueAstralBeacon</defName>
+    <label>Star beacon</label>
+    <description>Marks the caster’s current position and returns them there after eight seconds. Rank III: Brings the farthest standing ally close to the caster immediately.</description>
+    <affinity>Astral</affinity>
+    <path>Beacon</path>
+    <tier>Saint</tier>
+    <target>Self</target>
+    <range>0</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>42</mana>
+      <cooldown>45</cooldown>
+      <castTime>2.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>AstralBeacon</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Astral_CapstoneEmptyExchange</defName>
+    <label>Empty exchange</label>
+    <description>Swaps the positions of two standing enemies nearest the point.</description>
+    <affinity>Astral</affinity>
+    <path>Vacuum</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>EmptyExchange</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Astral_CapstoneConstellationRecall</defName>
+    <label>Constellation recall</label>
+    <description>Records allied positions and returns them to those positions after eight seconds.</description>
+    <affinity>Astral</affinity>
+    <path>Beacon</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>ConstellationRecall</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Beastcraft_TechniqueTameFrenzy</defName>
+    <label>Feral calm</label>
+    <description>Ends a mental break in the selected animal. Rank III: Shares some of the caster’s rest with calm animals.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Bond</path>
+    <tier>Adept</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <who>Anyone</who>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>TameFrenzy</technique>
+          <radius>4</radius>
+          <single>true</single>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Beastcraft_TechniqueWildMend</defName>
+    <label>Wild tissue weave</label>
+    <description>Heals the worst injury of the selected friendly animal. Rank III: Brings one downed animal close to the caster.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Pack</path>
+    <tier>Expert</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <who>Allies</who>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>WildMend</technique>
+          <radius>4</radius>
+          <single>true</single>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Beastcraft_TechniqueHerdCall</defName>
+    <label>Herd gathering</label>
+    <description>Orders friendly animals in the area to walk to its center. Rank III: Shares rest with animals that reach the center area.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Herd</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>HerdCall</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Beastcraft_CapstonePackFormation</defName>
+    <label>Pack formation</label>
+    <description>Orders friendly animals to distinct cells around the selected point.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Pack</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>PackFormation</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Beastcraft_CapstoneHerdRescue</defName>
+    <label>Herd rescue</label>
+    <description>Brings up to three downed friendly animals to the caster and treats their wounds.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Herd</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>HerdRescue</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Chronicle_TechniqueRecordWounds</defName>
+    <label>Restorative chronicle</label>
+    <description>Records allied injuries and restores up to eight points of new injury after four seconds. Rank III: Also repairs the weakest damaged structure in the area.</description>
+    <affinity>Chronicle</affinity>
+    <path>Archive</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>46</mana>
+      <cooldown>30</cooldown>
+      <castTime>2.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>RecordWounds</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Chronicle_TechniqueMentor</defName>
+    <label>Borrowed lesson</label>
+    <description>The most experienced ally teaches a skill gap to nearby pupils. Rank III: Shares rest with allies who already have a level-20 skill.</description>
+    <affinity>Chronicle</affinity>
+    <path>Tactics</path>
+    <tier>Expert</tier>
+    <target>Self</target>
+    <range>0</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Mentor</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Chronicle_TechniqueStudyCircle</defName>
+    <label>Foundation study</label>
+    <description>Grants allies a little experience in their weakest available skill. Rank III: Also grants a little intellectual experience.</description>
+    <affinity>Chronicle</affinity>
+    <path>Heritage</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>StudyCircle</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Chronicle_CapstoneSharedDiscipline</defName>
+    <label>Shared discipline</label>
+    <description>Finds the best social teacher nearby and gives a lesson to less experienced allies.</description>
+    <affinity>Chronicle</affinity>
+    <path>Tactics</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>SharedDiscipline</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Chronicle_CapstoneLegacyLesson</defName>
+    <label>Legacy lesson</label>
+    <description>The caster teaches their strongest skill to allies who are at least three levels behind.</description>
+    <affinity>Chronicle</affinity>
+    <path>Heritage</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>LegacyLesson</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Dream_TechniqueSleepDebt</defName>
+    <label>Shared waking</label>
+    <description>Transfers a little of the caster's rest to nearby allies. Rank III: When nearly exhausted, the caster draws a little rest from enemies.</description>
+    <affinity>Dream</affinity>
+    <path>Slumber</path>
+    <tier>Adept</tier>
+    <target>Self</target>
+    <range>0</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>SleepDebt</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Dream_TechniqueLucidWake</defName>
+    <label>Lucid awakening</label>
+    <description>After three seconds, ends mental breaks in allies who were already affected at casting. Rank III: Shares some recreation with allies in a mental break.</description>
+    <affinity>Dream</affinity>
+    <path>Lucid</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>LucidWake</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Dream_TechniqueDreamCatch</defName>
+    <label>Sleep snare</label>
+    <description>Stuns the selected enemy when their rest is low. Rank III: Interrupts the actions of exhausted enemies.</description>
+    <affinity>Dream</affinity>
+    <path>Reverie</path>
+    <tier>Saint</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <who>Enemies</who>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>DreamCatch</technique>
+          <radius>4</radius>
+          <single>true</single>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Dream_CapstoneBorrowedRest</defName>
+    <label>Borrowed rest</label>
+    <description>Draws a little rest from hostile pawns and shares it with the most exhausted ally.</description>
+    <affinity>Dream</affinity>
+    <path>Slumber</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>BorrowedRest</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Dream_CapstoneLucidBargain</defName>
+    <label>Lucid bargain</label>
+    <description>Spends the caster’s recreation to end nearby allied mental breaks.</description>
+    <affinity>Dream</affinity>
+    <path>Lucid</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>LucidBargain</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Gravity_TechniqueGravityWell</defName>
+    <label>Fixed singularity</label>
+    <description>Pulls enemies toward the center in pulses for three seconds, then stuns those close to it. Rank III: Also draws up to two loose items toward the center.</description>
+    <affinity>Gravity</affinity>
+    <path>Well</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>54</mana>
+      <cooldown>28</cooldown>
+      <castTime>2.8</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>GravityWell</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Gravity_TechniqueRepulsion</defName>
+    <label>Repulsive shell</label>
+    <description>Shifts enemies near the center outward. Rank III: Interrupts the action of one enemy nearest the center.</description>
+    <affinity>Gravity</affinity>
+    <path>Float</path>
+    <tier>Expert</tier>
+    <target>Self</target>
+    <range>0</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Repulsion</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Gravity_TechniqueHorizon</defName>
+    <label>Inward horizon</label>
+    <description>Shifts up to four enemies one short step toward the center. Rank III: Shifts one downed ally toward the center as well.</description>
+    <affinity>Gravity</affinity>
+    <path>Horizon</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Horizon</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Gravity_CapstoneGravityTide</defName>
+    <label>Gravity tide</label>
+    <description>Alternates inward and outward shifts of enemies for three seconds.</description>
+    <affinity>Gravity</affinity>
+    <path>Well</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>GravityTide</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Gravity_CapstoneWeightlessRescue</defName>
+    <label>Weightless rescue</label>
+    <description>Lifts downed allies to the caster, then shifts nearby enemies away from the rescue point.</description>
+    <affinity>Gravity</affinity>
+    <path>Float</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>WeightlessRescue</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Ink_TechniqueInkRestoration</defName>
+    <label>Restoration inscription</label>
+    <description>After a delay, heals allies who were inside the inscription at casting. Rank III: Immediately closes a little bleeding on downed allies.</description>
+    <affinity>Ink</affinity>
+    <path>Tattoo</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>InkRestoration</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Ink_TechniqueInkMasonry</defName>
+    <label>Recorded masonry</label>
+    <description>Records building integrity and restores damage taken before the inscription triggers. Rank III: Clears up to four patches of filth immediately.</description>
+    <affinity>Ink</affinity>
+    <path>Scroll</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>38</mana>
+      <cooldown>24</cooldown>
+      <castTime>2.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>InkMasonry</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Ink_TechniqueInkAlarm</defName>
+    <label>Intruder inscription</label>
+    <description>After a delay, stuns enemies who entered the area after casting. Rank III: Immediately interrupts enemies pursuing the caster.</description>
+    <affinity>Ink</affinity>
+    <path>Seal</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>InkAlarm</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Ink_CapstoneLivingInk</defName>
+    <label>Living ink</label>
+    <description>Records allied wounds, then heals newly acquired injuries after six seconds.</description>
+    <affinity>Ink</affinity>
+    <path>Tattoo</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>LivingInk</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Ink_CapstoneSealRestoration</defName>
+    <label>Seal restoration</label>
+    <description>Records building integrity and restores damage taken over the next six seconds.</description>
+    <affinity>Ink</affinity>
+    <path>Seal</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>SealRestoration</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Magnetism_TechniqueMetalGather</defName>
+    <label>Material retrieval</label>
+    <description>Moves up to three loose material-made items near the caster. Rank III: Repairs one nearby material-built structure.</description>
+    <affinity>Magnetism</affinity>
+    <path>Attract</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>MetalGather</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Magnetism_TechniqueMetalRepair</defName>
+    <label>Ferric annealing</label>
+    <description>Repairs up to two damaged material-built structures. Rank III: Extinguishes fire next to damaged structures.</description>
+    <affinity>Magnetism</affinity>
+    <path>Shield</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>MetalRepair</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Magnetism_TechniqueMagneticDisarm</defName>
+    <label>Magnetic release</label>
+    <description>Makes the selected enemy drop held equipment. Rank III: Pushes back enemies close to the center who are holding nothing.</description>
+    <affinity>Magnetism</affinity>
+    <path>Rail</path>
+    <tier>Saint</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <who>Enemies</who>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>MagneticDisarm</technique>
+          <radius>4</radius>
+          <single>true</single>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Magnetism_CapstoneMetalExchange</defName>
+    <label>Metal exchange</label>
+    <description>Exchanges two loose metal-made item stacks near the selected point.</description>
+    <affinity>Magnetism</affinity>
+    <path>Attract</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>MetalExchange</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Magnetism_CapstoneMetalShelter</defName>
+    <label>Metal shelter</label>
+    <description>Extinguishes fires beside metal structures and repairs the affected structures.</description>
+    <affinity>Magnetism</affinity>
+    <path>Shield</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>MetalShelter</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Mirage_TechniqueBreakPursuit</defName>
+    <label>Vanishing trail</label>
+    <description>Interrupts enemy jobs that directly target the caster. Rank III: Interrupts one ally whose current task targets the caster.</description>
+    <affinity>Mirage</affinity>
+    <path>Veil</path>
+    <tier>Adept</tier>
+    <target>Self</target>
+    <range>0</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>BreakPursuit</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Mirage_TechniqueExchange</defName>
+    <label>Mirror exchange</label>
+    <description>Swaps the caster with a standing ally near the point. Rank III: Shares a little rest with the nearest standing ally.</description>
+    <affinity>Mirage</affinity>
+    <path>Phantom</path>
+    <tier>Expert</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <who>Allies</who>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Exchange</technique>
+          <radius>4</radius>
+          <single>true</single>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Mirage_TechniqueFalseTrail</defName>
+    <label>False destination</label>
+    <description>Redirects enemies pursuing the caster toward the chosen point. Rank III: Stops enemy jobs that still target the caster.</description>
+    <affinity>Mirage</affinity>
+    <path>Trick</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>FalseTrail</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Mirage_CapstoneVeilEscape</defName>
+    <label>Veil escape</label>
+    <description>Redirects enemies pursuing the caster to the chosen point, then moves the caster nearby.</description>
+    <affinity>Mirage</affinity>
+    <path>Veil</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>VeilEscape</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Mirage_CapstoneFalseExchange</defName>
+    <label>False exchange</label>
+    <description>Swaps two standing enemies whose current jobs target the caster.</description>
+    <affinity>Mirage</affinity>
+    <path>Trick</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>FalseExchange</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_TechniqueOathSanctuary</defName>
+    <label>Vow of shelter</label>
+    <description>Heals bleeding injuries of downed allies. Rank III: Brings one downed human ally close to the caster.</description>
+    <affinity>Oath</affinity>
+    <path>Mercy</path>
+    <tier>Adept</tier>
+    <target>Self</target>
+    <range>0</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>OathSanctuary</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_TechniqueReconcile</defName>
+    <label>Restored accord</label>
+    <description>Ends mental breaks of standing human allies. Rank III: Shares a little recreation with standing, calm human allies.</description>
+    <affinity>Oath</affinity>
+    <path>Crown</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Reconcile</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_TechniquePrisonerMercy</defName>
+    <label>Merciful covenant</label>
+    <description>Reduces the resistance of the selected colony prisoner. Rank III: Calms prisoners in a mental break when two free colonists are present.</description>
+    <affinity>Oath</affinity>
+    <path>Induction</path>
+    <tier>Saint</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <who>Allies</who>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>PrisonerMercy</technique>
+          <radius>4</radius>
+          <single>true</single>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_CapstoneMercyPact</defName>
+    <label>Mercy pact</label>
+    <description>Consumes nearby herbal medicine to treat bleeding downed allies.</description>
+    <affinity>Oath</affinity>
+    <path>Mercy</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>MercyPact</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Oath_CapstoneCrownAccord</defName>
+    <label>Crown accord</label>
+    <description>With two free colonists nearby, lowers the resistance of colony prisoners.</description>
+    <affinity>Oath</affinity>
+    <path>Crown</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>CrownAccord</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Rift_TechniqueReturnGate</defName>
+    <label>Seam step</label>
+    <description>Moves the caster to a free cell near the selected point. Rank III: Extinguishes nearby fire at the caster’s destination.</description>
+    <affinity>Rift</affinity>
+    <path>Seam</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>ReturnGate</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Rift_TechniqueExtraction</defName>
+    <label>Emergency seam</label>
+    <description>Moves up to two downed allies near the caster. Rank III: Also closes a little bleeding on downed allies.</description>
+    <affinity>Rift</affinity>
+    <path>Void</path>
+    <tier>Expert</tier>
+    <target>Self</target>
+    <range>0</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Extraction</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Rift_TechniqueGateLanding</defName>
+    <label>Group passage</label>
+    <description>Moves up to three standing allies near the selected point. Rank III: Calms allies in a mental break near the landing point.</description>
+    <affinity>Rift</affinity>
+    <path>Gate</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>GateLanding</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Rift_CapstoneVoidEject</defName>
+    <label>Void eject</label>
+    <description>Moves up to three enemies to free cells at the edge of the selected area.</description>
+    <affinity>Rift</affinity>
+    <path>Void</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>VoidEject</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Rift_CapstoneTwoWayGate</defName>
+    <label>Two-way gate</label>
+    <description>Moves nearby allies to the point and returns them to their original cells after eight seconds.</description>
+    <affinity>Rift</affinity>
+    <path>Gate</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>TwoWayGate</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_TechniqueAlarmSeal</defName>
+    <label>Watch rune</label>
+    <description>Waits up to twenty seconds and stuns enemies when the marked area is entered. Rank III: Immediately interrupts enemies pursuing the caster.</description>
+    <affinity>Runes</affinity>
+    <path>Trap</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>42</mana>
+      <cooldown>30</cooldown>
+      <castTime>2.3</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>AlarmSeal</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_TechniqueRepairSeal</defName>
+    <label>Mending rune</label>
+    <description>After four seconds, repairs structures in the marked area. Rank III: Immediately clears up to four patches of filth.</description>
+    <affinity>Runes</affinity>
+    <path>Smith</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>RepairSeal</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_TechniqueMercySeal</defName>
+    <label>Mercy rune</label>
+    <description>After three seconds, heals an injury on each ally in the area. Rank III: Immediately closes a little bleeding on downed allies.</description>
+    <affinity>Runes</affinity>
+    <path>Array</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>MercySeal</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_CapstoneTripwireChain</defName>
+    <label>Tripwire chain</label>
+    <description>Places three separate watch runes across the selected area for twenty seconds.</description>
+    <affinity>Runes</affinity>
+    <path>Trap</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>TripwireChain</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Runes_CapstoneForgeSeal</defName>
+    <label>Forge seal</label>
+    <description>Consumes nearby steel to arm a delayed repair of nearby structures.</description>
+    <affinity>Runes</affinity>
+    <path>Smith</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>ForgeSeal</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Sanctum_TechniqueSanctuaryShelter</defName>
+    <label>Shelter passage</label>
+    <description>Moves downed allies near the caster. Rank III: Reduces hypothermia in downed allies.</description>
+    <affinity>Sanctum</affinity>
+    <path>Wards</path>
+    <tier>Adept</tier>
+    <target>Self</target>
+    <range>0</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>SanctuaryShelter</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Sanctum_TechniqueSanctuaryClear</defName>
+    <label>Sheltered balance</label>
+    <description>Reduces heatstroke and hypothermia in allies. Rank III: Closes a little bleeding on allies under a roof.</description>
+    <affinity>Sanctum</affinity>
+    <path>Containment</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>SanctuaryClear</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Sanctum_TechniqueSanctuaryMend</defName>
+    <label>Sanctuary triage</label>
+    <description>Heals injuries of up to three of the least healthy allies. Rank III: Reduces heatstroke in downed allies.</description>
+    <affinity>Sanctum</affinity>
+    <path>Consecrate</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>SanctuaryMend</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Sanctum_CapstoneRefugeCircle</defName>
+    <label>Refuge circle</label>
+    <description>Moves downed allies to free roofed cells near the caster.</description>
+    <affinity>Sanctum</affinity>
+    <path>Containment</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>RefugeCircle</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Sanctum_CapstoneConsecratedTriage</defName>
+    <label>Consecrated triage</label>
+    <description>Treats up to three wounded allies, prioritizing those under a roof.</description>
+    <affinity>Sanctum</affinity>
+    <path>Consecrate</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>ConsecratedTriage</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Steam_TechniqueSteamWash</defName>
+    <label>Condensing wash</label>
+    <description>Removes up to ten blood filth patches in the area. Rank III: Reduces heatstroke in allies near the center.</description>
+    <affinity>Steam</affinity>
+    <path>Mist</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>SteamWash</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Steam_TechniqueSteamVent</defName>
+    <label>Pressure release</label>
+    <description>Stuns hostile pawns that are burning. Rank III: Reduces heatstroke in burning allies.</description>
+    <affinity>Steam</affinity>
+    <path>Pressure</path>
+    <tier>Expert</tier>
+    <target>Self</target>
+    <range>0</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>SteamVent</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Steam_TechniqueSteamQuench</defName>
+    <label>Cooling vapour</label>
+    <description>Reduces heatstroke in the selected ally. Rank III: Extinguishes one nearby fire.</description>
+    <affinity>Steam</affinity>
+    <path>Bath</path>
+    <tier>Saint</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <who>Allies</who>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>SteamQuench</technique>
+          <radius>4</radius>
+          <single>true</single>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Steam_CapstoneMistPurify</defName>
+    <label>Purifying mist</label>
+    <description>Clears blood and cools nearby allies for each patch removed.</description>
+    <affinity>Steam</affinity>
+    <path>Mist</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>MistPurify</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Steam_CapstoneThermalBalance</defName>
+    <label>Thermal balance</label>
+    <description>Pairs allies suffering heatstroke and hypothermia and reduces both conditions.</description>
+    <affinity>Steam</affinity>
+    <path>Bath</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>ThermalBalance</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Tether_TechniqueRestRelay</defName>
+    <label>Rest conduit</label>
+    <description>Transfers a small amount of rest from the most rested ally to the least rested. Rank III: Gives an additional share of the caster’s rest to an exhausted ally.</description>
+    <affinity>Tether</affinity>
+    <path>Link</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>RestRelay</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Tether_TechniqueFoodRelay</defName>
+    <label>Nourishment conduit</label>
+    <description>Transfers the caster’s food to up to three hungry allies. Rank III: Shares a little rest with hungry allies.</description>
+    <affinity>Tether</affinity>
+    <path>Conduit</path>
+    <tier>Expert</tier>
+    <target>Self</target>
+    <range>0</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>FoodRelay</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Tether_TechniqueJoyRelay</defName>
+    <label>Joy conduit</label>
+    <description>Equalizes recreation percentages among allies in the area. Rank III: Calms allies in a mental break when their recreation is above half.</description>
+    <affinity>Tether</affinity>
+    <path>Loom</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>32</mana>
+      <cooldown>16</cooldown>
+      <castTime>2.1</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>JoyRelay</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Tether_CapstoneLinkedReserves</defName>
+    <label>Linked reserves</label>
+    <description>Equalizes both food and rest percentages among nearby allies.</description>
+    <affinity>Tether</affinity>
+    <path>Link</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>LinkedReserves</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Tether_CapstoneConduitLoan</defName>
+    <label>Conduit loan</label>
+    <description>Shares the caster’s rest and recreation with the most depleted ally.</description>
+    <affinity>Tether</affinity>
+    <path>Conduit</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>ConduitLoan</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Weather_TechniqueGustClear</defName>
+    <label>Scouring gust</label>
+    <description>Clears up to twelve patches of filth in the area. Rank III: Extinguishes up to two fires in the area.</description>
+    <affinity>Weather</affinity>
+    <path>Gale</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>20</mana>
+      <cooldown>8</cooldown>
+      <castTime>1.0</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>GustClear</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Weather_TechniqueStormShelter</defName>
+    <label>Storm shelter</label>
+    <description>Heals a small bleeding injury on allies under a roof. Rank III: Reduces hypothermia in allies under a roof.</description>
+    <affinity>Weather</affinity>
+    <path>Harvest</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>26</mana>
+      <cooldown>12</cooldown>
+      <castTime>1.55</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>StormShelter</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Weather_TechniqueRainbreak</defName>
+    <label>Rainbreak</label>
+    <description>Changes the weather on the map to rain. Rank III: Immediately extinguishes up to four fires in the selected area.</description>
+    <affinity>Weather</affinity>
+    <path>Stormfront</path>
+    <tier>Saint</tier>
+    <target>Self</target>
+    <range>0</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>95</mana>
+      <cooldown>120</cooldown>
+      <castTime>4.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceTechnique">
+          <technique>Rainbreak</technique>
+          <radius>4</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Weather_CapstoneGaleSweep</defName>
+    <label>Gale sweep</label>
+    <description>Clears filth and pushes nearby enemies away from the selected point.</description>
+    <affinity>Weather</affinity>
+    <path>Gale</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>GaleSweep</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Spell_Weather_CapstoneRainHarvest</defName>
+    <label>Rain harvest</label>
+    <description>During rain, advances the growth of up to five cultivated plants.</description>
+    <affinity>Weather</affinity>
+    <path>Harvest</path>
+    <tier>God</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <id>cast</id>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>110</mana>
+      <cooldown>60</cooldown>
+      <castTime>5.5</castTime>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ConcordanceCapstone">
+          <mode>RainHarvest</mode>
+          <radius>5</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+</Defs>

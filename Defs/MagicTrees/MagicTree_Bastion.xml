@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
   <ManaOdyssey.MagicTreeDef>
     <defName>MO_Tree_Bastion</defName>
@@ -11,48 +11,888 @@
       <li>Aegis</li>
     </nav>
     <nodes>
-      <li><id>barricade</id><spell>MOC_Spell_Bastion_Barricade</spell><pos>-320,-240</pos></li>
-      <li><id>swornarmor</id><spell>MOC_Spell_Bastion_SwornArmor</spell><pos>320,-240</pos></li>
-      <li><id>fieldrepair</id><spell>MOC_Spell_Bastion_FieldRepair</spell><pos>0,-840</pos></li>
-      <li><id>p_shockbrace</id><passive>Small</passive><path>Bulwark</path><pos>-320,-610</pos><effects><li><stat>Knockback</stat><value>15</value></li></effects></li>
-      <li><id>shockbrace</id><spell>MOC_Spell_Bastion_ShockBrace</spell><pos>-320,-840</pos></li>
-      <li><id>p_fortifyplate</id><passive>Small</passive><path>Mason</path><pos>0,-1190</pos><effects><li><stat>Ward</stat><value>15</value></li></effects></li>
-      <li><id>fortifyplate</id><spell>MOC_Spell_Bastion_FortifyPlate</spell><pos>0,-1420</pos></li>
-      <li><id>p_shelterroom</id><passive>Notable</passive><label>mason focus</label><path>Mason</path><pos>0,-1750</pos><effects><li><stat>Duration</stat><value>15</value></li></effects></li>
-      <li><id>shelterroom</id><spell>MOC_Spell_Bastion_ShelterRoom</spell><pos>0,-1980</pos></li>
-      <li><id>p_phalanxaegis</id><passive>Notable</passive><label>aegis focus</label><path>Aegis</path><pos>320,-2310</pos><effects><li><stat>MaxMana</stat><value>15</value></li></effects></li>
-      <li><id>phalanxaegis</id><spell>MOC_Spell_Bastion_PhalanxAegis</spell><pos>320,-2540</pos></li>
-      <li><id>p_irondome</id><passive>Small</passive><path>Bulwark</path><pos>-320,-2870</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
-      <li><id>irondome</id><spell>MOC_Spell_Bastion_IronDome</spell><pos>-320,-3100</pos></li>
-      <li><id>p_citadelimperium</id><passive>Small</passive><path>Aegis</path><pos>0,-3390</pos><effects><li><stat>Ward</stat><value>25</value></li></effects></li>
-      <li><id>citadelimperium</id><spell>MOC_Spell_Bastion_CitadelImperium</spell><pos>0,-3620</pos></li>
-      <li><id>ks_mastery</id><passive>Keystone</passive><label>bastion concordance</label><path>Mason</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
-      <li><id>v2_mechconduit</id><spell>MOC_Spell_Bastion_MechConduit</spell><pos>-560,-1480</pos></li>
-      <li><id>b4_breachwall</id><spell>MOC_Spell_Bastion_BreachWall</spell><pos>-760,-1520</pos></li>
-      <li><id>b4_repairline</id><spell>MOC_Spell_Bastion_RepairLine</spell><pos>760,-2120</pos></li>
+      <li>
+        <id>barricade</id>
+        <spell>MOC_Spell_Bastion_Barricade</spell>
+        <pos>-438,-470</pos>
+      </li>
+      <li>
+        <id>swornarmor</id>
+        <spell>MOC_Spell_Bastion_SwornArmor</spell>
+        <pos>722,-470</pos>
+      </li>
+      <li>
+        <id>fieldrepair</id>
+        <spell>MOC_Spell_Bastion_FieldRepair</spell>
+        <pos>0,-1002</pos>
+      </li>
+      <li>
+        <id>p_shockbrace</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <pos>-742,-872</pos>
+        <effects>
+          <li>
+            <stat>Knockback</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>shockbrace</id>
+        <spell>MOC_Spell_Bastion_ShockBrace</spell>
+        <pos>-438,-900</pos>
+      </li>
+      <li>
+        <id>p_fortifyplate</id>
+        <passive>Small</passive>
+        <path>Mason</path>
+        <pos>-152,-1367</pos>
+        <effects>
+          <li>
+            <stat>Ward</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>fortifyplate</id>
+        <spell>MOC_Spell_Bastion_FortifyPlate</spell>
+        <pos>152,-1395</pos>
+      </li>
+      <li>
+        <id>p_shelterroom</id>
+        <passive>Notable</passive>
+        <label>mason focus</label>
+        <path>Mason</path>
+        <pos>152,-1955</pos>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>shelterroom</id>
+        <spell>MOC_Spell_Bastion_ShelterRoom</spell>
+        <pos>0,-2122</pos>
+      </li>
+      <li>
+        <id>p_phalanxaegis</id>
+        <passive>Notable</passive>
+        <label>aegis focus</label>
+        <path>Aegis</path>
+        <pos>438,-2682</pos>
+        <effects>
+          <li>
+            <stat>MaxMana</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>phalanxaegis</id>
+        <spell>MOC_Spell_Bastion_PhalanxAegis</spell>
+        <pos>742,-2710</pos>
+      </li>
+      <li>
+        <id>p_irondome</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <pos>-702,-2852</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>irondome</id>
+        <spell>MOC_Spell_Bastion_IronDome</spell>
+        <pos>-478,-2880</pos>
+      </li>
+      <li>
+        <id>p_citadelimperium</id>
+        <passive>Small</passive>
+        <path>Aegis</path>
+        <pos>478,-3412</pos>
+        <effects>
+          <li>
+            <stat>Ward</stat>
+            <value>25</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>citadelimperium</id>
+        <spell>MOC_Spell_Bastion_CitadelImperium</spell>
+        <pos>702,-3440</pos>
+      </li>
+      <li>
+        <id>ks_mastery</id>
+        <passive>Keystone</passive>
+        <label>bastion concordance</label>
+        <path>Mason</path>
+        <pos>85,-2852</pos>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>18</value>
+          </li>
+          <li>
+            <stat>Cost</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>v2_mechconduit</id>
+        <spell>MOC_Spell_Bastion_MechConduit</spell>
+        <pos>112,-1590</pos>
+      </li>
+      <li>
+        <id>b4_breachwall</id>
+        <spell>MOC_Spell_Bastion_BreachWall</spell>
+        <pos>-478,-1590</pos>
+      </li>
+      <li>
+        <id>b4_repairline</id>
+        <spell>MOC_Spell_Bastion_RepairLine</spell>
+        <pos>-478,-2150</pos>
+      </li>
+      <li>
+        <id>concordance_growth_1</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-702,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_2</id>
+        <passive>Small</passive>
+        <path>Mason</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Mason</path>
+          </li>
+        </effects>
+        <pos>112,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_3</id>
+        <passive>Small</passive>
+        <path>Aegis</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Aegis</path>
+          </li>
+        </effects>
+        <pos>702,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_4</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-722,-247</pos>
+      </li>
+      <li>
+        <id>concordance_growth_6</id>
+        <passive>Small</passive>
+        <path>Mason</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Mason</path>
+          </li>
+        </effects>
+        <pos>85,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_7</id>
+        <passive>Small</passive>
+        <path>Aegis</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Aegis</path>
+          </li>
+        </effects>
+        <pos>458,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_8</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-458,-275</pos>
+      </li>
+      <li>
+        <id>concordance_growth_9</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-742,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_10</id>
+        <passive>Small</passive>
+        <path>Mason</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Mason</path>
+          </li>
+        </effects>
+        <pos>-112,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_11</id>
+        <passive>Small</passive>
+        <path>Aegis</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Aegis</path>
+          </li>
+        </effects>
+        <pos>478,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_12</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-478,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_13</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-702,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_14</id>
+        <passive>Small</passive>
+        <path>Mason</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Mason</path>
+          </li>
+        </effects>
+        <pos>-152,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_15</id>
+        <passive>Small</passive>
+        <path>Aegis</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Aegis</path>
+          </li>
+        </effects>
+        <pos>438,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_16</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-478,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_17</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-722,-742</pos>
+      </li>
+      <li>
+        <id>concordance_growth_18</id>
+        <passive>Small</passive>
+        <path>Mason</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Mason</path>
+          </li>
+        </effects>
+        <pos>152,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_19</id>
+        <passive>Small</passive>
+        <path>Aegis</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Aegis</path>
+          </li>
+        </effects>
+        <pos>742,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_20</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-458,-770</pos>
+      </li>
+      <li>
+        <id>concordance_growth_21</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-722,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_22</id>
+        <passive>Small</passive>
+        <path>Mason</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Mason</path>
+          </li>
+        </effects>
+        <pos>-132,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_23</id>
+        <passive>Small</passive>
+        <path>Aegis</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Aegis</path>
+          </li>
+        </effects>
+        <pos>478,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_24</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-458,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_25</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-742,-1367</pos>
+      </li>
+      <li>
+        <id>concordance_growth_26</id>
+        <passive>Small</passive>
+        <path>Mason</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Mason</path>
+          </li>
+        </effects>
+        <pos>132,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_27</id>
+        <passive>Small</passive>
+        <path>Aegis</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Aegis</path>
+          </li>
+        </effects>
+        <pos>702,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_28</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-438,-1395</pos>
+      </li>
+      <li>
+        <id>concordance_growth_29</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-702,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_30</id>
+        <passive>Small</passive>
+        <path>Mason</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Mason</path>
+          </li>
+        </effects>
+        <pos>-132,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_31</id>
+        <passive>Small</passive>
+        <path>Aegis</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Aegis</path>
+          </li>
+        </effects>
+        <pos>505,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_32</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-722,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_33</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-458,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_34</id>
+        <passive>Small</passive>
+        <path>Mason</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Mason</path>
+          </li>
+        </effects>
+        <pos>132,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_35</id>
+        <passive>Small</passive>
+        <path>Aegis</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Aegis</path>
+          </li>
+        </effects>
+        <pos>438,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_36</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-742,-1927</pos>
+      </li>
+      <li>
+        <id>concordance_growth_37</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-438,-1955</pos>
+      </li>
+      <li>
+        <id>concordance_growth_38</id>
+        <passive>Small</passive>
+        <path>Mason</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Mason</path>
+          </li>
+        </effects>
+        <pos>-152,-1927</pos>
+      </li>
+      <li>
+        <id>concordance_growth_39</id>
+        <passive>Small</passive>
+        <path>Aegis</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Aegis</path>
+          </li>
+        </effects>
+        <pos>742,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_40</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-702,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_41</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-722,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_42</id>
+        <passive>Small</passive>
+        <path>Mason</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Mason</path>
+          </li>
+        </effects>
+        <pos>-132,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_43</id>
+        <passive>Small</passive>
+        <path>Aegis</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Aegis</path>
+          </li>
+        </effects>
+        <pos>458,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_44</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-458,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_45</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-742,-2682</pos>
+      </li>
+      <li>
+        <id>concordance_growth_46</id>
+        <passive>Small</passive>
+        <path>Mason</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Mason</path>
+          </li>
+        </effects>
+        <pos>132,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_47</id>
+        <passive>Small</passive>
+        <path>Aegis</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Aegis</path>
+          </li>
+        </effects>
+        <pos>722,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_48</id>
+        <passive>Small</passive>
+        <path>Bulwark</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Bulwark</path>
+          </li>
+        </effects>
+        <pos>-438,-2710</pos>
+      </li>
+      <li>
+        <id>technique_loadshare</id>
+        <spell>MOC_Spell_Bastion_TechniqueLoadShare</spell>
+        <pos>-590,-1002</pos>
+      </li>
+      <li>
+        <id>technique_masonry</id>
+        <spell>MOC_Spell_Bastion_TechniqueMasonry</spell>
+        <pos>-112,-1562</pos>
+      </li>
+      <li>
+        <id>technique_firebreak</id>
+        <spell>MOC_Spell_Bastion_TechniqueFirebreak</spell>
+        <pos>590,-2122</pos>
+      </li>
+      <li>
+        <id>capstone_fortresscircuit</id>
+        <spell>MOC_Spell_Bastion_CapstoneFortressCircuit</spell>
+        <pos>-675,-3412</pos>
+      </li>
+      <li>
+        <id>capstone_salvagerepair</id>
+        <spell>MOC_Spell_Bastion_CapstoneSalvageRepair</spell>
+        <pos>0,-3412</pos>
+      </li>
     </nodes>
     <links>
-      <li>core barricade</li>
-      <li>core swornarmor</li>
-      <li>core fieldrepair</li>
-      <li>barricade p_shockbrace</li>
-      <li>p_shockbrace shockbrace</li>
-      <li>fieldrepair p_fortifyplate</li>
-      <li>p_fortifyplate fortifyplate</li>
-      <li>fortifyplate p_shelterroom</li>
+      <li>core concordance_growth_1</li>
+      <li>core concordance_growth_12</li>
+      <li>concordance_growth_1 concordance_growth_4</li>
+      <li>concordance_growth_12 concordance_growth_8</li>
+      <li>concordance_growth_4 concordance_growth_9</li>
+      <li>concordance_growth_8 barricade</li>
+      <li>concordance_growth_9 concordance_growth_13</li>
+      <li>barricade concordance_growth_13</li>
+      <li>barricade concordance_growth_16</li>
+      <li>concordance_growth_9 concordance_growth_16</li>
+      <li>concordance_growth_13 concordance_growth_17</li>
+      <li>concordance_growth_16 concordance_growth_20</li>
+      <li>concordance_growth_17 p_shockbrace</li>
+      <li>concordance_growth_20 shockbrace</li>
+      <li>p_shockbrace technique_loadshare</li>
+      <li>shockbrace technique_loadshare</li>
+      <li>technique_loadshare concordance_growth_21</li>
+      <li>technique_loadshare concordance_growth_24</li>
+      <li>concordance_growth_21 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_28</li>
+      <li>concordance_growth_25 concordance_growth_29</li>
+      <li>concordance_growth_28 concordance_growth_29</li>
+      <li>concordance_growth_28 b4_breachwall</li>
+      <li>concordance_growth_25 b4_breachwall</li>
+      <li>concordance_growth_29 concordance_growth_32</li>
+      <li>b4_breachwall concordance_growth_33</li>
+      <li>concordance_growth_32 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_37</li>
+      <li>concordance_growth_36 concordance_growth_40</li>
+      <li>concordance_growth_37 concordance_growth_40</li>
+      <li>concordance_growth_37 b4_repairline</li>
+      <li>concordance_growth_36 b4_repairline</li>
+      <li>concordance_growth_40 concordance_growth_41</li>
+      <li>b4_repairline concordance_growth_44</li>
+      <li>concordance_growth_41 concordance_growth_45</li>
+      <li>concordance_growth_44 concordance_growth_48</li>
+      <li>concordance_growth_45 p_irondome</li>
+      <li>concordance_growth_48 p_irondome</li>
+      <li>concordance_growth_48 irondome</li>
+      <li>concordance_growth_45 irondome</li>
+      <li>p_irondome capstone_fortresscircuit</li>
+      <li>irondome capstone_fortresscircuit</li>
+      <li>core concordance_growth_10</li>
+      <li>core concordance_growth_2</li>
+      <li>concordance_growth_2 concordance_growth_6</li>
+      <li>concordance_growth_10 concordance_growth_6</li>
+      <li>concordance_growth_6 concordance_growth_14</li>
+      <li>concordance_growth_6 concordance_growth_18</li>
+      <li>concordance_growth_14 fieldrepair</li>
+      <li>concordance_growth_18 fieldrepair</li>
+      <li>fieldrepair concordance_growth_22</li>
+      <li>fieldrepair concordance_growth_26</li>
+      <li>concordance_growth_22 p_fortifyplate</li>
+      <li>concordance_growth_26 fortifyplate</li>
+      <li>p_fortifyplate technique_masonry</li>
+      <li>fortifyplate technique_masonry</li>
+      <li>fortifyplate v2_mechconduit</li>
+      <li>p_fortifyplate v2_mechconduit</li>
+      <li>technique_masonry concordance_growth_30</li>
+      <li>v2_mechconduit concordance_growth_34</li>
+      <li>concordance_growth_30 concordance_growth_38</li>
+      <li>concordance_growth_34 p_shelterroom</li>
+      <li>concordance_growth_38 shelterroom</li>
       <li>p_shelterroom shelterroom</li>
-      <li>swornarmor p_phalanxaegis</li>
-      <li>p_phalanxaegis phalanxaegis</li>
-      <li>shockbrace p_irondome</li>
-      <li>p_irondome irondome</li>
+      <li>shelterroom concordance_growth_42</li>
+      <li>shelterroom concordance_growth_46</li>
+      <li>concordance_growth_46 ks_mastery</li>
+      <li>concordance_growth_42 ks_mastery</li>
+      <li>ks_mastery capstone_salvagerepair</li>
+      <li>core concordance_growth_11</li>
+      <li>core concordance_growth_3</li>
+      <li>concordance_growth_11 concordance_growth_7</li>
+      <li>concordance_growth_3 swornarmor</li>
+      <li>concordance_growth_7 concordance_growth_15</li>
+      <li>swornarmor concordance_growth_19</li>
+      <li>concordance_growth_15 concordance_growth_23</li>
+      <li>concordance_growth_19 concordance_growth_23</li>
+      <li>concordance_growth_19 concordance_growth_27</li>
+      <li>concordance_growth_15 concordance_growth_27</li>
+      <li>concordance_growth_23 concordance_growth_31</li>
+      <li>concordance_growth_27 concordance_growth_31</li>
+      <li>concordance_growth_31 concordance_growth_35</li>
+      <li>concordance_growth_31 concordance_growth_39</li>
+      <li>concordance_growth_35 technique_firebreak</li>
+      <li>concordance_growth_39 technique_firebreak</li>
+      <li>technique_firebreak concordance_growth_43</li>
+      <li>technique_firebreak concordance_growth_47</li>
+      <li>concordance_growth_43 p_phalanxaegis</li>
+      <li>concordance_growth_47 phalanxaegis</li>
+      <li>p_phalanxaegis p_citadelimperium</li>
       <li>phalanxaegis p_citadelimperium</li>
-      <li>p_citadelimperium citadelimperium</li>
-      <li>irondome ks_mastery</li>
-      <li>shelterroom ks_mastery</li>
-      <li>ks_mastery citadelimperium</li>
-      <li>core v2_mechconduit</li>
-      <li>core b4_breachwall</li>
-      <li>core b4_repairline</li>
+      <li>phalanxaegis citadelimperium</li>
+      <li>p_phalanxaegis citadelimperium</li>
     </links>
   </ManaOdyssey.MagicTreeDef>
 </Defs>

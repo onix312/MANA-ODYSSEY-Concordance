@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MOC_Craft_ElixirAwakening.label>сварить эликсир пробуждения</MOC_Craft_ElixirAwakening.label>
+  <MOC_Craft_CouncilCharter.label>составить хартию совета</MOC_Craft_CouncilCharter.label>
+  <MOC_Craft_HarmonyFocus.label>создать фокус гармонии</MOC_Craft_HarmonyFocus.label>
+  <MOC_Craft_BlackInjector.label>собрать чёрный инъектор маны</MOC_Craft_BlackInjector.label>
+  <MOC_Craft_ShadowContract.label>скрепить теневой договор</MOC_Craft_ShadowContract.label>
+  <MOC_Craft_CoreMutagen.label>синтезировать мутаген ядра</MOC_Craft_CoreMutagen.label>
+  <MO_Attune_Restraint.label>настроить кристалл: Restraint</MO_Attune_Restraint.label>
+  <MO_Attune_Bastion.label>настроить кристалл: Bastion</MO_Attune_Bastion.label>
+  <MO_Attune_Alchemy.label>настроить кристалл: Alchemy</MO_Attune_Alchemy.label>
+  <MO_Attune_Gravity.label>настроить кристалл: Gravity</MO_Attune_Gravity.label>
+  <MO_Attune_Mirage.label>настроить кристалл: Mirage</MO_Attune_Mirage.label>
+  <MO_Attune_Runes.label>настроить кристалл: Runes</MO_Attune_Runes.label>
+  <MO_Attune_Tether.label>настроить кристалл: Tether</MO_Attune_Tether.label>
+  <MO_Attune_Dream.label>настроить кристалл: Dream</MO_Attune_Dream.label>
+  <MO_Attune_Oath.label>настроить кристалл: Oath</MO_Attune_Oath.label>
+  <MO_Attune_Rift.label>настроить кристалл: Rift</MO_Attune_Rift.label>
+  <MO_Attune_Magnetism.label>настроить кристалл: Magnetism</MO_Attune_Magnetism.label>
+  <MO_Attune_Weather.label>настроить кристалл: Weather</MO_Attune_Weather.label>
+  <MO_Attune_Chronicle.label>настроить кристалл: Chronicle</MO_Attune_Chronicle.label>
+  <MO_Attune_Beastcraft.label>настроить кристалл: Beastcraft</MO_Attune_Beastcraft.label>
+  <MO_Attune_Astral.label>настроить кристалл: Astral</MO_Attune_Astral.label>
+  <MO_Attune_Sanctum.label>настроить кристалл: Sanctum</MO_Attune_Sanctum.label>
+  <MO_Attune_Steam.label>настроить кристалл: Steam</MO_Attune_Steam.label>
+  <MO_Attune_Ink.label>настроить кристалл: Ink</MO_Attune_Ink.label>
+  <MO_Attune_Warden.label>настроить кристалл: железный тюремщик</MO_Attune_Warden.label>
+  <MO_Attune_Diplomat.label>настроить кристалл: серебряный посол</MO_Attune_Diplomat.label>
+  <MO_Attune_Escort.label>настроить кристалл: конвоир</MO_Attune_Escort.label>
+  <MO_Attune_Citadel.label>настроить кристалл: живая цитадель</MO_Attune_Citadel.label>
+  <MO_Attune_Breacher.label>настроить кристалл: осадный лом</MO_Attune_Breacher.label>
+  <MO_Attune_AegisWard.label>настроить кристалл: бронещит</MO_Attune_AegisWard.label>
+  <MO_Attune_Venom.label>настроить кристалл: змейный яд</MO_Attune_Venom.label>
+  <MO_Attune_Apothecary.label>настроить кристалл: фармацевт</MO_Attune_Apothecary.label>
+  <MO_Attune_Glassblower.label>настроить кристалл: стеклодув</MO_Attune_Glassblower.label>
+  <MO_Attune_Singularity.label>настроить кристалл: чёрный колодец</MO_Attune_Singularity.label>
+  <MO_Attune_Weightless.label>настроить кристалл: невесомость</MO_Attune_Weightless.label>
+  <MO_Attune_Press.label>настроить кристалл: грави-пресс</MO_Attune_Press.label>
+  <MO_Attune_Prism.label>настроить кристалл: призма</MO_Attune_Prism.label>
+  <MO_Attune_ShadeStep.label>настроить кристалл: тень</MO_Attune_ShadeStep.label>
+  <MO_Attune_Helios.label>настроить кристалл: световод</MO_Attune_Helios.label>
+  <MO_Attune_PyroGlyph.label>настроить кристалл: огненный рунник</MO_Attune_PyroGlyph.label>
+  <MO_Attune_EngineerRune.label>настроить кристалл: рунный инженер</MO_Attune_EngineerRune.label>
+  <MO_Attune_MendRune.label>настроить кристалл: лекарь-руна</MO_Attune_MendRune.label>
+  <MO_Attune_BloodCord.label>настроить кристалл: алая нить</MO_Attune_BloodCord.label>
+  <MO_Attune_ManaStream.label>настроить кристалл: поток маны</MO_Attune_ManaStream.label>
+  <MO_Attune_SoulStitch.label>настроить кристалл: стежок души</MO_Attune_SoulStitch.label>
+  <MO_Attune_NightTerror.label>настроить кристалл: кошмар наяву</MO_Attune_NightTerror.label>
+  <MO_Attune_Lucid.label>настроить кристалл: ясная грёза</MO_Attune_Lucid.label>
+  <MO_Attune_Lullaby.label>настроить кристалл: колыбельная</MO_Attune_Lullaby.label>
+  <MO_Attune_InquisitorOath.label>настроить кристалл: суд клятвы</MO_Attune_InquisitorOath.label>
+  <MO_Attune_MercyOath.label>настроить кристалл: клятва милосердия</MO_Attune_MercyOath.label>
+  <MO_Attune_CharterOath.label>настроить кристалл: хартия</MO_Attune_CharterOath.label>
+  <MO_Attune_VoidTear.label>настроить кристалл: рваный разлом</MO_Attune_VoidTear.label>
+  <MO_Attune_Pocket.label>настроить кристалл: карман пространства</MO_Attune_Pocket.label>
+  <MO_Attune_Doorway.label>настроить кристалл: врата</MO_Attune_Doorway.label>
+  <MO_Attune_Railgun.label>настроить кристалл: рельсотрон</MO_Attune_Railgun.label>
+  <MO_Attune_EmpStorm.label>настроить кристалл: эми-охотник</MO_Attune_EmpStorm.label>
+  <MO_Attune_ForgeMag.label>настроить кристалл: ферро-кузнец</MO_Attune_ForgeMag.label>
+  <MO_Attune_Blizzard.label>настроить кристалл: буран</MO_Attune_Blizzard.label>
+  <MO_Attune_Monsoon.label>настроить кристалл: муссон</MO_Attune_Monsoon.label>
+  <MO_Attune_Cyclone.label>настроить кристалл: смерч</MO_Attune_Cyclone.label>
+  <MO_Attune_Archivist.label>настроить кристалл: архивариус</MO_Attune_Archivist.label>
+  <MO_Attune_Strategist.label>настроить кристалл: полководец</MO_Attune_Strategist.label>
+  <MO_Attune_Confessor.label>настроить кристалл: исповедник</MO_Attune_Confessor.label>
+  <MO_Attune_AlphaPack.label>настроить кристалл: вожак стаи</MO_Attune_AlphaPack.label>
+  <MO_Attune_Shepherd.label>настроить кристалл: пастырь</MO_Attune_Shepherd.label>
+  <MO_Attune_Whisperer.label>настроить кристалл: укротитель</MO_Attune_Whisperer.label>
+  <MO_Attune_Pulsar.label>настроить кристалл: пульсар</MO_Attune_Pulsar.label>
+  <MO_Attune_Nebula.label>настроить кристалл: туманность</MO_Attune_Nebula.label>
+  <MO_Attune_Sail.label>настроить кристалл: орбитальный парус</MO_Attune_Sail.label>
+  <MO_Attune_InquisitionLight.label>настроить кристалл: инквизиция</MO_Attune_InquisitionLight.label>
+  <MO_Attune_Monastery.label>настроить кристалл: монастырь</MO_Attune_Monastery.label>
+  <MO_Attune_Exorcist.label>настроить кристалл: экзорцист</MO_Attune_Exorcist.label>
+  <MOC_Craft_SpellParchment.label>подготовить пергамент Конкорданса</MOC_Craft_SpellParchment.label>
+  <MOC_Craft_CaptureOrb.label>создать сферу захвата</MOC_Craft_CaptureOrb.label>
+  <MOC_Craft_RestraintCuffs.label>выковать кандалы уз</MOC_Craft_RestraintCuffs.label>
+  <MOC_Craft_ScrollSlumber.label>начертать свиток дремоты</MOC_Craft_ScrollSlumber.label>
+  <MOC_Craft_MemoryAnchor.label>создать якорь памяти</MOC_Craft_MemoryAnchor.label>
+  <MOC_Make_GuildApprenticePack.label>собрать набор ученика гильдии</MOC_Make_GuildApprenticePack.label>
+  <MOC_Make_UnstableBloodFocus.label>связать нестабильный кровавый фокус</MOC_Make_UnstableBloodFocus.label>
+  <MOC_Make_RecoilTonic.label>сварить тоник отдачи</MOC_Make_RecoilTonic.label>
+</LanguageData>

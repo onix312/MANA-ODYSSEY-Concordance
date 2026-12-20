@@ -13,13 +13,13 @@
     <steps>
       <li><fx>MO_Time_Cast_Novice</fx><id>cast</id></li>
       <li><fx>MO_Mana_Gate</fx><after>cast</after><at>Target</at></li>
-    </steps>
+    <li><id>mocLeap</id><fx>MO_Water_WaterBolt</fx><after>cast</after><to>Target</to><flight>0.35</flight></li></steps>
     <cast>
       <aim>Point</aim>
       <mana>12</mana>
       <cooldown>2.0</cooldown>
       <effects>
-        <li Class="ManaOdyssey.SpellEffect_Leap"><flyer>MO_SpellShove</flyer></li>
+        <li Class="ManaOdyssey.SpellEffect_Leap"><flyer>MO_SpellShove</flyer><step>mocLeap</step></li>
       </effects>
     </cast>
   </ManaOdyssey.SpellDef>

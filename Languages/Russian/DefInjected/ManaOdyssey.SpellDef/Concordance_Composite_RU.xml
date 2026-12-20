@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MOC_Concordant_Alchemy_1.label>Очищающий пары / Целительный аэрозоль</MOC_Concordant_Alchemy_1.label>
+  <MOC_Concordant_Alchemy_1.description>Мгновенно рассеивает токсичный газ, дым и гнилостный туман. Распыляет травяную эссенцию, перевязывая раны и останавливая кровотечение.</MOC_Concordant_Alchemy_1.description>
+  <MOC_Concordant_Alchemy_2.label>Целительный аэрозоль / Очищающий пары</MOC_Concordant_Alchemy_2.label>
+  <MOC_Concordant_Alchemy_2.description>Распыляет травяную эссенцию, перевязывая раны и останавливая кровотечение. Мгновенно рассеивает токсичный газ, дым и гнилостный туман.</MOC_Concordant_Alchemy_2.description>
+  <MOC_Concordant_Beastcraft_1.label>Зелёный бальзам / Свежий загон</MOC_Concordant_Beastcraft_1.label>
+  <MOC_Concordant_Beastcraft_1.description>Перевязывает раны питомцам, стаду и погонщикам. Очищает воздух от гнили и ядов вокруг загонов.</MOC_Concordant_Beastcraft_1.description>
+  <MOC_Concordant_Beastcraft_2.label>Свежий загон / Зелёный бальзам</MOC_Concordant_Beastcraft_2.label>
+  <MOC_Concordant_Beastcraft_2.description>Очищает воздух от гнили и ядов вокруг загонов. Перевязывает раны питомцам, стаду и погонщикам.</MOC_Concordant_Beastcraft_2.description>
+  <MOC_Concordant_Chronicle_1.label>Стереть травму / Искра архивариуса</MOC_Concordant_Chronicle_1.label>
+  <MOC_Concordant_Chronicle_1.description>Стирает одно тяжёлое воспоминание из памяти. Даёт +1400 опыта в любимом навыке и поднимает досуг.</MOC_Concordant_Chronicle_1.description>
+  <MOC_Concordant_Chronicle_2.label>Искра архивариуса / Стереть травму</MOC_Concordant_Chronicle_2.label>
+  <MOC_Concordant_Chronicle_2.description>Даёт +1400 опыта в любимом навыке и поднимает досуг. Стирает одно тяжёлое воспоминание из памяти.</MOC_Concordant_Chronicle_2.description>
+  <MOC_Concordant_Dream_1.label>Стирание тревог / Ясное пробуждение</MOC_Concordant_Dream_1.label>
+  <MOC_Concordant_Dream_1.description>Прерывает нервный срыв и дарует безмятежность. Мгновенно восстанавливает бодрость, досуг и настроение союзника.</MOC_Concordant_Dream_1.description>
+  <MOC_Concordant_Dream_2.label>Ясное пробуждение / Стирание тревог</MOC_Concordant_Dream_2.label>
+  <MOC_Concordant_Dream_2.description>Мгновенно восстанавливает бодрость, досуг и настроение союзника. Прерывает нервный срыв и дарует безмятежность.</MOC_Concordant_Dream_2.description>
+  <MOC_Concordant_Sanctum_1.label>Освящение зала / Храмовое исцеление</MOC_Concordant_Sanctum_1.label>
+  <MOC_Concordant_Sanctum_1.description>Смывает скверну и дарует колонистам безмятежность. Мягко залечивает раны и останавливает кровь.</MOC_Concordant_Sanctum_1.description>
+  <MOC_Concordant_Sanctum_2.label>Храмовое исцеление / Освящение зала</MOC_Concordant_Sanctum_2.label>
+  <MOC_Concordant_Sanctum_2.description>Мягко залечивает раны и останавливает кровь. Смывает скверну и дарует колонистам безмятежность.</MOC_Concordant_Sanctum_2.description>
+  <MOC_Concordant_Steam_1.label>Прорыв клапана / Удар давления</MOC_Concordant_Steam_1.label>
+  <MOC_Concordant_Steam_1.description>Облако пара ослепляет целый отряд врагов. Отбрасывает врагов мощным выбросом пара.</MOC_Concordant_Steam_1.description>
+  <MOC_Concordant_Steam_2.label>Удар давления / Прорыв клапана</MOC_Concordant_Steam_2.label>
+  <MOC_Concordant_Steam_2.description>Отбрасывает врагов мощным выбросом пара. Облако пара ослепляет целый отряд врагов.</MOC_Concordant_Steam_2.description>
+  <MOC_Concordant_Weather_1.label>Сдуть смог / Стена ветров</MOC_Concordant_Weather_1.label>
+  <MOC_Concordant_Weather_1.description>Полностью разгоняет газы, дым и гниль. Отбрасывает штурмующих врагов мощным ветром.</MOC_Concordant_Weather_1.description>
+  <MOC_Concordant_Weather_2.label>Стена ветров / Сдуть смог</MOC_Concordant_Weather_2.label>
+  <MOC_Concordant_Weather_2.description>Отбрасывает штурмующих врагов мощным ветром. Полностью разгоняет газы, дым и гниль.</MOC_Concordant_Weather_2.description>
+</LanguageData>

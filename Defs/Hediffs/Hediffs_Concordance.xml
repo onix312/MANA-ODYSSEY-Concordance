@@ -35,7 +35,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_AwakeningRest</defName>
     <label>awakening adjustment</label>
     <description>Gentle fatigue while a newly awakened mana core settles into the nervous system.</description>
@@ -84,8 +84,8 @@
         <statOffsets>
           <MO_ManaReserve>30</MO_ManaReserve>
           <MO_MagicDamage>0.12</MO_MagicDamage>
-          <HungerRateFactor>0.15</HungerRateFactor>
         </statOffsets>
+        <hungerRateFactorOffset>0.15</hungerRateFactorOffset>
       </li>
     </stages>
   </HediffDef>
@@ -130,7 +130,7 @@
 
   <!-- ==================== NON-LETHAL CONTROL & RESTRAINT ==================== -->
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_Sedated</defName>
     <label>tranquil sedation</label>
     <description>Painless arcane slumber induced by Restraint or Dream magic. At high severity the target falls peacefully unconscious with zero injury.</description>
@@ -174,7 +174,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_Shackled</defName>
     <label>arcane shackles</label>
     <description>Bound by luminous jade rings of Restraint magic, drastically slowing movement and hindering escape attempts.</description>
@@ -196,7 +196,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_CaptureMark</defName>
     <label>marked for capture</label>
     <description>Tagged by a Restraint mage for safe extraction and containment. Weakens combat resistance without harming health.</description>
@@ -222,7 +222,7 @@
 
   <!-- ==================== COMBAT, SUPPORT & SCHOOL BUFFS/DEBUFFS ==================== -->
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_VowOfMercy</defName>
     <label>vow of mercy</label>
     <description>Sworn under the Oath school: damaging blows are converted into non-lethal anesthetic stun strikes.</description>
@@ -243,7 +243,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_Lifelinked</defName>
     <label>lifelinked</label>
     <description>Connected by a Tether thread to an allied mage. Incoming blows are partially absorbed by the anchor's mana reserve.</description>
@@ -265,7 +265,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_SerenityAura</defName>
     <label>serenity aura</label>
     <description>Soothed by harmonious Concordance magic. Calms frayed nerves and steadies mana flow.</description>
@@ -287,7 +287,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_WeaponEmpower</defName>
     <label>runic empowerment</label>
     <description>Weapons and armor inscribed with glowing amber runes strike cleaner and move faster.</description>
@@ -311,7 +311,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_PhaseBanished</defName>
     <label>phase-banished</label>
     <description>Half-shifted outside ordinary space by Rift magic. Unable to act coherently until reality re-anchors.</description>
@@ -334,7 +334,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_MirageShroud</defName>
     <label>mirage shroud</label>
     <description>Wrapped in opalescent light-bending veils that obscure silhouette and distort enemy aim.</description>
@@ -352,7 +352,7 @@
     </comps>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_ZeroG</defName>
     <label>zero-G suspension</label>
     <description>Lifted gently off the ground by Gravity magic, losing footing and firing stability.</description>
@@ -374,7 +374,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_HeavyField</defName>
     <label>crushing gravity</label>
     <description>Pinned under intensified local gravity. Legs feel like lead and projectiles arc heavily.</description>
@@ -398,7 +398,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_TruceSilence</defName>
     <label>truce-bound silence</label>
     <description>Sealed against aggressive outbursts by Oath or Restraint law.</description>
@@ -422,7 +422,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_LucidBliss</defName>
     <label>lucid bliss</label>
     <description>Refreshed by Dream magic: crystal-clear focus, brisk steps, and deep peace of mind.</description>
@@ -445,7 +445,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_SwornShield</defName>
     <label>sworn shield</label>
     <description>Protected by an ivory-gold covenant of the Bastion or Oath schools.</description>
@@ -468,7 +468,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_BannerUnity</defName>
     <label>banner of unity</label>
     <description>Bolstered morale and synchronized tactical focus under the Concordance banner.</description>
@@ -491,7 +491,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_ManaSiphoned</defName>
     <label>mana siphoned</label>
     <description>Recently drained of mana energy, leaving nerves sluggish and spells weak.</description>
@@ -515,7 +515,7 @@
     </stages>
   </HediffDef>
 
-  <HediffDef>
+  <HediffDef> <hediffClass>HediffWithComps</hediffClass>
     <defName>MOC_Dazzled</defName>
     <label>mirage dazzle</label>
     <description>Blinded by prismatic afterimages from Mirage magic.</description>

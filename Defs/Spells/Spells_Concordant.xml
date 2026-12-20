@@ -1,0 +1,523 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Concordant_Alchemy_1</defName>
+    <label>cleansing breeze / mending salve mist</label>
+    <description>Disperses toxic smoke, rot stink, and chemical gases instantly. Sprays herbal essence that tends wounds and reduces blood loss.</description>
+    <affinity>Alchemy</affinity>
+    <path>Salve</path>
+    <tier>Novice</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <fx>MO_Wood_Cast_Novice</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wood_HealingSap</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>18.0</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ClearGas">
+          <radius>7</radius>
+        </li>
+        <li Class="ManaOdyssey.SpellEffect_Heal">
+          <radius>4.5</radius>
+          <amount>18</amount>
+          <tend>true</tend>
+          <tendQuality>0.85</tendQuality>
+          <bloodLoss>0.25</bloodLoss>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Concordant_Alchemy_2</defName>
+    <label>mending salve mist / cleansing breeze</label>
+    <description>Sprays herbal essence that tends wounds and reduces blood loss. Disperses toxic smoke, rot stink, and chemical gases instantly.</description>
+    <affinity>Alchemy</affinity>
+    <path>Salve</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <fx>MO_Wood_Cast_Adept</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wood_HealingSap</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>33.0</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Heal">
+          <radius>4.5</radius>
+          <amount>18</amount>
+          <tend>true</tend>
+          <tendQuality>0.85</tendQuality>
+          <bloodLoss>0.25</bloodLoss>
+        </li>
+        <li Class="ManaOdyssey.SpellEffect_ClearGas">
+          <radius>7</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Concordant_Beastcraft_1</defName>
+    <label>verdant salve / clean barn</label>
+    <description>Tends wounds across pets, herds, and nearby handlers. Purges rot stink and toxic gas around barns and pens.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Herd</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <fx>MO_Wood_Cast_Adept</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wood_HealingSap</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>33.0</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Heal">
+          <radius>6.5</radius>
+          <amount>24</amount>
+          <tend>true</tend>
+          <tendQuality>0.9</tendQuality>
+        </li>
+        <li Class="ManaOdyssey.SpellEffect_ClearGas">
+          <radius>12</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Concordant_Beastcraft_2</defName>
+    <label>clean barn / verdant salve</label>
+    <description>Purges rot stink and toxic gas around barns and pens. Tends wounds across pets, herds, and nearby handlers.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Herd</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li>
+        <fx>MO_Wood_Cast_Saint</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wood_HealingSap</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>75.0</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ClearGas">
+          <radius>12</radius>
+        </li>
+        <li Class="ManaOdyssey.SpellEffect_Heal">
+          <radius>6.5</radius>
+          <amount>24</amount>
+          <tend>true</tend>
+          <tendQuality>0.9</tendQuality>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Concordant_Chronicle_1</defName>
+    <label>redact trauma / archivist's spark</label>
+    <description>Redacts one harsh memory cleanly from an ally's mind. Transfers sharp insight granting 1400 XP in the ally's strongest passion and lifting joy.</description>
+    <affinity>Chronicle</affinity>
+    <path>Archive</path>
+    <tier>Expert</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <fx>MO_Time_Cast_Expert</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Light_BindingLight</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Allies</who>
+      <mana>51.0</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_QuietNight" />
+        <li Class="ManaOdysseyConcordance.SpellEffect_ChronicleStudy">
+          <xpAmount>1400</xpAmount>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Concordant_Chronicle_2</defName>
+    <label>archivist's spark / redact trauma</label>
+    <description>Transfers sharp insight granting 1400 XP in the ally's strongest passion and lifting joy. Redacts one harsh memory cleanly from an ally's mind.</description>
+    <affinity>Chronicle</affinity>
+    <path>Archive</path>
+    <tier>Novice</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <fx>MO_Time_Cast_Novice</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Light_BindingLight</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Allies</who>
+      <mana>18.0</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ChronicleStudy">
+          <xpAmount>1400</xpAmount>
+        </li>
+        <li Class="ManaOdysseyConcordance.SpellEffect_QuietNight" />
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Concordant_Dream_1</defName>
+    <label>soothe memories / lucid refresh</label>
+    <description>Calms mental breaks and clears lingering dread. Restores Rest and Recreation immediately while lifting spirits.</description>
+    <affinity>Dream</affinity>
+    <path>Lucid</path>
+    <tier>Expert</tier>
+    <target>Pawn</target>
+    <range>18</range>
+    <steps>
+      <li>
+        <fx>MO_Dark_Cast_Expert</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wood_SlumberBloom</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Allies</who>
+      <mana>51.0</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_MassPacify">
+          <radius>4.5</radius>
+          <sedateHostiles>false</sedateHostiles>
+        </li>
+        <li Class="ManaOdysseyConcordance.SpellEffect_LucidRefresh">
+          <restGain>0.55</restGain>
+          <joyGain>0.45</joyGain>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Concordant_Dream_2</defName>
+    <label>lucid refresh / soothe memories</label>
+    <description>Restores Rest and Recreation immediately while lifting spirits. Calms mental breaks and clears lingering dread.</description>
+    <affinity>Dream</affinity>
+    <path>Lucid</path>
+    <tier>Adept</tier>
+    <target>Pawn</target>
+    <range>20</range>
+    <steps>
+      <li>
+        <fx>MO_Dark_Cast_Adept</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wood_SlumberBloom</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Allies</who>
+      <mana>33.0</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_LucidRefresh">
+          <restGain>0.55</restGain>
+          <joyGain>0.45</joyGain>
+        </li>
+        <li Class="ManaOdysseyConcordance.SpellEffect_MassPacify">
+          <radius>4.5</radius>
+          <sedateHostiles>false</sedateHostiles>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Concordant_Sanctum_1</defName>
+    <label>consecrate hall / temple restoration</label>
+    <description>Cleanses filth and wraps nearby colonists in calm serenity. Tends wounds cleanly and curbs blood loss.</description>
+    <affinity>Sanctum</affinity>
+    <path>Consecrate</path>
+    <tier>Novice</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <fx>MO_Light_Cast_Novice</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Light_BindingLight</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>18.0</mana>
+      <cooldown>2.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_SanctumConsecrate">
+          <radius>8</radius>
+        </li>
+        <li Class="ManaOdyssey.SpellEffect_Heal">
+          <radius>6</radius>
+          <amount>24</amount>
+          <tend>true</tend>
+          <tendQuality>1.0</tendQuality>
+          <bloodLoss>0.35</bloodLoss>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Concordant_Sanctum_2</defName>
+    <label>temple restoration / consecrate hall</label>
+    <description>Tends wounds cleanly and curbs blood loss. Cleanses filth and wraps nearby colonists in calm serenity.</description>
+    <affinity>Sanctum</affinity>
+    <path>Consecrate</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>22</range>
+    <steps>
+      <li>
+        <fx>MO_Light_Cast_Adept</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Light_BindingLight</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>33.0</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Heal">
+          <radius>6</radius>
+          <amount>24</amount>
+          <tend>true</tend>
+          <tendQuality>1.0</tendQuality>
+          <bloodLoss>0.35</bloodLoss>
+        </li>
+        <li Class="ManaOdysseyConcordance.SpellEffect_SanctumConsecrate">
+          <radius>8</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Concordant_Steam_1</defName>
+    <label>valve rupture / pressure blast</label>
+    <description>Wide blind steam cloud dazzling an entire assault group. Blasts nearby enemies back in clouds of steam.</description>
+    <affinity>Steam</affinity>
+    <path>Pressure</path>
+    <tier>Expert</tier>
+    <target>Cell</target>
+    <range>26</range>
+    <steps>
+      <li>
+        <fx>MO_Cloud_Cast_Expert</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Cloud_FogBank</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>51.0</mana>
+      <cooldown>7.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_SteamPush">
+          <radius>8</radius>
+        </li>
+        <li Class="ManaOdyssey.SpellEffect_Knockback">
+          <flyer>MO_SpellShove</flyer>
+          <toward>Out</toward>
+          <radius>6</radius>
+          <distance>5</distance>
+          <wallStun>1.2</wallStun>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Concordant_Steam_2</defName>
+    <label>pressure blast / valve rupture</label>
+    <description>Blasts nearby enemies back in clouds of steam. Wide blind steam cloud dazzling an entire assault group.</description>
+    <affinity>Steam</affinity>
+    <path>Pressure</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li>
+        <fx>MO_Cloud_Cast_Adept</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Cloud_FogBank</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>33.0</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Knockback">
+          <flyer>MO_SpellShove</flyer>
+          <toward>Out</toward>
+          <radius>6</radius>
+          <distance>5</distance>
+          <wallStun>1.2</wallStun>
+        </li>
+        <li Class="ManaOdysseyConcordance.SpellEffect_SteamPush">
+          <radius>8</radius>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Concordant_Weather_1</defName>
+    <label>sweep toxic air / push back gales</label>
+    <description>Clears toxic clouds, smoke, and rot stink across the sector. Hurls incoming enemies back off defenders.</description>
+    <affinity>Weather</affinity>
+    <path>Gale</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li>
+        <fx>MO_Wind_Cast_Adept</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Cloud_FogBank</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>33.0</mana>
+      <cooldown>4.0</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_WeatherLocal">
+          <radius>12</radius>
+          <action>ClearGas</action>
+        </li>
+        <li Class="ManaOdyssey.SpellEffect_Knockback">
+          <flyer>MO_SpellShove</flyer>
+          <toward>Out</toward>
+          <radius>7</radius>
+          <distance>6</distance>
+          <wallStun>1.5</wallStun>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+  <ManaOdyssey.SpellDef>
+    <defName>MOC_Concordant_Weather_2</defName>
+    <label>push back gales / sweep toxic air</label>
+    <description>Hurls incoming enemies back off defenders. Clears toxic clouds, smoke, and rot stink across the sector.</description>
+    <affinity>Weather</affinity>
+    <path>Gale</path>
+    <tier>Saint</tier>
+    <target>Cell</target>
+    <range>24</range>
+    <steps>
+      <li>
+        <fx>MO_Wind_Cast_Saint</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Cloud_FogBank</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>75.0</mana>
+      <cooldown>11.0</cooldown>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_Knockback">
+          <flyer>MO_SpellShove</flyer>
+          <toward>Out</toward>
+          <radius>7</radius>
+          <distance>6</distance>
+          <wallStun>1.5</wallStun>
+        </li>
+        <li Class="ManaOdysseyConcordance.SpellEffect_WeatherLocal">
+          <radius>12</radius>
+          <action>ClearGas</action>
+        </li>
+      </effects>
+    </cast>
+  </ManaOdyssey.SpellDef>
+</Defs>

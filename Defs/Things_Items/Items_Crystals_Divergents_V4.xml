@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Warden</defName>
     <label>iron warden crystal</label>
     <description>Rare divergent crystal (Restraint): Unbreakable shackles and longer stun locks.</description>
@@ -20,7 +20,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Warden</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Diplomat</defName>
     <label>silver envoy crystal</label>
     <description>Rare divergent crystal (Restraint): Breaks resolve faster and wins trust upon release.</description>
@@ -39,7 +39,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Diplomat</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Escort</defName>
     <label>bastion escort crystal</label>
     <description>Rare divergent crystal (Restraint): Shielded prisoner extraction with zero friendly fire.</description>
@@ -58,7 +58,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Escort</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Citadel</defName>
     <label>living citadel crystal</label>
     <description>Rare divergent crystal (Bastion): Self-mending heavy walls and thick stone ramparts.</description>
@@ -77,7 +77,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Citadel</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Breacher</defName>
     <label>siege breaker crystal</label>
     <description>Rare divergent crystal (Bastion): Crushes hostile barricades and repairs friendly lines.</description>
@@ -96,7 +96,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Breacher</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_AegisWard</defName>
     <label>iron aegis crystal</label>
     <description>Rare divergent crystal (Bastion): Dense personal wards absorbing ranged barrages.</description>
@@ -115,7 +115,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>AegisWard</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Venom</defName>
     <label>viper venom crystal</label>
     <description>Rare divergent crystal (Alchemy): Potent toxins eating through heavy armor.</description>
@@ -134,7 +134,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Venom</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Apothecary</defName>
     <label>royal apothecary crystal</label>
     <description>Rare divergent crystal (Alchemy): Stronger coagulants, antidotes, and clean ampoules.</description>
@@ -153,7 +153,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Apothecary</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Glassblower</defName>
     <label>volatile flask crystal</label>
     <description>Rare divergent crystal (Alchemy): Explosive smoke flasks and wide tar reactions.</description>
@@ -172,7 +172,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Glassblower</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Singularity</defName>
     <label>black well crystal</label>
     <description>Rare divergent crystal (Gravity): Crushing pull dragging whole squads inward.</description>
@@ -191,7 +191,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Singularity</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Weightless</defName>
     <label>zero drift crystal</label>
     <description>Rare divergent crystal (Gravity): Lifts foes and speeds allies across rough terrain.</description>
@@ -210,7 +210,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Weightless</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Press</defName>
     <label>iron press crystal</label>
     <description>Rare divergent crystal (Gravity): Flattens armor and pins targets to the floor.</description>
@@ -229,7 +229,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Press</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Prism</defName>
     <label>twin prism crystal</label>
     <description>Rare divergent crystal (Mirage): Splits optical beams cleanly across mirror facets.</description>
@@ -248,7 +248,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Prism</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_ShadeStep</defName>
     <label>silent shade crystal</label>
     <description>Rare divergent crystal (Mirage): Deeper invisibility and stealthier repositioning.</description>
@@ -267,7 +267,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>ShadeStep</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Helios</defName>
     <label>solar guide crystal</label>
     <description>Rare divergent crystal (Mirage): Harnesses daylight facets for crops and blind flashes.</description>
@@ -286,7 +286,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Helios</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_PyroGlyph</defName>
     <label>pyro glyph crystal</label>
     <description>Rare divergent crystal (Runes): Chain-detonating fire contours.</description>
@@ -305,7 +305,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>PyroGlyph</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_EngineerRune</defName>
     <label>bolt engineer crystal</label>
     <description>Rare divergent crystal (Runes): Automated door locks, alarms, and relays.</description>
@@ -324,7 +324,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>EngineerRune</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_MendRune</defName>
     <label>healer glyph crystal</label>
     <description>Rare divergent crystal (Runes): Restorative contour nodes protecting sickbeds.</description>
@@ -343,7 +343,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>MendRune</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_BloodCord</defName>
     <label>crimson cord crystal</label>
     <description>Rare divergent crystal (Tether): Shares life force aggressively between foes and allies.</description>
@@ -362,7 +362,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>BloodCord</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_ManaStream</defName>
     <label>azure stream crystal</label>
     <description>Rare divergent crystal (Tether): Rapidly feeds mana reservoirs across squads.</description>
@@ -381,7 +381,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>ManaStream</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_SoulStitch</defName>
     <label>soul stitch crystal</label>
     <description>Rare divergent crystal (Tether): Pulls downed allies cleanly through fire.</description>
@@ -400,7 +400,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>SoulStitch</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_NightTerror</defName>
     <label>waking dread crystal</label>
     <description>Rare divergent crystal (Dream): Crushing sleep debt and fear waves.</description>
@@ -419,7 +419,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>NightTerror</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Lucid</defName>
     <label>lucid veil crystal</label>
     <description>Rare divergent crystal (Dream): Restores rest, mood, and harvests double Dream Crystals.</description>
@@ -438,7 +438,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Lucid</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Lullaby</defName>
     <label>quiet lullaby crystal</label>
     <description>Rare divergent crystal (Dream): Soothes entire rooms and erases trauma.</description>
@@ -457,7 +457,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Lullaby</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_InquisitorOath</defName>
     <label>sworn verdict crystal</label>
     <description>Rare divergent crystal (Oath): Punishes broken pacts and enforces rigid discipline.</description>
@@ -476,7 +476,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>InquisitorOath</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_MercyOath</defName>
     <label>merciful vow crystal</label>
     <description>Rare divergent crystal (Oath): Zero-kill pacification with massive trust gain.</description>
@@ -495,7 +495,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>MercyOath</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_CharterOath</defName>
     <label>royal charter crystal</label>
     <description>Rare divergent crystal (Oath): Lawful awakenings reducing Council suspicion.</description>
@@ -514,7 +514,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>CharterOath</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_VoidTear</defName>
     <label>void tear crystal</label>
     <description>Rare divergent crystal (Rift): Piercing armor rifts shredding heavy targets.</description>
@@ -533,7 +533,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>VoidTear</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Pocket</defName>
     <label>amber pocket crystal</label>
     <description>Rare divergent crystal (Rift): Sweeps loot and allies cleanly into safety.</description>
@@ -552,7 +552,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Pocket</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Doorway</defName>
     <label>twin gate crystal</label>
     <description>Rare divergent crystal (Rift): Wider two-way gates linking squads rapidly.</description>
@@ -571,7 +571,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Doorway</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Railgun</defName>
     <label>cobalt rail crystal</label>
     <description>Rare divergent crystal (Magnetism): Hyper-velocity steel spikes tearing armor.</description>
@@ -590,7 +590,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Railgun</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_EmpStorm</defName>
     <label>emp hunter crystal</label>
     <description>Rare divergent crystal (Magnetism): Overloads mechanoids and jams firearms in wide arcs.</description>
@@ -609,7 +609,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>EmpStorm</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_ForgeMag</defName>
     <label>ferric smith crystal</label>
     <description>Rare divergent crystal (Magnetism): Repairs turrets, hulls, and mechs rapidly.</description>
@@ -628,7 +628,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>ForgeMag</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Blizzard</defName>
     <label>white squall crystal</label>
     <description>Rare divergent crystal (Weather): Chilling winds slowing raiders dramatically.</description>
@@ -647,7 +647,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Blizzard</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Monsoon</defName>
     <label>rich monsoon crystal</label>
     <description>Rare divergent crystal (Weather): Ripens vast harvests and extinguishes infernos.</description>
@@ -666,7 +666,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Monsoon</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Cyclone</defName>
     <label>iron cyclone crystal</label>
     <description>Rare divergent crystal (Weather): Hurls raiders back and clears all gas clouds.</description>
@@ -685,7 +685,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Cyclone</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Archivist</defName>
     <label>grand archivist crystal</label>
     <description>Rare divergent crystal (Chronicle): Massive XP bursts and battle-echo reading.</description>
@@ -704,7 +704,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Archivist</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Strategist</defName>
     <label>war chronicler crystal</label>
     <description>Rare divergent crystal (Chronicle): Exposes double agents, resolve, and tactical weak spots.</description>
@@ -723,7 +723,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Strategist</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Confessor</defName>
     <label>soft confessor crystal</label>
     <description>Rare divergent crystal (Chronicle): Erases trauma and calms rivalries peacefully.</description>
@@ -742,7 +742,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Confessor</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_AlphaPack</defName>
     <label>alpha caller crystal</label>
     <description>Rare divergent crystal (Beastcraft): Empowers bonded pets and pack fighters.</description>
@@ -761,7 +761,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>AlphaPack</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Shepherd</defName>
     <label>lush shepherd crystal</label>
     <description>Rare divergent crystal (Beastcraft): Rich pastures, rapid healing, clean barns.</description>
@@ -780,7 +780,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Shepherd</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Whisperer</defName>
     <label>wild whisperer crystal</label>
     <description>Rare divergent crystal (Beastcraft): Pacifies entire manhunter packs immediately.</description>
@@ -799,7 +799,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Whisperer</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Pulsar</defName>
     <label>blue pulsar crystal</label>
     <description>Rare divergent crystal (Astral): Blinding star-lances striking through cover.</description>
@@ -818,7 +818,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Pulsar</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Nebula</defName>
     <label>soft nebula crystal</label>
     <description>Rare divergent crystal (Astral): Wide vacuum domes protecting Odyssey crews.</description>
@@ -837,7 +837,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Nebula</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Sail</defName>
     <label>solar sail crystal</label>
     <description>Rare divergent crystal (Astral): Fast blinks and long-range orbital salvage.</description>
@@ -856,7 +856,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Sail</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_InquisitionLight</defName>
     <label>gilded purge crystal</label>
     <description>Rare divergent crystal (Sanctum): Crushes dark curses and unholy threats.</description>
@@ -875,7 +875,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>InquisitionLight</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Monastery</defName>
     <label>quiet cloister crystal</label>
     <description>Rare divergent crystal (Sanctum): Heals wounds cleanly and upholds colony serenity.</description>
@@ -894,7 +894,7 @@
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Monastery</affinity></li></modExtensions>
   </RecipeDef>
 
-  <ThingDef ParentName="MO_ManaCrystalBase">
+  <ThingDef ParentName="MOC_ManaCrystalBase">
     <defName>MO_ManaCrystal_Exorcist</defName>
     <label>void exorcist crystal</label>
     <description>Rare divergent crystal (Sanctum): Locks down Anomaly entities and cleanses corruption.</description>
@@ -912,10 +912,10 @@
     <products><MO_ManaCrystal_Exorcist>1</MO_ManaCrystal_Exorcist></products>
     <modExtensions><li Class="ManaOdyssey.Crafting.AttuneExtension"><affinity>Exorcist</affinity></li></modExtensions>
   </RecipeDef>
-<ThingDef ParentName="MO_ManaCrystalBase"><defName>MO_ManaCrystal_Geyser</defName><label>white geyser crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Geyser</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
-<ThingDef ParentName="MO_ManaCrystalBase"><defName>MO_ManaCrystal_Sauna</defName><label>warm sauna crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Sauna</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
-<ThingDef ParentName="MO_ManaCrystalBase"><defName>MO_ManaCrystal_Piston</defName><label>iron piston crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Piston</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
-<ThingDef ParentName="MO_ManaCrystalBase"><defName>MO_ManaCrystal_Scrollsmith</defName><label>scrollsmith crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Scrollsmith</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
-<ThingDef ParentName="MO_ManaCrystalBase"><defName>MO_ManaCrystal_Tattooist</defName><label>sigil inker crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Tattooist</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
-<ThingDef ParentName="MO_ManaCrystalBase"><defName>MO_ManaCrystal_CovenantInk</defName><label>golden ink crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_CovenantInk</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
+<ThingDef ParentName="MOC_ManaCrystalBase"><defName>MO_ManaCrystal_Geyser</defName><label>white geyser crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Geyser</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
+<ThingDef ParentName="MOC_ManaCrystalBase"><defName>MO_ManaCrystal_Sauna</defName><label>warm sauna crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Sauna</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
+<ThingDef ParentName="MOC_ManaCrystalBase"><defName>MO_ManaCrystal_Piston</defName><label>iron piston crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Piston</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
+<ThingDef ParentName="MOC_ManaCrystalBase"><defName>MO_ManaCrystal_Scrollsmith</defName><label>scrollsmith crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Scrollsmith</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
+<ThingDef ParentName="MOC_ManaCrystalBase"><defName>MO_ManaCrystal_Tattooist</defName><label>sigil inker crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_Tattooist</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
+<ThingDef ParentName="MOC_ManaCrystalBase"><defName>MO_ManaCrystal_CovenantInk</defName><label>golden ink crystal</label><description>Divergent crystal.</description><graphicData><texPath>Things/Item/Crystals/MO_ManaCrystal_CovenantInk</texPath><graphicClass>Graphic_Single</graphicClass></graphicData></ThingDef>
 </Defs>

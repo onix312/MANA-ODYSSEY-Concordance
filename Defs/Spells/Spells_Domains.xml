@@ -1,7 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
-  <!-- 10 native MANA ODYSSEY Mana Domains — automatically attached above God spells by MagicTree.AddDomain() -->
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Restraint_ManaDomain</defName>
     <label>Mana Domain: White Zone</label>
@@ -11,9 +9,23 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Water_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Water_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Water_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Water_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Water_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Water_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
       <aim>Self</aim>
@@ -21,17 +33,34 @@
       <cooldown>1000</cooldown>
       <noWaiver>true</noWaiver>
       <effects>
-        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>13</radius><duration>25</duration></li>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>13</radius>
+          <duration>25</duration>
+        </li>
       </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Bastion_ManaDomain</defName>
     <label>Mana Domain: Iron Citadel</label>
@@ -41,9 +70,23 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Earth_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Earth_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Earth_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Earth_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Earth_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Earth_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
       <aim>Self</aim>
@@ -51,17 +94,34 @@
       <cooldown>1000</cooldown>
       <noWaiver>true</noWaiver>
       <effects>
-        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
       </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Alchemy_ManaDomain</defName>
     <label>Mana Domain: Grand Reactor</label>
@@ -71,9 +131,23 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Wood_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Wood_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Wood_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Wood_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wood_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Wood_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
       <aim>Self</aim>
@@ -81,17 +155,34 @@
       <cooldown>1000</cooldown>
       <noWaiver>true</noWaiver>
       <effects>
-        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
       </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Gravity_ManaDomain</defName>
     <label>Mana Domain: Zero Horizon</label>
@@ -101,9 +192,23 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Star_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Star_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Star_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Star_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Star_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Star_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
       <aim>Self</aim>
@@ -111,17 +216,34 @@
       <cooldown>1000</cooldown>
       <noWaiver>true</noWaiver>
       <effects>
-        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
       </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Mirage_ManaDomain</defName>
     <label>Mana Domain: Hall of Mirrors</label>
@@ -131,9 +253,23 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Cloud_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Cloud_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Cloud_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Cloud_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Cloud_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Cloud_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
       <aim>Self</aim>
@@ -141,17 +277,34 @@
       <cooldown>1000</cooldown>
       <noWaiver>true</noWaiver>
       <effects>
-        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
       </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Runes_ManaDomain</defName>
     <label>Mana Domain: Fortress Blueprint</label>
@@ -161,9 +314,23 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Light_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Metal_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Metal_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Light_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Metal_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Metal_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
       <aim>Self</aim>
@@ -171,17 +338,34 @@
       <cooldown>1000</cooldown>
       <noWaiver>true</noWaiver>
       <effects>
-        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
       </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Tether_ManaDomain</defName>
     <label>Mana Domain: Web of Concord</label>
@@ -191,9 +375,23 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Mana_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Lightning_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Lightning_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Mana_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Lightning_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Lightning_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
       <aim>Self</aim>
@@ -201,17 +399,34 @@
       <cooldown>1000</cooldown>
       <noWaiver>true</noWaiver>
       <effects>
-        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
       </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Dream_ManaDomain</defName>
     <label>Mana Domain: Dream Labyrinth</label>
@@ -221,9 +436,23 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Dark_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Dark_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Dark_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Dark_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Dark_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Dark_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
       <aim>Self</aim>
@@ -231,17 +460,34 @@
       <cooldown>1000</cooldown>
       <noWaiver>true</noWaiver>
       <effects>
-        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>13</radius><duration>25</duration></li>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>13</radius>
+          <duration>25</duration>
+        </li>
       </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Oath_ManaDomain</defName>
     <label>Mana Domain: Hall of Witnesses</label>
@@ -251,9 +497,23 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Light_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Light_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Light_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Light_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Light_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Light_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
       <aim>Self</aim>
@@ -261,17 +521,34 @@
       <cooldown>1000</cooldown>
       <noWaiver>true</noWaiver>
       <effects>
-        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>13</radius><duration>25</duration></li>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>13</radius>
+          <duration>25</duration>
+        </li>
       </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Rift_ManaDomain</defName>
     <label>Mana Domain: Seam of Reality</label>
@@ -281,9 +558,23 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Time_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Time_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Time_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Time_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Time_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Time_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
       <aim>Self</aim>
@@ -291,18 +582,34 @@
       <cooldown>1000</cooldown>
       <noWaiver>true</noWaiver>
       <effects>
-        <li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
       </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li>
-      <li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Magnetism_ManaDomain</defName>
     <label>Mana Domain: Magnetic Pole</label>
@@ -312,20 +619,58 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Metal_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Metal_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Metal_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Metal_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Metal_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Metal_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
-      <aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver>
-      <effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
+      </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li><li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li><li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Weather_ManaDomain</defName>
     <label>Mana Domain: Eye of the Storm</label>
@@ -335,20 +680,58 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Wind_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Wind_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Wind_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Wind_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wind_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Wind_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
-      <aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver>
-      <effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
+      </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li><li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li><li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Chronicle_ManaDomain</defName>
     <label>Mana Domain: Hall of Memory</label>
@@ -358,20 +741,58 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Time_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Time_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Time_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Time_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Time_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Time_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
-      <aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver>
-      <effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
+      </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li><li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li><li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Beastcraft_ManaDomain</defName>
     <label>Mana Domain: Call of the Pack</label>
@@ -381,20 +802,58 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Wood_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Wood_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Wood_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Wood_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wood_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Wood_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
-      <aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver>
-      <effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
+      </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li><li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li><li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Astral_ManaDomain</defName>
     <label>Mana Domain: Starlit Sea</label>
@@ -404,20 +863,58 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Star_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Star_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Star_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Star_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Star_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Star_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
-      <aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver>
-      <effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
+      </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li><li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li><li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Sanctum_ManaDomain</defName>
     <label>Mana Domain: Hallowed Temple</label>
@@ -427,35 +924,142 @@
     <tier>God</tier>
     <target>Self</target>
     <steps>
-      <li><fx>MO_Light_Cast_God</fx><id>cast</id></li>
-      <li><fx>MO_Light_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li>
-      <li><fx>MO_Light_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li>
+      <li>
+        <fx>MO_Light_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Light_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Light_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
     </steps>
     <cast>
-      <aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver>
-      <effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
+      </effects>
     </cast>
     <levels>
-      <li><stat>Area</stat><value>20</value></li><li><stat>Duration</stat><value>50</value></li>
-      <li><stat>Area</stat><value>20</value></li><li><stat>Area</stat><value>30</value></li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Duration</stat>
+        <value>50</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>20</value>
+      </li>
+      <li>
+        <stat>Area</stat>
+        <value>30</value>
+      </li>
     </levels>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Steam_ManaDomain</defName>
     <label>Mana Domain: Boiler Hall</label>
     <description>The pinnacle of Steam magic: spreads Boiler Hall around the caster.</description>
-    <affinity>Steam</affinity><path>Domain</path><tier>God</tier><target>Self</target>
-    <steps><li><fx>MO_Cloud_Cast_God</fx><id>cast</id></li><li><fx>MO_Cloud_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li><li><fx>MO_Cloud_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li></steps>
-    <cast><aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver><effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects></cast>
+    <affinity>Steam</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li>
+        <fx>MO_Cloud_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Cloud_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Cloud_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
     <defName>MO_Spell_Ink_ManaDomain</defName>
     <label>Mana Domain: Grand Scriptorium</label>
     <description>The pinnacle of Ink magic: spreads Grand Scriptorium around the caster.</description>
-    <affinity>Ink</affinity><path>Domain</path><tier>God</tier><target>Self</target>
-    <steps><li><fx>MO_Dark_Cast_God</fx><id>cast</id></li><li><fx>MO_Time_ManaDomain</fx><id>domain</id><after>cast</after><scale>0.875</scale><hold>8</hold></li><li><fx>MO_Time_DomainForm</fx><id>form</id><after>cast</after><hold>8</hold></li></steps>
-    <cast><aim>Self</aim><castTime>3</castTime><cooldown>1000</cooldown><noWaiver>true</noWaiver><effects><li Class="ManaOdyssey.SpellEffect_ManaDomain"><at>Caster</at><step>domain</step><formStep>form</formStep><radius>14</radius><duration>30</duration></li></effects></cast>
+    <affinity>Ink</affinity>
+    <path>Domain</path>
+    <tier>God</tier>
+    <target>Self</target>
+    <steps>
+      <li>
+        <fx>MO_Dark_Cast_God</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Time_ManaDomain</fx>
+        <id>domain</id>
+        <after>cast</after>
+        <scale>0.875</scale>
+        <hold>8</hold>
+      </li>
+      <li>
+        <fx>MO_Time_DomainForm</fx>
+        <id>form</id>
+        <after>cast</after>
+        <hold>8</hold>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <castTime>3</castTime>
+      <cooldown>1000</cooldown>
+      <noWaiver>true</noWaiver>
+      <effects>
+        <li Class="ManaOdyssey.SpellEffect_ManaDomain">
+          <at>Caster</at>
+          <step>domain</step>
+          <formStep>form</formStep>
+          <radius>14</radius>
+          <duration>30</duration>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
 </Defs>

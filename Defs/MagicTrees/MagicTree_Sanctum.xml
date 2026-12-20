@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
   <ManaOdyssey.MagicTreeDef>
     <defName>MO_Tree_Sanctum</defName>
@@ -11,38 +11,923 @@
       <li>Consecrate</li>
     </nav>
     <nodes>
-      <li><id>consecratefloor</id><spell>MOC_Spell_Sanctum_ConsecrateFloor</spell><pos>320,-240</pos></li>
-      <li><id>mindward</id><spell>MOC_Spell_Sanctum_MindWard</spell><pos>0,-240</pos></li>
-      <li><id>purgecurses</id><spell>MOC_Spell_Sanctum_PurgeCurses</spell><pos>-320,-840</pos></li>
-      <li><id>p_sanctuarymend</id><passive>Small</passive><path>Consecrate</path><pos>320,-610</pos><effects><li><stat>Healing</stat><value>15</value></li></effects></li>
-      <li><id>sanctuarymend</id><spell>MOC_Spell_Sanctum_SanctuaryMend</spell><pos>320,-840</pos></li>
-      <li><id>p_hallowpacify</id><passive>Small</passive><path>Containment</path><pos>0,-1190</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
-      <li><id>hallowpacify</id><spell>MOC_Spell_Sanctum_HallowPacify</spell><pos>0,-1420</pos></li>
-      <li><id>p_warddome</id><passive>Notable</passive><label>wards focus</label><path>Wards</path><pos>-320,-1750</pos><effects><li><stat>Duration</stat><value>20</value></li></effects></li>
-      <li><id>warddome</id><spell>MOC_Spell_Sanctum_WardDome</spell><pos>-320,-1980</pos></li>
-      <li><id>p_blessedcharter</id><passive>Notable</passive><label>consecrate focus</label><path>Consecrate</path><pos>320,-2310</pos><effects><li><stat>Cost</stat><value>-15</value></li></effects></li>
-      <li><id>blessedcharter</id><spell>MOC_Spell_Sanctum_BlessedCharter</spell><pos>320,-2540</pos></li>
-      <li><id>p_grandbasilica</id><passive>Small</passive><path>Wards</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>24</value></li></effects></li>
-      <li><id>grandbasilica</id><spell>MOC_Spell_Sanctum_GrandBasilica</spell><pos>0,-3620</pos></li>
-      <li><id>ks_mastery</id><passive>Keystone</passive><label>sanctum concordance</label><path>Containment</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+      <li>
+        <id>consecratefloor</id>
+        <spell>MOC_Spell_Sanctum_ConsecrateFloor</spell>
+        <pos>675,-442</pos>
+      </li>
+      <li>
+        <id>mindward</id>
+        <spell>MOC_Spell_Sanctum_MindWard</spell>
+        <pos>132,-470</pos>
+      </li>
+      <li>
+        <id>purgecurses</id>
+        <spell>MOC_Spell_Sanctum_PurgeCurses</spell>
+        <pos>-722,-1002</pos>
+      </li>
+      <li>
+        <id>p_sanctuarymend</id>
+        <passive>Small</passive>
+        <path>Consecrate</path>
+        <pos>478,-1002</pos>
+        <effects>
+          <li>
+            <stat>Healing</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>sanctuarymend</id>
+        <spell>MOC_Spell_Sanctum_SanctuaryMend</spell>
+        <pos>702,-1030</pos>
+      </li>
+      <li>
+        <id>p_hallowpacify</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <pos>-132,-1367</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>hallowpacify</id>
+        <spell>MOC_Spell_Sanctum_HallowPacify</spell>
+        <pos>132,-1395</pos>
+      </li>
+      <li>
+        <id>p_warddome</id>
+        <passive>Notable</passive>
+        <label>wards focus</label>
+        <path>Wards</path>
+        <pos>-458,-2020</pos>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>20</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>warddome</id>
+        <spell>MOC_Spell_Sanctum_WardDome</spell>
+        <pos>-505,-2122</pos>
+      </li>
+      <li>
+        <id>p_blessedcharter</id>
+        <passive>Notable</passive>
+        <label>consecrate focus</label>
+        <path>Consecrate</path>
+        <pos>478,-2682</pos>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>blessedcharter</id>
+        <spell>MOC_Spell_Sanctum_BlessedCharter</spell>
+        <pos>702,-2710</pos>
+      </li>
+      <li>
+        <id>p_grandbasilica</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <pos>-722,-3412</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>24</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>grandbasilica</id>
+        <spell>MOC_Spell_Sanctum_GrandBasilica</spell>
+        <pos>-458,-3440</pos>
+      </li>
+      <li>
+        <id>ks_mastery</id>
+        <passive>Keystone</passive>
+        <label>sanctum concordance</label>
+        <path>Containment</path>
+        <pos>-85,-3242</pos>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>18</value>
+          </li>
+          <li>
+            <stat>Cost</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>concordance_growth_2</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Containment</path>
+          </li>
+        </effects>
+        <pos>112,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_4</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-478,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_6</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Containment</path>
+          </li>
+        </effects>
+        <pos>-132,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_7</id>
+        <passive>Small</passive>
+        <path>Consecrate</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Consecrate</path>
+          </li>
+        </effects>
+        <pos>702,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_8</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-722,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_9</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-458,-470</pos>
+      </li>
+      <li>
+        <id>concordance_growth_10</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Containment</path>
+          </li>
+        </effects>
+        <pos>-112,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_11</id>
+        <passive>Small</passive>
+        <path>Consecrate</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Consecrate</path>
+          </li>
+        </effects>
+        <pos>478,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_12</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-702,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_13</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-742,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_14</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Containment</path>
+          </li>
+        </effects>
+        <pos>-152,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_15</id>
+        <passive>Small</passive>
+        <path>Consecrate</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Consecrate</path>
+          </li>
+        </effects>
+        <pos>438,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_16</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-438,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_17</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-702,-807</pos>
+      </li>
+      <li>
+        <id>concordance_growth_18</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Containment</path>
+          </li>
+        </effects>
+        <pos>152,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_19</id>
+        <passive>Small</passive>
+        <path>Consecrate</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Consecrate</path>
+          </li>
+        </effects>
+        <pos>742,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_20</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-478,-835</pos>
+      </li>
+      <li>
+        <id>concordance_growth_21</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-742,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_22</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Containment</path>
+          </li>
+        </effects>
+        <pos>-112,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_23</id>
+        <passive>Small</passive>
+        <path>Consecrate</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Consecrate</path>
+          </li>
+        </effects>
+        <pos>458,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_24</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-438,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_25</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-702,-1367</pos>
+      </li>
+      <li>
+        <id>concordance_growth_26</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Containment</path>
+          </li>
+        </effects>
+        <pos>112,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_27</id>
+        <passive>Small</passive>
+        <path>Consecrate</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Consecrate</path>
+          </li>
+        </effects>
+        <pos>722,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_28</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-478,-1395</pos>
+      </li>
+      <li>
+        <id>concordance_growth_29</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-505,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_30</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Containment</path>
+          </li>
+        </effects>
+        <pos>-112,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_31</id>
+        <passive>Small</passive>
+        <path>Consecrate</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Consecrate</path>
+          </li>
+        </effects>
+        <pos>675,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_32</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-742,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_33</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-438,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_34</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Containment</path>
+          </li>
+        </effects>
+        <pos>112,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_35</id>
+        <passive>Small</passive>
+        <path>Consecrate</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Consecrate</path>
+          </li>
+        </effects>
+        <pos>478,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_36</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-702,-1862</pos>
+      </li>
+      <li>
+        <id>concordance_growth_37</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-478,-1890</pos>
+      </li>
+      <li>
+        <id>concordance_growth_38</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Containment</path>
+          </li>
+        </effects>
+        <pos>85,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_39</id>
+        <passive>Small</passive>
+        <path>Consecrate</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Consecrate</path>
+          </li>
+        </effects>
+        <pos>702,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_40</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-722,-1992</pos>
+      </li>
+      <li>
+        <id>concordance_growth_41</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-702,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_42</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Containment</path>
+          </li>
+        </effects>
+        <pos>-152,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_43</id>
+        <passive>Small</passive>
+        <path>Consecrate</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Consecrate</path>
+          </li>
+        </effects>
+        <pos>438,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_44</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-478,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_45</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-722,-2682</pos>
+      </li>
+      <li>
+        <id>concordance_growth_46</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Containment</path>
+          </li>
+        </effects>
+        <pos>152,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_47</id>
+        <passive>Small</passive>
+        <path>Consecrate</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Consecrate</path>
+          </li>
+        </effects>
+        <pos>742,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_48</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-458,-2710</pos>
+      </li>
+      <li>
+        <id>concordance_growth_49</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-742,-2852</pos>
+      </li>
+      <li>
+        <id>concordance_growth_50</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Containment</path>
+          </li>
+        </effects>
+        <pos>-112,-2852</pos>
+      </li>
+      <li>
+        <id>concordance_growth_51</id>
+        <passive>Small</passive>
+        <path>Consecrate</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Consecrate</path>
+          </li>
+        </effects>
+        <pos>458,-2852</pos>
+      </li>
+      <li>
+        <id>concordance_growth_52</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-438,-2880</pos>
+      </li>
+      <li>
+        <id>concordance_growth_53</id>
+        <passive>Small</passive>
+        <path>Wards</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Wards</path>
+          </li>
+        </effects>
+        <pos>-590,-3242</pos>
+      </li>
+      <li>
+        <id>concordance_growth_54</id>
+        <passive>Small</passive>
+        <path>Containment</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Containment</path>
+          </li>
+        </effects>
+        <pos>112,-2880</pos>
+      </li>
+      <li>
+        <id>concordance_growth_55</id>
+        <passive>Small</passive>
+        <path>Consecrate</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Consecrate</path>
+          </li>
+        </effects>
+        <pos>722,-2880</pos>
+      </li>
+      <li>
+        <id>technique_sanctuaryshelter</id>
+        <spell>MOC_Spell_Sanctum_TechniqueSanctuaryShelter</spell>
+        <pos>-458,-1030</pos>
+      </li>
+      <li>
+        <id>technique_sanctuaryclear</id>
+        <spell>MOC_Spell_Sanctum_TechniqueSanctuaryClear</spell>
+        <pos>85,-1562</pos>
+      </li>
+      <li>
+        <id>technique_sanctuarymend</id>
+        <spell>MOC_Spell_Sanctum_TechniqueSanctuaryMend</spell>
+        <pos>675,-2122</pos>
+      </li>
+      <li>
+        <id>capstone_refugecircle</id>
+        <spell>MOC_Spell_Sanctum_CapstoneRefugeCircle</spell>
+        <pos>85,-3412</pos>
+      </li>
+      <li>
+        <id>capstone_consecratedtriage</id>
+        <spell>MOC_Spell_Sanctum_CapstoneConsecratedTriage</spell>
+        <pos>675,-3412</pos>
+      </li>
     </nodes>
     <links>
-      <li>core consecratefloor</li>
-      <li>core mindward</li>
-      <li>core purgecurses</li>
-      <li>consecratefloor p_sanctuarymend</li>
-      <li>p_sanctuarymend sanctuarymend</li>
-      <li>mindward p_hallowpacify</li>
-      <li>p_hallowpacify hallowpacify</li>
-      <li>purgecurses p_warddome</li>
+      <li>core concordance_growth_12</li>
+      <li>core concordance_growth_4</li>
+      <li>concordance_growth_12 concordance_growth_8</li>
+      <li>concordance_growth_4 concordance_growth_9</li>
+      <li>concordance_growth_8 concordance_growth_13</li>
+      <li>concordance_growth_9 concordance_growth_16</li>
+      <li>concordance_growth_13 concordance_growth_17</li>
+      <li>concordance_growth_16 concordance_growth_17</li>
+      <li>concordance_growth_16 concordance_growth_20</li>
+      <li>concordance_growth_13 concordance_growth_20</li>
+      <li>concordance_growth_17 purgecurses</li>
+      <li>concordance_growth_20 technique_sanctuaryshelter</li>
+      <li>purgecurses concordance_growth_21</li>
+      <li>technique_sanctuaryshelter concordance_growth_24</li>
+      <li>concordance_growth_21 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_28</li>
+      <li>concordance_growth_21 concordance_growth_28</li>
+      <li>concordance_growth_28 concordance_growth_29</li>
+      <li>concordance_growth_25 concordance_growth_29</li>
+      <li>concordance_growth_29 concordance_growth_32</li>
+      <li>concordance_growth_29 concordance_growth_33</li>
+      <li>concordance_growth_32 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_37</li>
+      <li>concordance_growth_32 concordance_growth_37</li>
+      <li>concordance_growth_36 concordance_growth_40</li>
+      <li>concordance_growth_37 p_warddome</li>
       <li>p_warddome warddome</li>
-      <li>sanctuarymend p_blessedcharter</li>
-      <li>p_blessedcharter blessedcharter</li>
-      <li>warddome p_grandbasilica</li>
-      <li>p_grandbasilica grandbasilica</li>
-      <li>hallowpacify ks_mastery</li>
-      <li>blessedcharter ks_mastery</li>
-      <li>ks_mastery grandbasilica</li>
+      <li>concordance_growth_40 warddome</li>
+      <li>warddome concordance_growth_41</li>
+      <li>warddome concordance_growth_44</li>
+      <li>concordance_growth_41 concordance_growth_45</li>
+      <li>concordance_growth_44 concordance_growth_48</li>
+      <li>concordance_growth_45 concordance_growth_49</li>
+      <li>concordance_growth_48 concordance_growth_52</li>
+      <li>concordance_growth_49 concordance_growth_53</li>
+      <li>concordance_growth_52 concordance_growth_53</li>
+      <li>concordance_growth_53 p_grandbasilica</li>
+      <li>concordance_growth_53 grandbasilica</li>
+      <li>core concordance_growth_10</li>
+      <li>core concordance_growth_2</li>
+      <li>concordance_growth_10 concordance_growth_6</li>
+      <li>concordance_growth_2 mindward</li>
+      <li>concordance_growth_6 concordance_growth_14</li>
+      <li>mindward concordance_growth_18</li>
+      <li>concordance_growth_14 concordance_growth_22</li>
+      <li>concordance_growth_18 concordance_growth_22</li>
+      <li>concordance_growth_18 concordance_growth_26</li>
+      <li>concordance_growth_14 concordance_growth_26</li>
+      <li>concordance_growth_22 p_hallowpacify</li>
+      <li>concordance_growth_26 hallowpacify</li>
+      <li>hallowpacify technique_sanctuaryclear</li>
+      <li>p_hallowpacify technique_sanctuaryclear</li>
+      <li>technique_sanctuaryclear concordance_growth_30</li>
+      <li>technique_sanctuaryclear concordance_growth_34</li>
+      <li>concordance_growth_34 concordance_growth_38</li>
+      <li>concordance_growth_30 concordance_growth_38</li>
+      <li>concordance_growth_38 concordance_growth_42</li>
+      <li>concordance_growth_38 concordance_growth_46</li>
+      <li>concordance_growth_42 concordance_growth_50</li>
+      <li>concordance_growth_46 concordance_growth_50</li>
+      <li>concordance_growth_46 concordance_growth_54</li>
+      <li>concordance_growth_42 concordance_growth_54</li>
+      <li>concordance_growth_50 ks_mastery</li>
+      <li>concordance_growth_54 ks_mastery</li>
+      <li>ks_mastery capstone_refugecircle</li>
+      <li>core concordance_growth_11</li>
+      <li>core concordance_growth_7</li>
+      <li>concordance_growth_7 consecratefloor</li>
+      <li>concordance_growth_11 consecratefloor</li>
+      <li>consecratefloor concordance_growth_15</li>
+      <li>consecratefloor concordance_growth_19</li>
+      <li>concordance_growth_15 p_sanctuarymend</li>
+      <li>concordance_growth_19 p_sanctuarymend</li>
+      <li>concordance_growth_19 sanctuarymend</li>
+      <li>concordance_growth_15 sanctuarymend</li>
+      <li>p_sanctuarymend concordance_growth_23</li>
+      <li>sanctuarymend concordance_growth_27</li>
+      <li>concordance_growth_27 concordance_growth_31</li>
+      <li>concordance_growth_23 concordance_growth_31</li>
+      <li>concordance_growth_31 concordance_growth_35</li>
+      <li>concordance_growth_31 concordance_growth_39</li>
+      <li>concordance_growth_39 technique_sanctuarymend</li>
+      <li>concordance_growth_35 technique_sanctuarymend</li>
+      <li>technique_sanctuarymend concordance_growth_43</li>
+      <li>technique_sanctuarymend concordance_growth_47</li>
+      <li>concordance_growth_43 p_blessedcharter</li>
+      <li>concordance_growth_47 p_blessedcharter</li>
+      <li>concordance_growth_47 blessedcharter</li>
+      <li>concordance_growth_43 blessedcharter</li>
+      <li>p_blessedcharter concordance_growth_51</li>
+      <li>blessedcharter concordance_growth_55</li>
+      <li>concordance_growth_55 capstone_consecratedtriage</li>
+      <li>concordance_growth_51 capstone_consecratedtriage</li>
     </links>
   </ManaOdyssey.MagicTreeDef>
 </Defs>

@@ -1,44 +1,155 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
-
   <ManaOdyssey.SpellDef>
-    <defName>MOC_Spell_Oath_RitualCircle</defName><label>ritual circle surge</label><description>Concordance V4 system spell for Oath.</description>
-    <affinity>Oath</affinity><path>Sanction</path><tier>Saint</tier><target>Self</target>
-    <steps><li><fx>MO_Light_Cast_Saint</fx><id>cast</id></li><li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Caster</at></li></steps>
-    <cast><aim>Self</aim><mana>24</mana><cooldown>18</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_RitualCirclePulse"><minMages>2</minMages></li></effects></cast>
+    <defName>MOC_Spell_Oath_RitualCircle</defName>
+    <label>ritual circle surge</label>
+    <description>Concordance V4 system spell for Oath.</description>
+    <affinity>Oath</affinity>
+    <path>Crown</path>
+    <tier>Saint</tier>
+    <target>Self</target>
+    <steps>
+      <li>
+        <fx>MO_Light_Cast_Saint</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Light_BindingLight</fx>
+        <after>cast</after>
+        <at>Caster</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Self</aim>
+      <mana>24</mana>
+      <cooldown>18</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_RitualCirclePulse">
+          <minMages>2</minMages>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
-    <defName>MOC_Spell_Beastcraft_Familiar</defName><label>summon lantern familiar</label><description>Concordance V4 system spell for Beastcraft.</description>
-    <affinity>Beastcraft</affinity><path>Bond</path><tier>Adept</tier><target>Cell</target>
+    <defName>MOC_Spell_Beastcraft_Familiar</defName>
+    <label>summon lantern familiar</label>
+    <description>Concordance V4 system spell for Beastcraft.</description>
+    <affinity>Beastcraft</affinity>
+    <path>Bond</path>
+    <tier>Adept</tier>
+    <target>Cell</target>
     <range>26</range>
-    <steps><li><fx>MO_Wood_Cast_Adept</fx><id>cast</id></li><li><fx>MO_Wood_HealingSap</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Point</aim><mana>24</mana><cooldown>18</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_SummonFamiliar"/></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Wood_Cast_Adept</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wood_HealingSap</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>24</mana>
+      <cooldown>18</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_SummonFamiliar" />
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
-    <defName>MOC_Spell_Magnetism_HijackMech</defName><label>hijack mechanoid</label><description>Concordance V4 system spell for Magnetism.</description>
-    <affinity>Magnetism</affinity><path>Rail</path><tier>King</tier><target>Pawn</target>
+    <defName>MOC_Spell_Magnetism_HijackMech</defName>
+    <label>hijack mechanoid</label>
+    <description>Concordance V4 system spell for Magnetism.</description>
+    <affinity>Magnetism</affinity>
+    <path>Rail</path>
+    <tier>King</tier>
+    <target>Pawn</target>
     <range>26</range>
-    <steps><li><fx>MO_Metal_Cast_King</fx><id>cast</id></li><li><fx>MO_Lightning_ChainLightning_Jump</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Thing</aim>
-      <who>Enemies</who><mana>24</mana><cooldown>18</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_HijackMech"><durationSeconds>30</durationSeconds></li></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Metal_Cast_King</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Lightning_ChainLightning_Jump</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Enemies</who>
+      <mana>24</mana>
+      <cooldown>18</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_HijackMech">
+          <durationSeconds>30</durationSeconds>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
-    <defName>MOC_Spell_Chronicle_ReadEcho</defName><label>read battle echo</label><description>Concordance V4 system spell for Chronicle.</description>
-    <affinity>Chronicle</affinity><path>Archive</path><tier>Novice</tier><target>Cell</target>
+    <defName>MOC_Spell_Chronicle_ReadEcho</defName>
+    <label>read battle echo</label>
+    <description>Concordance V4 system spell for Chronicle.</description>
+    <affinity>Chronicle</affinity>
+    <path>Archive</path>
+    <tier>Novice</tier>
+    <target>Cell</target>
     <range>26</range>
-    <steps><li><fx>MO_Time_Cast_Novice</fx><id>cast</id></li><li><fx>MO_Light_BindingLight</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Point</aim><mana>24</mana><cooldown>18</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_ReadBattleEcho"/></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Time_Cast_Novice</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Light_BindingLight</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Point</aim>
+      <mana>24</mana>
+      <cooldown>18</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ReadBattleEcho" />
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
-
   <ManaOdyssey.SpellDef>
-    <defName>MOC_Spell_Dream_SleeplessCurse</defName><label>curse of sleeplessness</label><description>Concordance V4 system spell for Dream.</description>
-    <affinity>Dream</affinity><path>Memory</path><tier>Expert</tier><target>Pawn</target>
+    <defName>MOC_Spell_Dream_SleeplessCurse</defName>
+    <label>curse of sleeplessness</label>
+    <description>Concordance V4 system spell for Dream.</description>
+    <affinity>Dream</affinity>
+    <path>Reverie</path>
+    <tier>Expert</tier>
+    <target>Pawn</target>
     <range>26</range>
-    <steps><li><fx>MO_Dark_Cast_Expert</fx><id>cast</id></li><li><fx>MO_Wood_SlumberBloom</fx><after>cast</after><at>Target</at></li></steps>
-    <cast><aim>Thing</aim>
-      <who>Enemies</who><mana>24</mana><cooldown>18</cooldown><effects><li Class="ManaOdysseyConcordance.SpellEffect_ApplyConditionalCurse"><curseKey>Sleepless</curseKey></li></effects></cast>
+    <steps>
+      <li>
+        <fx>MO_Dark_Cast_Expert</fx>
+        <id>cast</id>
+      </li>
+      <li>
+        <fx>MO_Wood_SlumberBloom</fx>
+        <after>cast</after>
+        <at>Target</at>
+      </li>
+    </steps>
+    <cast>
+      <aim>Thing</aim>
+      <who>Enemies</who>
+      <mana>24</mana>
+      <cooldown>18</cooldown>
+      <effects>
+        <li Class="ManaOdysseyConcordance.SpellEffect_ApplyConditionalCurse">
+          <curseKey>Sleepless</curseKey>
+        </li>
+      </effects>
+    </cast>
   </ManaOdyssey.SpellDef>
 </Defs>

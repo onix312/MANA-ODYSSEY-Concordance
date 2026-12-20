@@ -111,7 +111,7 @@
     <tab>MOC_Concordance_DLC</tab>
     <baseCost>800</baseCost>
     <techLevel>Medieval</techLevel>
-    <prerequisites><li>MOC_ConcordanceCharter</li><li>MO_Grimoires</li></prerequisites>
+    <prerequisites><li>MOC_ConcordanceCharter</li><li>MO_ManaBotany</li></prerequisites>
     <researchViewX>4.4</researchViewX>
     <researchViewY>0.75</researchViewY>
   </ResearchProjectDef>

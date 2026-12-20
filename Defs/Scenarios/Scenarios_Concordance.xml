@@ -8,7 +8,7 @@
     <scenario>
       <summary>3 fugitive mages starting with black-market tools.</summary>
       <playerFaction><def>PlayerFaction</def><factionDef>PlayerColony</factionDef></playerFaction>
-      <parts>
+      <surfaceLayer><def>SurfaceLayerFixed</def><tag>Surface</tag><layer>Surface</layer><settingsDef>Surface</settingsDef><hide>true</hide></surfaceLayer><parts>
         <li Class="ScenPart_ConfigPage_ConfigureStartingPawns"><def>ConfigPage_ConfigureStartingPawns</def><pawnCount>3</pawnCount><pawnChoiceCount>8</pawnChoiceCount></li>
         <li Class="ScenPart_PlayerPawnsArriveMethod"><def>PlayerPawnsArriveMethod</def><method>DropPods</method></li>
         <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>Silver</thingDef><count>600</count></li>
@@ -27,7 +27,7 @@
     <scenario>
       <summary>Lawful Academy branch with charters &amp; scrolls.</summary>
       <playerFaction><def>PlayerFaction</def><factionDef>PlayerColony</factionDef></playerFaction>
-      <parts>
+      <surfaceLayer><def>SurfaceLayerFixed</def><tag>Surface</tag><layer>Surface</layer><settingsDef>Surface</settingsDef><hide>true</hide></surfaceLayer><parts>
         <li Class="ScenPart_ConfigPage_ConfigureStartingPawns"><def>ConfigPage_ConfigureStartingPawns</def><pawnCount>4</pawnCount><pawnChoiceCount>8</pawnChoiceCount></li>
         <li Class="ScenPart_PlayerPawnsArriveMethod"><def>PlayerPawnsArriveMethod</def><method>DropPods</method></li>
         <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>Silver</thingDef><count>900</count></li>
@@ -46,7 +46,7 @@
     <scenario>
       <summary>Merciful squad focused on Restraint &amp; diplomacy.</summary>
       <playerFaction><def>PlayerFaction</def><factionDef>PlayerColony</factionDef></playerFaction>
-      <parts>
+      <surfaceLayer><def>SurfaceLayerFixed</def><tag>Surface</tag><layer>Surface</layer><settingsDef>Surface</settingsDef><hide>true</hide></surfaceLayer><parts>
         <li Class="ScenPart_ConfigPage_ConfigureStartingPawns"><def>ConfigPage_ConfigureStartingPawns</def><pawnCount>3</pawnCount><pawnChoiceCount>8</pawnChoiceCount></li>
         <li Class="ScenPart_PlayerPawnsArriveMethod"><def>PlayerPawnsArriveMethod</def><method>DropPods</method></li>
         <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>Silver</thingDef><count>700</count></li>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
   <ManaOdyssey.MagicTreeDef>
     <defName>MO_Tree_Runes</defName>
@@ -11,50 +11,920 @@
       <li>Array</li>
     </nav>
     <nodes>
-      <li><id>stunglyph</id><spell>MOC_Spell_Runes_StunGlyph</spell><pos>-320,-240</pos></li>
-      <li><id>empowerblade</id><spell>MOC_Spell_Runes_EmpowerBlade</spell><pos>0,-240</pos></li>
-      <li><id>p_drainglyph</id><passive>Small</passive><path>Trap</path><pos>-320,-610</pos><effects><li><stat>Cooldown</stat><value>-10</value></li></effects></li>
-      <li><id>drainglyph</id><spell>MOC_Spell_Runes_DrainGlyph</spell><pos>-320,-840</pos></li>
-      <li><id>sealrecall</id><spell>MOC_Spell_Runes_SealRecall</spell><pos>320,-1420</pos></li>
-      <li><id>p_detonateall</id><passive>Small</passive><path>Trap</path><pos>-320,-1190</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
-      <li><id>detonateall</id><spell>MOC_Spell_Runes_DetonateAll</spell><pos>-320,-1420</pos></li>
-      <li><id>p_forgeaura</id><passive>Notable</passive><label>smith focus</label><path>Smith</path><pos>0,-1750</pos><effects><li><stat>Duration</stat><value>18</value></li></effects></li>
-      <li><id>forgeaura</id><spell>MOC_Spell_Runes_ForgeAura</spell><pos>0,-1980</pos></li>
-      <li><id>p_runesealwall</id><passive>Notable</passive><label>array focus</label><path>Array</path><pos>320,-2310</pos><effects><li><stat>Duration</stat><value>20</value></li></effects></li>
-      <li><id>runesealwall</id><spell>MOC_Spell_Runes_RuneSealWall</spell><pos>320,-2540</pos></li>
-      <li><id>p_grandarray</id><passive>Small</passive><path>Array</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>20</value></li></effects></li>
-      <li><id>grandarray</id><spell>MOC_Spell_Runes_GrandArray</spell><pos>0,-3620</pos></li>
-      <li><id>ks_mastery</id><passive>Keystone</passive><label>runes concordance</label><path>Smith</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
-      <li><id>v2_nodefirering</id><spell>MOC_Spell_Runes_NodeFireRing</spell><pos>-560,-290</pos></li>
-      <li><id>v2_nodedoorbolt</id><spell>MOC_Spell_Runes_NodeDoorBolt</spell><pos>560,-900</pos></li>
-      <li><id>v2_nodequarantine</id><spell>MOC_Spell_Runes_NodeQuarantine</spell><pos>-560,-1060</pos></li>
-      <li><id>v2_manualcontourpulse</id><spell>MOC_Spell_Runes_ManualContourPulse</spell><pos>560,-1060</pos></li>
-      <li><id>b4_feednode</id><spell>MOC_Spell_Runes_FeedNode</spell><pos>-760,-1520</pos></li>
-      <li><id>b4_healnode</id><spell>MOC_Spell_Runes_HealNode</spell><pos>760,-2120</pos></li>
+      <li>
+        <id>stunglyph</id>
+        <spell>MOC_Spell_Runes_StunGlyph</spell>
+        <pos>-438,-470</pos>
+      </li>
+      <li>
+        <id>empowerblade</id>
+        <spell>MOC_Spell_Runes_EmpowerBlade</spell>
+        <pos>132,-470</pos>
+      </li>
+      <li>
+        <id>p_drainglyph</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <pos>-742,-872</pos>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>drainglyph</id>
+        <spell>MOC_Spell_Runes_DrainGlyph</spell>
+        <pos>-438,-900</pos>
+      </li>
+      <li>
+        <id>sealrecall</id>
+        <spell>MOC_Spell_Runes_SealRecall</spell>
+        <pos>590,-1562</pos>
+      </li>
+      <li>
+        <id>p_detonateall</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <pos>-478,-1460</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>detonateall</id>
+        <spell>MOC_Spell_Runes_DetonateAll</spell>
+        <pos>-675,-1562</pos>
+      </li>
+      <li>
+        <id>p_forgeaura</id>
+        <passive>Notable</passive>
+        <label>smith focus</label>
+        <path>Smith</path>
+        <pos>112,-1955</pos>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>18</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>forgeaura</id>
+        <spell>MOC_Spell_Runes_ForgeAura</spell>
+        <pos>85,-2122</pos>
+      </li>
+      <li>
+        <id>p_runesealwall</id>
+        <passive>Notable</passive>
+        <label>array focus</label>
+        <path>Array</path>
+        <pos>458,-2682</pos>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>20</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>runesealwall</id>
+        <spell>MOC_Spell_Runes_RuneSealWall</spell>
+        <pos>722,-2710</pos>
+      </li>
+      <li>
+        <id>p_grandarray</id>
+        <passive>Small</passive>
+        <path>Array</path>
+        <pos>438,-3412</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>20</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>grandarray</id>
+        <spell>MOC_Spell_Runes_GrandArray</spell>
+        <pos>742,-3440</pos>
+      </li>
+      <li>
+        <id>ks_mastery</id>
+        <passive>Keystone</passive>
+        <label>runes concordance</label>
+        <path>Smith</path>
+        <pos>112,-2880</pos>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>18</value>
+          </li>
+          <li>
+            <stat>Cost</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>v2_nodefirering</id>
+        <spell>MOC_Spell_Runes_NodeFireRing</spell>
+        <pos>722,-470</pos>
+      </li>
+      <li>
+        <id>v2_nodedoorbolt</id>
+        <spell>MOC_Spell_Runes_NodeDoorBolt</spell>
+        <pos>478,-1002</pos>
+      </li>
+      <li>
+        <id>v2_nodequarantine</id>
+        <spell>MOC_Spell_Runes_NodeQuarantine</spell>
+        <pos>702,-1030</pos>
+      </li>
+      <li>
+        <id>v2_manualcontourpulse</id>
+        <spell>MOC_Spell_Runes_ManualContourPulse</spell>
+        <pos>-478,-1030</pos>
+      </li>
+      <li>
+        <id>b4_feednode</id>
+        <spell>MOC_Spell_Runes_FeedNode</spell>
+        <pos>742,-1395</pos>
+      </li>
+      <li>
+        <id>b4_healnode</id>
+        <spell>MOC_Spell_Runes_HealNode</spell>
+        <pos>438,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_1</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-702,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_2</id>
+        <passive>Small</passive>
+        <path>Smith</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Smith</path>
+          </li>
+        </effects>
+        <pos>112,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_3</id>
+        <passive>Small</passive>
+        <path>Array</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Array</path>
+          </li>
+        </effects>
+        <pos>702,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_4</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-722,-247</pos>
+      </li>
+      <li>
+        <id>concordance_growth_6</id>
+        <passive>Small</passive>
+        <path>Smith</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Smith</path>
+          </li>
+        </effects>
+        <pos>-132,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_7</id>
+        <passive>Small</passive>
+        <path>Array</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Array</path>
+          </li>
+        </effects>
+        <pos>458,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_8</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-458,-275</pos>
+      </li>
+      <li>
+        <id>concordance_growth_9</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-742,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_10</id>
+        <passive>Small</passive>
+        <path>Smith</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Smith</path>
+          </li>
+        </effects>
+        <pos>-112,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_11</id>
+        <passive>Small</passive>
+        <path>Array</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Array</path>
+          </li>
+        </effects>
+        <pos>478,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_12</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-478,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_13</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-702,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_14</id>
+        <passive>Small</passive>
+        <path>Smith</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Smith</path>
+          </li>
+        </effects>
+        <pos>-152,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_15</id>
+        <passive>Small</passive>
+        <path>Array</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Array</path>
+          </li>
+        </effects>
+        <pos>438,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_16</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-478,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_17</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-722,-742</pos>
+      </li>
+      <li>
+        <id>concordance_growth_18</id>
+        <passive>Small</passive>
+        <path>Smith</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Smith</path>
+          </li>
+        </effects>
+        <pos>152,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_19</id>
+        <passive>Small</passive>
+        <path>Array</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Array</path>
+          </li>
+        </effects>
+        <pos>742,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_20</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-458,-770</pos>
+      </li>
+      <li>
+        <id>concordance_growth_21</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-722,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_22</id>
+        <passive>Small</passive>
+        <path>Smith</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Smith</path>
+          </li>
+        </effects>
+        <pos>-112,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_23</id>
+        <passive>Small</passive>
+        <path>Array</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Array</path>
+          </li>
+        </effects>
+        <pos>458,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_24</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-458,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_25</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-742,-1302</pos>
+      </li>
+      <li>
+        <id>concordance_growth_26</id>
+        <passive>Small</passive>
+        <path>Smith</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Smith</path>
+          </li>
+        </effects>
+        <pos>112,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_27</id>
+        <passive>Small</passive>
+        <path>Array</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Array</path>
+          </li>
+        </effects>
+        <pos>722,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_28</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-438,-1330</pos>
+      </li>
+      <li>
+        <id>concordance_growth_29</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-702,-1432</pos>
+      </li>
+      <li>
+        <id>concordance_growth_30</id>
+        <passive>Small</passive>
+        <path>Smith</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Smith</path>
+          </li>
+        </effects>
+        <pos>-152,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_31</id>
+        <passive>Small</passive>
+        <path>Array</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Array</path>
+          </li>
+        </effects>
+        <pos>438,-1367</pos>
+      </li>
+      <li>
+        <id>concordance_growth_32</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-742,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_33</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-438,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_34</id>
+        <passive>Small</passive>
+        <path>Smith</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Smith</path>
+          </li>
+        </effects>
+        <pos>152,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_35</id>
+        <passive>Small</passive>
+        <path>Array</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Array</path>
+          </li>
+        </effects>
+        <pos>458,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_36</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-702,-1927</pos>
+      </li>
+      <li>
+        <id>concordance_growth_37</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-478,-1955</pos>
+      </li>
+      <li>
+        <id>concordance_growth_38</id>
+        <passive>Small</passive>
+        <path>Smith</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Smith</path>
+          </li>
+        </effects>
+        <pos>-112,-1927</pos>
+      </li>
+      <li>
+        <id>concordance_growth_39</id>
+        <passive>Small</passive>
+        <path>Array</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Array</path>
+          </li>
+        </effects>
+        <pos>722,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_40</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-505,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_41</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-742,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_42</id>
+        <passive>Small</passive>
+        <path>Smith</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Smith</path>
+          </li>
+        </effects>
+        <pos>-152,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_43</id>
+        <passive>Small</passive>
+        <path>Array</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Array</path>
+          </li>
+        </effects>
+        <pos>478,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_44</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-438,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_45</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-702,-2682</pos>
+      </li>
+      <li>
+        <id>concordance_growth_46</id>
+        <passive>Small</passive>
+        <path>Smith</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Smith</path>
+          </li>
+        </effects>
+        <pos>152,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_47</id>
+        <passive>Small</passive>
+        <path>Array</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Array</path>
+          </li>
+        </effects>
+        <pos>702,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_48</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-478,-2710</pos>
+      </li>
+      <li>
+        <id>concordance_growth_49</id>
+        <passive>Small</passive>
+        <path>Trap</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Trap</path>
+          </li>
+        </effects>
+        <pos>-675,-2852</pos>
+      </li>
+      <li>
+        <id>concordance_growth_50</id>
+        <passive>Small</passive>
+        <path>Smith</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Smith</path>
+          </li>
+        </effects>
+        <pos>-112,-2852</pos>
+      </li>
+      <li>
+        <id>technique_alarmseal</id>
+        <spell>MOC_Spell_Runes_TechniqueAlarmSeal</spell>
+        <pos>-702,-1002</pos>
+      </li>
+      <li>
+        <id>technique_repairseal</id>
+        <spell>MOC_Spell_Runes_TechniqueRepairSeal</spell>
+        <pos>-85,-1562</pos>
+      </li>
+      <li>
+        <id>technique_mercyseal</id>
+        <spell>MOC_Spell_Runes_TechniqueMercySeal</spell>
+        <pos>742,-2150</pos>
+      </li>
+      <li>
+        <id>capstone_tripwirechain</id>
+        <spell>MOC_Spell_Runes_CapstoneTripwireChain</spell>
+        <pos>-505,-3412</pos>
+      </li>
+      <li>
+        <id>capstone_forgeseal</id>
+        <spell>MOC_Spell_Runes_CapstoneForgeSeal</spell>
+        <pos>-85,-3412</pos>
+      </li>
     </nodes>
     <links>
-      <li>core stunglyph</li>
-      <li>core empowerblade</li>
-      <li>stunglyph p_drainglyph</li>
-      <li>p_drainglyph drainglyph</li>
-      <li>core sealrecall</li>
-      <li>drainglyph p_detonateall</li>
+      <li>core concordance_growth_1</li>
+      <li>core concordance_growth_12</li>
+      <li>concordance_growth_1 concordance_growth_4</li>
+      <li>concordance_growth_12 concordance_growth_8</li>
+      <li>concordance_growth_4 concordance_growth_9</li>
+      <li>concordance_growth_8 stunglyph</li>
+      <li>concordance_growth_9 concordance_growth_13</li>
+      <li>stunglyph concordance_growth_13</li>
+      <li>stunglyph concordance_growth_16</li>
+      <li>concordance_growth_9 concordance_growth_16</li>
+      <li>concordance_growth_13 concordance_growth_17</li>
+      <li>concordance_growth_16 concordance_growth_20</li>
+      <li>concordance_growth_17 p_drainglyph</li>
+      <li>concordance_growth_20 drainglyph</li>
+      <li>p_drainglyph technique_alarmseal</li>
+      <li>drainglyph technique_alarmseal</li>
+      <li>drainglyph v2_manualcontourpulse</li>
+      <li>p_drainglyph v2_manualcontourpulse</li>
+      <li>technique_alarmseal concordance_growth_21</li>
+      <li>v2_manualcontourpulse concordance_growth_24</li>
+      <li>concordance_growth_21 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_28</li>
+      <li>concordance_growth_25 concordance_growth_29</li>
+      <li>concordance_growth_28 concordance_growth_29</li>
+      <li>concordance_growth_28 p_detonateall</li>
+      <li>concordance_growth_25 p_detonateall</li>
+      <li>concordance_growth_29 detonateall</li>
       <li>p_detonateall detonateall</li>
-      <li>empowerblade p_forgeaura</li>
+      <li>detonateall concordance_growth_32</li>
+      <li>detonateall concordance_growth_33</li>
+      <li>concordance_growth_32 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_37</li>
+      <li>concordance_growth_32 concordance_growth_37</li>
+      <li>concordance_growth_37 concordance_growth_40</li>
+      <li>concordance_growth_36 concordance_growth_40</li>
+      <li>concordance_growth_40 concordance_growth_41</li>
+      <li>concordance_growth_40 concordance_growth_44</li>
+      <li>concordance_growth_41 concordance_growth_45</li>
+      <li>concordance_growth_44 concordance_growth_45</li>
+      <li>concordance_growth_44 concordance_growth_48</li>
+      <li>concordance_growth_41 concordance_growth_48</li>
+      <li>concordance_growth_45 concordance_growth_49</li>
+      <li>concordance_growth_48 concordance_growth_49</li>
+      <li>concordance_growth_49 capstone_tripwirechain</li>
+      <li>core concordance_growth_10</li>
+      <li>core concordance_growth_2</li>
+      <li>concordance_growth_10 concordance_growth_6</li>
+      <li>concordance_growth_2 empowerblade</li>
+      <li>concordance_growth_6 concordance_growth_14</li>
+      <li>empowerblade concordance_growth_18</li>
+      <li>concordance_growth_14 concordance_growth_22</li>
+      <li>concordance_growth_18 concordance_growth_22</li>
+      <li>concordance_growth_18 concordance_growth_26</li>
+      <li>concordance_growth_14 concordance_growth_26</li>
+      <li>concordance_growth_22 technique_repairseal</li>
+      <li>concordance_growth_26 technique_repairseal</li>
+      <li>technique_repairseal concordance_growth_30</li>
+      <li>technique_repairseal concordance_growth_34</li>
+      <li>concordance_growth_30 concordance_growth_38</li>
+      <li>concordance_growth_34 concordance_growth_38</li>
+      <li>concordance_growth_34 p_forgeaura</li>
+      <li>concordance_growth_30 p_forgeaura</li>
       <li>p_forgeaura forgeaura</li>
-      <li>sealrecall p_runesealwall</li>
-      <li>p_runesealwall runesealwall</li>
-      <li>runesealwall p_grandarray</li>
-      <li>p_grandarray grandarray</li>
-      <li>detonateall ks_mastery</li>
-      <li>forgeaura ks_mastery</li>
-      <li>ks_mastery grandarray</li>
-      <li>core v2_nodefirering</li>
-      <li>core v2_nodedoorbolt</li>
-      <li>v2_nodefirering v2_nodequarantine</li>
-      <li>v2_nodedoorbolt v2_manualcontourpulse</li>
-      <li>core b4_feednode</li>
-      <li>core b4_healnode</li>
+      <li>concordance_growth_38 forgeaura</li>
+      <li>forgeaura concordance_growth_42</li>
+      <li>forgeaura concordance_growth_46</li>
+      <li>concordance_growth_42 concordance_growth_50</li>
+      <li>concordance_growth_46 concordance_growth_50</li>
+      <li>concordance_growth_46 ks_mastery</li>
+      <li>concordance_growth_42 ks_mastery</li>
+      <li>concordance_growth_50 capstone_forgeseal</li>
+      <li>ks_mastery capstone_forgeseal</li>
+      <li>core concordance_growth_11</li>
+      <li>core concordance_growth_3</li>
+      <li>concordance_growth_11 concordance_growth_7</li>
+      <li>concordance_growth_3 v2_nodefirering</li>
+      <li>concordance_growth_7 concordance_growth_15</li>
+      <li>v2_nodefirering concordance_growth_19</li>
+      <li>concordance_growth_15 v2_nodedoorbolt</li>
+      <li>concordance_growth_19 v2_nodedoorbolt</li>
+      <li>concordance_growth_19 v2_nodequarantine</li>
+      <li>concordance_growth_15 v2_nodequarantine</li>
+      <li>v2_nodedoorbolt concordance_growth_23</li>
+      <li>v2_nodequarantine concordance_growth_27</li>
+      <li>concordance_growth_23 concordance_growth_31</li>
+      <li>concordance_growth_27 b4_feednode</li>
+      <li>concordance_growth_31 sealrecall</li>
+      <li>b4_feednode sealrecall</li>
+      <li>sealrecall concordance_growth_35</li>
+      <li>sealrecall concordance_growth_39</li>
+      <li>concordance_growth_35 b4_healnode</li>
+      <li>concordance_growth_39 technique_mercyseal</li>
+      <li>b4_healnode concordance_growth_43</li>
+      <li>technique_mercyseal concordance_growth_43</li>
+      <li>technique_mercyseal concordance_growth_47</li>
+      <li>b4_healnode concordance_growth_47</li>
+      <li>concordance_growth_43 p_runesealwall</li>
+      <li>concordance_growth_47 runesealwall</li>
+      <li>p_runesealwall p_grandarray</li>
+      <li>runesealwall grandarray</li>
     </links>
   </ManaOdyssey.MagicTreeDef>
 </Defs>

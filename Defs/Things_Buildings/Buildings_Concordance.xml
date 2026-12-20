@@ -267,7 +267,7 @@
     <size>(1,1)</size>
     <designationCategory>Security</designationCategory>
     <passability>Impassable</passability>
-    <fillPercent>0.6</fillPercent>
+    <fillPercent>1</fillPercent>
     <tickerType>Normal</tickerType>
     <researchPrerequisites>
       <li>MOC_StasisFields</li>
@@ -355,7 +355,7 @@
       <Cloth>40</Cloth>
       <MO_ManaCrystal>3</MO_ManaCrystal>
     </costList>
-    <statBases>
+    <statBases><Mass>30</Mass>
       <MaxHitPoints>150</MaxHitPoints>
       <WorkToBuild>2200</WorkToBuild>
       <Beauty>22</Beauty>
@@ -392,7 +392,7 @@
       <Gold>20</Gold>
       <MO_ManaCrystal>6</MO_ManaCrystal>
     </costList>
-    <statBases>
+    <statBases><Mass>30</Mass>
       <MaxHitPoints>200</MaxHitPoints>
       <WorkToBuild>4200</WorkToBuild>
       <Beauty>26</Beauty>
@@ -482,7 +482,7 @@
     </statBases>
     <designationCategory>Security</designationCategory>
     <passability>Impassable</passability>
-    <fillPercent>0.55</fillPercent>
+    <fillPercent>1</fillPercent>
     <hasInteractionCell>true</hasInteractionCell>
     <interactionCellOffset>(0,0,1)</interactionCellOffset>
     <researchPrerequisites>
@@ -499,7 +499,7 @@
   <!-- ==================== SUMMONED RUNE GLYPHS & MIRAGE DECOY ==================== -->
 
   <ThingDef Name="MOC_RuneBase" Abstract="True">
-    <thingClass>ThingWithComps</thingClass>
+    <thingClass>Building</thingClass>
     <category>Building</category>
     <altitudeLayer>FloorEmplacement</altitudeLayer>
     <passability>Standable</passability>

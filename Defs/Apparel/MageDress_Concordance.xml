@@ -11,7 +11,7 @@
     <equippedStatOffsets><NegotiationAbility>0.18</NegotiationAbility><MO_ManaReserve>40</MO_ManaReserve></equippedStatOffsets>
     <thingCategories><li>Apparel</li></thingCategories>
     <apparel><bodyPartGroups><li>Torso</li><li>Shoulders</li></bodyPartGroups><layers><li>Shell</li></layers></apparel>
-  </ThingDef>
+  <smeltable>false</smeltable></ThingDef>
 
   <ThingDef ParentName="ApparelBase">
     <defName>MOC_Dress_OpticCloak</defName>
@@ -22,7 +22,7 @@
     <equippedStatOffsets><MoveSpeed>0.30</MoveSpeed><ShootingAccuracyPawn>2.0</ShootingAccuracyPawn><MO_ManaRegen>0.18</MO_ManaRegen></equippedStatOffsets>
     <thingCategories><li>Apparel</li></thingCategories>
     <apparel><bodyPartGroups><li>Torso</li><li>Shoulders</li></bodyPartGroups><layers><li>Shell</li></layers></apparel>
-  </ThingDef>
+  <smeltable>false</smeltable></ThingDef>
 
   <ThingDef ParentName="ApparelBase" MayRequire="Ludeon.RimWorld.Odyssey">
     <defName>MOC_Dress_AstralSuit</defName>
@@ -33,6 +33,6 @@
     <equippedStatOffsets><MO_ManaReserve>65</MO_ManaReserve><VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.35</VacuumResistance></equippedStatOffsets>
     <thingCategories><li>Apparel</li></thingCategories>
     <apparel><bodyPartGroups><li>Torso</li><li>Shoulders</li><li>Legs</li></bodyPartGroups><layers><li>Shell</li></layers></apparel>
-  </ThingDef>
+  <smeltable>false</smeltable></ThingDef>
 
 </Defs>

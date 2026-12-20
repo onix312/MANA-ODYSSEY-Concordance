@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
   <ManaOdyssey.MagicTreeDef>
     <defName>MO_Tree_Restraint</defName>
@@ -11,66 +11,841 @@
       <li>Amnesty</li>
     </nav>
     <nodes>
-      <li><id>tranquildart</id><spell>MOC_Spell_Restraint_TranquilDart</spell><pos>-320,-240</pos></li>
-      <li><id>shacklesnare</id><spell>MOC_Spell_Restraint_ShackleSnare</spell><pos>0,-240</pos></li>
-      <li><id>p_droparms</id><passive>Small</passive><path>Wardens</path><pos>0,-610</pos><effects><li><stat>Range</stat><value>10</value></li></effects></li>
-      <li><id>droparms</id><spell>MOC_Spell_Restraint_DropArms</spell><pos>0,-840</pos></li>
-      <li><id>p_slumbermist</id><passive>Small</passive><path>Subdue</path><pos>-320,-610</pos><effects><li><stat>Area</stat><value>12</value></li></effects></li>
-      <li><id>slumbermist</id><spell>MOC_Spell_Restraint_SlumberMist</spell><pos>-320,-840</pos></li>
-      <li><id>calmmind</id><spell>MOC_Spell_Restraint_CalmMind</spell><pos>320,-1420</pos></li>
-      <li><id>p_pacifyglyph</id><passive>Small</passive><path>Wardens</path><pos>0,-1190</pos><effects><li><stat>Cooldown</stat><value>-10</value></li></effects></li>
-      <li><id>pacifyglyph</id><spell>MOC_Spell_Restraint_PacifyGlyph</spell><pos>0,-1420</pos></li>
-      <li><id>p_captiverecall</id><passive>Notable</passive><label>amnesty focus</label><path>Amnesty</path><pos>320,-1750</pos><effects><li><stat>Range</stat><value>12</value></li></effects></li>
-      <li><id>captiverecall</id><spell>MOC_Spell_Restraint_CaptiveRecall</spell><pos>320,-1980</pos></li>
-      <li><id>p_netofmercy</id><passive>Notable</passive><label>subdue focus</label><path>Subdue</path><pos>-320,-2310</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
-      <li><id>netofmercy</id><spell>MOC_Spell_Restraint_NetOfMercy</spell><pos>-320,-2540</pos></li>
-      <li><id>p_trucedome</id><passive>Small</passive><path>Amnesty</path><pos>320,-2870</pos><effects><li><stat>Duration</stat><value>20</value></li></effects></li>
-      <li><id>trucedome</id><spell>MOC_Spell_Restraint_TruceDome</spell><pos>320,-3100</pos></li>
-      <li><id>p_sovereignamnesty</id><passive>Small</passive><path>Amnesty</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>20</value></li></effects></li>
-      <li><id>sovereignamnesty</id><spell>MOC_Spell_Restraint_SovereignAmnesty</spell><pos>0,-3620</pos></li>
-      <li><id>ks_mastery</id><passive>Keystone</passive><label>restraint concordance</label><path>Wardens</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
-      <li><id>v2_readresolve</id><spell>MOC_Spell_Restraint_ReadResolve</spell><pos>-560,-290</pos></li>
-      <li><id>v2_weaponjam</id><spell>MOC_Spell_Restraint_WeaponJam</spell><pos>560,-290</pos></li>
-      <li><id>v2_tetheranchor</id><spell>MOC_Spell_Restraint_TetherAnchor</spell><pos>-560,-1060</pos></li>
-      <li><id>v2_offersurrender</id><spell>MOC_Spell_Restraint_OfferSurrender</spell><pos>560,-1060</pos></li>
-      <li><id>v2_convoyshield</id><spell>MOC_Spell_Restraint_ConvoyShield</spell><pos>-560,-1220</pos></li>
-      <li><id>v2_fieldtriage</id><spell>MOC_Spell_Restraint_FieldTriage</spell><pos>560,-1220</pos></li>
-      <li><id>v2_jointcapture</id><spell>MOC_Spell_Restraint_JointCapture</spell><pos>-560,-1960</pos></li>
-      <li><id>v2_safeexit</id><spell>MOC_Spell_Restraint_SafeExit</spell><pos>560,-1960</pos></li>
-      <li><id>b4_paroleecho</id><spell>MOC_Spell_Restraint_ParoleEcho</spell><pos>-760,-960</pos></li>
-      <li><id>b4_safecorridor</id><spell>MOC_Spell_Restraint_SafeCorridor</spell><pos>760,-2120</pos></li>
+      <li>
+        <id>tranquildart</id>
+        <spell>MOC_Spell_Restraint_TranquilDart</spell>
+        <pos>-438,-340</pos>
+      </li>
+      <li>
+        <id>shacklesnare</id>
+        <spell>MOC_Spell_Restraint_ShackleSnare</spell>
+        <pos>132,-275</pos>
+      </li>
+      <li>
+        <id>p_droparms</id>
+        <passive>Small</passive>
+        <path>Wardens</path>
+        <pos>-132,-807</pos>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>droparms</id>
+        <spell>MOC_Spell_Restraint_DropArms</spell>
+        <pos>132,-835</pos>
+      </li>
+      <li>
+        <id>p_slumbermist</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <pos>-702,-872</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>12</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>slumbermist</id>
+        <spell>MOC_Spell_Restraint_SlumberMist</spell>
+        <pos>-478,-900</pos>
+      </li>
+      <li>
+        <id>calmmind</id>
+        <spell>MOC_Spell_Restraint_CalmMind</spell>
+        <pos>702,-1395</pos>
+      </li>
+      <li>
+        <id>p_pacifyglyph</id>
+        <passive>Small</passive>
+        <path>Wardens</path>
+        <pos>-132,-1367</pos>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>pacifyglyph</id>
+        <spell>MOC_Spell_Restraint_PacifyGlyph</spell>
+        <pos>132,-1395</pos>
+      </li>
+      <li>
+        <id>p_captiverecall</id>
+        <passive>Notable</passive>
+        <label>amnesty focus</label>
+        <path>Amnesty</path>
+        <pos>478,-1927</pos>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>12</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>captiverecall</id>
+        <spell>MOC_Spell_Restraint_CaptiveRecall</spell>
+        <pos>458,-2122</pos>
+      </li>
+      <li>
+        <id>p_netofmercy</id>
+        <passive>Notable</passive>
+        <label>subdue focus</label>
+        <path>Subdue</path>
+        <pos>-742,-2292</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>netofmercy</id>
+        <spell>MOC_Spell_Restraint_NetOfMercy</spell>
+        <pos>-438,-2320</pos>
+      </li>
+      <li>
+        <id>p_trucedome</id>
+        <passive>Small</passive>
+        <path>Amnesty</path>
+        <pos>438,-2852</pos>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>20</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>trucedome</id>
+        <spell>MOC_Spell_Restraint_TruceDome</spell>
+        <pos>742,-2880</pos>
+      </li>
+      <li>
+        <id>p_sovereignamnesty</id>
+        <passive>Small</passive>
+        <path>Amnesty</path>
+        <pos>478,-3412</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>20</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>sovereignamnesty</id>
+        <spell>MOC_Spell_Restraint_SovereignAmnesty</spell>
+        <pos>702,-3440</pos>
+      </li>
+      <li>
+        <id>ks_mastery</id>
+        <passive>Keystone</passive>
+        <label>restraint concordance</label>
+        <path>Wardens</path>
+        <pos>85,-2852</pos>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>18</value>
+          </li>
+          <li>
+            <stat>Cost</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>v2_readresolve</id>
+        <spell>MOC_Spell_Restraint_ReadResolve</spell>
+        <pos>-590,-442</pos>
+      </li>
+      <li>
+        <id>v2_weaponjam</id>
+        <spell>MOC_Spell_Restraint_WeaponJam</spell>
+        <pos>-85,-442</pos>
+      </li>
+      <li>
+        <id>v2_tetheranchor</id>
+        <spell>MOC_Spell_Restraint_TetherAnchor</spell>
+        <pos>85,-1002</pos>
+      </li>
+      <li>
+        <id>v2_offersurrender</id>
+        <spell>MOC_Spell_Restraint_OfferSurrender</spell>
+        <pos>722,-1030</pos>
+      </li>
+      <li>
+        <id>v2_convoyshield</id>
+        <spell>MOC_Spell_Restraint_ConvoyShield</spell>
+        <pos>702,-835</pos>
+      </li>
+      <li>
+        <id>v2_fieldtriage</id>
+        <spell>MOC_Spell_Restraint_FieldTriage</spell>
+        <pos>458,-1002</pos>
+      </li>
+      <li>
+        <id>v2_jointcapture</id>
+        <spell>MOC_Spell_Restraint_JointCapture</spell>
+        <pos>152,-1590</pos>
+      </li>
+      <li>
+        <id>v2_safeexit</id>
+        <spell>MOC_Spell_Restraint_SafeExit</spell>
+        <pos>675,-1562</pos>
+      </li>
+      <li>
+        <id>b4_paroleecho</id>
+        <spell>MOC_Spell_Restraint_ParoleEcho</spell>
+        <pos>478,-807</pos>
+      </li>
+      <li>
+        <id>b4_safecorridor</id>
+        <spell>MOC_Spell_Restraint_SafeCorridor</spell>
+        <pos>702,-1955</pos>
+      </li>
+      <li>
+        <id>concordance_growth_1</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-702,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_2</id>
+        <passive>Small</passive>
+        <path>Wardens</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Wardens</path>
+          </li>
+        </effects>
+        <pos>112,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_3</id>
+        <passive>Small</passive>
+        <path>Amnesty</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Amnesty</path>
+          </li>
+        </effects>
+        <pos>702,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_4</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-722,-182</pos>
+      </li>
+      <li>
+        <id>concordance_growth_6</id>
+        <passive>Small</passive>
+        <path>Wardens</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Wardens</path>
+          </li>
+        </effects>
+        <pos>-132,-247</pos>
+      </li>
+      <li>
+        <id>concordance_growth_7</id>
+        <passive>Small</passive>
+        <path>Amnesty</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Amnesty</path>
+          </li>
+        </effects>
+        <pos>675,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_8</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-458,-210</pos>
+      </li>
+      <li>
+        <id>concordance_growth_9</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-742,-312</pos>
+      </li>
+      <li>
+        <id>concordance_growth_10</id>
+        <passive>Small</passive>
+        <path>Wardens</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Wardens</path>
+          </li>
+        </effects>
+        <pos>-112,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_11</id>
+        <passive>Small</passive>
+        <path>Amnesty</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Amnesty</path>
+          </li>
+        </effects>
+        <pos>478,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_12</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-478,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_13</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-722,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_14</id>
+        <passive>Small</passive>
+        <path>Wardens</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Wardens</path>
+          </li>
+        </effects>
+        <pos>-112,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_15</id>
+        <passive>Small</passive>
+        <path>Amnesty</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Amnesty</path>
+          </li>
+        </effects>
+        <pos>438,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_16</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-458,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_17</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-742,-742</pos>
+      </li>
+      <li>
+        <id>concordance_growth_18</id>
+        <passive>Small</passive>
+        <path>Wardens</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Wardens</path>
+          </li>
+        </effects>
+        <pos>112,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_19</id>
+        <passive>Small</passive>
+        <path>Amnesty</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Amnesty</path>
+          </li>
+        </effects>
+        <pos>742,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_20</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-438,-770</pos>
+      </li>
+      <li>
+        <id>concordance_growth_21</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-742,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_22</id>
+        <passive>Small</passive>
+        <path>Wardens</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Wardens</path>
+          </li>
+        </effects>
+        <pos>-112,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_23</id>
+        <passive>Small</passive>
+        <path>Amnesty</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Amnesty</path>
+          </li>
+        </effects>
+        <pos>438,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_24</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-438,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_25</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-702,-1367</pos>
+      </li>
+      <li>
+        <id>concordance_growth_26</id>
+        <passive>Small</passive>
+        <path>Wardens</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Wardens</path>
+          </li>
+        </effects>
+        <pos>112,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_27</id>
+        <passive>Small</passive>
+        <path>Amnesty</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Amnesty</path>
+          </li>
+        </effects>
+        <pos>742,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_28</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-478,-1395</pos>
+      </li>
+      <li>
+        <id>concordance_growth_29</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-675,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_30</id>
+        <passive>Small</passive>
+        <path>Wardens</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Wardens</path>
+          </li>
+        </effects>
+        <pos>-112,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_31</id>
+        <passive>Small</passive>
+        <path>Amnesty</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Amnesty</path>
+          </li>
+        </effects>
+        <pos>478,-1367</pos>
+      </li>
+      <li>
+        <id>concordance_growth_32</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-742,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_33</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-438,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_34</id>
+        <passive>Small</passive>
+        <path>Wardens</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Wardens</path>
+          </li>
+        </effects>
+        <pos>112,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_35</id>
+        <passive>Small</passive>
+        <path>Amnesty</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Amnesty</path>
+          </li>
+        </effects>
+        <pos>438,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_36</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-702,-1927</pos>
+      </li>
+      <li>
+        <id>concordance_growth_37</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-478,-1955</pos>
+      </li>
+      <li>
+        <id>concordance_growth_38</id>
+        <passive>Small</passive>
+        <path>Wardens</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Wardens</path>
+          </li>
+        </effects>
+        <pos>-85,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_39</id>
+        <passive>Small</passive>
+        <path>Amnesty</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Amnesty</path>
+          </li>
+        </effects>
+        <pos>742,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_40</id>
+        <passive>Small</passive>
+        <path>Subdue</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Subdue</path>
+          </li>
+        </effects>
+        <pos>-505,-2122</pos>
+      </li>
+      <li>
+        <id>technique_isolated</id>
+        <spell>MOC_Spell_Restraint_TechniqueIsolated</spell>
+        <pos>-505,-1002</pos>
+      </li>
+      <li>
+        <id>technique_crossfire</id>
+        <spell>MOC_Spell_Restraint_TechniqueCrossfire</spell>
+        <pos>-152,-1562</pos>
+      </li>
+      <li>
+        <id>technique_custody</id>
+        <spell>MOC_Spell_Restraint_TechniqueCustody</spell>
+        <pos>722,-2150</pos>
+      </li>
+      <li>
+        <id>capstone_quietcordon</id>
+        <spell>MOC_Spell_Restraint_CapstoneQuietCordon</spell>
+        <pos>-590,-3412</pos>
+      </li>
+      <li>
+        <id>capstone_custodyrelay</id>
+        <spell>MOC_Spell_Restraint_CapstoneCustodyRelay</spell>
+        <pos>0,-3412</pos>
+      </li>
     </nodes>
     <links>
-      <li>core tranquildart</li>
-      <li>core shacklesnare</li>
-      <li>shacklesnare p_droparms</li>
-      <li>p_droparms droparms</li>
-      <li>tranquildart p_slumbermist</li>
-      <li>p_slumbermist slumbermist</li>
-      <li>core calmmind</li>
-      <li>droparms p_pacifyglyph</li>
-      <li>p_pacifyglyph pacifyglyph</li>
-      <li>calmmind p_captiverecall</li>
+      <li>core concordance_growth_1</li>
+      <li>core concordance_growth_12</li>
+      <li>concordance_growth_1 concordance_growth_4</li>
+      <li>concordance_growth_12 concordance_growth_8</li>
+      <li>concordance_growth_4 concordance_growth_9</li>
+      <li>concordance_growth_8 tranquildart</li>
+      <li>concordance_growth_9 v2_readresolve</li>
+      <li>tranquildart v2_readresolve</li>
+      <li>v2_readresolve concordance_growth_13</li>
+      <li>v2_readresolve concordance_growth_16</li>
+      <li>concordance_growth_13 concordance_growth_17</li>
+      <li>concordance_growth_16 concordance_growth_20</li>
+      <li>concordance_growth_17 p_slumbermist</li>
+      <li>concordance_growth_20 p_slumbermist</li>
+      <li>concordance_growth_20 slumbermist</li>
+      <li>concordance_growth_17 slumbermist</li>
+      <li>slumbermist technique_isolated</li>
+      <li>p_slumbermist technique_isolated</li>
+      <li>technique_isolated concordance_growth_21</li>
+      <li>technique_isolated concordance_growth_24</li>
+      <li>concordance_growth_21 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_28</li>
+      <li>concordance_growth_21 concordance_growth_28</li>
+      <li>concordance_growth_25 concordance_growth_29</li>
+      <li>concordance_growth_28 concordance_growth_29</li>
+      <li>concordance_growth_29 concordance_growth_32</li>
+      <li>concordance_growth_29 concordance_growth_33</li>
+      <li>concordance_growth_32 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_37</li>
+      <li>concordance_growth_32 concordance_growth_37</li>
+      <li>concordance_growth_37 concordance_growth_40</li>
+      <li>concordance_growth_36 concordance_growth_40</li>
+      <li>concordance_growth_40 p_netofmercy</li>
+      <li>concordance_growth_40 netofmercy</li>
+      <li>p_netofmercy capstone_quietcordon</li>
+      <li>netofmercy capstone_quietcordon</li>
+      <li>core concordance_growth_10</li>
+      <li>core concordance_growth_2</li>
+      <li>concordance_growth_10 concordance_growth_6</li>
+      <li>concordance_growth_2 shacklesnare</li>
+      <li>concordance_growth_6 v2_weaponjam</li>
+      <li>shacklesnare v2_weaponjam</li>
+      <li>v2_weaponjam concordance_growth_14</li>
+      <li>v2_weaponjam concordance_growth_18</li>
+      <li>concordance_growth_14 p_droparms</li>
+      <li>concordance_growth_18 droparms</li>
+      <li>droparms v2_tetheranchor</li>
+      <li>p_droparms v2_tetheranchor</li>
+      <li>v2_tetheranchor concordance_growth_22</li>
+      <li>v2_tetheranchor concordance_growth_26</li>
+      <li>concordance_growth_22 p_pacifyglyph</li>
+      <li>concordance_growth_26 pacifyglyph</li>
+      <li>p_pacifyglyph technique_crossfire</li>
+      <li>pacifyglyph v2_jointcapture</li>
+      <li>technique_crossfire concordance_growth_30</li>
+      <li>v2_jointcapture concordance_growth_30</li>
+      <li>v2_jointcapture concordance_growth_34</li>
+      <li>technique_crossfire concordance_growth_34</li>
+      <li>concordance_growth_30 concordance_growth_38</li>
+      <li>concordance_growth_34 concordance_growth_38</li>
+      <li>concordance_growth_38 ks_mastery</li>
+      <li>ks_mastery capstone_custodyrelay</li>
+      <li>core concordance_growth_11</li>
+      <li>core concordance_growth_3</li>
+      <li>concordance_growth_3 concordance_growth_7</li>
+      <li>concordance_growth_11 concordance_growth_7</li>
+      <li>concordance_growth_7 concordance_growth_15</li>
+      <li>concordance_growth_7 concordance_growth_19</li>
+      <li>concordance_growth_15 b4_paroleecho</li>
+      <li>concordance_growth_19 b4_paroleecho</li>
+      <li>concordance_growth_19 v2_convoyshield</li>
+      <li>concordance_growth_15 v2_convoyshield</li>
+      <li>b4_paroleecho v2_fieldtriage</li>
+      <li>v2_convoyshield v2_offersurrender</li>
+      <li>v2_fieldtriage concordance_growth_23</li>
+      <li>v2_offersurrender concordance_growth_27</li>
+      <li>concordance_growth_23 concordance_growth_31</li>
+      <li>concordance_growth_27 concordance_growth_31</li>
+      <li>concordance_growth_27 calmmind</li>
+      <li>concordance_growth_23 calmmind</li>
+      <li>calmmind v2_safeexit</li>
+      <li>concordance_growth_31 v2_safeexit</li>
+      <li>v2_safeexit concordance_growth_35</li>
+      <li>v2_safeexit concordance_growth_39</li>
+      <li>concordance_growth_35 p_captiverecall</li>
+      <li>concordance_growth_39 p_captiverecall</li>
+      <li>concordance_growth_39 b4_safecorridor</li>
+      <li>concordance_growth_35 b4_safecorridor</li>
       <li>p_captiverecall captiverecall</li>
-      <li>slumbermist p_netofmercy</li>
-      <li>p_netofmercy netofmercy</li>
+      <li>b4_safecorridor technique_custody</li>
       <li>captiverecall p_trucedome</li>
-      <li>p_trucedome trucedome</li>
+      <li>technique_custody trucedome</li>
+      <li>p_trucedome p_sovereignamnesty</li>
       <li>trucedome p_sovereignamnesty</li>
-      <li>p_sovereignamnesty sovereignamnesty</li>
-      <li>netofmercy ks_mastery</li>
-      <li>pacifyglyph ks_mastery</li>
-      <li>ks_mastery sovereignamnesty</li>
-      <li>core v2_readresolve</li>
-      <li>core v2_weaponjam</li>
-      <li>v2_readresolve v2_tetheranchor</li>
-      <li>v2_weaponjam v2_offersurrender</li>
-      <li>v2_tetheranchor v2_convoyshield</li>
-      <li>v2_offersurrender v2_fieldtriage</li>
-      <li>v2_convoyshield v2_jointcapture</li>
-      <li>v2_fieldtriage v2_safeexit</li>
-      <li>core b4_paroleecho</li>
-      <li>core b4_safecorridor</li>
+      <li>trucedome sovereignamnesty</li>
+      <li>p_trucedome sovereignamnesty</li>
     </links>
   </ManaOdyssey.MagicTreeDef>
 </Defs>

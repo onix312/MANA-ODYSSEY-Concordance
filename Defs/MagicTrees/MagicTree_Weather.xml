@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
   <ManaOdyssey.MagicTreeDef>
     <defName>MO_Tree_Weather</defName>
@@ -11,38 +11,848 @@
       <li>Stormfront</li>
     </nav>
     <nodes>
-      <li><id>rainsquall</id><spell>MOC_Spell_Weather_RainSquall</spell><pos>0,-240</pos></li>
-      <li><id>tailwind</id><spell>MOC_Spell_Weather_Tailwind</spell><pos>-320,-240</pos></li>
-      <li><id>p_clearskies</id><passive>Small</passive><path>Gale</path><pos>-320,-610</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
-      <li><id>clearskies</id><spell>MOC_Spell_Weather_ClearSkies</spell><pos>-320,-840</pos></li>
-      <li><id>p_fertilerain</id><passive>Small</passive><path>Harvest</path><pos>0,-610</pos><effects><li><stat>Area</stat><value>12</value></li></effects></li>
-      <li><id>fertilerain</id><spell>MOC_Spell_Weather_FertileRain</spell><pos>0,-840</pos></li>
-      <li><id>galestun</id><spell>MOC_Spell_Weather_GaleStun</spell><pos>320,-1420</pos></li>
-      <li><id>p_hurricanewall</id><passive>Notable</passive><label>gale focus</label><path>Gale</path><pos>-320,-1750</pos><effects><li><stat>Knockback</stat><value>18</value></li></effects></li>
-      <li><id>hurricanewall</id><spell>MOC_Spell_Weather_HurricaneWall</spell><pos>-320,-1980</pos></li>
-      <li><id>p_lightningchain</id><passive>Notable</passive><label>stormfront focus</label><path>Stormfront</path><pos>320,-2310</pos><effects><li><stat>Count</stat><value>1</value></li></effects></li>
-      <li><id>lightningchain</id><spell>MOC_Spell_Weather_LightningChain</spell><pos>320,-2540</pos></li>
-      <li><id>p_sovereigntempest</id><passive>Small</passive><path>Stormfront</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>22</value></li></effects></li>
-      <li><id>sovereigntempest</id><spell>MOC_Spell_Weather_SovereignTempest</spell><pos>0,-3620</pos></li>
-      <li><id>ks_mastery</id><passive>Keystone</passive><label>weather concordance</label><path>Harvest</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+      <li>
+        <id>rainsquall</id>
+        <spell>MOC_Spell_Weather_RainSquall</spell>
+        <pos>132,-470</pos>
+      </li>
+      <li>
+        <id>tailwind</id>
+        <spell>MOC_Spell_Weather_Tailwind</spell>
+        <pos>-675,-442</pos>
+      </li>
+      <li>
+        <id>p_clearskies</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <pos>-742,-872</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>clearskies</id>
+        <spell>MOC_Spell_Weather_ClearSkies</spell>
+        <pos>-438,-900</pos>
+      </li>
+      <li>
+        <id>p_fertilerain</id>
+        <passive>Small</passive>
+        <path>Harvest</path>
+        <pos>-112,-1002</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>12</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>fertilerain</id>
+        <spell>MOC_Spell_Weather_FertileRain</spell>
+        <pos>112,-1030</pos>
+      </li>
+      <li>
+        <id>galestun</id>
+        <spell>MOC_Spell_Weather_GaleStun</spell>
+        <pos>702,-1590</pos>
+      </li>
+      <li>
+        <id>p_hurricanewall</id>
+        <passive>Notable</passive>
+        <label>gale focus</label>
+        <path>Gale</path>
+        <pos>-478,-2020</pos>
+        <effects>
+          <li>
+            <stat>Knockback</stat>
+            <value>18</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>hurricanewall</id>
+        <spell>MOC_Spell_Weather_HurricaneWall</spell>
+        <pos>-505,-2122</pos>
+      </li>
+      <li>
+        <id>p_lightningchain</id>
+        <passive>Notable</passive>
+        <label>stormfront focus</label>
+        <path>Stormfront</path>
+        <pos>458,-2682</pos>
+        <effects>
+          <li>
+            <stat>Count</stat>
+            <value>1</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>lightningchain</id>
+        <spell>MOC_Spell_Weather_LightningChain</spell>
+        <pos>722,-2710</pos>
+      </li>
+      <li>
+        <id>p_sovereigntempest</id>
+        <passive>Small</passive>
+        <path>Stormfront</path>
+        <pos>438,-3412</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>22</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>sovereigntempest</id>
+        <spell>MOC_Spell_Weather_SovereignTempest</spell>
+        <pos>742,-3440</pos>
+      </li>
+      <li>
+        <id>ks_mastery</id>
+        <passive>Keystone</passive>
+        <label>weather concordance</label>
+        <path>Harvest</path>
+        <pos>112,-2880</pos>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>18</value>
+          </li>
+          <li>
+            <stat>Cost</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>concordance_growth_2</id>
+        <passive>Small</passive>
+        <path>Harvest</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Harvest</path>
+          </li>
+        </effects>
+        <pos>112,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_4</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-478,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_6</id>
+        <passive>Small</passive>
+        <path>Harvest</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Harvest</path>
+          </li>
+        </effects>
+        <pos>-132,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_7</id>
+        <passive>Small</passive>
+        <path>Stormfront</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Stormfront</path>
+          </li>
+        </effects>
+        <pos>702,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_8</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-722,-247</pos>
+      </li>
+      <li>
+        <id>concordance_growth_9</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-458,-275</pos>
+      </li>
+      <li>
+        <id>concordance_growth_10</id>
+        <passive>Small</passive>
+        <path>Harvest</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Harvest</path>
+          </li>
+        </effects>
+        <pos>-112,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_11</id>
+        <passive>Small</passive>
+        <path>Stormfront</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Stormfront</path>
+          </li>
+        </effects>
+        <pos>478,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_12</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-702,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_13</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-702,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_14</id>
+        <passive>Small</passive>
+        <path>Harvest</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Harvest</path>
+          </li>
+        </effects>
+        <pos>-152,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_15</id>
+        <passive>Small</passive>
+        <path>Stormfront</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Stormfront</path>
+          </li>
+        </effects>
+        <pos>458,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_16</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-478,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_17</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-722,-742</pos>
+      </li>
+      <li>
+        <id>concordance_growth_18</id>
+        <passive>Small</passive>
+        <path>Harvest</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Harvest</path>
+          </li>
+        </effects>
+        <pos>152,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_19</id>
+        <passive>Small</passive>
+        <path>Stormfront</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Stormfront</path>
+          </li>
+        </effects>
+        <pos>722,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_20</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-458,-770</pos>
+      </li>
+      <li>
+        <id>concordance_growth_21</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-722,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_22</id>
+        <passive>Small</passive>
+        <path>Harvest</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Harvest</path>
+          </li>
+        </effects>
+        <pos>-132,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_23</id>
+        <passive>Small</passive>
+        <path>Stormfront</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Stormfront</path>
+          </li>
+        </effects>
+        <pos>438,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_24</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-458,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_25</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-742,-1367</pos>
+      </li>
+      <li>
+        <id>concordance_growth_26</id>
+        <passive>Small</passive>
+        <path>Harvest</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Harvest</path>
+          </li>
+        </effects>
+        <pos>132,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_27</id>
+        <passive>Small</passive>
+        <path>Stormfront</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Stormfront</path>
+          </li>
+        </effects>
+        <pos>742,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_28</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-438,-1395</pos>
+      </li>
+      <li>
+        <id>concordance_growth_29</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-590,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_30</id>
+        <passive>Small</passive>
+        <path>Harvest</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Harvest</path>
+          </li>
+        </effects>
+        <pos>-112,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_31</id>
+        <passive>Small</passive>
+        <path>Stormfront</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Stormfront</path>
+          </li>
+        </effects>
+        <pos>478,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_32</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-722,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_33</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-458,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_34</id>
+        <passive>Small</passive>
+        <path>Harvest</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Harvest</path>
+          </li>
+        </effects>
+        <pos>112,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_35</id>
+        <passive>Small</passive>
+        <path>Stormfront</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Stormfront</path>
+          </li>
+        </effects>
+        <pos>458,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_36</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-742,-1862</pos>
+      </li>
+      <li>
+        <id>concordance_growth_37</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-438,-1890</pos>
+      </li>
+      <li>
+        <id>concordance_growth_38</id>
+        <passive>Small</passive>
+        <path>Harvest</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Harvest</path>
+          </li>
+        </effects>
+        <pos>85,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_39</id>
+        <passive>Small</passive>
+        <path>Stormfront</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Stormfront</path>
+          </li>
+        </effects>
+        <pos>722,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_40</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-702,-1992</pos>
+      </li>
+      <li>
+        <id>concordance_growth_41</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-742,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_42</id>
+        <passive>Small</passive>
+        <path>Harvest</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Harvest</path>
+          </li>
+        </effects>
+        <pos>-152,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_43</id>
+        <passive>Small</passive>
+        <path>Stormfront</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Stormfront</path>
+          </li>
+        </effects>
+        <pos>478,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_44</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-438,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_45</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-702,-2682</pos>
+      </li>
+      <li>
+        <id>concordance_growth_46</id>
+        <passive>Small</passive>
+        <path>Harvest</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Harvest</path>
+          </li>
+        </effects>
+        <pos>152,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_47</id>
+        <passive>Small</passive>
+        <path>Stormfront</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Stormfront</path>
+          </li>
+        </effects>
+        <pos>702,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_48</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-478,-2710</pos>
+      </li>
+      <li>
+        <id>concordance_growth_49</id>
+        <passive>Small</passive>
+        <path>Gale</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Gale</path>
+          </li>
+        </effects>
+        <pos>-675,-2852</pos>
+      </li>
+      <li>
+        <id>concordance_growth_50</id>
+        <passive>Small</passive>
+        <path>Harvest</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Harvest</path>
+          </li>
+        </effects>
+        <pos>-112,-2852</pos>
+      </li>
+      <li>
+        <id>technique_gustclear</id>
+        <spell>MOC_Spell_Weather_TechniqueGustClear</spell>
+        <pos>-590,-1002</pos>
+      </li>
+      <li>
+        <id>technique_stormshelter</id>
+        <spell>MOC_Spell_Weather_TechniqueStormShelter</spell>
+        <pos>85,-1562</pos>
+      </li>
+      <li>
+        <id>technique_rainbreak</id>
+        <spell>MOC_Spell_Weather_TechniqueRainbreak</spell>
+        <pos>675,-2122</pos>
+      </li>
+      <li>
+        <id>capstone_galesweep</id>
+        <spell>MOC_Spell_Weather_CapstoneGaleSweep</spell>
+        <pos>-505,-3412</pos>
+      </li>
+      <li>
+        <id>capstone_rainharvest</id>
+        <spell>MOC_Spell_Weather_CapstoneRainHarvest</spell>
+        <pos>-85,-3412</pos>
+      </li>
     </nodes>
     <links>
-      <li>core rainsquall</li>
-      <li>core tailwind</li>
-      <li>tailwind p_clearskies</li>
-      <li>p_clearskies clearskies</li>
-      <li>rainsquall p_fertilerain</li>
-      <li>p_fertilerain fertilerain</li>
-      <li>core galestun</li>
-      <li>clearskies p_hurricanewall</li>
+      <li>core concordance_growth_12</li>
+      <li>core concordance_growth_4</li>
+      <li>concordance_growth_12 concordance_growth_8</li>
+      <li>concordance_growth_4 concordance_growth_9</li>
+      <li>concordance_growth_8 tailwind</li>
+      <li>concordance_growth_9 tailwind</li>
+      <li>tailwind concordance_growth_13</li>
+      <li>tailwind concordance_growth_16</li>
+      <li>concordance_growth_13 concordance_growth_17</li>
+      <li>concordance_growth_16 concordance_growth_20</li>
+      <li>concordance_growth_17 p_clearskies</li>
+      <li>concordance_growth_20 clearskies</li>
+      <li>p_clearskies technique_gustclear</li>
+      <li>clearskies technique_gustclear</li>
+      <li>technique_gustclear concordance_growth_21</li>
+      <li>technique_gustclear concordance_growth_24</li>
+      <li>concordance_growth_21 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_28</li>
+      <li>concordance_growth_25 concordance_growth_29</li>
+      <li>concordance_growth_28 concordance_growth_29</li>
+      <li>concordance_growth_29 concordance_growth_32</li>
+      <li>concordance_growth_29 concordance_growth_33</li>
+      <li>concordance_growth_32 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_37</li>
+      <li>concordance_growth_36 concordance_growth_40</li>
+      <li>concordance_growth_37 concordance_growth_40</li>
+      <li>concordance_growth_37 p_hurricanewall</li>
+      <li>concordance_growth_36 p_hurricanewall</li>
       <li>p_hurricanewall hurricanewall</li>
-      <li>galestun p_lightningchain</li>
-      <li>p_lightningchain lightningchain</li>
-      <li>lightningchain p_sovereigntempest</li>
-      <li>p_sovereigntempest sovereigntempest</li>
-      <li>hurricanewall ks_mastery</li>
-      <li>fertilerain ks_mastery</li>
-      <li>ks_mastery sovereigntempest</li>
+      <li>concordance_growth_40 hurricanewall</li>
+      <li>hurricanewall concordance_growth_41</li>
+      <li>hurricanewall concordance_growth_44</li>
+      <li>concordance_growth_41 concordance_growth_45</li>
+      <li>concordance_growth_44 concordance_growth_45</li>
+      <li>concordance_growth_44 concordance_growth_48</li>
+      <li>concordance_growth_41 concordance_growth_48</li>
+      <li>concordance_growth_45 concordance_growth_49</li>
+      <li>concordance_growth_48 concordance_growth_49</li>
+      <li>concordance_growth_49 capstone_galesweep</li>
+      <li>core concordance_growth_10</li>
+      <li>core concordance_growth_2</li>
+      <li>concordance_growth_10 concordance_growth_6</li>
+      <li>concordance_growth_2 rainsquall</li>
+      <li>concordance_growth_6 concordance_growth_14</li>
+      <li>rainsquall concordance_growth_18</li>
+      <li>concordance_growth_14 p_fertilerain</li>
+      <li>concordance_growth_18 p_fertilerain</li>
+      <li>concordance_growth_18 fertilerain</li>
+      <li>concordance_growth_14 fertilerain</li>
+      <li>p_fertilerain concordance_growth_22</li>
+      <li>fertilerain concordance_growth_26</li>
+      <li>concordance_growth_26 technique_stormshelter</li>
+      <li>concordance_growth_22 technique_stormshelter</li>
+      <li>technique_stormshelter concordance_growth_30</li>
+      <li>technique_stormshelter concordance_growth_34</li>
+      <li>concordance_growth_34 concordance_growth_38</li>
+      <li>concordance_growth_30 concordance_growth_38</li>
+      <li>concordance_growth_38 concordance_growth_42</li>
+      <li>concordance_growth_38 concordance_growth_46</li>
+      <li>concordance_growth_42 concordance_growth_50</li>
+      <li>concordance_growth_46 concordance_growth_50</li>
+      <li>concordance_growth_46 ks_mastery</li>
+      <li>concordance_growth_42 ks_mastery</li>
+      <li>concordance_growth_50 capstone_rainharvest</li>
+      <li>ks_mastery capstone_rainharvest</li>
+      <li>core concordance_growth_11</li>
+      <li>core concordance_growth_7</li>
+      <li>concordance_growth_11 concordance_growth_15</li>
+      <li>concordance_growth_7 concordance_growth_19</li>
+      <li>concordance_growth_15 concordance_growth_23</li>
+      <li>concordance_growth_19 concordance_growth_27</li>
+      <li>concordance_growth_23 concordance_growth_31</li>
+      <li>concordance_growth_27 concordance_growth_31</li>
+      <li>concordance_growth_27 galestun</li>
+      <li>concordance_growth_23 galestun</li>
+      <li>concordance_growth_31 concordance_growth_35</li>
+      <li>galestun concordance_growth_39</li>
+      <li>concordance_growth_39 technique_rainbreak</li>
+      <li>concordance_growth_35 technique_rainbreak</li>
+      <li>technique_rainbreak concordance_growth_43</li>
+      <li>technique_rainbreak concordance_growth_47</li>
+      <li>concordance_growth_43 p_lightningchain</li>
+      <li>concordance_growth_47 lightningchain</li>
+      <li>p_lightningchain p_sovereigntempest</li>
+      <li>lightningchain sovereigntempest</li>
     </links>
   </ManaOdyssey.MagicTreeDef>
 </Defs>

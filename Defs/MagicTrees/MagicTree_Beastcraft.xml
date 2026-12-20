@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
   <ManaOdyssey.MagicTreeDef>
     <defName>MO_Tree_Beastcraft</defName>
@@ -11,38 +11,857 @@
       <li>Herd</li>
     </nav>
     <nodes>
-      <li><id>calmbeast</id><spell>MOC_Spell_Beastcraft_CalmBeast</spell><pos>-320,-240</pos></li>
-      <li><id>pasturebloom</id><spell>MOC_Spell_Beastcraft_PastureBloom</spell><pos>320,-240</pos></li>
-      <li><id>packhaste</id><spell>MOC_Spell_Beastcraft_PackHaste</spell><pos>0,-840</pos></li>
-      <li><id>p_mendherd</id><passive>Small</passive><path>Herd</path><pos>320,-610</pos><effects><li><stat>Healing</stat><value>15</value></li></effects></li>
-      <li><id>mendherd</id><spell>MOC_Spell_Beastcraft_MendHerd</spell><pos>320,-840</pos></li>
-      <li><id>p_herdward</id><passive>Small</passive><path>Pack</path><pos>0,-1190</pos><effects><li><stat>Ward</stat><value>15</value></li></effects></li>
-      <li><id>herdward</id><spell>MOC_Spell_Beastcraft_HerdWard</spell><pos>0,-1420</pos></li>
-      <li><id>p_purgestink</id><passive>Notable</passive><label>herd focus</label><path>Herd</path><pos>320,-1750</pos><effects><li><stat>Area</stat><value>15</value></li></effects></li>
-      <li><id>purgestink</id><spell>MOC_Spell_Beastcraft_PurgeStink</spell><pos>320,-1980</pos></li>
-      <li><id>p_masspacifyfauna</id><passive>Notable</passive><label>bond focus</label><path>Bond</path><pos>-320,-2310</pos><effects><li><stat>Area</stat><value>20</value></li></effects></li>
-      <li><id>masspacifyfauna</id><spell>MOC_Spell_Beastcraft_MassPacifyFauna</spell><pos>-320,-2540</pos></li>
-      <li><id>p_primalsanctuary</id><passive>Small</passive><path>Bond</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>24</value></li></effects></li>
-      <li><id>primalsanctuary</id><spell>MOC_Spell_Beastcraft_PrimalSanctuary</spell><pos>0,-3620</pos></li>
-      <li><id>ks_mastery</id><passive>Keystone</passive><label>beastcraft concordance</label><path>Pack</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+      <li>
+        <id>calmbeast</id>
+        <spell>MOC_Spell_Beastcraft_CalmBeast</spell>
+        <pos>-458,-470</pos>
+      </li>
+      <li>
+        <id>pasturebloom</id>
+        <spell>MOC_Spell_Beastcraft_PastureBloom</spell>
+        <pos>675,-442</pos>
+      </li>
+      <li>
+        <id>packhaste</id>
+        <spell>MOC_Spell_Beastcraft_PackHaste</spell>
+        <pos>0,-1002</pos>
+      </li>
+      <li>
+        <id>p_mendherd</id>
+        <passive>Small</passive>
+        <path>Herd</path>
+        <pos>478,-1002</pos>
+        <effects>
+          <li>
+            <stat>Healing</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>mendherd</id>
+        <spell>MOC_Spell_Beastcraft_MendHerd</spell>
+        <pos>702,-1030</pos>
+      </li>
+      <li>
+        <id>p_herdward</id>
+        <passive>Small</passive>
+        <path>Pack</path>
+        <pos>-152,-1367</pos>
+        <effects>
+          <li>
+            <stat>Ward</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>herdward</id>
+        <spell>MOC_Spell_Beastcraft_HerdWard</spell>
+        <pos>152,-1395</pos>
+      </li>
+      <li>
+        <id>p_purgestink</id>
+        <passive>Notable</passive>
+        <label>herd focus</label>
+        <path>Herd</path>
+        <pos>458,-1927</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>purgestink</id>
+        <spell>MOC_Spell_Beastcraft_PurgeStink</spell>
+        <pos>722,-1955</pos>
+      </li>
+      <li>
+        <id>p_masspacifyfauna</id>
+        <passive>Notable</passive>
+        <label>bond focus</label>
+        <path>Bond</path>
+        <pos>-722,-2682</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>20</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>masspacifyfauna</id>
+        <spell>MOC_Spell_Beastcraft_MassPacifyFauna</spell>
+        <pos>-458,-2710</pos>
+      </li>
+      <li>
+        <id>p_primalsanctuary</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <pos>-702,-3412</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>24</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>primalsanctuary</id>
+        <spell>MOC_Spell_Beastcraft_PrimalSanctuary</spell>
+        <pos>-478,-3440</pos>
+      </li>
+      <li>
+        <id>ks_mastery</id>
+        <passive>Keystone</passive>
+        <label>beastcraft concordance</label>
+        <path>Pack</path>
+        <pos>132,-2880</pos>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>18</value>
+          </li>
+          <li>
+            <stat>Cost</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>concordance_growth_2</id>
+        <passive>Small</passive>
+        <path>Pack</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Pack</path>
+          </li>
+        </effects>
+        <pos>112,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_4</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-478,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_5</id>
+        <spell>MOC_Spell_Beastcraft_Familiar</spell>
+        <pos>-722,-1002</pos>
+      </li>
+      <li>
+        <id>concordance_growth_6</id>
+        <passive>Small</passive>
+        <path>Pack</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Pack</path>
+          </li>
+        </effects>
+        <pos>85,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_7</id>
+        <passive>Small</passive>
+        <path>Herd</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Herd</path>
+          </li>
+        </effects>
+        <pos>702,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_8</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-722,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_10</id>
+        <passive>Small</passive>
+        <path>Pack</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Pack</path>
+          </li>
+        </effects>
+        <pos>-112,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_11</id>
+        <passive>Small</passive>
+        <path>Herd</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Herd</path>
+          </li>
+        </effects>
+        <pos>478,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_12</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-702,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_13</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-742,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_14</id>
+        <passive>Small</passive>
+        <path>Pack</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Pack</path>
+          </li>
+        </effects>
+        <pos>-152,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_15</id>
+        <passive>Small</passive>
+        <path>Herd</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Herd</path>
+          </li>
+        </effects>
+        <pos>438,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_16</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-438,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_17</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-702,-807</pos>
+      </li>
+      <li>
+        <id>concordance_growth_18</id>
+        <passive>Small</passive>
+        <path>Pack</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Pack</path>
+          </li>
+        </effects>
+        <pos>152,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_19</id>
+        <passive>Small</passive>
+        <path>Herd</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Herd</path>
+          </li>
+        </effects>
+        <pos>742,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_20</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-478,-835</pos>
+      </li>
+      <li>
+        <id>concordance_growth_21</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-742,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_22</id>
+        <passive>Small</passive>
+        <path>Pack</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Pack</path>
+          </li>
+        </effects>
+        <pos>-132,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_23</id>
+        <passive>Small</passive>
+        <path>Herd</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Herd</path>
+          </li>
+        </effects>
+        <pos>458,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_24</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-438,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_25</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-702,-1367</pos>
+      </li>
+      <li>
+        <id>concordance_growth_26</id>
+        <passive>Small</passive>
+        <path>Pack</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Pack</path>
+          </li>
+        </effects>
+        <pos>132,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_27</id>
+        <passive>Small</passive>
+        <path>Herd</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Herd</path>
+          </li>
+        </effects>
+        <pos>722,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_28</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-478,-1395</pos>
+      </li>
+      <li>
+        <id>concordance_growth_29</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-505,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_30</id>
+        <passive>Small</passive>
+        <path>Pack</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Pack</path>
+          </li>
+        </effects>
+        <pos>-132,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_31</id>
+        <passive>Small</passive>
+        <path>Herd</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Herd</path>
+          </li>
+        </effects>
+        <pos>675,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_32</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-742,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_33</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-438,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_34</id>
+        <passive>Small</passive>
+        <path>Pack</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Pack</path>
+          </li>
+        </effects>
+        <pos>132,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_35</id>
+        <passive>Small</passive>
+        <path>Herd</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Herd</path>
+          </li>
+        </effects>
+        <pos>478,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_36</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-702,-1927</pos>
+      </li>
+      <li>
+        <id>concordance_growth_37</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-478,-1955</pos>
+      </li>
+      <li>
+        <id>concordance_growth_38</id>
+        <passive>Small</passive>
+        <path>Pack</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Pack</path>
+          </li>
+        </effects>
+        <pos>-85,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_39</id>
+        <passive>Small</passive>
+        <path>Herd</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Herd</path>
+          </li>
+        </effects>
+        <pos>702,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_40</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-675,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_41</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-742,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_42</id>
+        <passive>Small</passive>
+        <path>Pack</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Pack</path>
+          </li>
+        </effects>
+        <pos>-112,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_43</id>
+        <passive>Small</passive>
+        <path>Herd</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Herd</path>
+          </li>
+        </effects>
+        <pos>478,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_44</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-438,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_45</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-702,-2487</pos>
+      </li>
+      <li>
+        <id>concordance_growth_46</id>
+        <passive>Small</passive>
+        <path>Pack</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Pack</path>
+          </li>
+        </effects>
+        <pos>112,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_47</id>
+        <passive>Small</passive>
+        <path>Herd</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Herd</path>
+          </li>
+        </effects>
+        <pos>702,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_48</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-478,-2515</pos>
+      </li>
+      <li>
+        <id>concordance_growth_49</id>
+        <passive>Small</passive>
+        <path>Bond</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Bond</path>
+          </li>
+        </effects>
+        <pos>-675,-2852</pos>
+      </li>
+      <li>
+        <id>concordance_growth_50</id>
+        <passive>Small</passive>
+        <path>Pack</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Pack</path>
+          </li>
+        </effects>
+        <pos>-132,-2852</pos>
+      </li>
+      <li>
+        <id>concordance_growth_51</id>
+        <passive>Small</passive>
+        <path>Herd</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Herd</path>
+          </li>
+        </effects>
+        <pos>505,-2852</pos>
+      </li>
+      <li>
+        <id>technique_tamefrenzy</id>
+        <spell>MOC_Spell_Beastcraft_TechniqueTameFrenzy</spell>
+        <pos>-458,-1030</pos>
+      </li>
+      <li>
+        <id>technique_wildmend</id>
+        <spell>MOC_Spell_Beastcraft_TechniqueWildMend</spell>
+        <pos>0,-1562</pos>
+      </li>
+      <li>
+        <id>technique_herdcall</id>
+        <spell>MOC_Spell_Beastcraft_TechniqueHerdCall</spell>
+        <pos>505,-2122</pos>
+      </li>
+      <li>
+        <id>capstone_packformation</id>
+        <spell>MOC_Spell_Beastcraft_CapstonePackFormation</spell>
+        <pos>85,-3412</pos>
+      </li>
+      <li>
+        <id>capstone_herdrescue</id>
+        <spell>MOC_Spell_Beastcraft_CapstoneHerdRescue</spell>
+        <pos>675,-3412</pos>
+      </li>
     </nodes>
     <links>
-      <li>core calmbeast</li>
-      <li>core pasturebloom</li>
-      <li>core packhaste</li>
-      <li>pasturebloom p_mendherd</li>
-      <li>p_mendherd mendherd</li>
-      <li>packhaste p_herdward</li>
-      <li>p_herdward herdward</li>
-      <li>mendherd p_purgestink</li>
-      <li>p_purgestink purgestink</li>
-      <li>calmbeast p_masspacifyfauna</li>
-      <li>p_masspacifyfauna masspacifyfauna</li>
-      <li>masspacifyfauna p_primalsanctuary</li>
-      <li>p_primalsanctuary primalsanctuary</li>
-      <li>herdward ks_mastery</li>
-      <li>purgestink ks_mastery</li>
-      <li>ks_mastery primalsanctuary</li>
+      <li>core concordance_growth_12</li>
+      <li>core concordance_growth_4</li>
+      <li>concordance_growth_12 concordance_growth_8</li>
+      <li>concordance_growth_4 calmbeast</li>
+      <li>concordance_growth_8 concordance_growth_13</li>
+      <li>calmbeast concordance_growth_16</li>
+      <li>concordance_growth_13 concordance_growth_17</li>
+      <li>concordance_growth_16 concordance_growth_17</li>
+      <li>concordance_growth_16 concordance_growth_20</li>
+      <li>concordance_growth_13 concordance_growth_20</li>
+      <li>concordance_growth_17 concordance_growth_5</li>
+      <li>concordance_growth_20 technique_tamefrenzy</li>
+      <li>concordance_growth_5 concordance_growth_21</li>
+      <li>technique_tamefrenzy concordance_growth_24</li>
+      <li>concordance_growth_21 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_28</li>
+      <li>concordance_growth_21 concordance_growth_28</li>
+      <li>concordance_growth_28 concordance_growth_29</li>
+      <li>concordance_growth_25 concordance_growth_29</li>
+      <li>concordance_growth_29 concordance_growth_32</li>
+      <li>concordance_growth_29 concordance_growth_33</li>
+      <li>concordance_growth_32 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_37</li>
+      <li>concordance_growth_32 concordance_growth_37</li>
+      <li>concordance_growth_36 concordance_growth_40</li>
+      <li>concordance_growth_37 concordance_growth_40</li>
+      <li>concordance_growth_40 concordance_growth_41</li>
+      <li>concordance_growth_40 concordance_growth_44</li>
+      <li>concordance_growth_41 concordance_growth_45</li>
+      <li>concordance_growth_44 concordance_growth_45</li>
+      <li>concordance_growth_44 concordance_growth_48</li>
+      <li>concordance_growth_41 concordance_growth_48</li>
+      <li>concordance_growth_45 p_masspacifyfauna</li>
+      <li>concordance_growth_48 masspacifyfauna</li>
+      <li>p_masspacifyfauna concordance_growth_49</li>
+      <li>masspacifyfauna concordance_growth_49</li>
+      <li>concordance_growth_49 p_primalsanctuary</li>
+      <li>concordance_growth_49 primalsanctuary</li>
+      <li>core concordance_growth_10</li>
+      <li>core concordance_growth_2</li>
+      <li>concordance_growth_2 concordance_growth_6</li>
+      <li>concordance_growth_10 concordance_growth_6</li>
+      <li>concordance_growth_6 concordance_growth_14</li>
+      <li>concordance_growth_6 concordance_growth_18</li>
+      <li>concordance_growth_14 packhaste</li>
+      <li>concordance_growth_18 packhaste</li>
+      <li>packhaste concordance_growth_22</li>
+      <li>packhaste concordance_growth_26</li>
+      <li>concordance_growth_22 p_herdward</li>
+      <li>concordance_growth_26 herdward</li>
+      <li>p_herdward technique_wildmend</li>
+      <li>herdward technique_wildmend</li>
+      <li>technique_wildmend concordance_growth_30</li>
+      <li>technique_wildmend concordance_growth_34</li>
+      <li>concordance_growth_30 concordance_growth_38</li>
+      <li>concordance_growth_34 concordance_growth_38</li>
+      <li>concordance_growth_38 concordance_growth_42</li>
+      <li>concordance_growth_38 concordance_growth_46</li>
+      <li>concordance_growth_42 concordance_growth_50</li>
+      <li>concordance_growth_46 ks_mastery</li>
+      <li>ks_mastery capstone_packformation</li>
+      <li>concordance_growth_50 capstone_packformation</li>
+      <li>core concordance_growth_11</li>
+      <li>core concordance_growth_7</li>
+      <li>concordance_growth_7 pasturebloom</li>
+      <li>concordance_growth_11 pasturebloom</li>
+      <li>pasturebloom concordance_growth_15</li>
+      <li>pasturebloom concordance_growth_19</li>
+      <li>concordance_growth_15 p_mendherd</li>
+      <li>concordance_growth_19 p_mendherd</li>
+      <li>concordance_growth_19 mendherd</li>
+      <li>concordance_growth_15 mendherd</li>
+      <li>p_mendherd concordance_growth_23</li>
+      <li>mendherd concordance_growth_27</li>
+      <li>concordance_growth_27 concordance_growth_31</li>
+      <li>concordance_growth_23 concordance_growth_31</li>
+      <li>concordance_growth_31 concordance_growth_35</li>
+      <li>concordance_growth_31 concordance_growth_39</li>
+      <li>concordance_growth_35 p_purgestink</li>
+      <li>concordance_growth_39 purgestink</li>
+      <li>p_purgestink technique_herdcall</li>
+      <li>purgestink technique_herdcall</li>
+      <li>technique_herdcall concordance_growth_43</li>
+      <li>technique_herdcall concordance_growth_47</li>
+      <li>concordance_growth_43 concordance_growth_51</li>
+      <li>concordance_growth_47 concordance_growth_51</li>
+      <li>concordance_growth_51 capstone_herdrescue</li>
     </links>
   </ManaOdyssey.MagicTreeDef>
 </Defs>

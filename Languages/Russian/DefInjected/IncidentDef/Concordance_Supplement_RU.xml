@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MOC_Incident_InquisitionRaid.label>рейд инквизиции совета</MOC_Incident_InquisitionRaid.label>
+  <MOC_Incident_AstralObservatory.label>тайник астральной обсерватории</MOC_Incident_AstralObservatory.label>
+  <MOC_Incident_GravSatellite.label>падение гравитационного спутника</MOC_Incident_GravSatellite.label>
+  <MOC_Incident_GhostCity.label>очищенный город призраков</MOC_Incident_GhostCity.label>
+  <MOC_Incident_UndergroundAuction.label>груз подпольного аукциона</MOC_Incident_UndergroundAuction.label>
+  <MOC_Incident_RuneLabyrinth.label>находка рунического лабиринта</MOC_Incident_RuneLabyrinth.label>
+  <MOC_Incident_SleepingForest.label>урожай спящего леса</MOC_Incident_SleepingForest.label>
+  <MOC_Incident_MagePilgrimage.label>паломничество магов</MOC_Incident_MagePilgrimage.label>
+  <MOC_Incident_MageTournament.label>мирный турнир магов</MOC_Incident_MageTournament.label>
+  <MOC_Incident_WanderingMentor.label>странствующий мудрец</MOC_Incident_WanderingMentor.label>
+  <MOC_Incident_SeasonShift.label>магическая смена сезона</MOC_Incident_SeasonShift.label>
+  <MOC_Incident_AncientGolem.label>древний кристальный страж</MOC_Incident_AncientGolem.label>
+  <MOC_Incident_DoubleAgent.label>подозрение на шпиона совета</MOC_Incident_DoubleAgent.label>
+  <MOC_Incident_PrisonerExchange.label>посланник для обмена пленными</MOC_Incident_PrisonerExchange.label>
+  <MOC_Incident_RefugeeVillage.label>деревня магов-беженцев</MOC_Incident_RefugeeVillage.label>
+  <MOC_Incident_WeatherSiege.label>предупреждение о магической буре</MOC_Incident_WeatherSiege.label>
+  <MOC_Incident_ExpeditionSite.label>место экспедиции Конкорданса</MOC_Incident_ExpeditionSite.label>
+</LanguageData>

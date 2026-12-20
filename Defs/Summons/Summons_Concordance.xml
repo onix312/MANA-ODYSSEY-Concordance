@@ -6,29 +6,29 @@
     <defName>MOC_Summon_WardenSpirit</defName><label>restraint warden spirit</label>
     <description>Bound teal spirit conjured by Restraint to slow and guard prisoners.</description>
     <statBases><MoveSpeed>5.2</MoveSpeed><MarketValue>0</MarketValue></statBases>
-    <race><bodySize>0.7</bodySize><baseHealthScale>1.0</baseHealthScale><trainability>Advanced</trainability><wildness>0</wildness></race>
+    <race><body>QuadrupedAnimalWithPawsAndTail</body><baseBodySize>0.7</baseBodySize><baseHealthScale>1.0</baseHealthScale><trainability>Advanced</trainability><lifeStageAges><li><def>AnimalAdult</def><minAge>0</minAge></li></lifeStageAges></race>
   </ThingDef>
   <PawnKindDef ParentName="AnimalKindBase">
     <defName>MOC_Summon_WardenSpiritKind</defName><label>restraint warden spirit</label><race>MOC_Summon_WardenSpirit</race><combatPower>80</combatPower>
-    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Animal/TimberWolf/TimberWolf</texPath><color>(94,194,183)</color></bodyGraphicData></li></lifeStages>
+    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Animal/Wolf_Timber/Wolf_Timber</texPath><color>(94,194,183)</color></bodyGraphicData></li></lifeStages>
   </PawnKindDef>
 
   <ThingDef ParentName="AnimalThingBase">
     <defName>MOC_Summon_MirageTwin</defName><label>mirage decoy spirit</label>
     <description>Refracted twin absorbing stray fire and dazzling sharpshooters.</description>
     <statBases><MoveSpeed>5.6</MoveSpeed><MarketValue>0</MarketValue></statBases>
-    <race><bodySize>0.6</bodySize><baseHealthScale>0.8</baseHealthScale><trainability>Advanced</trainability><wildness>0</wildness></race>
+    <race><body>QuadrupedAnimalWithPawsAndTail</body><baseBodySize>0.6</baseBodySize><baseHealthScale>0.8</baseHealthScale><trainability>Advanced</trainability><lifeStageAges><li><def>AnimalAdult</def><minAge>0</minAge></li></lifeStageAges></race>
   </ThingDef>
   <PawnKindDef ParentName="AnimalKindBase">
     <defName>MOC_Summon_MirageTwinKind</defName><label>mirage decoy spirit</label><race>MOC_Summon_MirageTwin</race><combatPower>70</combatPower>
-    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Animal/ArcticFox/ArcticFox</texPath><color>(227,146,216)</color></bodyGraphicData></li></lifeStages>
+    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Animal/Fox_Arctic/Fox_Arctic</texPath><color>(227,146,216)</color></bodyGraphicData></li></lifeStages>
   </PawnKindDef>
 
   <ThingDef ParentName="AnimalThingBase">
     <defName>MOC_Summon_StormWisp</defName><label>weather storm wisp</label>
     <description>Cerulean spirit sweeping away toxic gas and dousing flames.</description>
     <statBases><MoveSpeed>5.8</MoveSpeed><MarketValue>0</MarketValue></statBases>
-    <race><bodySize>0.5</bodySize><baseHealthScale>0.75</baseHealthScale><trainability>Advanced</trainability><wildness>0</wildness></race>
+    <race><body>QuadrupedAnimalWithPawsAndTail</body><baseBodySize>0.5</baseBodySize><baseHealthScale>0.75</baseHealthScale><trainability>Advanced</trainability><lifeStageAges><li><def>AnimalAdult</def><minAge>0</minAge></li></lifeStageAges></race>
   </ThingDef>
   <PawnKindDef ParentName="AnimalKindBase">
     <defName>MOC_Summon_StormWispKind</defName><label>weather storm wisp</label><race>MOC_Summon_StormWisp</race><combatPower>75</combatPower>
@@ -39,11 +39,11 @@
     <defName>MOC_Summon_SanctumKeeper</defName><label>sanctum ward keeper</label>
     <description>Gilded guardian cleansing dark corruption and soothing panic.</description>
     <statBases><MoveSpeed>4.8</MoveSpeed><MarketValue>0</MarketValue></statBases>
-    <race><bodySize>0.9</bodySize><baseHealthScale>1.3</baseHealthScale><trainability>Advanced</trainability><wildness>0</wildness></race>
+    <race><body>QuadrupedAnimalWithPaws</body><baseBodySize>0.9</baseBodySize><baseHealthScale>1.3</baseHealthScale><trainability>Advanced</trainability><lifeStageAges><li><def>AnimalAdult</def><minAge>0</minAge></li></lifeStageAges></race>
   </ThingDef>
   <PawnKindDef ParentName="AnimalKindBase">
     <defName>MOC_Summon_SanctumKeeperKind</defName><label>sanctum ward keeper</label><race>MOC_Summon_SanctumKeeper</race><combatPower>105</combatPower>
-    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Animal/PolarBear/PolarBear</texPath><color>(232,201,142)</color></bodyGraphicData></li></lifeStages>
+    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Animal/Bear/Bear</texPath><color>(232,201,142)</color></bodyGraphicData></li></lifeStages>
   </PawnKindDef>
 
 </Defs>

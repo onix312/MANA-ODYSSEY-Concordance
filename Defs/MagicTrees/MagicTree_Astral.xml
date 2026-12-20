@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
   <ManaOdyssey.MagicTreeDef>
     <defName>MO_Tree_Astral</defName>
@@ -11,38 +11,877 @@
       <li>Beacon</li>
     </nav>
     <nodes>
-      <li><id>starstep</id><spell>MOC_Spell_Astral_StarStep</spell><pos>-320,-240</pos></li>
-      <li><id>starlightglow</id><spell>MOC_Spell_Astral_StarlightGlow</spell><pos>320,-240</pos></li>
-      <li><id>voidshell</id><spell>MOC_Spell_Astral_VoidShell</spell><pos>0,-840</pos></li>
-      <li><id>p_stargather</id><passive>Small</passive><path>Beacon</path><pos>320,-1190</pos><effects><li><stat>Range</stat><value>15</value></li></effects></li>
-      <li><id>stargather</id><spell>MOC_Spell_Astral_StarGather</spell><pos>320,-1420</pos></li>
-      <li><id>p_meteorflare</id><passive>Notable</passive><label>orbit focus</label><path>Orbit</path><pos>-320,-1750</pos><effects><li><stat>Damage</stat><value>18</value></li></effects></li>
-      <li><id>meteorflare</id><spell>MOC_Spell_Astral_MeteorFlare</spell><pos>-320,-1980</pos></li>
-      <li><id>p_stargate</id><passive>Notable</passive><label>beacon focus</label><path>Beacon</path><pos>320,-2310</pos><effects><li><stat>Duration</stat><value>20</value></li></effects></li>
-      <li><id>stargate</id><spell>MOC_Spell_Astral_StarGate</spell><pos>320,-2540</pos></li>
-      <li><id>p_orbitcollapse</id><passive>Small</passive><path>Vacuum</path><pos>0,-2870</pos><effects><li><stat>Area</stat><value>18</value></li></effects></li>
-      <li><id>orbitcollapse</id><spell>MOC_Spell_Astral_OrbitCollapse</spell><pos>0,-3100</pos></li>
-      <li><id>p_celestialodyssey</id><passive>Small</passive><path>Orbit</path><pos>0,-3390</pos><effects><li><stat>Area</stat><value>24</value></li></effects></li>
-      <li><id>celestialodyssey</id><spell>MOC_Spell_Astral_CelestialOdyssey</spell><pos>0,-3620</pos></li>
-      <li><id>ks_mastery</id><passive>Keystone</passive><label>astral concordance</label><path>Vacuum</path><pos>0,-3320</pos><effects><li><stat>Potency</stat><value>18</value></li><li><stat>Cost</stat><value>-10</value></li></effects></li>
+      <li>
+        <id>starstep</id>
+        <spell>MOC_Spell_Astral_StarStep</spell>
+        <pos>-438,-470</pos>
+      </li>
+      <li>
+        <id>starlightglow</id>
+        <spell>MOC_Spell_Astral_StarlightGlow</spell>
+        <pos>722,-470</pos>
+      </li>
+      <li>
+        <id>voidshell</id>
+        <spell>MOC_Spell_Astral_VoidShell</spell>
+        <pos>0,-1002</pos>
+      </li>
+      <li>
+        <id>p_stargather</id>
+        <passive>Small</passive>
+        <path>Beacon</path>
+        <pos>722,-1395</pos>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>15</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>stargather</id>
+        <spell>MOC_Spell_Astral_StarGather</spell>
+        <pos>675,-1562</pos>
+      </li>
+      <li>
+        <id>p_meteorflare</id>
+        <passive>Notable</passive>
+        <label>orbit focus</label>
+        <path>Orbit</path>
+        <pos>-438,-2020</pos>
+        <effects>
+          <li>
+            <stat>Damage</stat>
+            <value>18</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>meteorflare</id>
+        <spell>MOC_Spell_Astral_MeteorFlare</spell>
+        <pos>-590,-2122</pos>
+      </li>
+      <li>
+        <id>p_stargate</id>
+        <passive>Notable</passive>
+        <label>beacon focus</label>
+        <path>Beacon</path>
+        <pos>478,-2682</pos>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>20</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>stargate</id>
+        <spell>MOC_Spell_Astral_StarGate</spell>
+        <pos>702,-2710</pos>
+      </li>
+      <li>
+        <id>p_orbitcollapse</id>
+        <passive>Small</passive>
+        <path>Vacuum</path>
+        <pos>-132,-3242</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>18</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>orbitcollapse</id>
+        <spell>MOC_Spell_Astral_OrbitCollapse</spell>
+        <pos>132,-3270</pos>
+      </li>
+      <li>
+        <id>p_celestialodyssey</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <pos>-722,-3412</pos>
+        <effects>
+          <li>
+            <stat>Area</stat>
+            <value>24</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>celestialodyssey</id>
+        <spell>MOC_Spell_Astral_CelestialOdyssey</spell>
+        <pos>-458,-3440</pos>
+      </li>
+      <li>
+        <id>ks_mastery</id>
+        <passive>Keystone</passive>
+        <label>astral concordance</label>
+        <path>Vacuum</path>
+        <pos>112,-2880</pos>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>18</value>
+          </li>
+          <li>
+            <stat>Cost</stat>
+            <value>-10</value>
+          </li>
+        </effects>
+      </li>
+      <li>
+        <id>concordance_growth_1</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-702,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_2</id>
+        <passive>Small</passive>
+        <path>Vacuum</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Vacuum</path>
+          </li>
+        </effects>
+        <pos>112,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_3</id>
+        <passive>Small</passive>
+        <path>Beacon</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Beacon</path>
+          </li>
+        </effects>
+        <pos>702,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_4</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-722,-247</pos>
+      </li>
+      <li>
+        <id>concordance_growth_6</id>
+        <passive>Small</passive>
+        <path>Vacuum</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Vacuum</path>
+          </li>
+        </effects>
+        <pos>85,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_7</id>
+        <passive>Small</passive>
+        <path>Beacon</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Beacon</path>
+          </li>
+        </effects>
+        <pos>458,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_8</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-458,-275</pos>
+      </li>
+      <li>
+        <id>concordance_growth_9</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-742,-442</pos>
+      </li>
+      <li>
+        <id>concordance_growth_10</id>
+        <passive>Small</passive>
+        <path>Vacuum</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Vacuum</path>
+          </li>
+        </effects>
+        <pos>-112,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_11</id>
+        <passive>Small</passive>
+        <path>Beacon</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Beacon</path>
+          </li>
+        </effects>
+        <pos>478,-52</pos>
+      </li>
+      <li>
+        <id>concordance_growth_12</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-478,-80</pos>
+      </li>
+      <li>
+        <id>concordance_growth_13</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-702,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_14</id>
+        <passive>Small</passive>
+        <path>Vacuum</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Vacuum</path>
+          </li>
+        </effects>
+        <pos>-152,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_15</id>
+        <passive>Small</passive>
+        <path>Beacon</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Beacon</path>
+          </li>
+        </effects>
+        <pos>438,-612</pos>
+      </li>
+      <li>
+        <id>concordance_growth_16</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-478,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_17</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-722,-807</pos>
+      </li>
+      <li>
+        <id>concordance_growth_18</id>
+        <passive>Small</passive>
+        <path>Vacuum</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Vacuum</path>
+          </li>
+        </effects>
+        <pos>152,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_19</id>
+        <passive>Small</passive>
+        <path>Beacon</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Beacon</path>
+          </li>
+        </effects>
+        <pos>742,-640</pos>
+      </li>
+      <li>
+        <id>concordance_growth_20</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-458,-835</pos>
+      </li>
+      <li>
+        <id>concordance_growth_21</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-702,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_22</id>
+        <passive>Small</passive>
+        <path>Vacuum</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Vacuum</path>
+          </li>
+        </effects>
+        <pos>-132,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_23</id>
+        <passive>Small</passive>
+        <path>Beacon</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Beacon</path>
+          </li>
+        </effects>
+        <pos>478,-1172</pos>
+      </li>
+      <li>
+        <id>concordance_growth_24</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-478,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_25</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-722,-1367</pos>
+      </li>
+      <li>
+        <id>concordance_growth_26</id>
+        <passive>Small</passive>
+        <path>Vacuum</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Vacuum</path>
+          </li>
+        </effects>
+        <pos>132,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_27</id>
+        <passive>Small</passive>
+        <path>Beacon</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Beacon</path>
+          </li>
+        </effects>
+        <pos>702,-1200</pos>
+      </li>
+      <li>
+        <id>concordance_growth_28</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-458,-1395</pos>
+      </li>
+      <li>
+        <id>concordance_growth_29</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-675,-1562</pos>
+      </li>
+      <li>
+        <id>concordance_growth_30</id>
+        <passive>Small</passive>
+        <path>Vacuum</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Vacuum</path>
+          </li>
+        </effects>
+        <pos>-112,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_31</id>
+        <passive>Small</passive>
+        <path>Beacon</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Beacon</path>
+          </li>
+        </effects>
+        <pos>458,-1367</pos>
+      </li>
+      <li>
+        <id>concordance_growth_32</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-702,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_33</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-478,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_34</id>
+        <passive>Small</passive>
+        <path>Vacuum</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Vacuum</path>
+          </li>
+        </effects>
+        <pos>112,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_35</id>
+        <passive>Small</passive>
+        <path>Beacon</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Beacon</path>
+          </li>
+        </effects>
+        <pos>478,-1732</pos>
+      </li>
+      <li>
+        <id>concordance_growth_36</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-722,-1862</pos>
+      </li>
+      <li>
+        <id>concordance_growth_37</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-458,-1890</pos>
+      </li>
+      <li>
+        <id>concordance_growth_38</id>
+        <passive>Small</passive>
+        <path>Vacuum</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Vacuum</path>
+          </li>
+        </effects>
+        <pos>85,-2122</pos>
+      </li>
+      <li>
+        <id>concordance_growth_39</id>
+        <passive>Small</passive>
+        <path>Beacon</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Beacon</path>
+          </li>
+        </effects>
+        <pos>702,-1760</pos>
+      </li>
+      <li>
+        <id>concordance_growth_40</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-742,-1992</pos>
+      </li>
+      <li>
+        <id>concordance_growth_41</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-722,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_42</id>
+        <passive>Small</passive>
+        <path>Vacuum</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Vacuum</path>
+          </li>
+        </effects>
+        <pos>-152,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_43</id>
+        <passive>Small</passive>
+        <path>Beacon</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Beacon</path>
+          </li>
+        </effects>
+        <pos>438,-2292</pos>
+      </li>
+      <li>
+        <id>concordance_growth_44</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Duration</stat>
+            <value>4</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-458,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_45</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-742,-2682</pos>
+      </li>
+      <li>
+        <id>concordance_growth_46</id>
+        <passive>Small</passive>
+        <path>Vacuum</path>
+        <effects>
+          <li>
+            <stat>Cooldown</stat>
+            <value>-3</value>
+            <path>Vacuum</path>
+          </li>
+        </effects>
+        <pos>152,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_47</id>
+        <passive>Small</passive>
+        <path>Beacon</path>
+        <effects>
+          <li>
+            <stat>Range</stat>
+            <value>3</value>
+            <path>Beacon</path>
+          </li>
+        </effects>
+        <pos>742,-2320</pos>
+      </li>
+      <li>
+        <id>concordance_growth_48</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Potency</stat>
+            <value>3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-438,-2710</pos>
+      </li>
+      <li>
+        <id>concordance_growth_49</id>
+        <passive>Small</passive>
+        <path>Orbit</path>
+        <effects>
+          <li>
+            <stat>Cost</stat>
+            <value>-3</value>
+            <path>Orbit</path>
+          </li>
+        </effects>
+        <pos>-590,-2852</pos>
+      </li>
+      <li>
+        <id>concordance_growth_50</id>
+        <passive>Small</passive>
+        <path>Vacuum</path>
+        <effects>
+          <li>
+            <stat>CastTime</stat>
+            <value>-3</value>
+            <path>Vacuum</path>
+          </li>
+        </effects>
+        <pos>-112,-2852</pos>
+      </li>
+      <li>
+        <id>technique_astralorbit</id>
+        <spell>MOC_Spell_Astral_TechniqueAstralOrbit</spell>
+        <pos>-505,-1002</pos>
+      </li>
+      <li>
+        <id>technique_astralpair</id>
+        <spell>MOC_Spell_Astral_TechniqueAstralPair</spell>
+        <pos>85,-1562</pos>
+      </li>
+      <li>
+        <id>technique_astralbeacon</id>
+        <spell>MOC_Spell_Astral_TechniqueAstralBeacon</spell>
+        <pos>675,-2122</pos>
+      </li>
+      <li>
+        <id>capstone_emptyexchange</id>
+        <spell>MOC_Spell_Astral_CapstoneEmptyExchange</spell>
+        <pos>85,-3412</pos>
+      </li>
+      <li>
+        <id>capstone_constellationrecall</id>
+        <spell>MOC_Spell_Astral_CapstoneConstellationRecall</spell>
+        <pos>505,-3412</pos>
+      </li>
     </nodes>
     <links>
-      <li>core starstep</li>
-      <li>core starlightglow</li>
-      <li>core voidshell</li>
-      <li>starlightglow p_stargather</li>
-      <li>p_stargather stargather</li>
-      <li>starstep p_meteorflare</li>
+      <li>core concordance_growth_1</li>
+      <li>core concordance_growth_12</li>
+      <li>concordance_growth_1 concordance_growth_4</li>
+      <li>concordance_growth_12 concordance_growth_8</li>
+      <li>concordance_growth_4 concordance_growth_9</li>
+      <li>concordance_growth_8 starstep</li>
+      <li>concordance_growth_9 concordance_growth_13</li>
+      <li>starstep concordance_growth_13</li>
+      <li>starstep concordance_growth_16</li>
+      <li>concordance_growth_9 concordance_growth_16</li>
+      <li>concordance_growth_13 concordance_growth_17</li>
+      <li>concordance_growth_16 concordance_growth_20</li>
+      <li>concordance_growth_20 technique_astralorbit</li>
+      <li>concordance_growth_17 technique_astralorbit</li>
+      <li>technique_astralorbit concordance_growth_21</li>
+      <li>technique_astralorbit concordance_growth_24</li>
+      <li>concordance_growth_21 concordance_growth_25</li>
+      <li>concordance_growth_24 concordance_growth_28</li>
+      <li>concordance_growth_25 concordance_growth_29</li>
+      <li>concordance_growth_28 concordance_growth_29</li>
+      <li>concordance_growth_29 concordance_growth_32</li>
+      <li>concordance_growth_29 concordance_growth_33</li>
+      <li>concordance_growth_32 concordance_growth_36</li>
+      <li>concordance_growth_33 concordance_growth_37</li>
+      <li>concordance_growth_36 concordance_growth_40</li>
+      <li>concordance_growth_37 p_meteorflare</li>
+      <li>concordance_growth_40 meteorflare</li>
       <li>p_meteorflare meteorflare</li>
-      <li>stargather p_stargate</li>
-      <li>p_stargate stargate</li>
-      <li>voidshell p_orbitcollapse</li>
-      <li>p_orbitcollapse orbitcollapse</li>
-      <li>meteorflare p_celestialodyssey</li>
-      <li>p_celestialodyssey celestialodyssey</li>
-      <li>orbitcollapse ks_mastery</li>
-      <li>stargate ks_mastery</li>
-      <li>ks_mastery celestialodyssey</li>
+      <li>meteorflare concordance_growth_41</li>
+      <li>meteorflare concordance_growth_44</li>
+      <li>concordance_growth_41 concordance_growth_45</li>
+      <li>concordance_growth_44 concordance_growth_48</li>
+      <li>concordance_growth_45 concordance_growth_49</li>
+      <li>concordance_growth_48 concordance_growth_49</li>
+      <li>concordance_growth_49 p_celestialodyssey</li>
+      <li>concordance_growth_49 celestialodyssey</li>
+      <li>core concordance_growth_10</li>
+      <li>core concordance_growth_2</li>
+      <li>concordance_growth_2 concordance_growth_6</li>
+      <li>concordance_growth_10 concordance_growth_6</li>
+      <li>concordance_growth_6 concordance_growth_14</li>
+      <li>concordance_growth_6 concordance_growth_18</li>
+      <li>concordance_growth_14 voidshell</li>
+      <li>concordance_growth_18 voidshell</li>
+      <li>voidshell concordance_growth_22</li>
+      <li>voidshell concordance_growth_26</li>
+      <li>concordance_growth_26 technique_astralpair</li>
+      <li>concordance_growth_22 technique_astralpair</li>
+      <li>technique_astralpair concordance_growth_30</li>
+      <li>technique_astralpair concordance_growth_34</li>
+      <li>concordance_growth_34 concordance_growth_38</li>
+      <li>concordance_growth_30 concordance_growth_38</li>
+      <li>concordance_growth_38 concordance_growth_42</li>
+      <li>concordance_growth_38 concordance_growth_46</li>
+      <li>concordance_growth_42 concordance_growth_50</li>
+      <li>concordance_growth_46 concordance_growth_50</li>
+      <li>concordance_growth_46 ks_mastery</li>
+      <li>concordance_growth_42 ks_mastery</li>
+      <li>concordance_growth_50 p_orbitcollapse</li>
+      <li>ks_mastery orbitcollapse</li>
+      <li>orbitcollapse capstone_emptyexchange</li>
+      <li>p_orbitcollapse capstone_emptyexchange</li>
+      <li>core concordance_growth_11</li>
+      <li>core concordance_growth_3</li>
+      <li>concordance_growth_11 concordance_growth_7</li>
+      <li>concordance_growth_3 starlightglow</li>
+      <li>concordance_growth_7 concordance_growth_15</li>
+      <li>starlightglow concordance_growth_19</li>
+      <li>concordance_growth_15 concordance_growth_23</li>
+      <li>concordance_growth_19 concordance_growth_23</li>
+      <li>concordance_growth_19 concordance_growth_27</li>
+      <li>concordance_growth_15 concordance_growth_27</li>
+      <li>concordance_growth_23 concordance_growth_31</li>
+      <li>concordance_growth_27 p_stargather</li>
+      <li>p_stargather stargather</li>
+      <li>concordance_growth_31 stargather</li>
+      <li>stargather concordance_growth_35</li>
+      <li>stargather concordance_growth_39</li>
+      <li>concordance_growth_39 technique_astralbeacon</li>
+      <li>concordance_growth_35 technique_astralbeacon</li>
+      <li>technique_astralbeacon concordance_growth_43</li>
+      <li>technique_astralbeacon concordance_growth_47</li>
+      <li>concordance_growth_43 p_stargate</li>
+      <li>concordance_growth_47 p_stargate</li>
+      <li>concordance_growth_47 stargate</li>
+      <li>concordance_growth_43 stargate</li>
+      <li>p_stargate capstone_constellationrecall</li>
+      <li>stargate capstone_constellationrecall</li>
     </links>
   </ManaOdyssey.MagicTreeDef>
 </Defs>

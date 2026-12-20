@@ -3,31 +3,22 @@
     <name>MANA ODYSSEY: Concordance</name>
     <author>onix312</author>
     <packageId>Onix.ManaOdyssey.Concordance</packageId>
-    <modVersion>1.0.0</modVersion>
+    <modVersion>7.3.0</modVersion>
     <supportedVersions>
         <li>1.6</li>
         <li>1.7</li>
     </supportedVersions>
-    <description><![CDATA[
-MANA ODYSSEY: Concordance
+    <description><![CDATA[MANA ODYSSEY: Concordance 7.3
 
-A major expansion addon for MANA ODYSSEY adding 10 new magic schools (including Restraint, a dedicated non-lethal control and capture school), ~86 unique mechanically diverse spells, 10 authored skill trees, a custom Research tab with 12 projects, 10 functional magical furniture & utility buildings, magical weapons, apparel, Biotech genes, optional Ideology/Anomaly/Odyssey tie-ins, and deep LEGAL vs. ILLEGAL pathways to awaken non-mages (integrated with the Magic Council notoriety system).
+Reworked progression for 18 schools and their 54 paths. Adds 54 techniques
+with independent effects and rank-III rules, plus 36 path capstones.
 
-New Magic Schools (10):
-- Restraint (Primary): Non-lethal sedation, disarm, pacification, capture marks, prisoner evacuation & amnesty.
-- Bastion (Primary): Cover fortification, deflection domes, repair auras & bunker shields.
-- Alchemy (Secondary): Corrosive flasks, antidotes, healing salve mists & resource transmutation.
-- Gravity (Secondary): Pull vortexes, zero-G levitation, heavy pins & singularities.
-- Mirage (Secondary): Holographic decoys, dazzle flashes, position swaps & invisibility veils.
-- Runes (Secondary): Proximity floor traps, chained detonation, weapon empowerment & ward relays.
-- Tether (Secondary): Lifelinks, mana transfer, shared stuns & rescue reels.
-- Dream (Primordial): Painless slumber, lucid rest/joy recovery, nightmare panic & calm tides.
-- Oath (Primordial): Vow of Mercy (non-lethal combat), legal Apprentice Awakening, truce silence & law trials.
-- Rift (Primordial): Tactical blinks, pocket loot vaults, mana siphons, phase banishment & wormholes.
+Переработаны деревья 18 школ и 54 ответвлений. Добавлены 54 техники
+с правилами III ранга и 36 вершин путей с анимированными знаками.
+Описание техник находится в Docs/Techniques-RU.md.
 
-Requires: Harmony, RimWorld - Royalty, and MANA ODYSSEY.
-Languages: English, Russian (Русский).
-    ]]></description>
+Requires Harmony, Royalty and MANA ODYSSEY. Supports RimWorld 1.6 and 1.7.
+]]></description>
     <modDependencies>
         <li>
             <packageId>brrainz.harmony</packageId>
