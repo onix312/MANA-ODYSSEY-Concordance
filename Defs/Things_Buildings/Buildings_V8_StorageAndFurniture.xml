@@ -1,0 +1,910 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- ===================================================================== -->
+  <!-- 10 LINKED MAGICAL STORAGES (native Building_Storage + ITab_Storage)   -->
+  <!-- ===================================================================== -->
+
+  <!-- Base abstract parent for all Concordance linked storages -->
+  <ThingDef Name="MOC_LinkedStorageBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>RimWorld.Building_Storage</thingClass>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.45</fillPercent>
+    <pathCost>40</pathCost>
+    <castEdgeShadows>true</castEdgeShadows>
+    <surfaceType>Item</surfaceType>
+    <canOverlapZones>false</canOverlapZones>
+    <designationCategory>Furniture</designationCategory>
+    <storedConceptLearnOpportunity>StorageTab</storedConceptLearnOpportunity>
+    <inspectorTabs>
+      <li>ITab_Storage</li>
+    </inspectorTabs>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints>
+      <WorkToBuild>1600</WorkToBuild>
+      <Flammability>0.2</Flammability>
+      <Beauty>8</Beauty>
+    </statBases>
+    <building>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <maxItemsInCell>6</maxItemsInCell>
+      <storageGroupTag>Shelf</storageGroupTag>
+      <fixedStorageSettings>
+        <filter>
+          <categories>
+            <li>Root</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Preferred</priority>
+        <filter>
+          <categories>
+            <li>Root</li>
+          </categories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+  </ThingDef>
+
+  <!-- 1. Rift Chest (12 items/cell pocket space, weather-proof) -->
+  <ThingDef ParentName="MOC_LinkedStorageBase">
+    <defName>MOC_RiftChest</defName>
+    <label>rift chest</label>
+    <description>A spatial pocket folded inside a reinforced frame. Holds 12 stacks per cell, shields goods from rain and outdoor decay, and joins the Concordance linked storage network.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_RiftChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,1.15)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>15</Plasteel>
+      <MO_ManaCrystal>3</MO_ManaCrystal>
+      <MO_ManaCrystal_Rift>1</MO_ManaCrystal_Rift>
+    </costList>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>2400</WorkToBuild>
+      <Beauty>14</Beauty>
+    </statBases>
+    <researchPrerequisites><li>MOC_SpatialPockets</li></researchPrerequisites>
+    <building>
+      <maxItemsInCell>12</maxItemsInCell>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <fixedStorageSettings>
+        <filter><categories><li>Root</li></categories></filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Preferred</priority>
+        <filter><categories><li>Root</li></categories></filter>
+      </defaultStorageSettings>
+    </building>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>3</glowRadius><glowColor>(217,56,112,0)</glowColor></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_ConcordanceStorage">
+        <kind>Rift</kind>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- 2. Tether Network Chest (channel transfer + optional cross-map link) -->
+  <ThingDef ParentName="MOC_LinkedStorageBase">
+    <defName>MOC_TetherChest</defName>
+    <label>tether network chest</label>
+    <description>Links across 8 channels with any Concordance storage on the map — or across colony bases when Cross-Map is enabled — pushing and pulling allowed items automatically.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_TetherChest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <size>(1,1)</size>
+    <costList>
+      <Steel>35</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <MO_ManaCrystal>2</MO_ManaCrystal>
+      <MO_ManaCrystal_Tether>1</MO_ManaCrystal_Tether>
+    </costList>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>2200</WorkToBuild>
+      <Beauty>14</Beauty>
+    </statBases>
+    <researchPrerequisites><li>MOC_TetherNetwork</li></researchPrerequisites>
+    <building>
+      <maxItemsInCell>8</maxItemsInCell>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <fixedStorageSettings>
+        <filter><categories><li>Root</li></categories></filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Important</priority>
+        <filter><categories><li>Root</li></categories></filter>
+      </defaultStorageSettings>
+    </building>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>3.5</glowRadius><glowColor>(77,184,255,0)</glowColor></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_ConcordanceStorage">
+        <kind>Tether</kind>
+        <crossMapCapable>true</crossMapCapable>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- 3. Crystal Reliquary (stores MO crystals, charges nearby batteries & mages) -->
+  <ThingDef ParentName="MOC_LinkedStorageBase">
+    <defName>MOC_CrystalReliquary</defName>
+    <label>crystal reliquary</label>
+    <description>Ornate display vault for MANA ODYSSEY and Concordance mana crystals. Stored crystals passively recharge nearby Mana Batteries and mages, and speed up linked Mana Crucibles.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_CrystalReliquary</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <size>(1,1)</size>
+    <costList>
+      <Steel>30</Steel>
+      <Gold>10</Gold>
+      <MO_ManaCrystal>3</MO_ManaCrystal>
+    </costList>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>2000</WorkToBuild>
+      <Beauty>22</Beauty>
+    </statBases>
+    <researchPrerequisites><li>MOC_ChronoPreservation</li></researchPrerequisites>
+    <building>
+      <maxItemsInCell>10</maxItemsInCell>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>false</ignoreStoredThingsBeauty>
+      <fixedStorageSettings>
+        <filter>
+          <categories>
+            <li>MO_ManaGoods</li>
+            <li>Manufactured</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Critical</priority>
+        <filter>
+          <categories>
+            <li>MO_ManaGoods</li>
+          </categories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>5</glowRadius><glowColor>(126,166,255,0)</glowColor></li>
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <WorkTableWorkSpeedFactor>0.08</WorkTableWorkSpeedFactor>
+        </statOffsets>
+        <maxSimultaneous>2</maxSimultaneous>
+        <maxDistance>7</maxDistance>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_ConcordanceStorage">
+        <kind>Reliquary</kind>
+        <radius>7</radius>
+        <chargeMana>true</chargeMana>
+        <manaChargePerCrystal>1.8</manaChargePerCrystal>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- 4. Gravity / Magnetic Pallet (magnetically pulls nearby dropped ore/steel/resources) -->
+  <ThingDef ParentName="MOC_LinkedStorageBase">
+    <defName>MOC_GravityPallet</defName>
+    <label>gravity pallet</label>
+    <description>Heavy industrial gravity-magnetic rack holding raw resources, stone chunks, alloys, and components. Periodically pulls matching loose items within 8 tiles straight onto its deck.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_GravityPallet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,2.1)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <costList>
+      <Steel>65</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <MO_ManaCrystal_Gravity>1</MO_ManaCrystal_Gravity>
+      <MO_ManaCrystal_Magnetism>1</MO_ManaCrystal_Magnetism>
+    </costList>
+    <statBases>
+      <MaxHitPoints>320</MaxHitPoints>
+      <WorkToBuild>2400</WorkToBuild>
+      <Beauty>6</Beauty>
+    </statBases>
+    <researchPrerequisites><li>MOC_MagneticLogistics</li></researchPrerequisites>
+    <building>
+      <maxItemsInCell>8</maxItemsInCell>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <fixedStorageSettings>
+        <filter>
+          <categories>
+            <li>ResourcesRaw</li>
+            <li>StoneChunks</li>
+            <li>Manufactured</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Important</priority>
+        <filter>
+          <categories>
+            <li>ResourcesRaw</li>
+            <li>Manufactured</li>
+          </categories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>3</glowRadius><glowColor>(93,139,224,0)</glowColor></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_ConcordanceStorage">
+        <kind>GravPallet</kind>
+        <radius>8</radius>
+        <pullResources>true</pullResources>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- 5. Rune Armory Rack (repairs stored weapons/apparel + one-click Equip Kit) -->
+  <ThingDef ParentName="MOC_LinkedStorageBase">
+    <defName>MOC_RuneArmoryRack</defName>
+    <label>rune armory rack</label>
+    <description>Weapons and armor rack engraved with mending runes. Slowly restores hit points of stored equipment and grants a one-click Equip Kit gizmo for the selected colonist.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_RuneArmoryRack</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,1.15)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <costList>
+      <Steel>50</Steel>
+      <WoodLog>25</WoodLog>
+      <MO_ManaCrystal_Runes>1</MO_ManaCrystal_Runes>
+      <MO_ManaCrystal>2</MO_ManaCrystal>
+    </costList>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>2200</WorkToBuild>
+      <Beauty>12</Beauty>
+    </statBases>
+    <researchPrerequisites><li>MOC_ArmorySeals</li></researchPrerequisites>
+    <building>
+      <maxItemsInCell>6</maxItemsInCell>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <fixedStorageSettings>
+        <filter>
+          <categories>
+            <li>Weapons</li>
+            <li>Apparel</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Important</priority>
+        <filter>
+          <categories>
+            <li>Weapons</li>
+            <li>Apparel</li>
+          </categories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>3</glowRadius><glowColor>(242,184,75,0)</glowColor></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_ConcordanceStorage">
+        <kind>Armory</kind>
+        <repairGear>true</repairGear>
+        <repairHpPerRare>2.5</repairHpPerRare>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- 6. Scroll & Technique Cabinet (fireproof grimoire/book storage + ResearchSpeed Facility) -->
+  <ThingDef ParentName="MOC_LinkedStorageBase">
+    <defName>MOC_ScrollTechniqueCabinet</defName>
+    <label>scroll &amp; technique cabinet</label>
+    <description>Fireproof archive cabinet for MANA ODYSSEY grimoires, Concordance technique scrolls, and books. Links directly to RimWorld research benches and grants passive Intellectual XP nearby.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_ScrollTechniqueCabinet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <size>(1,1)</size>
+    <costList>
+      <Steel>30</Steel>
+      <WoodLog>35</WoodLog>
+      <MO_ManaCrystal_Ink>1</MO_ManaCrystal_Ink>
+      <MO_ManaCrystal>1</MO_ManaCrystal>
+    </costList>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>1900</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>18</Beauty>
+    </statBases>
+    <researchPrerequisites><li>MOC_CovenantCalligraphy</li></researchPrerequisites>
+    <building>
+      <maxItemsInCell>10</maxItemsInCell>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>false</ignoreStoredThingsBeauty>
+      <fixedStorageSettings>
+        <filter>
+          <categories>
+            <li>MO_Grimoires</li>
+            <li>Items</li>
+            <li>MO_ManaGoods</li>
+          </categories>
+          <thingDefs>
+            <li>MO_Grimoire</li>
+          </thingDefs>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Critical</priority>
+        <filter>
+          <categories>
+            <li>MO_Grimoires</li>
+          </categories>
+          <thingDefs>
+            <li>MO_Grimoire</li>
+          </thingDefs>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <comps>
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <ResearchSpeedFactor>0.06</ResearchSpeedFactor>
+        </statOffsets>
+        <maxSimultaneous>3</maxSimultaneous>
+        <maxDistance>7</maxDistance>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_ConcordanceStorage">
+        <kind>ScrollCabinet</kind>
+        <radius>6</radius>
+        <studyAura>true</studyAura>
+        <studyXpPerRare>35</studyXpPerRare>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- 7. Alchemy Rack (stores MO potions, medicine, drugs, zero rot) -->
+  <ThingDef ParentName="MOC_LinkedStorageBase">
+    <defName>MOC_AlchemyRack</defName>
+    <label>alchemy rack</label>
+    <description>Climate-sealed apothecary rack for MANA ODYSSEY potions, medicine, herbs, and drugs. Prevents rotting without power and speeds up linked Drug Labs and Reaction Tables.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_AlchemyRack</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,1.15)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <costList>
+      <Steel>35</Steel>
+      <WoodLog>25</WoodLog>
+      <MO_ManaCrystal_Alchemy>1</MO_ManaCrystal_Alchemy>
+      <MO_ManaCrystal>1</MO_ManaCrystal>
+    </costList>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints>
+      <WorkToBuild>1800</WorkToBuild>
+      <Beauty>14</Beauty>
+    </statBases>
+    <researchPrerequisites><li>MOC_SteamComfort</li></researchPrerequisites>
+    <building>
+      <maxItemsInCell>8</maxItemsInCell>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <fixedStorageSettings>
+        <filter>
+          <categories>
+            <li>MO_Potions</li>
+            <li>Medicine</li>
+            <li>Drugs</li>
+            <li>PlantMatter</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Critical</priority>
+        <filter>
+          <categories>
+            <li>MO_Potions</li>
+            <li>Medicine</li>
+            <li>Drugs</li>
+          </categories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <comps>
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <WorkTableWorkSpeedFactor>0.06</WorkTableWorkSpeedFactor>
+        </statOffsets>
+        <maxSimultaneous>2</maxSimultaneous>
+        <maxDistance>6</maxDistance>
+      </li>
+      <li Class="CompProperties_Glower"><glowRadius>3</glowRadius><glowColor>(116,209,76,0)</glowColor></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_ConcordanceStorage">
+        <kind>AlchemyRack</kind>
+        <haltRot>true</haltRot>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- 8. Chrono-Sarcophagus (zero-power total rot halt for food, organs, corpses, reagents) -->
+  <ThingDef ParentName="MOC_LinkedStorageBase">
+    <defName>MOC_ChronoSarcophagus</defName>
+    <label>chrono-sarcophagus</label>
+    <description>A timeless stasis vault requiring zero electricity. Freezes decay on stored meals, organs, corpses, herbs, and rare reagents indefinitely while synced to the Concordance network.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_ChronoSarcophagus</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <size>(1,1)</size>
+    <costList>
+      <Steel>45</Steel>
+      <Plasteel>10</Plasteel>
+      <MO_ManaCrystal_Chronicle>1</MO_ManaCrystal_Chronicle>
+      <MO_ManaCrystal>2</MO_ManaCrystal>
+    </costList>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <WorkToBuild>2400</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>14</Beauty>
+    </statBases>
+    <researchPrerequisites><li>MOC_ChronoPreservation</li></researchPrerequisites>
+    <building>
+      <maxItemsInCell>8</maxItemsInCell>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <fixedStorageSettings>
+        <filter>
+          <categories>
+            <li>Foods</li>
+            <li>BodyParts</li>
+            <li>Corpses</li>
+            <li>Medicine</li>
+            <li>PlantMatter</li>
+            <li>MO_Potions</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Critical</priority>
+        <filter>
+          <categories>
+            <li>Foods</li>
+            <li>BodyParts</li>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>3</glowRadius><glowColor>(216,168,108,0)</glowColor></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_ConcordanceStorage">
+        <kind>ChronoSarcophagus</kind>
+        <haltRot>true</haltRot>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- 9. Mirage Contraband Stash (shields forbidden/illegal goods from Council notoriety) -->
+  <ThingDef ParentName="MOC_LinkedStorageBase">
+    <defName>MOC_MirageStash</defName>
+    <label>mirage hidden stash</label>
+    <description>Disguised as harmless parlor cabinetry by Mirage wards. Shields illegal grimoires, injectors, and contraband, reducing Magic Council notoriety buildup across the map by 20%.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_MirageStash</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <size>(1,1)</size>
+    <costList>
+      <WoodLog>35</WoodLog>
+      <Steel>20</Steel>
+      <MO_ManaCrystal_Mirage>1</MO_ManaCrystal_Mirage>
+      <MO_ManaCrystal>1</MO_ManaCrystal>
+    </costList>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <WorkToBuild>1800</WorkToBuild>
+      <Beauty>16</Beauty>
+    </statBases>
+    <researchPrerequisites><li>MOC_IllusionStash</li></researchPrerequisites>
+    <building>
+      <maxItemsInCell>8</maxItemsInCell>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <fixedStorageSettings>
+        <filter><categories><li>Root</li></categories></filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Low</priority>
+        <filter><categories><li>Items</li><li>MO_ManaGoods</li><li>MO_Grimoires</li></categories></filter>
+      </defaultStorageSettings>
+    </building>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_ConcordanceStorage">
+        <kind>MirageStash</kind>
+        <hideContraband>true</hideContraband>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- 10. Steam Condenser Bin (recycles junk/rotted/tainted gear into mana battery charge/crystals) -->
+  <ThingDef ParentName="MOC_LinkedStorageBase">
+    <defName>MOC_SteamCondenserBin</defName>
+    <label>steam condenser bin</label>
+    <description>Alchemy-steam incinerator bin. Slowly breaks down stored rotted food, tainted clothing, or badly worn junk into raw mana for nearby Mana Batteries — or crystallizes a fresh MO_ManaCrystal at 100% buffer.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_SteamCondenserBin</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <size>(1,1)</size>
+    <costList>
+      <Steel>45</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+      <MO_ManaCrystal_Steam>1</MO_ManaCrystal_Steam>
+    </costList>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>1900</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>4</Beauty>
+    </statBases>
+    <researchPrerequisites><li>MOC_SteamComfort</li></researchPrerequisites>
+    <building>
+      <maxItemsInCell>6</maxItemsInCell>
+      <preventDeteriorationOnTop>false</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <fixedStorageSettings>
+        <filter><categories><li>Root</li></categories></filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Low</priority>
+        <filter><categories><li>Apparel</li></categories></filter>
+      </defaultStorageSettings>
+    </building>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_ConcordanceStorage">
+        <kind>SteamBin</kind>
+        <radius>7</radius>
+        <recycleJunk>true</recycleJunk>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- ===================================================================== -->
+  <!-- 9 MAGICAL FURNITURE PIECES (#4 Dining Table intentionally omitted)    -->
+  <!-- ===================================================================== -->
+
+  <!-- 1. Steam Bath / Hammam -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_SteamBath</defName>
+    <label>arcane steam bath</label>
+    <description>Warm Steam-school bathing basin that clears filth, eases toxic buildup, and gently restores rest and recreation nearby.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_SteamBath</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,2.1)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <costList>
+      <Steel>40</Steel>
+      <BlocksMarble>45</BlocksMarble>
+      <MO_ManaCrystal_Steam>1</MO_ManaCrystal_Steam>
+      <MO_ManaCrystal>1</MO_ManaCrystal>
+    </costList>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>2400</WorkToBuild>
+      <Beauty>24</Beauty>
+    </statBases>
+    <designationCategory>Furniture</designationCategory>
+    <researchPrerequisites><li>MOC_SteamComfort</li></researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_HeatPusher"><heatPerSecond>14</heatPerSecond><heatPushMaxTemperature>22</heatPushMaxTemperature></li>
+      <li Class="CompProperties_Glower"><glowRadius>5</glowRadius><glowColor>(168,192,200,0)</glowColor></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_SteamBath"><radius>4.5</radius></li>
+    </comps>
+  </ThingDef>
+
+  <!-- 2. Covenant Calligraphy Desk (WorkTable + Research/Mana Facility) -->
+  <ThingDef ParentName="BenchBase">
+    <defName>MOC_CovenantCalligraphyDesk</defName>
+    <label>covenant calligraphy desk</label>
+    <description>Gilded Ink-school drafting and scribe desk. Serves as a crafting station for seals and links directly to research benches and MO Mana Crucibles.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/MOC_CovenantCalligraphyDesk</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,1.15)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <surfaceType>Item</surfaceType>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <costList>
+      <WoodLog>50</WoodLog>
+      <Steel>20</Steel>
+      <MO_ManaCrystal_Ink>1</MO_ManaCrystal_Ink>
+      <MO_ManaCrystal>1</MO_ManaCrystal>
+    </costList>
+    <statBases>
+      <MaxHitPoints>170</MaxHitPoints>
+      <WorkToBuild>2200</WorkToBuild>
+      <Beauty>22</Beauty>
+    </statBases>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <designationCategory>Furniture</designationCategory>
+    <researchPrerequisites><li>MOC_CovenantCalligraphy</li></researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>4</glowRadius><glowColor>(120,175,245,0)</glowColor></li>
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <ResearchSpeedFactor>0.07</ResearchSpeedFactor>
+          <WorkTableWorkSpeedFactor>0.05</WorkTableWorkSpeedFactor>
+        </statOffsets>
+        <maxSimultaneous>2</maxSimultaneous>
+        <maxDistance>7</maxDistance>
+      </li>
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>MOC_ScrollTechniqueCabinet</li>
+          <li>MOC_ArcaneBookshelf</li>
+          <li>MOC_CartographerAstrolabe</li>
+        </linkableFacilities>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- 3. Floating Meditation Chair (boosts AManaOdyssey CompManaCore refinement!) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_FloatingMeditationChair</defName>
+    <label>floating meditation chair</label>
+    <description>Cushioned Gravity-and-Dream seat that hovers above the floor. Mages meditating nearby restore mana faster and accelerate AManaOdyssey mana core refinement.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_FloatingMeditationChair</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <costList>
+      <Cloth>40</Cloth>
+      <Steel>20</Steel>
+      <MO_ManaCrystal_Gravity>1</MO_ManaCrystal_Gravity>
+      <MO_ManaCrystal_Dream>1</MO_ManaCrystal_Dream>
+    </costList>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <WorkToBuild>1900</WorkToBuild>
+      <Comfort>0.92</Comfort>
+      <Beauty>20</Beauty>
+    </statBases>
+    <building>
+      <isSittable>true</isSittable>
+    </building>
+    <designationCategory>Furniture</designationCategory>
+    <researchPrerequisites><li>MOC_DreamAbode</li></researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>4</glowRadius><glowColor>(155,114,255,0)</glowColor></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_FloatingMeditationChair"><radius>3.5</radius><refineBoostHours>0.06</refineBoostHours></li>
+    </comps>
+  </ThingDef>
+
+  <!-- 5. Rune Ward Carpet (floor layer warmth/cleanliness/calm mood) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_RuneWardCarpet</defName>
+    <label>rune ward carpet</label>
+    <description>Sanctified woven carpet laced with cleaning and calming runes. Keeps rooms spotless, gently warms chilly halls, and steadies low moods.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_RuneWardCarpet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,2.1)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <passability>Standable</passability>
+    <fillPercent>0</fillPercent>
+    <pathCost>0</pathCost>
+    <castEdgeShadows>false</castEdgeShadows>
+    <costList>
+      <Cloth>60</Cloth>
+      <Gold>5</Gold>
+      <MO_ManaCrystal_Runes>1</MO_ManaCrystal_Runes>
+    </costList>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <WorkToBuild>1500</WorkToBuild>
+      <Beauty>28</Beauty>
+      <Cleanliness>1.2</Cleanliness>
+    </statBases>
+    <designationCategory>Furniture</designationCategory>
+    <researchPrerequisites><li>MOC_ConcordComfort</li></researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_HeatPusher"><heatPerSecond>8</heatPerSecond><heatPushMaxTemperature>20</heatPushMaxTemperature></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_RuneWardCarpet"><radius>4.5</radius></li>
+    </comps>
+  </ThingDef>
+
+  <!-- 6. Dreamer Couch -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_DreamerCouch</defName>
+    <label>dreamer couch</label>
+    <description>Velvet Dream-school lounge sofa that accelerates power-naps, uplifts recreation, and erases waking nightmare trauma nearby.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_DreamerCouch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,1.15)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <costList>
+      <Cloth>50</Cloth>
+      <WoodLog>30</WoodLog>
+      <MO_ManaCrystal_Dream>1</MO_ManaCrystal_Dream>
+    </costList>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>1800</WorkToBuild>
+      <Comfort>0.95</Comfort>
+      <Beauty>22</Beauty>
+    </statBases>
+    <building>
+      <isSittable>true</isSittable>
+    </building>
+    <designationCategory>Furniture</designationCategory>
+    <researchPrerequisites><li>MOC_DreamAbode</li></researchPrerequisites>
+    <comps>
+      <li Class="ManaOdysseyConcordance.CompProperties_DreamerCouch"><radius>3.0</radius></li>
+    </comps>
+  </ThingDef>
+
+  <!-- 7. Cartographer Astrolabe (ResearchBench & MO_ManaCrucible Facility) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_CartographerAstrolabe</defName>
+    <label>cartographer astrolabe</label>
+    <description>Brass celestial armillary mapped with Astral runes. Boosts linked RimWorld research benches and teaches Intellectual skill to nearby scholars.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_CartographerAstrolabe</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,2.1)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <costList>
+      <Steel>45</Steel>
+      <Gold>15</Gold>
+      <MO_ManaCrystal_Astral>1</MO_ManaCrystal_Astral>
+      <MO_ManaCrystal_Chronicle>1</MO_ManaCrystal_Chronicle>
+    </costList>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>2600</WorkToBuild>
+      <Beauty>32</Beauty>
+    </statBases>
+    <designationCategory>Furniture</designationCategory>
+    <researchPrerequisites><li>MOC_AstralCartography</li></researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>6</glowRadius><glowColor>(126,166,255,0)</glowColor></li>
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <ResearchSpeedFactor>0.12</ResearchSpeedFactor>
+        </statOffsets>
+        <maxSimultaneous>2</maxSimultaneous>
+        <maxDistance>8</maxDistance>
+      </li>
+      <li Class="ManaOdysseyConcordance.CompProperties_CartographerAstrolabe"><radius>6.0</radius></li>
+    </comps>
+  </ThingDef>
+
+  <!-- 8. Magnetic Gear Stand (Civilian <-> Combat one-click loadout swap) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_MagneticGearStand</defName>
+    <label>magnetic gear stand</label>
+    <description>Magnetized armor mannequin. Save a colonist's Civilian and Combat kits, then swap weapon and apparel in a single click.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_MagneticGearStand</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <costList>
+      <Steel>40</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+      <MO_ManaCrystal_Magnetism>1</MO_ManaCrystal_Magnetism>
+    </costList>
+    <statBases>
+      <MaxHitPoints>190</MaxHitPoints>
+      <WorkToBuild>1600</WorkToBuild>
+      <Beauty>14</Beauty>
+    </statBases>
+    <designationCategory>Furniture</designationCategory>
+    <researchPrerequisites><li>MOC_MagneticLogistics</li></researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>2.5</glowRadius><glowColor>(93,139,224,0)</glowColor></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_MagneticGearStand"/>
+    </comps>
+  </ThingDef>
+
+  <!-- 9. Quiet Stars Lamp (powerless soft light + peaceful sleep recovery) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_QuietStarsLamp</defName>
+    <label>quiet stars lamp</label>
+    <description>Powerless starlight sconce radiating calm astral luminance that improves sleep quality in bedrooms and infirmaries.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_QuietStarsLamp</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <costList>
+      <Steel>15</Steel>
+      <Gold>3</Gold>
+      <MO_ManaCrystal>1</MO_ManaCrystal>
+    </costList>
+    <statBases>
+      <MaxHitPoints>90</MaxHitPoints>
+      <WorkToBuild>800</WorkToBuild>
+      <Beauty>18</Beauty>
+    </statBases>
+    <designationCategory>Furniture</designationCategory>
+    <researchPrerequisites><li>MOC_ConcordComfort</li></researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>9</glowRadius><glowColor>(185,220,255,0)</glowColor></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_QuietStarsLamp"><radius>6.5</radius></li>
+    </comps>
+  </ThingDef>
+
+  <!-- 10. Curator Podium (high beauty + Social & Intellectual apprentice XP aura) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>MOC_CuratorPodium</defName>
+    <label>curator podium</label>
+    <description>Illuminated pedestal showcasing relics of the Concordance. Raises room impressiveness and steadily trains nearby colonists in Social and Intellectual skills.</description>
+    <graphicData>
+      <texPath>Things/Building/MOC_CuratorPodium</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <costList>
+      <BlocksMarble>35</BlocksMarble>
+      <Gold>10</Gold>
+      <MO_ManaCrystal_Chronicle>1</MO_ManaCrystal_Chronicle>
+    </costList>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <WorkToBuild>1900</WorkToBuild>
+      <Beauty>36</Beauty>
+    </statBases>
+    <designationCategory>Furniture</designationCategory>
+    <researchPrerequisites><li>MOC_AstralCartography</li></researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>4</glowRadius><glowColor>(232,201,142,0)</glowColor></li>
+      <li Class="ManaOdysseyConcordance.CompProperties_CuratorPodium"><radius>6.0</radius></li>
+    </comps>
+  </ThingDef>
+</Defs>

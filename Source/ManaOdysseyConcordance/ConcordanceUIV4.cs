@@ -24,6 +24,11 @@ namespace ManaOdysseyConcordance
             Widgets.Label(new Rect(inRect.x, inRect.y, 520f, 32f), "MOC_Tab_Title".Translate());
             Text.Font = GameFont.Small;
 
+            if (Widgets.ButtonText(new Rect(inRect.xMax - 204f, inRect.y + 2f, 200f, 26f), "MOC_Gizmo_OpenStorageNet".Translate()))
+            {
+                Find.WindowStack.Add(new Dialog_ConcordanceStorageNet());
+            }
+
             bool sandboxOn = ConcordanceMod.Settings?.enableSandboxTab == true;
             var tabs = new List<string> { "Маги", "Отклон. (54)", "Комбо", "Совет", "V6: Ордена", "V7: Эпоха", "Журнал", "Справка" };
             if (sandboxOn) tabs.Add("Песочница");

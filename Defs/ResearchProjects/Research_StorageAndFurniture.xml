@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchTabDef>
+    <defName>MOC_Concordance_Logistics</defName>
+    <label>Concordance: Logistics</label>
+  </ResearchTabDef>
+
+  <!-- Row 0: Linked Storage Network -->
+  <ResearchProjectDef>
+    <defName>MOC_SpatialPockets</defName>
+    <label>spatial pockets</label>
+    <description>Folds Rift space inside chests so 12 stacks fit cleanly into every cell, shielded from rain and decay. Unlocks the Rift Chest.</description>
+    <tab>MOC_Concordance_Logistics</tab>
+    <baseCost>1100</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites><li>MOC_CircleArchitecture</li></prerequisites>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>0.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_TetherNetwork</defName>
+    <label>tether storage network</label>
+    <description>Links Concordance storages across 8 channels with priorities, search-and-pull UI, and optional cross-map Tether transfer. Unlocks the Tether Chest.</description>
+    <tab>MOC_Concordance_Logistics</tab>
+    <baseCost>1450</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites><li>MOC_SpatialPockets</li></prerequisites>
+    <researchViewX>1.40</researchViewX>
+    <researchViewY>0.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_ChronoPreservation</defName>
+    <label>chrono preservation</label>
+    <description>Freezes rot timers without electricity and channels stored mana crystals into nearby batteries and mages. Unlocks the Chrono-Sarcophagus and Crystal Reliquary.</description>
+    <tab>MOC_Concordance_Logistics</tab>
+    <baseCost>1350</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites><li>MOC_StasisFields</li></prerequisites>
+    <researchViewX>2.80</researchViewX>
+    <researchViewY>0.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_ConcordantSynthesis</defName>
+    <label>concordant synthesis</label>
+    <description>Master doctrine unifying linked storage networks, RimWorld industry, and MANA ODYSSEY techniques. Cross-map Tether transfers become free of mana cost and network facilities synchronize cleanly.</description>
+    <tab>MOC_Concordance_Logistics</tab>
+    <baseCost>2400</baseCost>
+    <techLevel>Ultra</techLevel>
+    <prerequisites>
+      <li>MOC_TetherNetwork</li>
+      <li>MOC_ChronoPreservation</li>
+      <li>MOC_AstralCartography</li>
+    </prerequisites>
+    <researchViewX>4.20</researchViewX>
+    <researchViewY>1.80</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- Row 1: Logistics, Armory, Alchemy & Stealth -->
+  <ResearchProjectDef>
+    <defName>MOC_MagneticLogistics</defName>
+    <label>magnetic logistics</label>
+    <description>Uses Gravity and Magnetism to haul nearby dropped resources automatically and swap civilian/combat gear in one click. Unlocks the Gravity Pallet and Magnetic Gear Stand.</description>
+    <tab>MOC_Concordance_Logistics</tab>
+    <baseCost>850</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites><li>MOC_ConcordanceCharter</li></prerequisites>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>1.80</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_ArmorySeals</defName>
+    <label>armory mending seals</label>
+    <description>Engraves Rune and Oath repair seals onto weapon racks so stored gear mends itself and can be equipped instantly. Unlocks the Rune Armory Rack.</description>
+    <tab>MOC_Concordance_Logistics</tab>
+    <baseCost>1000</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites><li>MOC_ConcordanceCharter</li></prerequisites>
+    <researchViewX>1.40</researchViewX>
+    <researchViewY>1.80</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_IllusionStash</defName>
+    <label>veil of obscurity</label>
+    <description>Masks hidden cabinets with Mirage glamour so forbidden tomes and illegal injectors draw less Magic Council notoriety. Unlocks the Mirage Contraband Stash.</description>
+    <tab>MOC_Concordance_Logistics</tab>
+    <baseCost>900</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites><li>MOC_BlackManuscripts</li></prerequisites>
+    <researchViewX>2.80</researchViewX>
+    <researchViewY>1.80</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- Row 2: Steam, Ink, Dream, Comfort & Astral -->
+  <ResearchProjectDef>
+    <defName>MOC_SteamComfort</defName>
+    <label>steam comfort &amp; recycling</label>
+    <description>Harnesses Steam and Alchemy for therapeutic baths, potion racks, and junk-to-mana condensers. Unlocks the Steam Bath, Alchemy Rack, and Steam Condenser Bin.</description>
+    <tab>MOC_Concordance_Logistics</tab>
+    <baseCost>750</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites><li>MOC_ConcordanceCharter</li></prerequisites>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>3.20</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_CovenantCalligraphy</defName>
+    <label>covenant calligraphy</label>
+    <description>Combines Ink and Chronicle crafts into fireproof scroll cabinets and scribe desks linked to research benches and MO Mana Crucibles. Unlocks the Scroll Cabinet and Covenant Calligraphy Desk.</description>
+    <tab>MOC_Concordance_Logistics</tab>
+    <baseCost>800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites><li>MOC_ConcordanceCharter</li></prerequisites>
+    <researchViewX>1.40</researchViewX>
+    <researchViewY>3.20</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_DreamAbode</defName>
+    <label>abode of dreams</label>
+    <description>Blends Gravity and Dream weaving to accelerate mana core refinement during meditation and soothe nightmares. Unlocks the Floating Meditation Chair and Dreamer Couch.</description>
+    <tab>MOC_Concordance_Logistics</tab>
+    <baseCost>950</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites><li>MOC_DreamweavingFurniture</li></prerequisites>
+    <researchViewX>2.80</researchViewX>
+    <researchViewY>3.20</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_ConcordComfort</defName>
+    <label>comfort of concord</label>
+    <description>Wards floors and bedrooms with gentle Oath and Sanctum radiance. Unlocks the Rune Ward Carpet and Quiet Stars Lamp.</description>
+    <tab>MOC_Concordance_Logistics</tab>
+    <baseCost>900</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites><li>MOC_ArcaneInterior</li></prerequisites>
+    <researchViewX>0.70</researchViewX>
+    <researchViewY>4.50</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>MOC_AstralCartography</defName>
+    <label>astral cartography</label>
+    <description>Links celestial astrolabes directly to Simple/Hi-Tech Research Benches and MO Mana Crucibles while tutoring nearby apprentices. Unlocks the Cartographer Astrolabe and Curator Podium.</description>
+    <tab>MOC_Concordance_Logistics</tab>
+    <baseCost>1250</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites><li>MOC_CovenantCalligraphy</li></prerequisites>
+    <researchViewX>2.80</researchViewX>
+    <researchViewY>4.50</researchViewY>
+  </ResearchProjectDef>
+</Defs>

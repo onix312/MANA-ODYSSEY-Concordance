@@ -518,6 +518,10 @@ namespace ManaOdysseyConcordance
                         }
                     }
                 }
+                if (by.Map != null && GameComponent_ConcordanceStorageNet.Self?.HasActiveMirageStash(by.Map) == true)
+                {
+                    stars *= 0.80f;
+                }
                 // Licensed mages emit slightly less ambient suspicion for minor infractions
                 HediffDef lic = ConcordanceDefOf.MOC_LicensedMage;
                 if (lic != null && by.health?.hediffSet?.HasHediff(lic) == true && stars < 1.5f)

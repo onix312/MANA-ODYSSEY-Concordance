@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MOC_Inspect_LinkedStorage>Сеть: {0} | Режим: {1} | Приоритет: {2} ({3}/{4} стаков)</MOC_Inspect_LinkedStorage>
+  <MOC_Inspect_CrossMapOn>Межкартная связь Уз: АКТИВНА</MOC_Inspect_CrossMapOn>
+  <MOC_Inspect_StealthStash>Скрытие Миража: скрыто контрабанды {0} шт. (-20% розыска Совета)</MOC_Inspect_StealthStash>
+  <MOC_Inspect_CondenserBuf>Буфер конденсатора: {0}% (100% = кристалл маны)</MOC_Inspect_CondenserBuf>
+  <MOC_Inspect_ZeroPowerStasis>Бестоковый стазис: гниение остановлено</MOC_Inspect_ZeroPowerStasis>
+
+  <MOC_Gizmo_OpenStorageNet>Сеть хранилищ</MOC_Gizmo_OpenStorageNet>
+  <MOC_Gizmo_OpenStorageNet_Desc>Открыть окно связанных хранилищ Конкорданса: поиск, каналы, приоритеты и телепорт предметов.</MOC_Gizmo_OpenStorageNet_Desc>
+  <MOC_Gizmo_StorageChannel>Канал #{0}</MOC_Gizmo_StorageChannel>
+  <MOC_Gizmo_StorageChannel_Desc>Переключить канал связи хранилища (1–8).</MOC_Gizmo_StorageChannel_Desc>
+  <MOC_Gizmo_StorageMode>Режим: {0}</MOC_Gizmo_StorageMode>
+  <MOC_Gizmo_StorageMode_Desc>Переключить режим передачи: Disabled / Provider / Receiver / Buffer / Balanced.</MOC_Gizmo_StorageMode_Desc>
+  <MOC_Gizmo_StoragePrio>Приоритет: {0}</MOC_Gizmo_StoragePrio>
+  <MOC_Gizmo_StoragePrio_Desc>Переключить приоритет маршрутизации сети.</MOC_Gizmo_StoragePrio_Desc>
+  <MOC_Gizmo_StorageSyncNow>Синхр. сейчас</MOC_Gizmo_StorageSyncNow>
+  <MOC_Gizmo_StorageSyncNow_Desc>Запустить немедленный цикл пересылки между связанными хранилищами.</MOC_Gizmo_StorageSyncNow_Desc>
+  <MOC_Gizmo_CrossMap>Между картами</MOC_Gizmo_CrossMap>
+  <MOC_Gizmo_CrossMap_Desc>Разрешить этому Сундуку Уз пересылать вещи между разными базами/картами.</MOC_Gizmo_CrossMap_Desc>
+  <MOC_Gizmo_EquipKit>Надеть комплект</MOC_Gizmo_EquipKit>
+  <MOC_Gizmo_EquipKit_Desc>Надеть лучшее отремонтированное оружие и до 3 предметов брони со стойки на выбранного колониста.</MOC_Gizmo_EquipKit_Desc>
+
+  <MOC_Gizmo_SaveCivilian>Сохранить мирный</MOC_Gizmo_SaveCivilian>
+  <MOC_Gizmo_SaveCivilian_Desc>Запомнить текущую одежду и оружие колониста как мирный набор.</MOC_Gizmo_SaveCivilian_Desc>
+  <MOC_Gizmo_SaveCombat>Сохранить боевой</MOC_Gizmo_SaveCombat>
+  <MOC_Gizmo_SaveCombat_Desc>Запомнить текущую одежду и оружие колониста как боевой набор.</MOC_Gizmo_SaveCombat_Desc>
+  <MOC_Gizmo_SwapLoadout>Сменить набор</MOC_Gizmo_SwapLoadout>
+  <MOC_Gizmo_SwapLoadout_Desc>Переключить экипировку колониста между мирным и боевым набором.</MOC_Gizmo_SwapLoadout_Desc>
+
+  <MOC_StorageUI_Title>Связанная сеть хранилищ Конкорданса</MOC_StorageUI_Title>
+  <MOC_StorageUI_TabNetwork>Сеть</MOC_StorageUI_TabNetwork>
+  <MOC_StorageUI_TabSearch>Поиск и вызов</MOC_StorageUI_TabSearch>
+  <MOC_StorageUI_TabChannels>Каналы</MOC_StorageUI_TabChannels>
+  <MOC_StorageUI_Search>Поиск:</MOC_StorageUI_Search>
+  <MOC_StorageUI_PullToColonist>К колонисту</MOC_StorageUI_PullToColonist>
+  <MOC_StorageUI_Footer>Связанных хранилищ: {0} | Всего пересылок: {1}</MOC_StorageUI_Footer>
+
+  <MOC_Msg_StorageSynced>Сеть хранилищ синхронизирована: перенесено стаков {0}.</MOC_Msg_StorageSynced>
+  <MOC_Msg_CondenserCrystal>Урна-конденсатор создала свежий кристалл маны!</MOC_Msg_CondenserCrystal>
+  <MOC_Msg_KitEquipped>{0} экипировался с Оружейной печати.</MOC_Msg_KitEquipped>
+  <MOC_Msg_NeedCrossMapTether>Включите режим «Между картами» на Сундуке Уз для пересылки с другой карты.</MOC_Msg_NeedCrossMapTether>
+  <MOC_Msg_LoadoutSaved>Сохранён набор «{1}» для {0}.</MOC_Msg_LoadoutSaved>
+  <MOC_Msg_LoadoutEmpty>Сначала сохраните мирный и боевой наборы.</MOC_Msg_LoadoutEmpty>
+  <MOC_Msg_LoadoutSwapped>{0} переключился на набор «{1}».</MOC_Msg_LoadoutSwapped>
+</LanguageData>
