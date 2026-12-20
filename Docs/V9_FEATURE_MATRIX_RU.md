@@ -21,11 +21,11 @@
 | 13 | Магические построения | `PLANNED` | Этап 5 |
 | 14 | Перехват заклинаний | `PLANNED` | Этап 5 |
 | 15 | Сдача и нелетальный плен | `PLANNED` | Этап 5 (расширение `ResolveUtility`) |
-| 16 | Магическая академия | `PLANNED` | Этап 3 (расширение `MOC_Academy*`) |
-| 17 | Наставничество | `PLANNED` | Этап 3 |
-| 18 | Способы пробуждения магии (12) | `PLANNED` | Этап 3 (расширение `AwakeningSystem.cs`) |
-| 19 | Магическая грамотность | `PLANNED` | Этап 3 |
-| 20 | Магическая наследственность (Biotech) | `PLANNED` | Этап 3 |
+| 16 | Магическая академия | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9EducationAndHeredity.cs` (5 курсов, экзамены, `MOC_V9_AcademyGraduate`, связь с `MOC_Academy*` и V6) |
+| 17 | Наставничество | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9EducationAndHeredity.cs` (`MentorPairRecord`, `MOC_V9_MentoredBond`, +очки чар) |
+| 18 | Способы пробуждения магии (12) | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9EducationAndHeredity.cs` (12 путей поверх `AwakeningAndControlUtil`) |
+| 19 | Магическая грамотность | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9EducationAndHeredity.cs` (`LiteracyState`, 4 ранга, `MOC_V9_ArcaneLiteracy`) |
+| 20 | Магическая наследственность (Biotech) | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9EducationAndHeredity.cs` (`MagicGenes.Read`, прогноз пары, `MOC_V9_BloodlineResonance`) |
 | 21 | Сеть распределения маны | `PLANNED` | Этап 6 (интеграция с батареями/хранилищами V8) |
 | 22 | Магические производственные цепочки | `PLANNED` | Этап 6 |
 | 23 | Конструктор големов | `PLANNED` | Этап 6 |

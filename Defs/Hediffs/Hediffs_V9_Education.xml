@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mechanic 16: Academy graduate certification -->
+  <HediffDef>
+    <defName>MOC_V9_AcademyGraduate</defName>
+    <label>academy graduate</label>
+    <description>Graduated from a certified Concordance Academy semester. Improves focus, mana control, and intellectual pacing.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.48, 0.84, 0.96)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MO_ManaRegen>0.08</MO_ManaRegen>
+          <GlobalLearningFactor>0.10</GlobalLearningFactor>
+          <MentalBreakThreshold>-0.03</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 17: Active/completed mentoring bond -->
+  <HediffDef>
+    <defName>MOC_V9_MentoredBond</defName>
+    <label>mentored discipline</label>
+    <description>Shared arcane discipline forged between a mentor and apprentice, raising composure and regeneration.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.92, 0.80, 0.44)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MO_ManaRegen>0.06</MO_ManaRegen>
+          <SocialImpact>0.08</SocialImpact>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 19: Magical literacy stages -->
+  <HediffDef>
+    <defName>MOC_V9_ArcaneLiteracy</defName>
+    <label>arcane literacy</label>
+    <description>Ability to read, translate, and transcribe complex rune scripts, grimoires, and spell scrolls without error.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.58, 0.92, 0.72)</defaultLabelColor>
+    <stages>
+      <li>
+        <minSeverity>0.01</minSeverity>
+        <label>novice reader</label>
+        <statOffsets>
+          <ResearchSpeed>0.04</ResearchSpeed>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.40</minSeverity>
+        <label>archivist</label>
+        <statOffsets>
+          <ResearchSpeed>0.10</ResearchSpeed>
+          <GlobalLearningFactor>0.06</GlobalLearningFactor>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.75</minSeverity>
+        <label>grand scribe</label>
+        <statOffsets>
+          <ResearchSpeed>0.18</ResearchSpeed>
+          <GlobalLearningFactor>0.12</GlobalLearningFactor>
+          <MO_ManaReserve>20</MO_ManaReserve>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 20: Confirmed hereditary lineage resonance (Biotech & family links) -->
+  <HediffDef>
+    <defName>MOC_V9_BloodlineResonance</defName>
+    <label>bloodline resonance</label>
+    <description>Awakened affinity carried across generations or reinforced by active magic genes, stabilizing reserve growth.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.84, 0.56, 0.96)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MO_ManaReserve>25</MO_ManaReserve>
+          <MO_ManaRegen>0.08</MO_ManaRegen>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

@@ -191,4 +191,78 @@
   <MOC_V9_Msg_AgeFloorReached>Minimum safe biological age reached (18 years).</MOC_V9_Msg_AgeFloorReached>
   <MOC_V9_Msg_Rejuvenated>{0}: biological age reduced by {1} yrs.</MOC_V9_Msg_Rejuvenated>
   <MOC_V9_Msg_DebtTransferred>Transferred {0} yrs of temporal debt from {1} to {2}.</MOC_V9_Msg_DebtTransferred>
+
+  <!-- Stage 3: Education & Heredity tab (Mechanics 16-20) -->
+  <MOC_V9_Tab_EduHeredity>Academy &amp; Blood</MOC_V9_Tab_EduHeredity>
+  <MOC_V9_Edu_AcademyHeader>16. Magic Academy: {0}</MOC_V9_Edu_AcademyHeader>
+  <MOC_V9_Edu_AcademyStatus>{0} | Academy buildings on map: {1}</MOC_V9_Edu_AcademyStatus>
+  <MOC_V9_Edu_NotEnrolled>Not enrolled</MOC_V9_Edu_NotEnrolled>
+  <MOC_V9_Edu_Enrolled>Studying ({0}): {1}%</MOC_V9_Edu_Enrolled>
+  <MOC_V9_Edu_Graduated>Graduate (terms completed: {0})</MOC_V9_Edu_Graduated>
+  <MOC_V9_Btn_EnrollTrack>Enroll in track</MOC_V9_Btn_EnrollTrack>
+  <MOC_V9_Btn_TakeExam>Take exam (req. 80%)</MOC_V9_Btn_TakeExam>
+  <MOC_V9_Track_Basics>Magic Basics</MOC_V9_Track_Basics>
+  <MOC_V9_Track_Control>Mana Control</MOC_V9_Track_Control>
+  <MOC_V9_Track_Alchemy>Alchemy &amp; Herbs</MOC_V9_Track_Alchemy>
+  <MOC_V9_Track_Combat>Combat Magic</MOC_V9_Track_Combat>
+  <MOC_V9_Track_HistoryTheory>History &amp; Theory</MOC_V9_Track_HistoryTheory>
+
+  <!-- Mechanic 17: Mentoring -->
+  <MOC_V9_Edu_MentorHeader>17. Mentoring</MOC_V9_Edu_MentorHeader>
+  <MOC_V9_Edu_MentorActive>Mentor: {0} (training bond: {1}%)</MOC_V9_Edu_MentorActive>
+  <MOC_V9_Edu_MentorNone>No active mentor assigned.</MOC_V9_Edu_MentorNone>
+  <MOC_V9_Btn_AssignMentor>Assign mentor</MOC_V9_Btn_AssignMentor>
+
+  <!-- Mechanic 19: Magical Literacy -->
+  <MOC_V9_Edu_LiteracyHeader>19. Magical Literacy</MOC_V9_Edu_LiteracyHeader>
+  <MOC_V9_Edu_LiteracyStatus>Rank: {0} ({1}/100) | Translation error: {2} | Sessions: {3}</MOC_V9_Edu_LiteracyStatus>
+  <MOC_V9_Btn_StudySession>Study grimoires (20 silv. or library)</MOC_V9_Btn_StudySession>
+  <MOC_V9_LitRank_0>Illiterate</MOC_V9_LitRank_0>
+  <MOC_V9_LitRank_1>Apprentice Reader</MOC_V9_LitRank_1>
+  <MOC_V9_LitRank_2>Archivist</MOC_V9_LitRank_2>
+  <MOC_V9_LitRank_3>Grand Scribe</MOC_V9_LitRank_3>
+
+  <!-- Mechanic 20: Heredity (Biotech) -->
+  <MOC_V9_Edu_HeredityHeader>20. Magical Heredity</MOC_V9_Edu_HeredityHeader>
+  <MOC_V9_Edu_HeredityStatus>Biotech: {0} | Magic genes: {1} | Gene affinity: {2} | Generation: {3}</MOC_V9_Edu_HeredityStatus>
+  <MOC_V9_Btn_CheckInheritance>Estimate child chance with partner...</MOC_V9_Btn_CheckInheritance>
+  <MOC_V9_Edu_InheritOption>{0}: arcane heritage chance ~{1}</MOC_V9_Edu_InheritOption>
+
+  <!-- Mechanic 18: 12 Awakening Paths -->
+  <MOC_V9_Edu_AwakenHeader>18. 12 Awakening Paths</MOC_V9_Edu_AwakenHeader>
+  <MOC_V9_Edu_AwakenedVia>Already awakened via: {0}</MOC_V9_Edu_AwakenedVia>
+  <MOC_V9_Edu_AlreadyMageUnknown>Innate / external source</MOC_V9_Edu_AlreadyMageUnknown>
+  <MOC_V9_Awk_AcademyInitiation>Academy Initiation (building)</MOC_V9_Awk_AcademyInitiation>
+  <MOC_V9_Awk_MeditationEnlightenment>Meditative Enlightenment (Intel. ≥4)</MOC_V9_Awk_MeditationEnlightenment>
+  <MOC_V9_Awk_CrystalResonance>Crystal Resonance (60 silv.)</MOC_V9_Awk_CrystalResonance>
+  <MOC_V9_Awk_AlchemicalElixir>Alchemical Elixir (herbs, risky)</MOC_V9_Awk_AlchemicalElixir>
+  <MOC_V9_Awk_NearDeathCrisis>Near-Death Crisis (&lt;85% HP)</MOC_V9_Awk_NearDeathCrisis>
+  <MOC_V9_Awk_StormLightning>Storm Strike (rain/storm)</MOC_V9_Awk_StormLightning>
+  <MOC_V9_Awk_DreamVision>Dream Vision (Dream school)</MOC_V9_Awk_DreamVision>
+  <MOC_V9_Awk_MentorAwakening>Mentor Awakening (Stage ≥2)</MOC_V9_Awk_MentorAwakening>
+  <MOC_V9_Awk_ForbiddenVoidPact>Forbidden Void Pact (+notoriety)</MOC_V9_Awk_ForbiddenVoidPact>
+  <MOC_V9_Awk_BloodlineCatalyst>Bloodline Catalyst (gene/parent)</MOC_V9_Awk_BloodlineCatalyst>
+  <MOC_V9_Awk_RunicRitual>Runic Ritual (contour node)</MOC_V9_Awk_RunicRitual>
+  <MOC_V9_Awk_AnomalyExposure>Anomaly Exposure (Anomaly DLC)</MOC_V9_Awk_AnomalyExposure>
+
+  <!-- Stage 3 Messages -->
+  <MOC_V9_Msg_Enrolled>{0} enrolled in "{1}".</MOC_V9_Msg_Enrolled>
+  <MOC_V9_Msg_ExamNotReady>Semester progress is insufficient for exam ({0}% / 80%).</MOC_V9_Msg_ExamNotReady>
+  <MOC_V9_Msg_Graduated>{0} graduated in "{1}" (+2 spell points).</MOC_V9_Msg_Graduated>
+  <MOC_V9_Msg_ExamFailed>{0} failed the exam and must review coursework.</MOC_V9_Msg_ExamFailed>
+  <MOC_V9_Msg_MentorNotQualified>{0}: mentoring requires mage stage ≥2 or Academy diploma.</MOC_V9_Msg_MentorNotQualified>
+  <MOC_V9_Msg_MentorAssigned>{0} assigned as mentor to {1}.</MOC_V9_Msg_MentorAssigned>
+  <MOC_V9_Msg_MentorCompleted>Mentoring complete: {0} and {1} forged arcane discipline!</MOC_V9_Msg_MentorCompleted>
+  <MOC_V9_Msg_StudyDone>{0} studied grimoires (literacy: {1}/100).</MOC_V9_Msg_StudyDone>
+  <MOC_V9_Msg_AlreadyMage>{0} is already an awakened mage.</MOC_V9_Msg_AlreadyMage>
+  <MOC_V9_Msg_NeedAcademy>At least one Academy building is required on the map.</MOC_V9_Msg_NeedAcademy>
+  <MOC_V9_Msg_NeedIntel>Requires Intellectual skill ≥{0}.</MOC_V9_Msg_NeedIntel>
+  <MOC_V9_Msg_NeedHerbs>Requires 3 MO_Heartmoss and 2 MO_Manabloom.</MOC_V9_Msg_NeedHerbs>
+  <MOC_V9_Msg_NeedWounded>Pawn must be wounded or stressed (health &lt;85%).</MOC_V9_Msg_NeedWounded>
+  <MOC_V9_Msg_NeedRain>Rain or a storm is required on the current map.</MOC_V9_Msg_NeedRain>
+  <MOC_V9_Msg_NeedMentorOnMap>Another stage ≥2 mage must be on the map.</MOC_V9_Msg_NeedMentorOnMap>
+  <MOC_V9_Msg_NeedBloodline>Requires a Biotech magic gene or awakened parent.</MOC_V9_Msg_NeedBloodline>
+  <MOC_V9_Msg_NeedContourNode>A built contour node (MOC_ContourNode) is required on the map.</MOC_V9_Msg_NeedContourNode>
+  <MOC_V9_Msg_NeedAnomalyDlc>Requires the Anomaly DLC to be active.</MOC_V9_Msg_NeedAnomalyDlc>
+  <MOC_V9_Msg_AwakenedByPath>{0} awakened via "{1}"!</MOC_V9_Msg_AwakenedByPath>
 </LanguageData>

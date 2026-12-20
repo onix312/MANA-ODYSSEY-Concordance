@@ -3,22 +3,23 @@
     <name>MANA ODYSSEY: Concordance</name>
     <author>onix312</author>
     <packageId>Onix.ManaOdyssey.Concordance</packageId>
-    <modVersion>9.0.0-alpha.1</modVersion>
+    <modVersion>9.0.0-alpha.2</modVersion>
     <supportedVersions>
         <li>1.6</li>
         <li>1.7</li>
     </supportedVersions>
-    <description><![CDATA[MANA ODYSSEY: Concordance 9.0.0-alpha.1 «Age of Magic»
+    <description><![CDATA[MANA ODYSSEY: Concordance 9.0.0-alpha.2 «Age of Magic»
 
-Alpha foundation build (Stages 0–2): 38 modular setting categories, 9 presets,
-5-DLC + 8 cross-DLC synergy detection, versioned V7/V8->V9 save migration,
-individual core anatomy (01), 8 core evolutions (02), body channels & surgery (03),
-8 mana recovery methods (04), and magical aging control (05).
+Alpha build (Stages 0–3): 38 modular categories, 9 presets, 5-DLC + 8 synergy
+detection, V7/V8->V9 migration, core anatomy (01), 8 core evolutions (02),
+body channels & surgery (03), 8 recovery methods (04), magical aging (05),
+academy (16), mentoring (17), 12 awakening paths (18), literacy (19),
+and Biotech-aware heredity (20).
 
-Альфа-сборка основания (Этапы 0–2): 38 категорий настроек, 9 пресетов,
-детектор 5 DLC и 8 кросс-DLC синергий, миграция сохранений V7/V8->V9,
-анатомия ядра (01), 8 эволюций ядра (02), каналы и хирургия (03),
-8 способов восстановления маны (04) и магическое старение (05).
+Альфа-сборка (Этапы 0–3): 38 категорий настроек, 9 пресетов, 5 DLC + 8 синергий,
+миграция V7/V8->V9, анатомия ядра (01), 8 эволюций (02), каналы/хирургия (03),
+8 способов восстановления (04), старение (05), академия (16), наставничество (17),
+12 путей пробуждения (18), грамотность (19) и наследственность Biotech (20).
 
 Requires Harmony, Royalty and MANA ODYSSEY. Supports RimWorld 1.6 and 1.7.
 ]]></description>

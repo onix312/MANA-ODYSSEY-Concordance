@@ -56,6 +56,7 @@ namespace ManaOdysseyConcordance
                 "MOC_V9_Tab_Anatomy".Translate(),
                 "MOC_V9_Tab_Evolution".Translate(),
                 "MOC_V9_Tab_ChannelsRecoveryAge".Translate(),
+                "MOC_V9_Tab_EduHeredity".Translate(),
                 "MOC_V9_Tab_DLC".Translate(),
                 "MOC_V9_Tab_System".Translate()
             };
@@ -78,9 +79,13 @@ namespace ManaOdysseyConcordance
 
             if (activeTab <= 2)
             {
-                DrawPawnSplitLayout(body, gc, cfg);
+                DrawPawnSplitLayout(body, gc, cfg, false);
             }
             else if (activeTab == 3)
+            {
+                DrawPawnSplitLayout(body, gc, cfg, true);
+            }
+            else if (activeTab == 4)
             {
                 DrawDlcTab(body);
             }
@@ -90,7 +95,7 @@ namespace ManaOdysseyConcordance
             }
         }
 
-        private void DrawPawnSplitLayout(Rect body, GameComponent_ConcordanceV9 gc, ConcordanceV9Settings cfg)
+        private void DrawPawnSplitLayout(Rect body, GameComponent_ConcordanceV9 gc, ConcordanceV9Settings cfg, bool includeNonMages)
         {
             float leftW = Mathf.Clamp(body.width * 0.25f, 210f, 280f);
             Rect leftRect = new Rect(body.x, body.y, leftW, body.height);
@@ -99,11 +104,12 @@ namespace ManaOdysseyConcordance
             searchFilter = Widgets.TextField(new Rect(leftRect.x, leftRect.y, leftRect.width, 26f), searchFilter);
             Rect listOuter = new Rect(leftRect.x, leftRect.y + 32f, leftRect.width, leftRect.height - 32f);
 
-            var allMages = gc.GetColonyMagesCached();
+            var allMages = includeNonMages ? PawnsFinder.AllMaps_FreeColonistsSpawned : gc.GetColonyMagesCached();
             var filtered = new List<Pawn>();
             for (int i = 0; i < allMages.Count; i++)
             {
                 Pawn mp = allMages[i];
+                if (mp == null || mp.Dead || mp.Destroyed) continue;
                 if (string.IsNullOrEmpty(searchFilter) || mp.LabelShortCap.IndexOf(searchFilter, StringComparison.OrdinalIgnoreCase) >= 0)
                     filtered.Add(mp);
             }
@@ -136,8 +142,12 @@ namespace ManaOdysseyConcordance
                 else if (Mouse.IsOver(row)) Widgets.DrawHighlight(row);
 
                 var c = mp.TryGetComp<CompManaCore>();
-                var anat = gc.GetOrCreateAnatomy(mp);
-                string line = $"{mp.LabelShortCap}  [S{c?.Stage ?? 0} | {anat.AverageIntegrity():0}%]";
+                bool isMage = c != null && c.IsMage;
+                string line;
+                if (includeNonMages)
+                    line = isMage ? $"{mp.LabelShortCap}  [S{c.Stage}]" : $"{mp.LabelShortCap}  [-]";
+                else
+                    line = $"{mp.LabelShortCap}  [S{c?.Stage ?? 0} | {gc.GetOrCreateAnatomy(mp).AverageIntegrity():0}%]";
                 Widgets.Label(new Rect(6f, y + 6f, row.width - 10f, 24f), line);
                 if (Widgets.ButtonInvisible(row)) selectedPawnId = mp.thingIDNumber;
                 y += 38f;
@@ -146,7 +156,8 @@ namespace ManaOdysseyConcordance
 
             if (activeTab == 0) DrawAnatomyPanel(rightRect, selected, gc, cfg);
             else if (activeTab == 1) DrawEvolutionPanel(rightRect, selected, gc, cfg);
-            else DrawChannelsRecoveryAgingPanel(rightRect, selected, filtered, gc, cfg);
+            else if (activeTab == 2) DrawChannelsRecoveryAgingPanel(rightRect, selected, filtered, gc, cfg);
+            else DrawEduHeredityPanel(rightRect, selected, filtered, gc, cfg);
         }
 
         private void DrawAnatomyPanel(Rect rect, Pawn pawn, GameComponent_ConcordanceV9 gc, ConcordanceV9Settings cfg)
@@ -377,6 +388,179 @@ namespace ManaOdysseyConcordance
             Widgets.EndScrollView();
         }
 
+        private void DrawEduHeredityPanel(
+            Rect rect,
+            Pawn pawn,
+            List<Pawn> colonists,
+            GameComponent_ConcordanceV9 gc,
+            ConcordanceV9Settings cfg)
+        {
+            Rect view = new Rect(0f, 0f, rect.width - 20f, 820f);
+            Widgets.BeginScrollView(rect, ref rightScroll, view);
+            float y = 4f;
+            bool isMage = AwakeningAndControlUtil.IsAlreadyMage(pawn);
+
+            // 16. Academy
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Edu_AcademyHeader".Translate(pawn.LabelShortCap));
+            Text.Font = GameFont.Small;
+            y += 28f;
+
+            var acad = gc.GetOrCreateAcademy(pawn);
+            int rooms = ConcordanceV9EducationAndHeredity.CountAcademyBuildings(pawn.Map);
+            string acadState = acad.graduated
+                ? "MOC_V9_Edu_Graduated".Translate(acad.termsCompleted)
+                : (acad.enrolled ? "MOC_V9_Edu_Enrolled".Translate(("MOC_V9_Track_" + acad.track).Translate(), acad.semesterProgress.ToString("0")) : "MOC_V9_Edu_NotEnrolled".Translate());
+            Widgets.Label(new Rect(0f, y, view.width, 22f), "MOC_V9_Edu_AcademyStatus".Translate(acadState, rooms));
+            y += 26f;
+
+            Widgets.FillableBar(new Rect(0f, y, view.width - 10f, 16f), acad.semesterProgress / 100f);
+            y += 24f;
+
+            if (Widgets.ButtonText(new Rect(0f, y, 220f, 28f), "MOC_V9_Btn_EnrollTrack".Translate()))
+            {
+                var opts = new List<FloatMenuOption>();
+                foreach (AcademyTrack tr in Enum.GetValues(typeof(AcademyTrack)))
+                {
+                    AcademyTrack cap = tr;
+                    opts.Add(new FloatMenuOption(("MOC_V9_Track_" + cap).Translate(),
+                        () => ConcordanceV9EducationAndHeredity.TryEnrollAcademy(pawn, cap)));
+                }
+                Find.WindowStack.Add(new FloatMenu(opts));
+            }
+            if (Widgets.ButtonText(new Rect(230f, y, 220f, 28f), "MOC_V9_Btn_TakeExam".Translate()))
+            {
+                ConcordanceV9EducationAndHeredity.TryTakeAcademyExam(pawn);
+            }
+            y += 38f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 17. Mentoring
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Edu_MentorHeader".Translate());
+            Text.Font = GameFont.Small;
+            y += 28f;
+
+            var activePair = ConcordanceV9EducationAndHeredity.FindActivePairForApprentice(gc, pawn);
+            if (activePair != null)
+            {
+                string mentorName = "?";
+                for (int i = 0; i < colonists.Count; i++)
+                    if (colonists[i].thingIDNumber == activePair.mentorId) { mentorName = colonists[i].LabelShortCap; break; }
+                Widgets.Label(new Rect(0f, y, view.width, 22f), "MOC_V9_Edu_MentorActive".Translate(mentorName, activePair.bondProgress.ToString("0")));
+            }
+            else
+            {
+                Widgets.Label(new Rect(0f, y, view.width, 22f), "MOC_V9_Edu_MentorNone".Translate());
+            }
+            y += 26f;
+
+            if (Widgets.ButtonText(new Rect(0f, y, 260f, 28f), "MOC_V9_Btn_AssignMentor".Translate()))
+            {
+                var opts = new List<FloatMenuOption>();
+                for (int i = 0; i < colonists.Count; i++)
+                {
+                    Pawn cand = colonists[i];
+                    if (cand == pawn) continue;
+                    opts.Add(new FloatMenuOption(cand.LabelShortCap,
+                        () => ConcordanceV9EducationAndHeredity.TryAssignMentor(cand, pawn)));
+                }
+                if (opts.Count > 0) Find.WindowStack.Add(new FloatMenu(opts));
+            }
+            y += 38f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 19. Magical Literacy
+            var lit = gc.GetOrCreateLiteracy(pawn);
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Edu_LiteracyHeader".Translate());
+            Text.Font = GameFont.Small;
+            y += 28f;
+
+            Widgets.Label(new Rect(0f, y, view.width, 22f),
+                "MOC_V9_Edu_LiteracyStatus".Translate(
+                    ("MOC_V9_LitRank_" + lit.Rank).Translate(),
+                    lit.score.ToString("0"),
+                    lit.TranslationErrorChance().ToString("P0"),
+                    lit.studySessions));
+            y += 26f;
+            if (Widgets.ButtonText(new Rect(0f, y, 260f, 28f), "MOC_V9_Btn_StudySession".Translate()))
+            {
+                ConcordanceV9EducationAndHeredity.TryStudySession(pawn);
+            }
+            y += 38f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 20. Heredity & Biotech MagicGenes
+            var hered = ConcordanceV9EducationAndHeredity.InspectHeredity(pawn);
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Edu_HeredityHeader".Translate());
+            Text.Font = GameFont.Small;
+            y += 28f;
+
+            string geneAffText = string.IsNullOrEmpty(hered.geneAffinity) ? "-" : hered.geneAffinity;
+            Widgets.Label(new Rect(0f, y, view.width, 24f),
+                "MOC_V9_Edu_HeredityStatus".Translate(
+                    ConcordanceV9DLC.HasBiotech ? "MOC_V9_Active".Translate() : "MOC_V9_NotInstalled".Translate(),
+                    hered.magicGeneCount,
+                    geneAffText,
+                    hered.generationHint));
+            y += 26f;
+
+            if (Widgets.ButtonText(new Rect(0f, y, 290f, 28f), "MOC_V9_Btn_CheckInheritance".Translate()))
+            {
+                var opts = new List<FloatMenuOption>();
+                for (int i = 0; i < colonists.Count; i++)
+                {
+                    Pawn partner = colonists[i];
+                    if (partner == pawn) continue;
+                    float chance = ConcordanceV9EducationAndHeredity.EstimateChildMagicChance(pawn, partner);
+                    opts.Add(new FloatMenuOption(
+                        "MOC_V9_Edu_InheritOption".Translate(partner.LabelShortCap, chance.ToString("P0")),
+                        () => { }));
+                }
+                if (opts.Count > 0) Find.WindowStack.Add(new FloatMenu(opts));
+            }
+            y += 38f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 18. 12 Awakening Paths
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Edu_AwakenHeader".Translate());
+            Text.Font = GameFont.Small;
+            y += 28f;
+
+            var awkRec = gc.GetOrCreateAwakening(pawn);
+            if (isMage)
+            {
+                string via = awkRec.recorded ? ("MOC_V9_Awk_" + awkRec.path).Translate() : "MOC_V9_Edu_AlreadyMageUnknown".Translate();
+                Widgets.Label(new Rect(0f, y, view.width, 24f), "MOC_V9_Edu_AwakenedVia".Translate(via));
+                y += 28f;
+            }
+            else
+            {
+                float colW = (view.width - 12f) * 0.5f;
+                for (int i = 0; i < 12; i++)
+                {
+                    AwakeningPathKind ap = (AwakeningPathKind)i;
+                    int col = i % 2;
+                    int row = i / 2;
+                    Rect btn = new Rect(col * (colW + 12f), y + row * 34f, colW, 30f);
+                    if (Widgets.ButtonText(btn, ("MOC_V9_Awk_" + ap).Translate()))
+                    {
+                        ConcordanceV9EducationAndHeredity.TryAwakenViaPath(pawn, ap);
+                    }
+                }
+                y += 6 * 34f + 8f;
+            }
+
+            Widgets.EndScrollView();
+        }
+
         private void DrawDlcTab(Rect rect)
         {
             Rect view = new Rect(0f, 0f, rect.width - 20f, 600f);
@@ -430,7 +614,7 @@ namespace ManaOdysseyConcordance
             Listing_Standard ls = new Listing_Standard();
             ls.Begin(view);
 
-            ls.Label("MOC_V9_Sys_Version".Translate(gc.saveSchemaVersion, "9.0.0-alpha.1"));
+            ls.Label("MOC_V9_Sys_Version".Translate(gc.saveSchemaVersion, "9.0.0-alpha.2"));
             ls.Label("MOC_V9_Sys_Modules".Translate(cfg.CountEnabled(), ConcordanceV9Settings.Catalog.Length, cfg.CountImplementedActive()));
             ls.Label("MOC_V9_Sys_Migration".Translate(string.IsNullOrEmpty(gc.lastMigrationNote) ? "-" : gc.lastMigrationNote));
             ls.GapLine(8f);
@@ -542,7 +726,7 @@ namespace ManaOdysseyConcordance
                 var meta = ConcordanceV9Settings.Catalog[i];
                 bool cur = cfg.GetRaw(meta.module);
                 bool next = cur;
-                string tag = meta.implementedInAlpha1 ? "MOC_V9_Badge_Alpha1".Translate() : "MOC_V9_Badge_Roadmap".Translate();
+                string tag = meta.Implemented ? $"[{meta.implementedTag}]" : "MOC_V9_Badge_Roadmap".Translate().ToString();
                 if (meta.requiresRestart) tag += " [R]";
                 string label = $"{i + 1:00}. {("MOC_V9_Mod_" + meta.key).Translate()}  {tag}";
 

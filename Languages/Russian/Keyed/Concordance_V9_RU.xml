@@ -191,4 +191,78 @@
   <MOC_V9_Msg_AgeFloorReached>Достигнут минимальный безопасный биологический возраст (18 лет).</MOC_V9_Msg_AgeFloorReached>
   <MOC_V9_Msg_Rejuvenated>{0}: биологический возраст уменьшен на {1} г.</MOC_V9_Msg_Rejuvenated>
   <MOC_V9_Msg_DebtTransferred>Передано {0} г. временного долга от {1} к {2}.</MOC_V9_Msg_DebtTransferred>
+
+  <!-- Этап 3: Вкладка и общие (Механики 16–20) -->
+  <MOC_V9_Tab_EduHeredity>Академия и род</MOC_V9_Tab_EduHeredity>
+  <MOC_V9_Edu_AcademyHeader>16. Магическая академия: {0}</MOC_V9_Edu_AcademyHeader>
+  <MOC_V9_Edu_AcademyStatus>{0} | Учебных зданий на карте: {1}</MOC_V9_Edu_AcademyStatus>
+  <MOC_V9_Edu_NotEnrolled>Не зачислен</MOC_V9_Edu_NotEnrolled>
+  <MOC_V9_Edu_Enrolled>Обучение ({0}): {1}%</MOC_V9_Edu_Enrolled>
+  <MOC_V9_Edu_Graduated>Выпускник (завершено семестров: {0})</MOC_V9_Edu_Graduated>
+  <MOC_V9_Btn_EnrollTrack>Зачислить на курс</MOC_V9_Btn_EnrollTrack>
+  <MOC_V9_Btn_TakeExam>Сдать экзамен (от 80%)</MOC_V9_Btn_TakeExam>
+  <MOC_V9_Track_Basics>Основы магии</MOC_V9_Track_Basics>
+  <MOC_V9_Track_Control>Контроль маны</MOC_V9_Track_Control>
+  <MOC_V9_Track_Alchemy>Алхимия и травы</MOC_V9_Track_Alchemy>
+  <MOC_V9_Track_Combat>Боевая магия</MOC_V9_Track_Combat>
+  <MOC_V9_Track_HistoryTheory>История и теория</MOC_V9_Track_HistoryTheory>
+
+  <!-- Механика 17: Наставничество -->
+  <MOC_V9_Edu_MentorHeader>17. Наставничество</MOC_V9_Edu_MentorHeader>
+  <MOC_V9_Edu_MentorActive>Наставник: {0} (связь обучения: {1}%)</MOC_V9_Edu_MentorActive>
+  <MOC_V9_Edu_MentorNone>Активный наставник не назначен.</MOC_V9_Edu_MentorNone>
+  <MOC_V9_Btn_AssignMentor>Назначить наставника</MOC_V9_Btn_AssignMentor>
+
+  <!-- Механика 19: Грамотность -->
+  <MOC_V9_Edu_LiteracyHeader>19. Магическая грамотность</MOC_V9_Edu_LiteracyHeader>
+  <MOC_V9_Edu_LiteracyStatus>Ранг: {0} ({1}/100) | Шанс ошибки перевода: {2} | Занятий: {3}</MOC_V9_Edu_LiteracyStatus>
+  <MOC_V9_Btn_StudySession>Изучать гримуары (20 сер. или библиотека)</MOC_V9_Btn_StudySession>
+  <MOC_V9_LitRank_0>Неграмотный</MOC_V9_LitRank_0>
+  <MOC_V9_LitRank_1>Чтец-ученик</MOC_V9_LitRank_1>
+  <MOC_V9_LitRank_2>Архивариус</MOC_V9_LitRank_2>
+  <MOC_V9_LitRank_3>Великий писец</MOC_V9_LitRank_3>
+
+  <!-- Механика 20: Наследственность (Biotech) -->
+  <MOC_V9_Edu_HeredityHeader>20. Магическая наследственность</MOC_V9_Edu_HeredityHeader>
+  <MOC_V9_Edu_HeredityStatus>Biotech: {0} | Маг. генов: {1} | Сродство гена: {2} | Поколение: {3}</MOC_V9_Edu_HeredityStatus>
+  <MOC_V9_Btn_CheckInheritance>Прогноз наследования с парой...</MOC_V9_Btn_CheckInheritance>
+  <MOC_V9_Edu_InheritOption>{0}: шанс маг. наследия ~{1}</MOC_V9_Edu_InheritOption>
+
+  <!-- Механика 18: 12 путей пробуждения -->
+  <MOC_V9_Edu_AwakenHeader>18. 12 путей пробуждения магии</MOC_V9_Edu_AwakenHeader>
+  <MOC_V9_Edu_AwakenedVia>Уже пробуждён путём: {0}</MOC_V9_Edu_AwakenedVia>
+  <MOC_V9_Edu_AlreadyMageUnknown>Исходный/внешний источник</MOC_V9_Edu_AlreadyMageUnknown>
+  <MOC_V9_Awk_AcademyInitiation>Академическое посвящение (здание)</MOC_V9_Awk_AcademyInitiation>
+  <MOC_V9_Awk_MeditationEnlightenment>Медитативное прозрение (Интелл. ≥4)</MOC_V9_Awk_MeditationEnlightenment>
+  <MOC_V9_Awk_CrystalResonance>Резонанс кристалла (60 сер.)</MOC_V9_Awk_CrystalResonance>
+  <MOC_V9_Awk_AlchemicalElixir>Алхимический эликсир (травы, риск)</MOC_V9_Awk_AlchemicalElixir>
+  <MOC_V9_Awk_NearDeathCrisis>Кризис на грани смерти (&lt;85% HP)</MOC_V9_Awk_NearDeathCrisis>
+  <MOC_V9_Awk_StormLightning>Удар бури (в дождь/грозу)</MOC_V9_Awk_StormLightning>
+  <MOC_V9_Awk_DreamVision>Сновидение (школа Dream)</MOC_V9_Awk_DreamVision>
+  <MOC_V9_Awk_MentorAwakening>Пробуждение от наставника (S≥2)</MOC_V9_Awk_MentorAwakening>
+  <MOC_V9_Awk_ForbiddenVoidPact>Запретный пакт Бездны (+розыск)</MOC_V9_Awk_ForbiddenVoidPact>
+  <MOC_V9_Awk_BloodlineCatalyst>Катализатор рода (ген/родитель)</MOC_V9_Awk_BloodlineCatalyst>
+  <MOC_V9_Awk_RunicRitual>Рунический ритуал (узел контура)</MOC_V9_Awk_RunicRitual>
+  <MOC_V9_Awk_AnomalyExposure>Контакт с аномалией (DLC Anomaly)</MOC_V9_Awk_AnomalyExposure>
+
+  <!-- Сообщения Этапа 3 -->
+  <MOC_V9_Msg_Enrolled>{0} зачислен на курс «{1}».</MOC_V9_Msg_Enrolled>
+  <MOC_V9_Msg_ExamNotReady>Прогресс семестра недостаточен для экзамена ({0}% / 80%).</MOC_V9_Msg_ExamNotReady>
+  <MOC_V9_Msg_Graduated>{0} успешно выпустился по направлению «{1}» (+2 очка чар).</MOC_V9_Msg_Graduated>
+  <MOC_V9_Msg_ExamFailed>{0} не сдал экзамен и должен повторить материал.</MOC_V9_Msg_ExamFailed>
+  <MOC_V9_Msg_MentorNotQualified>{0}: для наставничества требуется стадия мага ≥2 или диплом академии.</MOC_V9_Msg_MentorNotQualified>
+  <MOC_V9_Msg_MentorAssigned>{0} назначен наставником для {1}.</MOC_V9_Msg_MentorAssigned>
+  <MOC_V9_Msg_MentorCompleted>Обучение завершено: {0} и {1} укрепили магическую дисциплину!</MOC_V9_Msg_MentorCompleted>
+  <MOC_V9_Msg_StudyDone>{0} изучил гримуары (грамотность: {1}/100).</MOC_V9_Msg_StudyDone>
+  <MOC_V9_Msg_AlreadyMage>{0} уже является пробуждённым магом.</MOC_V9_Msg_AlreadyMage>
+  <MOC_V9_Msg_NeedAcademy>На карте нужно хотя бы одно учебное здание Академии.</MOC_V9_Msg_NeedAcademy>
+  <MOC_V9_Msg_NeedIntel>Требуется навык Интеллект ≥{0}.</MOC_V9_Msg_NeedIntel>
+  <MOC_V9_Msg_NeedHerbs>Требуется 3 MO_Heartmoss и 2 MO_Manabloom.</MOC_V9_Msg_NeedHerbs>
+  <MOC_V9_Msg_NeedWounded>Пешка должна быть ранена или истощена (здоровье &lt;85%).</MOC_V9_Msg_NeedWounded>
+  <MOC_V9_Msg_NeedRain>Для этого пути нужен дождь или гроза на карте.</MOC_V9_Msg_NeedRain>
+  <MOC_V9_Msg_NeedMentorOnMap>На карте нужен другой маг минимум 2-й стадии.</MOC_V9_Msg_NeedMentorOnMap>
+  <MOC_V9_Msg_NeedBloodline>Нужен магический ген Biotech или пробуждённый родитель.</MOC_V9_Msg_NeedBloodline>
+  <MOC_V9_Msg_NeedContourNode>На карте требуется построенный узел контура (MOC_ContourNode).</MOC_V9_Msg_NeedContourNode>
+  <MOC_V9_Msg_NeedAnomalyDlc>Требуется активное DLC Anomaly.</MOC_V9_Msg_NeedAnomalyDlc>
+  <MOC_V9_Msg_AwakenedByPath>{0} пробудился через путь «{1}»!</MOC_V9_Msg_AwakenedByPath>
 </LanguageData>

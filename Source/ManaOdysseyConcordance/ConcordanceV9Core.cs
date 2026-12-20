@@ -74,24 +74,26 @@ namespace ManaOdysseyConcordance
         public readonly string key;
         public readonly string requiredDlcPackageId;
         public readonly bool requiresRestart;
-        public readonly bool implementedInAlpha1;
+        public readonly string implementedTag;
         public readonly ConcordanceV9Module[] dependencies;
 
         public ConcordanceV9ModuleMeta(
             ConcordanceV9Module module,
             string key,
-            bool implementedInAlpha1,
+            string implementedTag,
             bool requiresRestart = false,
             string requiredDlcPackageId = null,
             params ConcordanceV9Module[] dependencies)
         {
             this.module = module;
             this.key = key;
-            this.implementedInAlpha1 = implementedInAlpha1;
+            this.implementedTag = implementedTag;
             this.requiresRestart = requiresRestart;
             this.requiredDlcPackageId = requiredDlcPackageId;
             this.dependencies = dependencies ?? Array.Empty<ConcordanceV9Module>();
         }
+
+        public bool Implemented => !string.IsNullOrEmpty(implementedTag);
     }
 
     public sealed class ConcordanceV9DLCSynergyInfo
@@ -191,44 +193,44 @@ namespace ManaOdysseyConcordance
         {
             return new[]
             {
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CoreAnatomy, "CoreAnatomy", true),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CoreEvolution, "CoreEvolution", true, false, null, ConcordanceV9Module.CoreAnatomy),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.BodyChannels, "BodyChannels", true, false, null, ConcordanceV9Module.CoreAnatomy),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ManaRecovery, "ManaRecovery", true),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.MagicalAging, "MagicalAging", true, false, null, ConcordanceV9Module.CoreAnatomy),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellBuilder, "SpellBuilder", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ElementalReactions, "ElementalReactions", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellEvolution, "SpellEvolution", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.RuneProgramming, "RuneProgramming", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.InterruptedCasting, "InterruptedCasting", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ActiveDuels, "ActiveDuels", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DomainsRework, "DomainsRework", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CombatFormations, "CombatFormations", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellInterception, "SpellInterception", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.NonLethalSurrender, "NonLethalSurrender", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.AcademyAndMentoring, "AcademyAndMentoring", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.AwakeningPaths, "AwakeningPaths", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.MagicalLiteracy, "MagicalLiteracy", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.MagicHeredity, "MagicHeredity", false, true, ConcordanceV9DLC.BiotechId),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ManaPowerGrid, "ManaPowerGrid", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.NonElectricChains, "NonElectricChains", false, false, null, ConcordanceV9Module.ManaPowerGrid),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.GolemBuilder, "GolemBuilder", false, false, null, ConcordanceV9Module.ManaPowerGrid),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.EvolvingArtifacts, "EvolvingArtifacts", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DynamicEconomy, "DynamicEconomy", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.WorldManaFlows, "WorldManaFlows", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.AnimalEvolution, "AnimalEvolution", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ExpeditionsAndRuins, "ExpeditionsAndRuins", false, false, null, ConcordanceV9Module.WorldManaFlows),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CouncilAndLaws, "CouncilAndLaws", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.InvestigationsAndCults, "InvestigationsAndCults", false, false, null, ConcordanceV9Module.CouncilAndLaws),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.WorldFactionSim, "WorldFactionSim", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.PersonalityAndDreams, "PersonalityAndDreams", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.Familiars, "Familiars", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.PocketDimensionsAndLiving, "PocketDimensionsAndLiving", false, true),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.RoomsTransportMobile, "RoomsTransportMobile", false, true),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ResearchAndCustomSchool, "ResearchAndCustomSchool", false, true),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.MegaprojectsAndEndings, "MegaprojectsAndEndings", false, true),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DoctrinesAndProfessions, "DoctrinesAndProfessions", false),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CrossDLCSynergies, "CrossDLCSynergies", true)
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CoreAnatomy, "CoreAnatomy", "alpha.1"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CoreEvolution, "CoreEvolution", "alpha.1", false, null, ConcordanceV9Module.CoreAnatomy),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.BodyChannels, "BodyChannels", "alpha.1", false, null, ConcordanceV9Module.CoreAnatomy),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ManaRecovery, "ManaRecovery", "alpha.1"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.MagicalAging, "MagicalAging", "alpha.1", false, null, ConcordanceV9Module.CoreAnatomy),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellBuilder, "SpellBuilder", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ElementalReactions, "ElementalReactions", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellEvolution, "SpellEvolution", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.RuneProgramming, "RuneProgramming", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.InterruptedCasting, "InterruptedCasting", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ActiveDuels, "ActiveDuels", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DomainsRework, "DomainsRework", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CombatFormations, "CombatFormations", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellInterception, "SpellInterception", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.NonLethalSurrender, "NonLethalSurrender", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.AcademyAndMentoring, "AcademyAndMentoring", "alpha.2"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.AwakeningPaths, "AwakeningPaths", "alpha.2"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.MagicalLiteracy, "MagicalLiteracy", "alpha.2"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.MagicHeredity, "MagicHeredity", "alpha.2", true, ConcordanceV9DLC.BiotechId),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ManaPowerGrid, "ManaPowerGrid", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.NonElectricChains, "NonElectricChains", null, false, null, ConcordanceV9Module.ManaPowerGrid),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.GolemBuilder, "GolemBuilder", null, false, null, ConcordanceV9Module.ManaPowerGrid),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.EvolvingArtifacts, "EvolvingArtifacts", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DynamicEconomy, "DynamicEconomy", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.WorldManaFlows, "WorldManaFlows", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.AnimalEvolution, "AnimalEvolution", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ExpeditionsAndRuins, "ExpeditionsAndRuins", null, false, null, ConcordanceV9Module.WorldManaFlows),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CouncilAndLaws, "CouncilAndLaws", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.InvestigationsAndCults, "InvestigationsAndCults", null, false, null, ConcordanceV9Module.CouncilAndLaws),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.WorldFactionSim, "WorldFactionSim", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.PersonalityAndDreams, "PersonalityAndDreams", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.Familiars, "Familiars", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.PocketDimensionsAndLiving, "PocketDimensionsAndLiving", null, true),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.RoomsTransportMobile, "RoomsTransportMobile", null, true),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ResearchAndCustomSchool, "ResearchAndCustomSchool", null, true),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.MegaprojectsAndEndings, "MegaprojectsAndEndings", null, true),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DoctrinesAndProfessions, "DoctrinesAndProfessions", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CrossDLCSynergies, "CrossDLCSynergies", "alpha.1")
             };
         }
 
@@ -311,7 +313,7 @@ namespace ManaOdysseyConcordance
         {
             int n = 0;
             for (int i = 0; i < Catalog.Length; i++)
-                if (Catalog[i].implementedInAlpha1 && IsModuleActive(Catalog[i].module)) n++;
+                if (Catalog[i].Implemented && IsModuleActive(Catalog[i].module)) n++;
             return n;
         }
 
@@ -457,8 +459,15 @@ namespace ManaOdysseyConcordance
         public Dictionary<int, ManaRecoveryPrefs> recoveryPrefs = new Dictionary<int, ManaRecoveryPrefs>();
         public Dictionary<int, MagicalAgingState> agingStates = new Dictionary<int, MagicalAgingState>();
 
+        // Stage 3 (Mechanics 16-20): Education, mentoring, 12 awakening paths, literacy
+        public Dictionary<int, AcademyStudentState> academyStates = new Dictionary<int, AcademyStudentState>();
+        public Dictionary<int, AwakeningRecord> awakeningRecords = new Dictionary<int, AwakeningRecord>();
+        public Dictionary<int, LiteracyState> literacyStates = new Dictionary<int, LiteracyState>();
+        public List<MentorPairRecord> mentorPairs = new List<MentorPairRecord>();
+
         // Explicit flat list serialization avoids Dictionary<K, Deep> Scribe edge cases across RimWorld versions
         private List<PawnV9Record> savedRecords;
+        private List<PawnV9EduRecord> savedEduRecords;
 
         // Runtime-only cache & profiler
         private readonly List<Pawn> cachedMages = new List<Pawn>();
@@ -512,6 +521,10 @@ namespace ManaOdysseyConcordance
             if (evolutions == null) evolutions = new Dictionary<int, CoreEvolutionState>();
             if (recoveryPrefs == null) recoveryPrefs = new Dictionary<int, ManaRecoveryPrefs>();
             if (agingStates == null) agingStates = new Dictionary<int, MagicalAgingState>();
+            if (academyStates == null) academyStates = new Dictionary<int, AcademyStudentState>();
+            if (awakeningRecords == null) awakeningRecords = new Dictionary<int, AwakeningRecord>();
+            if (literacyStates == null) literacyStates = new Dictionary<int, LiteracyState>();
+            if (mentorPairs == null) mentorPairs = new List<MentorPairRecord>();
 
             if (saveSchemaVersion < CurrentSchemaVersion)
             {
@@ -594,6 +607,39 @@ namespace ManaOdysseyConcordance
             return st;
         }
 
+        public AcademyStudentState GetOrCreateAcademy(Pawn p)
+        {
+            if (p == null) return null;
+            if (!academyStates.TryGetValue(p.thingIDNumber, out var st) || st == null)
+            {
+                st = new AcademyStudentState();
+                academyStates[p.thingIDNumber] = st;
+            }
+            return st;
+        }
+
+        public AwakeningRecord GetOrCreateAwakening(Pawn p)
+        {
+            if (p == null) return null;
+            if (!awakeningRecords.TryGetValue(p.thingIDNumber, out var st) || st == null)
+            {
+                st = new AwakeningRecord();
+                awakeningRecords[p.thingIDNumber] = st;
+            }
+            return st;
+        }
+
+        public LiteracyState GetOrCreateLiteracy(Pawn p)
+        {
+            if (p == null) return null;
+            if (!literacyStates.TryGetValue(p.thingIDNumber, out var st) || st == null)
+            {
+                st = new LiteracyState();
+                literacyStates[p.thingIDNumber] = st;
+            }
+            return st;
+        }
+
         public override void GameComponentTick()
         {
             rareTickCounter++;
@@ -608,6 +654,7 @@ namespace ManaOdysseyConcordance
 
             List<Pawn> mages = GetColonyMagesCached(true);
             ConcordanceV9CoreMechanics.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
+            ConcordanceV9EducationAndHeredity.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
 
             pruneCounter++;
             if (pruneCounter >= 24) // ~1 in-game hour cleanup
@@ -654,6 +701,21 @@ namespace ManaOdysseyConcordance
             PrunedRecordsTotal += PruneDict(evolutions, alive);
             PrunedRecordsTotal += PruneDict(recoveryPrefs, alive);
             PrunedRecordsTotal += PruneDict(agingStates, alive);
+            PrunedRecordsTotal += PruneDict(academyStates, alive);
+            PrunedRecordsTotal += PruneDict(awakeningRecords, alive);
+            PrunedRecordsTotal += PruneDict(literacyStates, alive);
+            if (mentorPairs != null)
+            {
+                for (int i = mentorPairs.Count - 1; i >= 0; i--)
+                {
+                    var mp = mentorPairs[i];
+                    if (mp == null || !alive.Contains(mp.mentorId) || !alive.Contains(mp.apprenticeId))
+                    {
+                        mentorPairs.RemoveAt(i);
+                        PrunedRecordsTotal++;
+                    }
+                }
+            }
         }
 
         private static int PruneDict<T>(Dictionary<int, T> dict, HashSet<int> alive)
@@ -684,14 +746,54 @@ namespace ManaOdysseyConcordance
             if (Scribe.mode == LoadSaveMode.Saving)
             {
                 savedRecords = BuildRecordList();
+                savedEduRecords = BuildEduRecordList();
             }
             Scribe_Collections.Look(ref savedRecords, "v9_pawnRecords", LookMode.Deep);
+            Scribe_Collections.Look(ref savedEduRecords, "v9_eduRecords", LookMode.Deep);
+            Scribe_Collections.Look(ref mentorPairs, "v9_mentorPairs", LookMode.Deep);
 
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
                 LoadFromRecordList(savedRecords);
+                LoadFromEduRecordList(savedEduRecords);
                 savedRecords = null;
+                savedEduRecords = null;
                 EnsureMigration();
+            }
+        }
+
+        private List<PawnV9EduRecord> BuildEduRecordList()
+        {
+            var ids = new HashSet<int>();
+            foreach (var k in academyStates.Keys) ids.Add(k);
+            foreach (var k in awakeningRecords.Keys) ids.Add(k);
+            foreach (var k in literacyStates.Keys) ids.Add(k);
+
+            var list = new List<PawnV9EduRecord>(ids.Count);
+            foreach (int id in ids)
+            {
+                var rec = new PawnV9EduRecord { pawnId = id };
+                academyStates.TryGetValue(id, out rec.academy);
+                awakeningRecords.TryGetValue(id, out rec.awakening);
+                literacyStates.TryGetValue(id, out rec.literacy);
+                list.Add(rec);
+            }
+            return list;
+        }
+
+        private void LoadFromEduRecordList(List<PawnV9EduRecord> list)
+        {
+            academyStates = new Dictionary<int, AcademyStudentState>();
+            awakeningRecords = new Dictionary<int, AwakeningRecord>();
+            literacyStates = new Dictionary<int, LiteracyState>();
+            if (list == null) return;
+            for (int i = 0; i < list.Count; i++)
+            {
+                var r = list[i];
+                if (r == null) continue;
+                if (r.academy != null) academyStates[r.pawnId] = r.academy;
+                if (r.awakening != null) awakeningRecords[r.pawnId] = r.awakening;
+                if (r.literacy != null) literacyStates[r.pawnId] = r.literacy;
             }
         }
 
