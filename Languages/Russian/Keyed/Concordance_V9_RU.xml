@@ -1,0 +1,600 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Кнопки входа -->
+  <MOC_V9_OpenButton>V9: Эпоха магии</MOC_V9_OpenButton>
+  <MOC_V9_OpenSettingsButton>Настройки V9: Эпоха магии ({0}/{1} модулей)</MOC_V9_OpenSettingsButton>
+
+  <!-- Заголовок и вкладки окна V9 -->
+  <MOC_V9_UI_Title>Concordance V9.0 — Эпоха магии (alpha.1)</MOC_V9_UI_Title>
+  <MOC_V9_UI_NoGame>Откройте сохранение, чтобы управлять системами V9.</MOC_V9_UI_NoGame>
+  <MOC_V9_UI_NoMages>На карте нет пробуждённых магов колонии.</MOC_V9_UI_NoMages>
+  <MOC_V9_UI_ModuleDisabled>Модуль отключён в настройках: {0}</MOC_V9_UI_ModuleDisabled>
+  <MOC_V9_Tab_Anatomy>Ядро (01)</MOC_V9_Tab_Anatomy>
+  <MOC_V9_Tab_Evolution>Эволюция (02)</MOC_V9_Tab_Evolution>
+  <MOC_V9_Tab_ChannelsRecoveryAge>Каналы/Мана/Возраст</MOC_V9_Tab_ChannelsRecoveryAge>
+  <MOC_V9_Tab_DLC>DLC и синергии</MOC_V9_Tab_DLC>
+  <MOC_V9_Tab_System>Система и профайл</MOC_V9_Tab_System>
+
+  <!-- Общие -->
+  <MOC_V9_Yes>Да</MOC_V9_Yes>
+  <MOC_V9_No>Нет</MOC_V9_No>
+  <MOC_V9_Active>Активен</MOC_V9_Active>
+  <MOC_V9_NotInstalled>Не установлен</MOC_V9_NotInstalled>
+  <MOC_V9_Badge_Alpha1>[alpha.1]</MOC_V9_Badge_Alpha1>
+  <MOC_V9_Badge_Roadmap>[этап 3–12]</MOC_V9_Badge_Roadmap>
+
+  <!-- Пресеты -->
+  <MOC_V9_Preset_Badge>Пресет: {0}</MOC_V9_Preset_Badge>
+  <MOC_V9_Preset_ClassicMO>Классический MANA ODYSSEY</MOC_V9_Preset_ClassicMO>
+  <MOC_V9_Preset_Recommended>Рекомендуемый</MOC_V9_Preset_Recommended>
+  <MOC_V9_Preset_Full>Полный</MOC_V9_Preset_Full>
+  <MOC_V9_Preset_Lite>Лёгкий</MOC_V9_Preset_Lite>
+  <MOC_V9_Preset_PeacefulMagic>Мирная магия</MOC_V9_Preset_PeacefulMagic>
+  <MOC_V9_Preset_MagicIndustry>Магическая индустрия</MOC_V9_Preset_MagicIndustry>
+  <MOC_V9_Preset_HardcoreMagic>Хардкорная магия</MOC_V9_Preset_HardcoreMagic>
+  <MOC_V9_Preset_Sandbox>Песочница</MOC_V9_Preset_Sandbox>
+  <MOC_V9_Preset_Custom>Пользовательский</MOC_V9_Preset_Custom>
+
+  <!-- Настройки 38 модулей -->
+  <MOC_V9_Settings_Title>Concordance V9 — модули ({0}/{1} включено)</MOC_V9_Settings_Title>
+  <MOC_V9_Settings_RestartWarn>Внимание: некоторые изменённые параметры с меткой [R] требуют перезапуска игры.</MOC_V9_Settings_RestartWarn>
+  <MOC_V9_Settings_DepWarn>  ↳ Требуется включить зависимый модуль: {0}</MOC_V9_Settings_DepWarn>
+  <MOC_V9_Settings_DlcWarn>  ↳ Требуется DLC: {0}</MOC_V9_Settings_DlcWarn>
+  <MOC_V9_Settings_SandboxEvo>Разрешить свободную эволюцию ядра (без требования стадии и стоимости)</MOC_V9_Settings_SandboxEvo>
+
+  <!-- Баланс -->
+  <MOC_V9_Bal_Recovery>Скорость восстановления маны: x{0}</MOC_V9_Bal_Recovery>
+  <MOC_V9_Bal_Aging>Темп магического старения: x{0}</MOC_V9_Bal_Aging>
+  <MOC_V9_Bal_Strain>Износ каналов при заклинаниях: x{0}</MOC_V9_Bal_Strain>
+  <MOC_V9_Bal_RepairCost>Стоимость ремонта и эволюции ядра: x{0}</MOC_V9_Bal_RepairCost>
+  <MOC_V9_Bal_EvoPower>Сила эффектов эволюции ядра: x{0}</MOC_V9_Bal_EvoPower>
+
+  <!-- 38 категорий модулей -->
+  <MOC_V9_Mod_CoreAnatomy>01. Индивидуальная структура ядра</MOC_V9_Mod_CoreAnatomy>
+  <MOC_V9_Mod_CoreEvolution>02. Эволюция ядра (8 направлений)</MOC_V9_Mod_CoreEvolution>
+  <MOC_V9_Mod_BodyChannels>03. Магические каналы организма</MOC_V9_Mod_BodyChannels>
+  <MOC_V9_Mod_ManaRecovery>04. Способы восстановления маны (8)</MOC_V9_Mod_ManaRecovery>
+  <MOC_V9_Mod_MagicalAging>05. Магическое старение и молодость</MOC_V9_Mod_MagicalAging>
+  <MOC_V9_Mod_SpellBuilder>06. Конструктор заклинаний</MOC_V9_Mod_SpellBuilder>
+  <MOC_V9_Mod_ElementalReactions>07. Стихийные реакции</MOC_V9_Mod_ElementalReactions>
+  <MOC_V9_Mod_SpellEvolution>08. Эволюция заклинаний</MOC_V9_Mod_SpellEvolution>
+  <MOC_V9_Mod_RuneProgramming>09. Руническое программирование</MOC_V9_Mod_RuneProgramming>
+  <MOC_V9_Mod_InterruptedCasting>10. Прерванное колдовство</MOC_V9_Mod_InterruptedCasting>
+  <MOC_V9_Mod_ActiveDuels>11. Активные магические дуэли</MOC_V9_Mod_ActiveDuels>
+  <MOC_V9_Mod_DomainsRework>12. Переработка доменов</MOC_V9_Mod_DomainsRework>
+  <MOC_V9_Mod_CombatFormations>13. Магические построения</MOC_V9_Mod_CombatFormations>
+  <MOC_V9_Mod_SpellInterception>14. Перехват заклинаний</MOC_V9_Mod_SpellInterception>
+  <MOC_V9_Mod_NonLethalSurrender>15. Сдача и нелетальный плен</MOC_V9_Mod_NonLethalSurrender>
+  <MOC_V9_Mod_AcademyAndMentoring>16–17. Академия и наставничество</MOC_V9_Mod_AcademyAndMentoring>
+  <MOC_V9_Mod_AwakeningPaths>18. 12 путей пробуждения магии</MOC_V9_Mod_AwakeningPaths>
+  <MOC_V9_Mod_MagicalLiteracy>19. Магическая грамотность</MOC_V9_Mod_MagicalLiteracy>
+  <MOC_V9_Mod_MagicHeredity>20. Наследственность магии (Biotech)</MOC_V9_Mod_MagicHeredity>
+  <MOC_V9_Mod_ManaPowerGrid>21. Сеть распределения маны</MOC_V9_Mod_ManaPowerGrid>
+  <MOC_V9_Mod_NonElectricChains>22. Безэлектрические цепочки производства</MOC_V9_Mod_NonElectricChains>
+  <MOC_V9_Mod_GolemBuilder>23. Конструктор големов</MOC_V9_Mod_GolemBuilder>
+  <MOC_V9_Mod_EvolvingArtifacts>24. Развивающиеся артефакты</MOC_V9_Mod_EvolvingArtifacts>
+  <MOC_V9_Mod_DynamicEconomy>25. Динамическая магическая экономика</MOC_V9_Mod_DynamicEconomy>
+  <MOC_V9_Mod_WorldManaFlows>26. Глобальные потоки маны мира</MOC_V9_Mod_WorldManaFlows>
+  <MOC_V9_Mod_AnimalEvolution>28. Эволюция магических животных</MOC_V9_Mod_AnimalEvolution>
+  <MOC_V9_Mod_ExpeditionsAndRuins>30. Экспедиции и подземелья</MOC_V9_Mod_ExpeditionsAndRuins>
+  <MOC_V9_Mod_CouncilAndLaws>31–32. Совет магов и законы колонии</MOC_V9_Mod_CouncilAndLaws>
+  <MOC_V9_Mod_InvestigationsAndCults>33–34. Расследования и тайные ордена</MOC_V9_Mod_InvestigationsAndCults>
+  <MOC_V9_Mod_WorldFactionSim>35. Динамическое развитие фракций</MOC_V9_Mod_WorldFactionSim>
+  <MOC_V9_Mod_PersonalityAndDreams>36/38. Личность и совместные сны</MOC_V9_Mod_PersonalityAndDreams>
+  <MOC_V9_Mod_Familiars>39. Фамильяры</MOC_V9_Mod_Familiars>
+  <MOC_V9_Mod_PocketDimensionsAndLiving>41–42. Карманные миры и живые здания</MOC_V9_Mod_PocketDimensionsAndLiving>
+  <MOC_V9_Mod_RoomsTransportMobile>43–45. Комнаты, транспорт, мобильная база</MOC_V9_Mod_RoomsTransportMobile>
+  <MOC_V9_Mod_ResearchAndCustomSchool>46–48. Наука, реликвии и своя школа</MOC_V9_Mod_ResearchAndCustomSchool>
+  <MOC_V9_Mod_MegaprojectsAndEndings>49–50. Мегапроекты и 10 концовок</MOC_V9_Mod_MegaprojectsAndEndings>
+  <MOC_V9_Mod_DoctrinesAndProfessions>Доктрины (10) и профессии (20)</MOC_V9_Mod_DoctrinesAndProfessions>
+  <MOC_V9_Mod_CrossDLCSynergies>Интеграция 5 DLC и 8 синергий</MOC_V9_Mod_CrossDLCSynergies>
+
+  <!-- Механика 01: Анатомия ядра -->
+  <MOC_V9_Anatomy_Header>Анатомия ядра: {0}</MOC_V9_Anatomy_Header>
+  <MOC_V9_Anatomy_Summary>Средняя целостность: {0}% | Эффективность чар: {1} | Защита от разрыва: {2}</MOC_V9_Anatomy_Summary>
+  <MOC_V9_Part_Line>{0} — Ур. {1}/5  ({2}%)</MOC_V9_Part_Line>
+  <MOC_V9_Part_Center>Центр ядра</MOC_V9_Part_Center>
+  <MOC_V9_Part_Channels>Основные каналы</MOC_V9_Part_Channels>
+  <MOC_V9_Part_Shell>Защитная оболочка</MOC_V9_Part_Shell>
+  <MOC_V9_Part_Resonators>Резонаторы</MOC_V9_Part_Resonators>
+  <MOC_V9_Part_AuxNodes>Вспомогательные узлы</MOC_V9_Part_AuxNodes>
+  <MOC_V9_PartDesc_Center>Хранит базовый резервуар маны и стабилизирует рост стадий.</MOC_V9_PartDesc_Center>
+  <MOC_V9_PartDesc_Channels>Снижает износ и утечку маны при чтении заклинаний.</MOC_V9_PartDesc_Channels>
+  <MOC_V9_PartDesc_Shell>Защищает от обратного удара и разрыва ядра.</MOC_V9_PartDesc_Shell>
+  <MOC_V9_PartDesc_Resonators>Усиливает эффективность вложения маны в чары.</MOC_V9_PartDesc_Resonators>
+  <MOC_V9_PartDesc_AuxNodes>Стабилизирует одновременные потоки и переполнение.</MOC_V9_PartDesc_AuxNodes>
+  <MOC_V9_Btn_Repair>Ремонт</MOC_V9_Btn_Repair>
+  <MOC_V9_Btn_Upgrade>Усилить</MOC_V9_Btn_Upgrade>
+  <MOC_V9_Btn_MaxTier>Макс.</MOC_V9_Btn_MaxTier>
+
+  <!-- Механика 02: Эволюция ядра -->
+  <MOC_V9_Evo_Header>Эволюция ядра ({0}): {1}</MOC_V9_Evo_Header>
+  <MOC_V9_Evo_Metrics>Доп. резерв: {0} | Заряд всплеска: {1}% | Общий пул колонии: {2}/{3}</MOC_V9_Evo_Metrics>
+  <MOC_V9_Evo_Current>Выбрано</MOC_V9_Evo_Current>
+  <MOC_V9_Btn_SelectEvo>Эволюционировать</MOC_V9_Btn_SelectEvo>
+  <MOC_V9_Btn_InstallArtModule>Установить модуль ({0}/3, 2 комп.)</MOC_V9_Btn_InstallArtModule>
+  <MOC_V9_Evo_Standard>Стандартное</MOC_V9_Evo_Standard>
+  <MOC_V9_Evo_Compressed>Сжатое</MOC_V9_Evo_Compressed>
+  <MOC_V9_Evo_Split>Разделённое</MOC_V9_Evo_Split>
+  <MOC_V9_Evo_Living>Живое</MOC_V9_Evo_Living>
+  <MOC_V9_Evo_Absorbing>Поглощающее</MOC_V9_Evo_Absorbing>
+  <MOC_V9_Evo_Collective>Коллективное</MOC_V9_Evo_Collective>
+  <MOC_V9_Evo_Artificial>Искусственное</MOC_V9_Evo_Artificial>
+  <MOC_V9_Evo_Unstable>Нестабильное</MOC_V9_Evo_Unstable>
+  <MOC_V9_Evo_Spatial>Пространственное</MOC_V9_Evo_Spatial>
+  <MOC_V9_EvoDesc_Standard>Сбалансированное базовое ядро без специализированной перестройки.</MOC_V9_EvoDesc_Standard>
+  <MOC_V9_EvoDesc_Compressed>Накапливает плотный заряд и возвращает 20% стоимости заклинания при перегрузке.</MOC_V9_EvoDesc_Compressed>
+  <MOC_V9_EvoDesc_Split>Формирует второй суб-резерв (до 60% макс. маны), автоматически питающий основу при просадке.</MOC_V9_EvoDesc_Split>
+  <MOC_V9_EvoDesc_Living>Самостоятельно чинит анатомию ядра; при нехватке маны расходует сытость ради выживания.</MOC_V9_EvoDesc_Living>
+  <MOC_V9_EvoDesc_Absorbing>Вытягивает ману из ближайших враждебных магов в радиусе 12 клеток.</MOC_V9_EvoDesc_Absorbing>
+  <MOC_V9_EvoDesc_Collective>Отдаёт излишки выше 80% в общий пул колонии и черпает из него при падении ниже 40%.</MOC_V9_EvoDesc_Collective>
+  <MOC_V9_EvoDesc_Artificial>Не подвержено магическому старению, принимает до 3 инженерных модулей усиления регенерации.</MOC_V9_EvoDesc_Artificial>
+  <MOC_V9_EvoDesc_Unstable>Быстро копит всплеск, резко пополняя ману на пике, но рискует обжечь каналы.</MOC_V9_EvoDesc_Unstable>
+  <MOC_V9_EvoDesc_Spatial>Прячет избыток маны в карманном резерве (до 150% от максимума) для долгого боя.</MOC_V9_EvoDesc_Spatial>
+
+  <!-- Механики 03, 04, 05 -->
+  <MOC_V9_Channels_Header>03. Каналы организма</MOC_V9_Channels_Header>
+  <MOC_V9_Channels_Status>Искусственный кондуит: {0} | Закупорка: {1} | Ожог каналов: {2}</MOC_V9_Channels_Status>
+  <MOC_V9_Recovery_Header>04. Восстановление маны (+{0}/редкий тик; ведущий: {1})</MOC_V9_Recovery_Header>
+  <MOC_V9_Prio_0>Выкл.</MOC_V9_Prio_0>
+  <MOC_V9_Prio_1>Обычный</MOC_V9_Prio_1>
+  <MOC_V9_Prio_2>Приоритет</MOC_V9_Prio_2>
+  <MOC_V9_Rec_Meditation>Медитация</MOC_V9_Rec_Meditation>
+  <MOC_V9_Rec_Sleep>Глубокий сон</MOC_V9_Rec_Sleep>
+  <MOC_V9_Rec_Sunlight>Солнечный свет</MOC_V9_Rec_Sunlight>
+  <MOC_V9_Rec_Moonlight>Лунный свет</MOC_V9_Rec_Moonlight>
+  <MOC_V9_Rec_BloodVitality>Сила крови</MOC_V9_Rec_BloodVitality>
+  <MOC_V9_Rec_StormAmbient>Энергия бури</MOC_V9_Rec_StormAmbient>
+  <MOC_V9_Rec_LeyCrystalProximity>Узлы и хранилища маны</MOC_V9_Rec_LeyCrystalProximity>
+  <MOC_V9_Rec_FoodAlchemy>Алхимия питания</MOC_V9_Rec_FoodAlchemy>
+  <MOC_V9_Aging_Header>05. Магическое старение</MOC_V9_Aging_Header>
+  <MOC_V9_Aging_Summary>Био-возраст: {0} лет | Временной долг: {1} лет | Множитель: x{2}</MOC_V9_Aging_Summary>
+  <MOC_V9_Aging_Slider>Скорость старения мага: x{0}</MOC_V9_Aging_Slider>
+  <MOC_V9_Btn_LockYouth>Закрепить молодость</MOC_V9_Btn_LockYouth>
+  <MOC_V9_Btn_UnlockYouth>Снять якорь молодости</MOC_V9_Btn_UnlockYouth>
+  <MOC_V9_Btn_Rejuvenate>Омолодить (-3 г., 180 сер.)</MOC_V9_Btn_Rejuvenate>
+  <MOC_V9_Btn_TransferDebt>Передать 1 г. долга</MOC_V9_Btn_TransferDebt>
+  <MOC_V9_Aging_Note>Якорь молодости постоянно тратит ману и копит временной долг. Минимальный безопасный возраст: 18 лет.</MOC_V9_Aging_Note>
+
+  <!-- DLC и 8 синергий -->
+  <MOC_V9_DLC_Header>Активные DLC: {0}/5 | Кросс-DLC синергии: {1}/8</MOC_V9_DLC_Header>
+  <MOC_V9_DLC_Row>{0}: {1}</MOC_V9_DLC_Row>
+  <MOC_V9_Syn_Header>Кросс-DLC комбинации</MOC_V9_Syn_Header>
+  <MOC_V9_Syn_RoyaltyBiotech>Royalty + Biotech — Имперская программа магических ксенотипов</MOC_V9_Syn_RoyaltyBiotech>
+  <MOC_V9_Syn_RoyaltyIdeology>Royalty + Ideology — Магическая государственная религия</MOC_V9_Syn_RoyaltyIdeology>
+  <MOC_V9_Syn_BiotechAnomaly>Biotech + Anomaly — Исследование аномальных магических генов</MOC_V9_Syn_BiotechAnomaly>
+  <MOC_V9_Syn_AnomalyOdyssey>Anomaly + Odyssey — Космическая лаборатория содержания сущностей</MOC_V9_Syn_AnomalyOdyssey>
+  <MOC_V9_Syn_OdysseyRoyalty>Odyssey + Royalty — Имперская летающая магическая крепость</MOC_V9_Syn_OdysseyRoyalty>
+  <MOC_V9_Syn_OdysseyBiotech>Odyssey + Biotech — Мобильная фабрика големов и механоидов</MOC_V9_Syn_OdysseyBiotech>
+  <MOC_V9_Syn_IdeologyAnomaly>Ideology + Anomaly — Культ магических сущностей</MOC_V9_Syn_IdeologyAnomaly>
+  <MOC_V9_Syn_BiotechIdeology>Biotech + Ideology — Идеологическое отношение к наследственным магам</MOC_V9_Syn_BiotechIdeology>
+
+  <!-- Система / миграция / профайлер -->
+  <MOC_V9_Sys_Version>Схема сохранения: v{0} | Сборка мода: {1}</MOC_V9_Sys_Version>
+  <MOC_V9_Sys_Modules>Включено категорий: {0}/{1} | Активно в alpha.1: {2}</MOC_V9_Sys_Modules>
+  <MOC_V9_Sys_Migration>Статус миграции: {0}</MOC_V9_Sys_Migration>
+  <MOC_V9_Sys_Profiler>Включить профилировщик редких тиков (режим разработчика)</MOC_V9_Sys_Profiler>
+  <MOC_V9_Sys_ProfilerStats>Тиков: {0} | Кэш магов: {1} | Посл.: {2} мс | Макс.: {3} мс | Очищено записей: {4}</MOC_V9_Sys_ProfilerStats>
+  <MOC_V9_Sys_OpenModSettings>Открыть все 38 категорий настроек</MOC_V9_Sys_OpenModSettings>
+  <MOC_V9_Sys_RunCleanup>Очистить устаревшие записи и кэш</MOC_V9_Sys_RunCleanup>
+  <MOC_V9_Migration_Fresh>Новая кампания V9 инициализирована чисто.</MOC_V9_Migration_Fresh>
+  <MOC_V9_Migration_Upgraded>Сохранение мигрировано со схемы v{0} на v{1} без удаления данных V7/V8.</MOC_V9_Migration_Upgraded>
+
+  <!-- Сообщения -->
+  <MOC_V9_Msg_NotEnoughSilver>Недостаточно серебра (требуется {0}).</MOC_V9_Msg_NotEnoughSilver>
+  <MOC_V9_Msg_NotEnoughUpgrade>Недостаточно ресурсов для усиления ({0} серебра и {1} стали).</MOC_V9_Msg_NotEnoughUpgrade>
+  <MOC_V9_Msg_NotEnoughComponents>Недостаточно компонентов (требуется {0}).</MOC_V9_Msg_NotEnoughComponents>
+  <MOC_V9_Msg_PartRepaired>{0}: восстановлен узел «{1}».</MOC_V9_Msg_PartRepaired>
+  <MOC_V9_Msg_PartUpgraded>{0}: «{1}» усилен до уровня {2}.</MOC_V9_Msg_PartUpgraded>
+  <MOC_V9_Msg_EvoRequiresStage>Для эволюции ядра требуется минимум стадия {0}.</MOC_V9_Msg_EvoRequiresStage>
+  <MOC_V9_Msg_EvoChanged>{0}: тип ядра изменён на «{1}».</MOC_V9_Msg_EvoChanged>
+  <MOC_V9_Msg_AgeFloorReached>Достигнут минимальный безопасный биологический возраст (18 лет).</MOC_V9_Msg_AgeFloorReached>
+  <MOC_V9_Msg_Rejuvenated>{0}: биологический возраст уменьшен на {1} г.</MOC_V9_Msg_Rejuvenated>
+  <MOC_V9_Msg_DebtTransferred>Передано {0} г. временного долга от {1} к {2}.</MOC_V9_Msg_DebtTransferred>
+
+  <!-- Этап 3: Вкладка и общие (Механики 16–20) -->
+  <MOC_V9_Tab_EduHeredity>Академия и род</MOC_V9_Tab_EduHeredity>
+  <MOC_V9_Edu_AcademyHeader>16. Магическая академия: {0}</MOC_V9_Edu_AcademyHeader>
+  <MOC_V9_Edu_AcademyStatus>{0} | Учебных зданий на карте: {1}</MOC_V9_Edu_AcademyStatus>
+  <MOC_V9_Edu_NotEnrolled>Не зачислен</MOC_V9_Edu_NotEnrolled>
+  <MOC_V9_Edu_Enrolled>Обучение ({0}): {1}%</MOC_V9_Edu_Enrolled>
+  <MOC_V9_Edu_Graduated>Выпускник (завершено семестров: {0})</MOC_V9_Edu_Graduated>
+  <MOC_V9_Btn_EnrollTrack>Зачислить на курс</MOC_V9_Btn_EnrollTrack>
+  <MOC_V9_Btn_TakeExam>Сдать экзамен (от 80%)</MOC_V9_Btn_TakeExam>
+  <MOC_V9_Track_Basics>Основы магии</MOC_V9_Track_Basics>
+  <MOC_V9_Track_Control>Контроль маны</MOC_V9_Track_Control>
+  <MOC_V9_Track_Alchemy>Алхимия и травы</MOC_V9_Track_Alchemy>
+  <MOC_V9_Track_Combat>Боевая магия</MOC_V9_Track_Combat>
+  <MOC_V9_Track_HistoryTheory>История и теория</MOC_V9_Track_HistoryTheory>
+
+  <!-- Механика 17: Наставничество -->
+  <MOC_V9_Edu_MentorHeader>17. Наставничество</MOC_V9_Edu_MentorHeader>
+  <MOC_V9_Edu_MentorActive>Наставник: {0} (связь обучения: {1}%)</MOC_V9_Edu_MentorActive>
+  <MOC_V9_Edu_MentorNone>Активный наставник не назначен.</MOC_V9_Edu_MentorNone>
+  <MOC_V9_Btn_AssignMentor>Назначить наставника</MOC_V9_Btn_AssignMentor>
+
+  <!-- Механика 19: Грамотность -->
+  <MOC_V9_Edu_LiteracyHeader>19. Магическая грамотность</MOC_V9_Edu_LiteracyHeader>
+  <MOC_V9_Edu_LiteracyStatus>Ранг: {0} ({1}/100) | Шанс ошибки перевода: {2} | Занятий: {3}</MOC_V9_Edu_LiteracyStatus>
+  <MOC_V9_Btn_StudySession>Изучать гримуары (20 сер. или библиотека)</MOC_V9_Btn_StudySession>
+  <MOC_V9_LitRank_0>Неграмотный</MOC_V9_LitRank_0>
+  <MOC_V9_LitRank_1>Чтец-ученик</MOC_V9_LitRank_1>
+  <MOC_V9_LitRank_2>Архивариус</MOC_V9_LitRank_2>
+  <MOC_V9_LitRank_3>Великий писец</MOC_V9_LitRank_3>
+
+  <!-- Механика 20: Наследственность (Biotech) -->
+  <MOC_V9_Edu_HeredityHeader>20. Магическая наследственность</MOC_V9_Edu_HeredityHeader>
+  <MOC_V9_Edu_HeredityStatus>Biotech: {0} | Маг. генов: {1} | Сродство гена: {2} | Поколение: {3}</MOC_V9_Edu_HeredityStatus>
+  <MOC_V9_Btn_CheckInheritance>Прогноз наследования с парой...</MOC_V9_Btn_CheckInheritance>
+  <MOC_V9_Edu_InheritOption>{0}: шанс маг. наследия ~{1}</MOC_V9_Edu_InheritOption>
+
+  <!-- Механика 18: 12 путей пробуждения -->
+  <MOC_V9_Edu_AwakenHeader>18. 12 путей пробуждения магии</MOC_V9_Edu_AwakenHeader>
+  <MOC_V9_Edu_AwakenedVia>Уже пробуждён путём: {0}</MOC_V9_Edu_AwakenedVia>
+  <MOC_V9_Edu_AlreadyMageUnknown>Исходный/внешний источник</MOC_V9_Edu_AlreadyMageUnknown>
+  <MOC_V9_Awk_AcademyInitiation>Академическое посвящение (здание)</MOC_V9_Awk_AcademyInitiation>
+  <MOC_V9_Awk_MeditationEnlightenment>Медитативное прозрение (Интелл. ≥4)</MOC_V9_Awk_MeditationEnlightenment>
+  <MOC_V9_Awk_CrystalResonance>Резонанс кристалла (60 сер.)</MOC_V9_Awk_CrystalResonance>
+  <MOC_V9_Awk_AlchemicalElixir>Алхимический эликсир (травы, риск)</MOC_V9_Awk_AlchemicalElixir>
+  <MOC_V9_Awk_NearDeathCrisis>Кризис на грани смерти (&lt;85% HP)</MOC_V9_Awk_NearDeathCrisis>
+  <MOC_V9_Awk_StormLightning>Удар бури (в дождь/грозу)</MOC_V9_Awk_StormLightning>
+  <MOC_V9_Awk_DreamVision>Сновидение (школа Dream)</MOC_V9_Awk_DreamVision>
+  <MOC_V9_Awk_MentorAwakening>Пробуждение от наставника (S≥2)</MOC_V9_Awk_MentorAwakening>
+  <MOC_V9_Awk_ForbiddenVoidPact>Запретный пакт Бездны (+розыск)</MOC_V9_Awk_ForbiddenVoidPact>
+  <MOC_V9_Awk_BloodlineCatalyst>Катализатор рода (ген/родитель)</MOC_V9_Awk_BloodlineCatalyst>
+  <MOC_V9_Awk_RunicRitual>Рунический ритуал (узел контура)</MOC_V9_Awk_RunicRitual>
+  <MOC_V9_Awk_AnomalyExposure>Контакт с аномалией (DLC Anomaly)</MOC_V9_Awk_AnomalyExposure>
+
+  <!-- Сообщения Этапа 3 -->
+  <MOC_V9_Msg_Enrolled>{0} зачислен на курс «{1}».</MOC_V9_Msg_Enrolled>
+  <MOC_V9_Msg_ExamNotReady>Прогресс семестра недостаточен для экзамена ({0}% / 80%).</MOC_V9_Msg_ExamNotReady>
+  <MOC_V9_Msg_Graduated>{0} успешно выпустился по направлению «{1}» (+2 очка чар).</MOC_V9_Msg_Graduated>
+  <MOC_V9_Msg_ExamFailed>{0} не сдал экзамен и должен повторить материал.</MOC_V9_Msg_ExamFailed>
+  <MOC_V9_Msg_MentorNotQualified>{0}: для наставничества требуется стадия мага ≥2 или диплом академии.</MOC_V9_Msg_MentorNotQualified>
+  <MOC_V9_Msg_MentorAssigned>{0} назначен наставником для {1}.</MOC_V9_Msg_MentorAssigned>
+  <MOC_V9_Msg_MentorCompleted>Обучение завершено: {0} и {1} укрепили магическую дисциплину!</MOC_V9_Msg_MentorCompleted>
+  <MOC_V9_Msg_StudyDone>{0} изучил гримуары (грамотность: {1}/100).</MOC_V9_Msg_StudyDone>
+  <MOC_V9_Msg_AlreadyMage>{0} уже является пробуждённым магом.</MOC_V9_Msg_AlreadyMage>
+  <MOC_V9_Msg_NeedAcademy>На карте нужно хотя бы одно учебное здание Академии.</MOC_V9_Msg_NeedAcademy>
+  <MOC_V9_Msg_NeedIntel>Требуется навык Интеллект ≥{0}.</MOC_V9_Msg_NeedIntel>
+  <MOC_V9_Msg_NeedHerbs>Требуется 3 MO_Heartmoss и 2 MO_Manabloom.</MOC_V9_Msg_NeedHerbs>
+  <MOC_V9_Msg_NeedWounded>Пешка должна быть ранена или истощена (здоровье &lt;85%).</MOC_V9_Msg_NeedWounded>
+  <MOC_V9_Msg_NeedRain>Для этого пути нужен дождь или гроза на карте.</MOC_V9_Msg_NeedRain>
+  <MOC_V9_Msg_NeedMentorOnMap>На карте нужен другой маг минимум 2-й стадии.</MOC_V9_Msg_NeedMentorOnMap>
+  <MOC_V9_Msg_NeedBloodline>Нужен магический ген Biotech или пробуждённый родитель.</MOC_V9_Msg_NeedBloodline>
+  <MOC_V9_Msg_NeedContourNode>На карте требуется построенный узел контура (MOC_ContourNode).</MOC_V9_Msg_NeedContourNode>
+  <MOC_V9_Msg_NeedAnomalyDlc>Требуется активное DLC Anomaly.</MOC_V9_Msg_NeedAnomalyDlc>
+  <MOC_V9_Msg_AwakenedByPath>{0} пробудился через путь «{1}»!</MOC_V9_Msg_AwakenedByPath>
+
+  <!-- Этап 4: Магия и руны (Механики 06–10) -->
+  <MOC_V9_Tab_MagicCraft>Магия и руны</MOC_V9_Tab_MagicCraft>
+  <MOC_V9_MC_BuilderHeader>06. Конструктор чар Spellforge ({0}): рецептов {1}</MOC_V9_MC_BuilderHeader>
+  <MOC_V9_MC_NoRecipes>У мага нет выкованных заклинаний в книге Spellforge.</MOC_V9_MC_NoRecipes>
+  <MOC_V9_MC_RecipeRow>{0} (связок: {1} | калибровка: {2}/3)</MOC_V9_MC_RecipeRow>
+  <MOC_V9_Btn_Calibrate>Калибровать (50 сер.)</MOC_V9_Btn_Calibrate>
+  <MOC_V9_ModProf_Balanced>Сбалансиров.</MOC_V9_ModProf_Balanced>
+  <MOC_V9_ModProf_Economical>Экономный</MOC_V9_ModProf_Economical>
+  <MOC_V9_ModProf_SafeCast>Щадящий</MOC_V9_ModProf_SafeCast>
+  <MOC_V9_ModProf_Overcharged>Перегрузка</MOC_V9_ModProf_Overcharged>
+  <MOC_V9_ModProf_Harmonic>Гармоничный</MOC_V9_ModProf_Harmonic>
+  <MOC_V9_MC_ReactionsHeader>07. Стихийные реакции колонии: открыто {0} (типов в MO: {1})</MOC_V9_MC_ReactionsHeader>
+  <MOC_V9_MC_InterruptStatus>10. Срывов колдовства у мага: {0}</MOC_V9_MC_InterruptStatus>
+  <MOC_V9_MC_EvoHeader>08. Эволюция заклинаний (отслеживается: {0})</MOC_V9_MC_EvoHeader>
+  <MOC_V9_MC_NoEvolutions>Прочитайте любое заклинание, чтобы начать отслеживание эволюции.</MOC_V9_MC_NoEvolutions>
+  <MOC_V9_MC_EvoRow>{0} — кастов: {1} | Ранг {2}/5</MOC_V9_MC_EvoRow>
+  <MOC_V9_EvoBranch_None>Без ветви</MOC_V9_EvoBranch_None>
+  <MOC_V9_EvoBranch_Efficient>Экономичность</MOC_V9_EvoBranch_Efficient>
+  <MOC_V9_EvoBranch_Swift>Щадящий поток</MOC_V9_EvoBranch_Swift>
+  <MOC_V9_EvoBranch_Empowered>Усиление</MOC_V9_EvoBranch_Empowered>
+  <MOC_V9_EvoBranch_Harmonic>Резонанс ядра</MOC_V9_EvoBranch_Harmonic>
+  <MOC_V9_MC_RuneHeader>09. Рунические программы (узлов MOC_ContourNode: {0})</MOC_V9_MC_RuneHeader>
+  <MOC_V9_Btn_AddRuneProgram>+ Новая программа</MOC_V9_Btn_AddRuneProgram>
+  <MOC_V9_RuneTrg_HostileNearby>Враг рядом</MOC_V9_RuneTrg_HostileNearby>
+  <MOC_V9_RuneTrg_AllyLowMana>Мало маны</MOC_V9_RuneTrg_AllyLowMana>
+  <MOC_V9_RuneTrg_StormWeather>Дождь / буря</MOC_V9_RuneTrg_StormWeather>
+  <MOC_V9_RuneTrg_NightHours>Ночь</MOC_V9_RuneTrg_NightHours>
+  <MOC_V9_RuneTrg_ChannelStrain>Износ каналов</MOC_V9_RuneTrg_ChannelStrain>
+  <MOC_V9_RuneCond_Always>Всегда</MOC_V9_RuneCond_Always>
+  <MOC_V9_RuneCond_TargetAwake>Бодрствует</MOC_V9_RuneCond_TargetAwake>
+  <MOC_V9_RuneCond_TargetNotDowned>На ногах</MOC_V9_RuneCond_TargetNotDowned>
+  <MOC_V9_RuneCond_ManaAbove25>Мана ≥25%</MOC_V9_RuneCond_ManaAbove25>
+  <MOC_V9_RuneAct_RestoreMana>Вернуть ману</MOC_V9_RuneAct_RestoreMana>
+  <MOC_V9_RuneAct_MendChannels>Чинить каналы</MOC_V9_RuneAct_MendChannels>
+  <MOC_V9_RuneAct_GrantRuneWard>Рунный барьер</MOC_V9_RuneAct_GrantRuneWard>
+  <MOC_V9_RuneAct_ClearBlockage>Снять закупорку</MOC_V9_RuneAct_ClearBlockage>
+  <MOC_V9_Msg_ReactionDiscovered>Открыта стихийная реакция {0} ({1} + {2})! (+1 очко чар)</MOC_V9_Msg_ReactionDiscovered>
+  <MOC_V9_Msg_SpellEvolved>{0}: заклинание «{1}» эволюционировало до ранга {2}!</MOC_V9_Msg_SpellEvolved>
+  <MOC_V9_Msg_CastInterrupted>{0}: чтение заклинания прервано — отдача маны!</MOC_V9_Msg_CastInterrupted>
+  <MOC_V9_Msg_Calibrated>Рецепт {0} откалиброван до уровня {1}/3.</MOC_V9_Msg_Calibrated>
+
+  <!-- Этап 5: Боевая магия (Механики 11–15) -->
+  <MOC_V9_Tab_Combat>Бой и домены</MOC_V9_Tab_Combat>
+  <MOC_V9_Cmb_DuelHeader>11. Магические дуэли ({0}): побед {1}</MOC_V9_Cmb_DuelHeader>
+  <MOC_V9_Cmb_DuelProgress>Идёт дуэль — раунд {0} (счёт {1} : {2})</MOC_V9_Cmb_DuelProgress>
+  <MOC_V9_Cmb_DuelIdle>Активной дуэли сейчас нет.</MOC_V9_Cmb_DuelIdle>
+  <MOC_V9_Btn_StartDuel>Вызвать мага на дуэль...</MOC_V9_Btn_StartDuel>
+  <MOC_V9_DuelRule_NonLethal>Нелетальная</MOC_V9_DuelRule_NonLethal>
+  <MOC_V9_DuelRule_ManaExhaustion>До истощения маны</MOC_V9_DuelRule_ManaExhaustion>
+  <MOC_V9_DuelRule_HonorMatch>Поединок чести</MOC_V9_DuelRule_HonorMatch>
+  <MOC_V9_Cmb_DomainHeader>12. Активный домен мага</MOC_V9_Cmb_DomainHeader>
+  <MOC_V9_Cmb_DomainActive>Стихия: {0} | Радиус: {1} кл. | Сила в столкновении: {2}</MOC_V9_Cmb_DomainActive>
+  <MOC_V9_Cmb_DomainNone>Сейчас у мага нет открытого домена.</MOC_V9_Cmb_DomainNone>
+  <MOC_V9_Btn_ReinforceDomain>Усилить домен (25 маны)</MOC_V9_Btn_ReinforceDomain>
+  <MOC_V9_Cmb_FormHeader>13. Построение отряда магов: {0}</MOC_V9_Cmb_FormHeader>
+  <MOC_V9_Form_None>Нет</MOC_V9_Form_None>
+  <MOC_V9_Form_AegisLine>Эгида</MOC_V9_Form_AegisLine>
+  <MOC_V9_Form_ArcaneLance>Копьё</MOC_V9_Form_ArcaneLance>
+  <MOC_V9_Form_MeditationCircle>Круг маны</MOC_V9_Form_MeditationCircle>
+  <MOC_V9_Form_InterceptWeb>Перехват</MOC_V9_Form_InterceptWeb>
+  <MOC_V9_Cmb_InterceptHeader>14. Перехват вражеских чар (всего перехватов: {0})</MOC_V9_Cmb_InterceptHeader>
+  <MOC_V9_Btn_InterceptOn>Перехват: ВКЛ (18 маны)</MOC_V9_Btn_InterceptOn>
+  <MOC_V9_Btn_InterceptOff>Перехват: ВЫКЛ</MOC_V9_Btn_InterceptOff>
+  <MOC_V9_Cmb_SurrenderHeader>15. Нелетальная сдача (дрогнувших врагов: {0} | сдалось: {1})</MOC_V9_Cmb_SurrenderHeader>
+  <MOC_V9_Btn_DemandSurrender>Потребовать сдачу врагам</MOC_V9_Btn_DemandSurrender>
+  <MOC_V9_Msg_DuelAlreadyActive>Дуэль уже идёт — дождитесь завершения.</MOC_V9_Msg_DuelAlreadyActive>
+  <MOC_V9_Msg_DuelSameMap>Оба дуэлянта должны находиться на одной карте.</MOC_V9_Msg_DuelSameMap>
+  <MOC_V9_Msg_DuelStarted>Начата магическая дуэль: {0} против {1} ({2})!</MOC_V9_Msg_DuelStarted>
+  <MOC_V9_Msg_DuelFinished>Дуэль завершена за {2} раунда(ов): победил {0}, уступил {1}.</MOC_V9_Msg_DuelFinished>
+  <MOC_V9_Msg_NoActiveDomain>У {0} сейчас нет активного домена.</MOC_V9_Msg_NoActiveDomain>
+  <MOC_V9_Msg_NeedManaAmount>Недостаточно маны (требуется {0}).</MOC_V9_Msg_NeedManaAmount>
+  <MOC_V9_Msg_DomainReinforced>{0} усилил свой домен (радиус: {1} кл.).</MOC_V9_Msg_DomainReinforced>
+  <MOC_V9_Msg_SpellIntercepted>{0} перехватил вражеское заклинание от {1}!</MOC_V9_Msg_SpellIntercepted>
+  <MOC_V9_Msg_SurrenderDemandResult>Требование сдачи: сложили оружие {0} враг(ов).</MOC_V9_Msg_SurrenderDemandResult>
+
+  <!-- Этап 6: Индустрия и экономика (Механики 21–25) -->
+  <MOC_V9_Tab_Industry>Индустрия</MOC_V9_Tab_Industry>
+  <MOC_V9_Ind_GridHeader>21. Сеть маны: {0} / {1} (хранилищ V8: {2})</MOC_V9_Ind_GridHeader>
+  <MOC_V9_Ind_ChainsHeader>22. Цепочки без электричества (циклов: {0})</MOC_V9_Ind_ChainsHeader>
+  <MOC_V9_Chain_SteelFromMana>Сталь из маны (30 эн. → 25 стали)</MOC_V9_Chain_SteelFromMana>
+  <MOC_V9_Chain_HerbsToSilver>Алхим-экстракт (25 эн. + 3 мха → 35 сер.)</MOC_V9_Chain_HerbsToSilver>
+  <MOC_V9_Chain_ComponentAssembly>Сборка комп. (75 эн. + 20 стали → 1 комп.)</MOC_V9_Chain_ComponentAssembly>
+  <MOC_V9_Chain_CrystalCondense>Кристаллизация (90 эн. + 40 сер. → 1 крист.)</MOC_V9_Chain_CrystalCondense>
+  <MOC_V9_Ind_GolemHeader>23. Конструктор големов ({0}/{1})</MOC_V9_Ind_GolemHeader>
+  <MOC_V9_Btn_BuildGolem>Собрать голема (50 ст., 1 комп., 40 эн.)</MOC_V9_Btn_BuildGolem>
+  <MOC_V9_Ind_GolemRow>Голем #{0}: {1} ({2} ядро) — цел. {3}%</MOC_V9_Ind_GolemRow>
+  <MOC_V9_GolemRole_Worker>Рабочий (сталь)</MOC_V9_GolemRole_Worker>
+  <MOC_V9_GolemRole_Harvester>Травник (мох)</MOC_V9_GolemRole_Harvester>
+  <MOC_V9_GolemRole_Guardian>Страж (защита)</MOC_V9_GolemRole_Guardian>
+  <MOC_V9_GolemRole_Carrier>Курьер (синхр. V8)</MOC_V9_GolemRole_Carrier>
+  <MOC_V9_GolemCore_Clay>Глиняное</MOC_V9_GolemCore_Clay>
+  <MOC_V9_GolemCore_Iron>Железное</MOC_V9_GolemCore_Iron>
+  <MOC_V9_GolemCore_Crystal>Кристальное</MOC_V9_GolemCore_Crystal>
+  <MOC_V9_GolemCore_Arcane>Арканное</MOC_V9_GolemCore_Arcane>
+  <MOC_V9_Ind_ArtHeader>24. Развивающиеся артефакты (отслеживается: {0})</MOC_V9_Ind_ArtHeader>
+  <MOC_V9_Ind_ArtActive>Экипировано: {0} — Ур. {1}/5 (опыт: {2})</MOC_V9_Ind_ArtActive>
+  <MOC_V9_Ind_ArtNone>Экипируйте оружие или артефакт, чтобы начать его развитие.</MOC_V9_Ind_ArtNone>
+  <MOC_V9_Ind_EcoHeader>25. Динамическая экономика (контрактов: {0})</MOC_V9_Ind_EcoHeader>
+  <MOC_V9_Mkt_Crystals>Продать 1 крист. сна</MOC_V9_Mkt_Crystals>
+  <MOC_V9_Mkt_Herbs>Продать 5 сердцемоха</MOC_V9_Mkt_Herbs>
+  <MOC_V9_Mkt_Steel>Продать 40 стали</MOC_V9_Mkt_Steel>
+  <MOC_V9_Mkt_Relics>Продать 2 компонента</MOC_V9_Mkt_Relics>
+  <MOC_V9_Msg_NeedGridEnergy>Недостаточно энергии в сети маны (требуется {0}).</MOC_V9_Msg_NeedGridEnergy>
+  <MOC_V9_Msg_NeedChainInputs>Недостаточно ресурсов: требуется {0} × {1}.</MOC_V9_Msg_NeedChainInputs>
+  <MOC_V9_Msg_ChainComplete>{0}: произведено {1} × {2}.</MOC_V9_Msg_ChainComplete>
+  <MOC_V9_Msg_GolemCap>Достигнут предел активных големов ({0}).</MOC_V9_Msg_GolemCap>
+  <MOC_V9_Msg_NeedGolemCost>Для сборки голема нужно 50 стали, 1 компонент и 40 энергии сети маны.</MOC_V9_Msg_NeedGolemCost>
+  <MOC_V9_Msg_GolemBuilt>Собран новый голем: {0} ({1} ядро)!</MOC_V9_Msg_GolemBuilt>
+  <MOC_V9_Msg_ContractSold>Контракт «{0}» выполнен: +{1} серебра!</MOC_V9_Msg_ContractSold>
+
+  <!-- Этап 7 и 8: Мир, животные, экспедиции, Совет и законы (26, 28, 30, 31–35) -->
+  <MOC_V9_Tab_WorldPolitics>Мир и Совет</MOC_V9_Tab_WorldPolitics>
+  <MOC_V9_WP_FlowsHeader>26. Потоки маны мира (выберите поток, 20 эн.)</MOC_V9_WP_FlowsHeader>
+  <MOC_V9_Flow_Storm>Буревой поток</MOC_V9_Flow_Storm>
+  <MOC_V9_Flow_Verdant>Зелёный поток</MOC_V9_Flow_Verdant>
+  <MOC_V9_Flow_Glacial>Ледяной поток</MOC_V9_Flow_Glacial>
+  <MOC_V9_Flow_Aether>Эфирный поток</MOC_V9_Flow_Aether>
+  <MOC_V9_Flow_Solar>Солнечный поток</MOC_V9_Flow_Solar>
+  <MOC_V9_Flow_Umbral>Теневой поток</MOC_V9_Flow_Umbral>
+  <MOC_V9_WP_AnimalsHeader>28. Эволюция животных (пробуждённых: {0})</MOC_V9_WP_AnimalsHeader>
+  <MOC_V9_Btn_InfuseAnimal>Напитать питомца маной (25 эн.)</MOC_V9_Btn_InfuseAnimal>
+  <MOC_V9_WP_ExpHeader>30. Экспедиции: {0} (завершено: {1})</MOC_V9_WP_ExpHeader>
+  <MOC_V9_WP_ExpIdle>нет активной</MOC_V9_WP_ExpIdle>
+  <MOC_V9_Exp_SunkenLibrary>Затонувшая библиотека</MOC_V9_Exp_SunkenLibrary>
+  <MOC_V9_Exp_CrystalCavern>Кристальные пещеры</MOC_V9_Exp_CrystalCavern>
+  <MOC_V9_Exp_RunicCrypt>Рунический склеп</MOC_V9_Exp_RunicCrypt>
+  <MOC_V9_Exp_SkyObelisk>Небесный обелиск</MOC_V9_Exp_SkyObelisk>
+  <MOC_V9_WP_CouncilHeader>31. Фракции Совета магов (дар 60 сер.)</MOC_V9_WP_CouncilHeader>
+  <MOC_V9_CFac_Orthodox>Ортодоксы</MOC_V9_CFac_Orthodox>
+  <MOC_V9_CFac_Academists>Академисты</MOC_V9_CFac_Academists>
+  <MOC_V9_CFac_Guildsmiths>Гильдия мастеров</MOC_V9_CFac_Guildsmiths>
+  <MOC_V9_CFac_ShadowSeekers>Искатели тени</MOC_V9_CFac_ShadowSeekers>
+  <MOC_V9_CFac_Restorers>Хранители равновесия</MOC_V9_CFac_Restorers>
+  <MOC_V9_CFac_Purists>Пуристы</MOC_V9_CFac_Purists>
+  <MOC_V9_WP_LawsHeader>32. Законы колонии</MOC_V9_WP_LawsHeader>
+  <MOC_V9_Law_FreeResearch>Свободные исследования</MOC_V9_Law_FreeResearch>
+  <MOC_V9_Law_StrictLicensing>Строгое лицензирование</MOC_V9_Law_StrictLicensing>
+  <MOC_V9_Law_OpenAcademy>Открытая академия</MOC_V9_Law_OpenAcademy>
+  <MOC_V9_Law_NonLethalCode>Нелетальный кодекс</MOC_V9_Law_NonLethalCode>
+  <MOC_V9_Law_ArtifactTribute>Дань артефактами</MOC_V9_Law_ArtifactTribute>
+  <MOC_V9_Law_NightCurfew>Ночной комендантский час</MOC_V9_Law_NightCurfew>
+  <MOC_V9_WP_CaseHeader>33. Расследование: {0} (закрыто дел: {1})</MOC_V9_WP_CaseHeader>
+  <MOC_V9_WP_NoCase>нет дела</MOC_V9_WP_NoCase>
+  <MOC_V9_Case_Contraband>Контрабанда артефактов</MOC_V9_Case_Contraband>
+  <MOC_V9_Case_UnlicensedCast>Тайное колдовство</MOC_V9_Case_UnlicensedCast>
+  <MOC_V9_Case_MissingScroll>Пропавший свиток</MOC_V9_Case_MissingScroll>
+  <MOC_V9_Case_Acquit>Оправдание по делу</MOC_V9_Case_Acquit>
+  <MOC_V9_Btn_OpenCase>Открыть дело</MOC_V9_Btn_OpenCase>
+  <MOC_V9_Btn_GatherClue>Найти улику (10 эн.)</MOC_V9_Btn_GatherClue>
+  <MOC_V9_Btn_CloseCase>Вынести вердикт</MOC_V9_Btn_CloseCase>
+  <MOC_V9_WP_SocHeader>34. Тайный орден: {0} (реп. {1}/100)</MOC_V9_WP_SocHeader>
+  <MOC_V9_Soc_None>Не состоит</MOC_V9_Soc_None>
+  <MOC_V9_Soc_SilverLantern>Серебряный Фонарь</MOC_V9_Soc_SilverLantern>
+  <MOC_V9_Soc_AstralVeil>Астральная Завеса</MOC_V9_Soc_AstralVeil>
+  <MOC_V9_Soc_IronSeal>Железная Печать</MOC_V9_Soc_IronSeal>
+  <MOC_V9_Btn_JoinSociety>Сменить орден</MOC_V9_Btn_JoinSociety>
+  <MOC_V9_Btn_SocietyOp>Тайная операция (25 эн.)</MOC_V9_Btn_SocietyOp>
+  <MOC_V9_WP_FactionsHeader>35. Сила фракций мира (отслеживается: {0})</MOC_V9_WP_FactionsHeader>
+  <MOC_V9_Msg_FlowAttuned>Колония сонастроена с мировым потоком маны #{0}.</MOC_V9_Msg_FlowAttuned>
+  <MOC_V9_Msg_NoColonyAnimal>На карте нет приручённых животных колонии.</MOC_V9_Msg_NoColonyAnimal>
+  <MOC_V9_Msg_AnimalInfused>{0} впитал арканную ману (ранг {1}/4)!</MOC_V9_Msg_AnimalInfused>
+  <MOC_V9_Msg_ExpAlreadyActive>Экспедиция уже в пути.</MOC_V9_Msg_ExpAlreadyActive>
+  <MOC_V9_Msg_ExpLaunched>Отправлена экспедиция: {0} (глубина {1})!</MOC_V9_Msg_ExpLaunched>
+  <MOC_V9_Msg_ExpComplete>Экспедиция «{0}» завершена: +{1} сер., +{2} крист. сна и очки чар!</MOC_V9_Msg_ExpComplete>
+  <MOC_V9_Msg_CouncilGift>Фракция Совета «{0}» приняла дар (+15 реп.).</MOC_V9_Msg_CouncilGift>
+  <MOC_V9_Msg_CaseOpened>Открыто расследование: {0}.</MOC_V9_Msg_CaseOpened>
+  <MOC_V9_Msg_ClueFound>Обнаружена новая улика ({0}/4).</MOC_V9_Msg_ClueFound>
+  <MOC_V9_Msg_NeedMoreClues>Нужно собрать все 4 улики (сейчас {0}/4).</MOC_V9_Msg_NeedMoreClues>
+  <MOC_V9_Msg_CaseClosed>Дело закрыто! Всего раскрыто дел: {0}.</MOC_V9_Msg_CaseClosed>
+  <MOC_V9_Msg_SocietyOpDone>Операция ордена «{0}» выполнена!</MOC_V9_Msg_SocietyOpDone>
+  <MOC_V9_Tab_LifeSpaces>Жизнь и миры</MOC_V9_Tab_LifeSpaces>
+  <MOC_V9_Tab_EndgameSociety>Финал и доктрины</MOC_V9_Tab_EndgameSociety>
+  <MOC_V9_LS_PersHeader>36. Личность ({0}): {1} — ур. {2}</MOC_V9_LS_PersHeader>
+  <MOC_V9_Btn_CyclePers>Сменить архетип личности</MOC_V9_Btn_CyclePers>
+  <MOC_V9_Pers_Contemplator>Созерцатель</MOC_V9_Pers_Contemplator>
+  <MOC_V9_Pers_Catalyst>Катализатор</MOC_V9_Pers_Catalyst>
+  <MOC_V9_Pers_Archivist>Архивист</MOC_V9_Pers_Archivist>
+  <MOC_V9_Pers_Guardian>Хранитель</MOC_V9_Pers_Guardian>
+  <MOC_V9_Pers_Trickster>Ловкач</MOC_V9_Pers_Trickster>
+  <MOC_V9_Pers_Dreamer>Сновидец</MOC_V9_Pers_Dreamer>
+  <MOC_V9_LS_DreamHeader>38. Совместные сны (всего: {0}, посл.: {1})</MOC_V9_LS_DreamHeader>
+  <MOC_V9_Dream_AstralCommons>Астральная площадь</MOC_V9_Dream_AstralCommons>
+  <MOC_V9_Dream_PropheticForge>Вещая кузня</MOC_V9_Dream_PropheticForge>
+  <MOC_V9_Dream_SereneGarden>Тихий сад</MOC_V9_Dream_SereneGarden>
+  <MOC_V9_Dream_StarLibrary>Звёздная библиотека</MOC_V9_Dream_StarLibrary>
+  <MOC_V9_Dream_MirrorArena>Зеркальная арена</MOC_V9_Dream_MirrorArena>
+  <MOC_V9_Dream_MemoryWeave>Ткань памяти</MOC_V9_Dream_MemoryWeave>
+  <MOC_V9_Dream_Triggered>Соткан совместный сон: {0}.</MOC_V9_Dream_Triggered>
+  <MOC_V9_LS_FamHeader>39. Постоянный фамильяр: {0}</MOC_V9_LS_FamHeader>
+  <MOC_V9_LS_NoFam>не привязан</MOC_V9_LS_NoFam>
+  <MOC_V9_Fam_Owl>Сова</MOC_V9_Fam_Owl>
+  <MOC_V9_Fam_Fox>Лиса</MOC_V9_Fam_Fox>
+  <MOC_V9_Fam_Drake>Дракончик</MOC_V9_Fam_Drake>
+  <MOC_V9_Fam_Wisp>Огонёк</MOC_V9_Fam_Wisp>
+  <MOC_V9_Fam_Stag>Олень</MOC_V9_Fam_Stag>
+  <MOC_V9_Fam_Raven>Ворон</MOC_V9_Fam_Raven>
+  <MOC_V9_Btn_FeedFam>Насытить фамильяра (12 эн.)</MOC_V9_Btn_FeedFam>
+  <MOC_V9_Fam_Bound>{0} привязал фамильяра «{1}» (ранг {2}).</MOC_V9_Fam_Bound>
+  <MOC_V9_Fam_Fed>Связь фамильяра {0} выросла до {1} (ранг {2}).</MOC_V9_Fam_Fed>
+  <MOC_V9_LS_PocketHeader>41. Карманные измерения (серебро и стабилизация)</MOC_V9_LS_PocketHeader>
+  <MOC_V9_LS_PocketRow>{0} T{1} | стаб. {2}% | сер.: {3}</MOC_V9_LS_PocketRow>
+  <MOC_V9_Pkt_Vault>Хранилище</MOC_V9_Pkt_Vault>
+  <MOC_V9_Pkt_Sanctuary>Святилище</MOC_V9_Pkt_Sanctuary>
+  <MOC_V9_Pkt_Lab>Лаборатория</MOC_V9_Pkt_Lab>
+  <MOC_V9_Pkt_Garden>Оранжерея</MOC_V9_Pkt_Garden>
+  <MOC_V9_Btn_Stab>Стабил. (16)</MOC_V9_Btn_Stab>
+  <MOC_V9_Btn_Dep50>+50 сер.</MOC_V9_Btn_Dep50>
+  <MOC_V9_Btn_Wit50>-50 сер.</MOC_V9_Btn_Wit50>
+  <MOC_V9_Pocket_Stabilized>Измерение «{0}» стабилизировано до уровня T{1}.</MOC_V9_Pocket_Stabilized>
+  <MOC_V9_Pocket_Deposited>В карманное хранилище перенесено {0} сер. (всего {1}).</MOC_V9_Pocket_Deposited>
+  <MOC_V9_Pocket_Withdrawn>Из карманного хранилища извлечено {0} сер. (остаток {1}).</MOC_V9_Pocket_Withdrawn>
+  <MOC_V9_LS_LivingHeader>42. Живые здания: ур. {0} (резонанс {1})</MOC_V9_LS_LivingHeader>
+  <MOC_V9_Btn_AwakenLiving>Пробудить резонанс зданий (24 эн.)</MOC_V9_Btn_AwakenLiving>
+  <MOC_V9_Living_Awakened>Здания колонии достигли резонанса ур. {0} ({1}).</MOC_V9_Living_Awakened>
+  <MOC_V9_LS_RoomsHeader>43. Специализированные комнаты: {0}/{1}</MOC_V9_LS_RoomsHeader>
+  <MOC_V9_Room_GrandLibrary>Великая библиотека</MOC_V9_Room_GrandLibrary>
+  <MOC_V9_Room_AlchemyLab>Алхимическая лаб.</MOC_V9_Room_AlchemyLab>
+  <MOC_V9_Room_DuelDojo>Дуэльное додзё</MOC_V9_Room_DuelDojo>
+  <MOC_V9_Room_CoreSanctuary>Святилище ядра</MOC_V9_Room_CoreSanctuary>
+  <MOC_V9_Room_RuneWorkshop>Рунная мастерская</MOC_V9_Room_RuneWorkshop>
+  <MOC_V9_Room_GolemFoundry>Литейня големов</MOC_V9_Room_GolemFoundry>
+  <MOC_V9_Room_DreamDormitory>Спальня снов</MOC_V9_Room_DreamDormitory>
+  <MOC_V9_Room_CouncilChamber>Зал Совета</MOC_V9_Room_CouncilChamber>
+  <MOC_V9_Room_ManaConservatory>Оранжерея маны</MOC_V9_Room_ManaConservatory>
+  <MOC_V9_Room_RiftObservatory>Обсерватория разлома</MOC_V9_Room_RiftObservatory>
+  <MOC_V9_Room_Consecrated>Освящена комната «{0}» ({1}/10).</MOC_V9_Room_Consecrated>
+  <MOC_V9_LS_TransHeader>44. Магический транспорт (рейсов: {0})</MOC_V9_LS_TransHeader>
+  <MOC_V9_Trans_LeySkiff>Лей-скиф</MOC_V9_Trans_LeySkiff>
+  <MOC_V9_Trans_AstralPortal>Астральный портал</MOC_V9_Trans_AstralPortal>
+  <MOC_V9_Trans_WindGale>Ветровой поток</MOC_V9_Trans_WindGale>
+  <MOC_V9_Trans_GolemCaravan>Караван големов</MOC_V9_Trans_GolemCaravan>
+  <MOC_V9_Trans_Done>{0} применил транспорт: {1}.</MOC_V9_Trans_Done>
+  <MOC_V9_LS_MobHeader>45. Мобильная цитадель: {0} | T{1} ({2}%)</MOC_V9_LS_MobHeader>
+  <MOC_V9_Btn_ToggleMobile>Переключить мобильный режим</MOC_V9_Btn_ToggleMobile>
+  <MOC_V9_Mob_Activated>Мобильная цитадель активирована (T{0}).</MOC_V9_Mob_Activated>
+  <MOC_V9_Mob_Parked>Мобильная цитадель закреплена на земле (T{0}).</MOC_V9_Mob_Parked>
+  <MOC_V9_ES_SciHeader>46–47. Наука (успехов: {0}) | реликвий: {1}</MOC_V9_ES_SciHeader>
+  <MOC_V9_Sci_LeyCondensation>Конденсация лей</MOC_V9_Sci_LeyCondensation>
+  <MOC_V9_Sci_SoulHarmonics>Гармоника души</MOC_V9_Sci_SoulHarmonics>
+  <MOC_V9_Sci_PhaseGeometry>Фазовая геометрия</MOC_V9_Sci_PhaseGeometry>
+  <MOC_V9_Sci_AetherBiology>Эфирная биология</MOC_V9_Sci_AetherBiology>
+  <MOC_V9_Sci_Success>{0} совершил прорыв в «{1}».</MOC_V9_Sci_Success>
+  <MOC_V9_Sci_Fail>{0}: сбой эксперимента «{1}» (-12 маны).</MOC_V9_Sci_Fail>
+  <MOC_V9_Btn_FindRelic>Найти реликвию (14 эн.)</MOC_V9_Btn_FindRelic>
+  <MOC_V9_Btn_DecodeRelic>Расшифровать реликвию (12 эн.)</MOC_V9_Btn_DecodeRelic>
+  <MOC_V9_Relic_0>Звёздная табличка</MOC_V9_Relic_0>
+  <MOC_V9_Relic_1>Осколок Первоядра</MOC_V9_Relic_1>
+  <MOC_V9_Relic_2>Хрустальная сфера</MOC_V9_Relic_2>
+  <MOC_V9_Relic_3>Молчащий гримуар</MOC_V9_Relic_3>
+  <MOC_V9_Relic_4>Астральный компас</MOC_V9_Relic_4>
+  <MOC_V9_Relic_5>Рунный ключ бездны</MOC_V9_Relic_5>
+  <MOC_V9_Relic_Found>Обнаружена неизвестная реликвия: {0}.</MOC_V9_Relic_Found>
+  <MOC_V9_Relic_Progress>Расшифровка «{0}»: {1}%.</MOC_V9_Relic_Progress>
+  <MOC_V9_Relic_Decoded>Реликвия «{0}» полностью расшифрована!</MOC_V9_Relic_Decoded>
+  <MOC_V9_ES_SchoolHeader>48. Собственная школа: {0}</MOC_V9_ES_SchoolHeader>
+  <MOC_V9_ES_NoSchool>не основана</MOC_V9_ES_NoSchool>
+  <MOC_V9_SchFoc_Resonance>Резонанс</MOC_V9_SchFoc_Resonance>
+  <MOC_V9_SchFoc_Warding>Заслон</MOC_V9_SchFoc_Warding>
+  <MOC_V9_SchFoc_Weaving>Ткачество</MOC_V9_SchFoc_Weaving>
+  <MOC_V9_SchFoc_Dominion>Доминион</MOC_V9_SchFoc_Dominion>
+  <MOC_V9_School_Updated>Школа магии ({0}) достигла ранга {1}.</MOC_V9_School_Updated>
+  <MOC_V9_ES_MegaHeader>49. Магические мегапроекты: {0}/{1}</MOC_V9_ES_MegaHeader>
+  <MOC_V9_Mega_GrandAetherSpire>Великий эфирный шпиль</MOC_V9_Mega_GrandAetherSpire>
+  <MOC_V9_Mega_WorldLeyRing>Мировое кольцо лей</MOC_V9_Mega_WorldLeyRing>
+  <MOC_V9_Mega_AstralLibrary>Астральная библиотека</MOC_V9_Mega_AstralLibrary>
+  <MOC_V9_Mega_LivingBastion>Живой бастион</MOC_V9_Mega_LivingBastion>
+  <MOC_V9_Mega_HarmonyBeacon>Маяк гармонии</MOC_V9_Mega_HarmonyBeacon>
+  <MOC_V9_Mega_EternalAcademy>Вечная академия</MOC_V9_Mega_EternalAcademy>
+  <MOC_V9_Mega_SoulMirror>Зеркало душ</MOC_V9_Mega_SoulMirror>
+  <MOC_V9_Mega_StarDock>Звёздный док</MOC_V9_Mega_StarDock>
+  <MOC_V9_Mega_VoidSeal>Печать пустоты</MOC_V9_Mega_VoidSeal>
+  <MOC_V9_Mega_ConcordanceNexus>Нексус Конкорданса</MOC_V9_Mega_ConcordanceNexus>
+  <MOC_V9_Mega_Step>Мегапроект «{0}»: {1}%.</MOC_V9_Mega_Step>
+  <MOC_V9_Mega_Done>Мегапроект «{0}» завершён! (+40 ёмкости сети)</MOC_V9_Mega_Done>
+  <MOC_V9_ES_EndHeader>50. Концовки «Эпохи магии» (10)</MOC_V9_ES_EndHeader>
+  <MOC_V9_End_Enlightenment>Просвещение</MOC_V9_End_Enlightenment>
+  <MOC_V9_End_ArcaneRepublic>Магическая республика</MOC_V9_End_ArcaneRepublic>
+  <MOC_V9_End_WorldHarmony>Мировая гармония</MOC_V9_End_WorldHarmony>
+  <MOC_V9_End_StarExodus>Звёздный исход</MOC_V9_End_StarExodus>
+  <MOC_V9_End_EternalAcademyEnd>Вечная академия</MOC_V9_End_EternalAcademyEnd>
+  <MOC_V9_End_CouncilHegemony>Гегемония Совета</MOC_V9_End_CouncilHegemony>
+  <MOC_V9_End_SanctuaryVeil>Завеса святилища</MOC_V9_End_SanctuaryVeil>
+  <MOC_V9_End_GolemEpoch>Эпоха големов</MOC_V9_End_GolemEpoch>
+  <MOC_V9_End_DreamAscension>Вознесение снов</MOC_V9_End_DreamAscension>
+  <MOC_V9_End_ConcordanceAge>Эпоха Конкорданса</MOC_V9_End_ConcordanceAge>
+  <MOC_V9_End_Locked>Условия этой концовки ещё не выполнены.</MOC_V9_End_Locked>
+  <MOC_V9_End_LetterTitle>Финал: {0}</MOC_V9_End_LetterTitle>
+  <MOC_V9_End_LetterBody>Колония достигла концовки «{0}»! Мегапроекты: {1}/10, ранг школы: {2}, экспедиции: {3}.</MOC_V9_End_LetterBody>
+  <MOC_V9_ES_DocHeader>Доктрины: {0} + {1} | гибрид: {2}</MOC_V9_ES_DocHeader>
+  <MOC_V9_Doc_None>не выбрана</MOC_V9_Doc_None>
+  <MOC_V9_Doc_AcademicOrder>Академический орден</MOC_V9_Doc_AcademicOrder>
+  <MOC_V9_Doc_GuildIndustry>Индустрия гильдий</MOC_V9_Doc_GuildIndustry>
+  <MOC_V9_Doc_ArcanePeace>Арканный мир</MOC_V9_Doc_ArcanePeace>
+  <MOC_V9_Doc_WarCollege>Военный колледж</MOC_V9_Doc_WarCollege>
+  <MOC_V9_Doc_LivingNature>Живая природа</MOC_V9_Doc_LivingNature>
+  <MOC_V9_Doc_ShadowVeil>Завеса тени</MOC_V9_Doc_ShadowVeil>
+  <MOC_V9_Doc_CivicLaw>Гражданский закон</MOC_V9_Doc_CivicLaw>
+  <MOC_V9_Doc_DreamCommunion>Единство снов</MOC_V9_Doc_DreamCommunion>
+  <MOC_V9_Doc_StarExploration>Звёздный поиск</MOC_V9_Doc_StarExploration>
+  <MOC_V9_Doc_PureAscension>Чистое вознесение</MOC_V9_Doc_PureAscension>
+  <MOC_V9_Hyb_None>нет</MOC_V9_Hyb_None>
+  <MOC_V9_Hyb_TechnoMagi>Техномаги</MOC_V9_Hyb_TechnoMagi>
+  <MOC_V9_Hyb_PhilosopherKings>Философы-правители</MOC_V9_Hyb_PhilosopherKings>
+  <MOC_V9_Hyb_AstralNomads>Астральные кочевники</MOC_V9_Hyb_AstralNomads>
+  <MOC_V9_Hyb_DreamWardens>Стражи снов</MOC_V9_Hyb_DreamWardens>
+  <MOC_V9_Hyb_ShadowLegislators>Теневые законники</MOC_V9_Hyb_ShadowLegislators>
+  <MOC_V9_Hyb_SolarConcord>Солнечный Конкорд</MOC_V9_Hyb_SolarConcord>
+  <MOC_V9_Doc_HybridActive>Активирован гибрид доктрин: {0}!</MOC_V9_Doc_HybridActive>
+  <MOC_V9_ES_ProfHeader>Профессия ({0}): {1} (ранг {2})</MOC_V9_ES_ProfHeader>
+  <MOC_V9_Prof_None>нет</MOC_V9_Prof_None>
+  <MOC_V9_Prof_CoreSurgeon>Хирург ядер</MOC_V9_Prof_CoreSurgeon>
+  <MOC_V9_Prof_SpellWeaver>Ткач чар</MOC_V9_Prof_SpellWeaver>
+  <MOC_V9_Prof_RuneScribe>Писец рун</MOC_V9_Prof_RuneScribe>
+  <MOC_V9_Prof_GolemEngineer>Инженер големов</MOC_V9_Prof_GolemEngineer>
+  <MOC_V9_Prof_LeyTechnician>Техник лей</MOC_V9_Prof_LeyTechnician>
+  <MOC_V9_Prof_ArtifactKeeper>Хранитель реликвий</MOC_V9_Prof_ArtifactKeeper>
+  <MOC_V9_Prof_AcademyMentor>Наставник академии</MOC_V9_Prof_AcademyMentor>
+  <MOC_V9_Prof_DuelChampion>Чемпион дуэлей</MOC_V9_Prof_DuelChampion>
+  <MOC_V9_Prof_DomainArchitect>Архитектор доменов</MOC_V9_Prof_DomainArchitect>
+  <MOC_V9_Prof_SpellInterceptor>Перехватчик чар</MOC_V9_Prof_SpellInterceptor>
+  <MOC_V9_Prof_Inquisitor>Инквизитор</MOC_V9_Prof_Inquisitor>
+  <MOC_V9_Prof_CouncilEnvoy>Посланник Совета</MOC_V9_Prof_CouncilEnvoy>
+  <MOC_V9_Prof_BeastTamer>Укротитель зверей</MOC_V9_Prof_BeastTamer>
+  <MOC_V9_Prof_DreamGuide>Проводник снов</MOC_V9_Prof_DreamGuide>
+  <MOC_V9_Prof_FamiliarBinder>Заклинатель духов</MOC_V9_Prof_FamiliarBinder>
+  <MOC_V9_Prof_PocketCurator>Куратор измерений</MOC_V9_Prof_PocketCurator>
+  <MOC_V9_Prof_PortalNavigator>Навигатор порталов</MOC_V9_Prof_PortalNavigator>
+  <MOC_V9_Prof_RelicDecoder>Дешифратор реликвий</MOC_V9_Prof_RelicDecoder>
+  <MOC_V9_Prof_AlchemicalTrader>Алхим-торговец</MOC_V9_Prof_AlchemicalTrader>
+  <MOC_V9_Prof_CodexMaster>Мастер Кодекса</MOC_V9_Prof_CodexMaster>
+  <MOC_V9_Prof_Assigned>{0} назначен на профессию: {1}.</MOC_V9_Prof_Assigned>
+</LanguageData>

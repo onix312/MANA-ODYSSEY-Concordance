@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mechanics 46 & 47: Experimental arcane insight / decoded relic -->
+  <HediffDef>
+    <defName>MOC_V9_RelicInsight</defName>
+    <label>experimental arcane insight</label>
+    <description>Sharp scholarly focus gained from breakthrough research and deciphered ancient relics.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.96, 0.82, 0.42)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <ResearchSpeed>0.16</ResearchSpeed>
+          <GlobalLearningFactor>0.12</GlobalLearningFactor>
+          <MO_SpellPotency>0.08</MO_SpellPotency>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 48: Custom magic school aura -->
+  <HediffDef>
+    <defName>MOC_V9_CustomSchoolAura</defName>
+    <label>codex initiate</label>
+    <description>Attuned to the colony's own founded school of magic, lowering casting friction.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.84, 0.62, 0.98)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MO_CastSpeed>0.10</MO_CastSpeed>
+          <MO_ManaCostFactor>-0.08</MO_ManaCostFactor>
+          <MO_SpellPotency>0.08</MO_SpellPotency>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Stage 12: Active colony doctrine / hybrid resonance -->
+  <HediffDef>
+    <defName>MOC_V9_DoctrineBuff</defName>
+    <label>concordance doctrine</label>
+    <description>Shared institutional discipline uniting every mage under the colony's active magical doctrine.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.98, 0.88, 0.48)</defaultLabelColor>
+    <stages>
+      <li>
+        <minSeverity>0.01</minSeverity>
+        <label>single doctrine</label>
+        <statOffsets>
+          <MO_ManaRegen>0.10</MO_ManaRegen>
+          <SocialImpact>0.08</SocialImpact>
+          <MentalBreakThreshold>-0.02</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.60</minSeverity>
+        <label>hybrid synthesis</label>
+        <statOffsets>
+          <MO_ManaRegen>0.22</MO_ManaRegen>
+          <MO_SpellPotency>0.10</MO_SpellPotency>
+          <SocialImpact>0.14</SocialImpact>
+          <MentalBreakThreshold>-0.04</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Stage 12: Active mage profession mastery -->
+  <HediffDef>
+    <defName>MOC_V9_ProfessionMastery</defName>
+    <label>guild profession mastery</label>
+    <description>Honed practical habits from an assigned magical profession.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.50, 0.88, 0.96)</defaultLabelColor>
+    <stages>
+      <li>
+        <minSeverity>0.01</minSeverity>
+        <label>apprentice</label>
+        <statOffsets>
+          <WorkSpeedGlobal>0.06</WorkSpeedGlobal>
+          <MO_ManaReserve>10</MO_ManaReserve>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.50</minSeverity>
+        <label>journeyman</label>
+        <statOffsets>
+          <WorkSpeedGlobal>0.12</WorkSpeedGlobal>
+          <MO_ManaReserve>22</MO_ManaReserve>
+          <MO_CastSpeed>0.06</MO_CastSpeed>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.85</minSeverity>
+        <label>master</label>
+        <statOffsets>
+          <WorkSpeedGlobal>0.20</WorkSpeedGlobal>
+          <MO_ManaReserve>40</MO_ManaReserve>
+          <MO_CastSpeed>0.12</MO_CastSpeed>
+          <MO_SpellPotency>0.08</MO_SpellPotency>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

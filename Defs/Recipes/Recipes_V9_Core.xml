@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mechanic 03: Clear mana channel blockage -->
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>MOC_V9_ClearChannelBlockage</defName>
+    <label>clear mana channel blockage</label>
+    <description>Flush crystallized residue from obstructed biological mana channels using soothing heartmoss extract and careful surgical pacing.</description>
+    <workerClass>Recipe_RemoveHediff</workerClass>
+    <removesHediff>MOC_V9_ChannelBlockage</removesHediff>
+    <jobString>Clearing mana channels.</jobString>
+    <workAmount>1800</workAmount>
+    <surgerySuccessChanceFactor>1.15</surgerySuccessChanceFactor>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MO_Heartmoss</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MO_Heartmoss</li>
+      </thingDefs>
+      <categories>
+        <li>Medicine</li>
+      </categories>
+    </fixedIngredientFilter>
+    <skillRequirements>
+      <Medicine>6</Medicine>
+    </skillRequirements>
+  </RecipeDef>
+
+  <!-- Mechanic 03: Repair burned mana channels -->
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>MOC_V9_RepairChannelBurn</defName>
+    <label>treat mana channel burn</label>
+    <description>Cool and mend scorched internal mana channels with manabloom poultices and restorative medicine.</description>
+    <workerClass>Recipe_RemoveHediff</workerClass>
+    <removesHediff>MOC_V9_ChannelBurn</removesHediff>
+    <jobString>Treating mana channel burns.</jobString>
+    <workAmount>2000</workAmount>
+    <surgerySuccessChanceFactor>1.10</surgerySuccessChanceFactor>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MO_Manabloom</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MO_Manabloom</li>
+      </thingDefs>
+      <categories>
+        <li>Medicine</li>
+      </categories>
+    </fixedIngredientFilter>
+    <skillRequirements>
+      <Medicine>6</Medicine>
+    </skillRequirements>
+  </RecipeDef>
+
+  <!-- Mechanic 03: Install artificial mana conduit (permanent implant) -->
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>MOC_V9_InstallArtificialChannel</defName>
+    <label>implant artificial mana conduit</label>
+    <description>Graft a permanent silver-crystal conduit along the torso mana pathways, boosting reserve and regeneration while preventing blockages.</description>
+    <workerClass>Recipe_InstallImplant</workerClass>
+    <addsHediff>MOC_V9_ArtificialChannel</addsHediff>
+    <appliedOnFixedBodyParts>
+      <li>Torso</li>
+    </appliedOnFixedBodyParts>
+    <jobString>Implanting artificial mana conduit.</jobString>
+    <workAmount>3400</workAmount>
+    <surgerySuccessChanceFactor>0.95</surgerySuccessChanceFactor>
+    <deathOnFailedSurgeryChance>0.02</deathOnFailedSurgeryChance>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Silver</li>
+          </thingDefs>
+        </filter>
+        <count>60</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>Medicine</li>
+          </categories>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Silver</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+      <categories>
+        <li>Medicine</li>
+      </categories>
+    </fixedIngredientFilter>
+    <skillRequirements>
+      <Medicine>8</Medicine>
+    </skillRequirements>
+  </RecipeDef>
+
+</Defs>

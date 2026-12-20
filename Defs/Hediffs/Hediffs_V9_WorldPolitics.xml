@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mechanic 28: Awakened magical animal evolution -->
+  <HediffDef>
+    <defName>MOC_V9_ArcaneBeast</defName>
+    <label>arcane-awakened beast</label>
+    <description>A colony animal infused with ambient mana from nearby mages, growing tougher, faster, and more resilient.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.42, 0.90, 0.78)</defaultLabelColor>
+    <stages>
+      <li>
+        <minSeverity>0.01</minSeverity>
+        <label>touched</label>
+        <statOffsets>
+          <MoveSpeed>0.20</MoveSpeed>
+          <ToxicResistance>0.20</ToxicResistance>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.45</minSeverity>
+        <label>resonant</label>
+        <statOffsets>
+          <MoveSpeed>0.40</MoveSpeed>
+          <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+          <CarryingCapacity>20</CarryingCapacity>
+          <ToxicResistance>0.40</ToxicResistance>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.80</minSeverity>
+        <label>mythic</label>
+        <statOffsets>
+          <MoveSpeed>0.70</MoveSpeed>
+          <ArmorRating_Sharp>0.24</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+          <CarryingCapacity>45</CarryingCapacity>
+          <ToxicResistance>0.65</ToxicResistance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 32: Colony arcane decree mood/efficiency aura -->
+  <HediffDef>
+    <defName>MOC_V9_LawHarmony</defName>
+    <label>codified arcane decree</label>
+    <description>Structured magical law enforced across the colony, steadying mental focus and mana discipline.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.94, 0.84, 0.44)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MentalBreakThreshold>-0.03</MentalBreakThreshold>
+          <MO_ManaRegen>0.08</MO_ManaRegen>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

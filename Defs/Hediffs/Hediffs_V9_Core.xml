@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mechanic 01: Core anatomy overall condition (driven dynamically by CoreAnatomyState) -->
+  <HediffDef>
+    <defName>MOC_V9_CoreCondition</defName>
+    <label>mana core condition</label>
+    <description>Reflects the combined physical integrity and reinforcement tier of the five mana core structures: center, primary channels, outer shell, resonators, and auxiliary nodes.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.42, 0.78, 0.96)</defaultLabelColor>
+    <stages>
+      <li>
+        <minSeverity>0.01</minSeverity>
+        <label>critical</label>
+        <painOffset>0.12</painOffset>
+        <statOffsets>
+          <MO_ManaReserve>-40</MO_ManaReserve>
+          <MO_ManaRegen>-0.25</MO_ManaRegen>
+        </statOffsets>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>-0.10</offset></li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.35</minSeverity>
+        <label>strained</label>
+        <statOffsets>
+          <MO_ManaReserve>-15</MO_ManaReserve>
+          <MO_ManaRegen>-0.08</MO_ManaRegen>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.65</minSeverity>
+        <label>balanced</label>
+        <statOffsets>
+          <MO_ManaReserve>15</MO_ManaReserve>
+          <MO_ManaRegen>0.06</MO_ManaRegen>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.85</minSeverity>
+        <label>harmonized</label>
+        <statOffsets>
+          <MO_ManaReserve>45</MO_ManaReserve>
+          <MO_ManaRegen>0.18</MO_ManaRegen>
+          <PsychicSensitivity>0.08</PsychicSensitivity>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 03: Healthy synchronized body mana flow -->
+  <HediffDef>
+    <defName>MOC_V9_ChannelFlow</defName>
+    <label>open mana channels</label>
+    <description>Clear biological pathways linking the mana core with muscles, nerves, and sensory organs.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.36, 0.90, 0.72)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MO_ManaRegen>0.10</MO_ManaRegen>
+          <MoveSpeed>0.12</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 03: Channel blockage reducing flow until cleared surgically or rested -->
+  <HediffDef>
+    <defName>MOC_V9_ChannelBlockage</defName>
+    <label>mana channel blockage</label>
+    <description>Crystallized residue obstructing internal mana circulation. Reduces regeneration and causes stiffness until cleared by surgery or long rest.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.88, 0.56, 0.24)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.18</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <minSeverity>0.01</minSeverity>
+        <label>minor</label>
+        <statOffsets>
+          <MO_ManaRegen>-0.12</MO_ManaRegen>
+        </statOffsets>
+        <capMods>
+          <li><capacity>Manipulation</capacity><offset>-0.06</offset></li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.55</minSeverity>
+        <label>severe</label>
+        <painOffset>0.08</painOffset>
+        <statOffsets>
+          <MO_ManaRegen>-0.30</MO_ManaRegen>
+          <MO_ManaReserve>-25</MO_ManaReserve>
+        </statOffsets>
+        <capMods>
+          <li><capacity>Manipulation</capacity><offset>-0.14</offset></li>
+          <li><capacity>Moving</capacity><offset>-0.10</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 03: Mana burn inside channels from overload / unstable core surge -->
+  <HediffDef>
+    <defName>MOC_V9_ChannelBurn</defName>
+    <label>mana channel burn</label>
+    <description>Thermal and arcane scorching along biological mana channels after excessive casting or unstable surges.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.94, 0.34, 0.34)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.32</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <minSeverity>0.01</minSeverity>
+        <painOffset>0.10</painOffset>
+        <statOffsets>
+          <MO_ManaRegen>-0.18</MO_ManaRegen>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.60</minSeverity>
+        <painOffset>0.22</painOffset>
+        <statOffsets>
+          <MO_ManaRegen>-0.38</MO_ManaRegen>
+        </statOffsets>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>-0.12</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 03: Implanted artificial conductive channel network -->
+  <HediffDef>
+    <defName>MOC_V9_ArtificialChannel</defName>
+    <label>artificial mana conduit</label>
+    <description>Surgically grafted silver-crystal capillary replacing damaged biological mana channels. Resistant to blockages and boosts peak reserve.</description>
+    <hediffClass>Hediff_Implant</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.58, 0.72, 1.00)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MO_ManaReserve>35</MO_ManaReserve>
+          <MO_ManaRegen>0.16</MO_ManaRegen>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 05: Youth anchor active -->
+  <HediffDef>
+    <defName>MOC_V9_YouthAnchor</defName>
+    <label>arcane youth anchor</label>
+    <description>Biological aging is slowed or halted by continuously draining mana into temporal stasis around vital organs. Breaking this anchor triggers deferred age debt.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.96, 0.86, 0.44)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MO_ManaRegen>-0.06</MO_ManaRegen>
+          <PsychicSensitivity>0.05</PsychicSensitivity>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 05: Deferred magical age debt warning -->
+  <HediffDef>
+    <defName>MOC_V9_AgeDebtMarker</defName>
+    <label>temporal age debt</label>
+    <description>Years deferred through youth suspension are slowly returning to the body. Severe debt increases fatigue and should be cleared by rejuvenation or voluntary transfer.</description>
+    <isBad>true</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.78, 0.46, 0.88)</defaultLabelColor>
+    <stages>
+      <li>
+        <minSeverity>0.01</minSeverity>
+        <label>light debt</label>
+        <statOffsets>
+          <MentalBreakThreshold>0.02</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.50</minSeverity>
+        <label>heavy debt</label>
+        <painOffset>0.06</painOffset>
+        <statOffsets>
+          <MentalBreakThreshold>0.06</MentalBreakThreshold>
+          <MO_ManaRegen>-0.10</MO_ManaRegen>
+        </statOffsets>
+        <capMods>
+          <li><capacity>Moving</capacity><offset>-0.08</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

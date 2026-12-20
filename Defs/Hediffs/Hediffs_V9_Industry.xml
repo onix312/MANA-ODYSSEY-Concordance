@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mechanic 24: Evolving artifact bond bonus -->
+  <HediffDef>
+    <defName>MOC_V9_ArtifactResonance</defName>
+    <label>artifact resonance</label>
+    <description>Harmonic feedback from a levelled arcane artifact bonded to its wielder.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.96, 0.84, 0.36)</defaultLabelColor>
+    <stages>
+      <li>
+        <minSeverity>0.01</minSeverity>
+        <label>attuned</label>
+        <statOffsets>
+          <MO_ManaReserve>15</MO_ManaReserve>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.45</minSeverity>
+        <label>awakened</label>
+        <statOffsets>
+          <MO_ManaReserve>35</MO_ManaReserve>
+          <MO_ManaRegen>0.12</MO_ManaRegen>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.80</minSeverity>
+        <label>ascendant</label>
+        <statOffsets>
+          <MO_ManaReserve>65</MO_ManaReserve>
+          <MO_ManaRegen>0.24</MO_ManaRegen>
+          <PsychicSensitivity>0.08</PsychicSensitivity>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

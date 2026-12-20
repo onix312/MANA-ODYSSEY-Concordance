@@ -3,19 +3,22 @@
     <name>MANA ODYSSEY: Concordance</name>
     <author>onix312</author>
     <packageId>Onix.ManaOdyssey.Concordance</packageId>
-    <modVersion>7.3.0</modVersion>
+    <modVersion>9.0.0-alpha.11</modVersion>
     <supportedVersions>
         <li>1.6</li>
         <li>1.7</li>
     </supportedVersions>
-    <description><![CDATA[MANA ODYSSEY: Concordance 7.3
+    <description><![CDATA[MANA ODYSSEY: Concordance 9.0.0-alpha.7 «Age of Magic»
 
-Reworked progression for 18 schools and their 54 paths. Adds 54 techniques
-with independent effects and rank-III rules, plus 36 path capstones.
+Alpha build (Stages 0–8): 33/46 approved mechanics implemented across
+core anatomy/evolution/channels/recovery/aging (01–05), Spellforge builder,
+reactions, spell evolution, runes, interrupts (06–10), combat/duels/domains
+(11–15), academy/mentoring/12 awakenings/literacy/Biotech (16–20), V8 mana
+grid/chains/golems/artifacts/economy (21–25), world flows/animals/expeditions
+(26, 28, 30), and Council factions/laws/investigations/societies/world AI (31–35).
 
-Переработаны деревья 18 школ и 54 ответвлений. Добавлены 54 техники
-с правилами III ранга и 36 вершин путей с анимированными знаками.
-Описание техник находится в Docs/Techniques-RU.md.
+Альфа-сборка (Этапы 0–8): 33/46 утверждённых механик V9.0 (38 модулей,
+9 пресетов, 5 DLC + 8 синергий, полная совместимость с V7/V8).
 
 Requires Harmony, Royalty and MANA ODYSSEY. Supports RimWorld 1.6 and 1.7.
 ]]></description>

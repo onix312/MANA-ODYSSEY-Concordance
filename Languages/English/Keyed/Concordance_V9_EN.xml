@@ -1,0 +1,600 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Entry buttons -->
+  <MOC_V9_OpenButton>V9: Age of Magic</MOC_V9_OpenButton>
+  <MOC_V9_OpenSettingsButton>V9 Age of Magic Settings ({0}/{1} modules)</MOC_V9_OpenSettingsButton>
+
+  <!-- Window header & tabs -->
+  <MOC_V9_UI_Title>Concordance V9.0 — Age of Magic (alpha.1)</MOC_V9_UI_Title>
+  <MOC_V9_UI_NoGame>Load a colony save to manage V9 systems.</MOC_V9_UI_NoGame>
+  <MOC_V9_UI_NoMages>No awakened colony mages found.</MOC_V9_UI_NoMages>
+  <MOC_V9_UI_ModuleDisabled>Module disabled in settings: {0}</MOC_V9_UI_ModuleDisabled>
+  <MOC_V9_Tab_Anatomy>Core (01)</MOC_V9_Tab_Anatomy>
+  <MOC_V9_Tab_Evolution>Evolution (02)</MOC_V9_Tab_Evolution>
+  <MOC_V9_Tab_ChannelsRecoveryAge>Channels/Mana/Age</MOC_V9_Tab_ChannelsRecoveryAge>
+  <MOC_V9_Tab_DLC>DLC &amp; Synergies</MOC_V9_Tab_DLC>
+  <MOC_V9_Tab_System>System &amp; Profiler</MOC_V9_Tab_System>
+
+  <!-- Common -->
+  <MOC_V9_Yes>Yes</MOC_V9_Yes>
+  <MOC_V9_No>No</MOC_V9_No>
+  <MOC_V9_Active>Active</MOC_V9_Active>
+  <MOC_V9_NotInstalled>Not installed</MOC_V9_NotInstalled>
+  <MOC_V9_Badge_Alpha1>[alpha.1]</MOC_V9_Badge_Alpha1>
+  <MOC_V9_Badge_Roadmap>[stage 3–12]</MOC_V9_Badge_Roadmap>
+
+  <!-- Presets -->
+  <MOC_V9_Preset_Badge>Preset: {0}</MOC_V9_Preset_Badge>
+  <MOC_V9_Preset_ClassicMO>Classic MANA ODYSSEY</MOC_V9_Preset_ClassicMO>
+  <MOC_V9_Preset_Recommended>Recommended</MOC_V9_Preset_Recommended>
+  <MOC_V9_Preset_Full>Full</MOC_V9_Preset_Full>
+  <MOC_V9_Preset_Lite>Lite</MOC_V9_Preset_Lite>
+  <MOC_V9_Preset_PeacefulMagic>Peaceful Magic</MOC_V9_Preset_PeacefulMagic>
+  <MOC_V9_Preset_MagicIndustry>Magic Industry</MOC_V9_Preset_MagicIndustry>
+  <MOC_V9_Preset_HardcoreMagic>Hardcore Magic</MOC_V9_Preset_HardcoreMagic>
+  <MOC_V9_Preset_Sandbox>Sandbox</MOC_V9_Preset_Sandbox>
+  <MOC_V9_Preset_Custom>Custom</MOC_V9_Preset_Custom>
+
+  <!-- 38 module settings -->
+  <MOC_V9_Settings_Title>Concordance V9 — Modules ({0}/{1} enabled)</MOC_V9_Settings_Title>
+  <MOC_V9_Settings_RestartWarn>Warning: changed options marked [R] require restarting RimWorld.</MOC_V9_Settings_RestartWarn>
+  <MOC_V9_Settings_DepWarn>  ↳ Requires dependent module enabled: {0}</MOC_V9_Settings_DepWarn>
+  <MOC_V9_Settings_DlcWarn>  ↳ Requires DLC: {0}</MOC_V9_Settings_DlcWarn>
+  <MOC_V9_Settings_SandboxEvo>Allow unrestricted core evolution (bypass stage and silver cost)</MOC_V9_Settings_SandboxEvo>
+
+  <!-- Balance sliders -->
+  <MOC_V9_Bal_Recovery>Mana recovery multiplier: x{0}</MOC_V9_Bal_Recovery>
+  <MOC_V9_Bal_Aging>Magical aging rate multiplier: x{0}</MOC_V9_Bal_Aging>
+  <MOC_V9_Bal_Strain>Casting channel strain multiplier: x{0}</MOC_V9_Bal_Strain>
+  <MOC_V9_Bal_RepairCost>Core repair and evolution cost multiplier: x{0}</MOC_V9_Bal_RepairCost>
+  <MOC_V9_Bal_EvoPower>Core evolution power multiplier: x{0}</MOC_V9_Bal_EvoPower>
+
+  <!-- 38 module labels -->
+  <MOC_V9_Mod_CoreAnatomy>01. Individual Core Anatomy</MOC_V9_Mod_CoreAnatomy>
+  <MOC_V9_Mod_CoreEvolution>02. Core Evolution (8 paths)</MOC_V9_Mod_CoreEvolution>
+  <MOC_V9_Mod_BodyChannels>03. Biological Mana Channels</MOC_V9_Mod_BodyChannels>
+  <MOC_V9_Mod_ManaRecovery>04. Mana Recovery Methods (8)</MOC_V9_Mod_ManaRecovery>
+  <MOC_V9_Mod_MagicalAging>05. Magical Aging &amp; Youth</MOC_V9_Mod_MagicalAging>
+  <MOC_V9_Mod_SpellBuilder>06. Spell Builder</MOC_V9_Mod_SpellBuilder>
+  <MOC_V9_Mod_ElementalReactions>07. Elemental Reactions</MOC_V9_Mod_ElementalReactions>
+  <MOC_V9_Mod_SpellEvolution>08. Spell Evolution</MOC_V9_Mod_SpellEvolution>
+  <MOC_V9_Mod_RuneProgramming>09. Rune Programming</MOC_V9_Mod_RuneProgramming>
+  <MOC_V9_Mod_InterruptedCasting>10. Interrupted Casting</MOC_V9_Mod_InterruptedCasting>
+  <MOC_V9_Mod_ActiveDuels>11. Active Mage Duels</MOC_V9_Mod_ActiveDuels>
+  <MOC_V9_Mod_DomainsRework>12. Domains Rework</MOC_V9_Mod_DomainsRework>
+  <MOC_V9_Mod_CombatFormations>13. Combat Formations</MOC_V9_Mod_CombatFormations>
+  <MOC_V9_Mod_SpellInterception>14. Spell Interception</MOC_V9_Mod_SpellInterception>
+  <MOC_V9_Mod_NonLethalSurrender>15. Non-Lethal Surrender &amp; Capture</MOC_V9_Mod_NonLethalSurrender>
+  <MOC_V9_Mod_AcademyAndMentoring>16–17. Academy &amp; Mentoring</MOC_V9_Mod_AcademyAndMentoring>
+  <MOC_V9_Mod_AwakeningPaths>18. 12 Awakening Paths</MOC_V9_Mod_AwakeningPaths>
+  <MOC_V9_Mod_MagicalLiteracy>19. Magical Literacy</MOC_V9_Mod_MagicalLiteracy>
+  <MOC_V9_Mod_MagicHeredity>20. Magic Heredity (Biotech)</MOC_V9_Mod_MagicHeredity>
+  <MOC_V9_Mod_ManaPowerGrid>21. Mana Distribution Grid</MOC_V9_Mod_ManaPowerGrid>
+  <MOC_V9_Mod_NonElectricChains>22. Non-Electric Production Chains</MOC_V9_Mod_NonElectricChains>
+  <MOC_V9_Mod_GolemBuilder>23. Golem Builder</MOC_V9_Mod_GolemBuilder>
+  <MOC_V9_Mod_EvolvingArtifacts>24. Evolving Artifacts</MOC_V9_Mod_EvolvingArtifacts>
+  <MOC_V9_Mod_DynamicEconomy>25. Dynamic Magic Economy</MOC_V9_Mod_DynamicEconomy>
+  <MOC_V9_Mod_WorldManaFlows>26. World Mana Flows</MOC_V9_Mod_WorldManaFlows>
+  <MOC_V9_Mod_AnimalEvolution>28. Magical Animal Evolution</MOC_V9_Mod_AnimalEvolution>
+  <MOC_V9_Mod_ExpeditionsAndRuins>30. Expeditions &amp; Dungeons</MOC_V9_Mod_ExpeditionsAndRuins>
+  <MOC_V9_Mod_CouncilAndLaws>31–32. Magic Council &amp; Colony Laws</MOC_V9_Mod_CouncilAndLaws>
+  <MOC_V9_Mod_InvestigationsAndCults>33–34. Investigations &amp; Secret Societies</MOC_V9_Mod_InvestigationsAndCults>
+  <MOC_V9_Mod_WorldFactionSim>35. Dynamic Faction Simulation</MOC_V9_Mod_WorldFactionSim>
+  <MOC_V9_Mod_PersonalityAndDreams>36/38. Personality &amp; Shared Dreams</MOC_V9_Mod_PersonalityAndDreams>
+  <MOC_V9_Mod_Familiars>39. Familiars</MOC_V9_Mod_Familiars>
+  <MOC_V9_Mod_PocketDimensionsAndLiving>41–42. Pocket Dimensions &amp; Living Buildings</MOC_V9_Mod_PocketDimensionsAndLiving>
+  <MOC_V9_Mod_RoomsTransportMobile>43–45. Rooms, Transport &amp; Mobile Colony</MOC_V9_Mod_RoomsTransportMobile>
+  <MOC_V9_Mod_ResearchAndCustomSchool>46–48. Research, Relics &amp; Custom School</MOC_V9_Mod_ResearchAndCustomSchool>
+  <MOC_V9_Mod_MegaprojectsAndEndings>49–50. Megaprojects &amp; 10 Endings</MOC_V9_Mod_MegaprojectsAndEndings>
+  <MOC_V9_Mod_DoctrinesAndProfessions>Doctrines (10) &amp; Professions (20)</MOC_V9_Mod_DoctrinesAndProfessions>
+  <MOC_V9_Mod_CrossDLCSynergies>5-DLC Integration &amp; 8 Synergies</MOC_V9_Mod_CrossDLCSynergies>
+
+  <!-- Mechanic 01: Core anatomy -->
+  <MOC_V9_Anatomy_Header>Core Anatomy: {0}</MOC_V9_Anatomy_Header>
+  <MOC_V9_Anatomy_Summary>Avg. Integrity: {0}% | Cast Efficiency: {1} | Rupture Resist: {2}</MOC_V9_Anatomy_Summary>
+  <MOC_V9_Part_Line>{0} — Tier {1}/5  ({2}%)</MOC_V9_Part_Line>
+  <MOC_V9_Part_Center>Core Center</MOC_V9_Part_Center>
+  <MOC_V9_Part_Channels>Primary Channels</MOC_V9_Part_Channels>
+  <MOC_V9_Part_Shell>Protective Shell</MOC_V9_Part_Shell>
+  <MOC_V9_Part_Resonators>Resonators</MOC_V9_Part_Resonators>
+  <MOC_V9_Part_AuxNodes>Auxiliary Nodes</MOC_V9_Part_AuxNodes>
+  <MOC_V9_PartDesc_Center>Holds the primary mana reservoir and stabilizes stage growth.</MOC_V9_PartDesc_Center>
+  <MOC_V9_PartDesc_Channels>Reduces casting wear and leakage across pathways.</MOC_V9_PartDesc_Channels>
+  <MOC_V9_PartDesc_Shell>Shields against backlash and core rupture.</MOC_V9_PartDesc_Shell>
+  <MOC_V9_PartDesc_Resonators>Boosts spell investment efficiency.</MOC_V9_PartDesc_Resonators>
+  <MOC_V9_PartDesc_AuxNodes>Stabilizes simultaneous streams and overflow.</MOC_V9_PartDesc_AuxNodes>
+  <MOC_V9_Btn_Repair>Repair</MOC_V9_Btn_Repair>
+  <MOC_V9_Btn_Upgrade>Upgrade</MOC_V9_Btn_Upgrade>
+  <MOC_V9_Btn_MaxTier>Max</MOC_V9_Btn_MaxTier>
+
+  <!-- Mechanic 02: Core evolution -->
+  <MOC_V9_Evo_Header>Core Evolution ({0}): {1}</MOC_V9_Evo_Header>
+  <MOC_V9_Evo_Metrics>Aux Reserve: {0} | Surge Charge: {1}% | Colony Pool: {2}/{3}</MOC_V9_Evo_Metrics>
+  <MOC_V9_Evo_Current>Active</MOC_V9_Evo_Current>
+  <MOC_V9_Btn_SelectEvo>Evolve</MOC_V9_Btn_SelectEvo>
+  <MOC_V9_Btn_InstallArtModule>Install Module ({0}/3, 2 comp.)</MOC_V9_Btn_InstallArtModule>
+  <MOC_V9_Evo_Standard>Standard</MOC_V9_Evo_Standard>
+  <MOC_V9_Evo_Compressed>Compressed</MOC_V9_Evo_Compressed>
+  <MOC_V9_Evo_Split>Split</MOC_V9_Evo_Split>
+  <MOC_V9_Evo_Living>Living</MOC_V9_Evo_Living>
+  <MOC_V9_Evo_Absorbing>Absorbing</MOC_V9_Evo_Absorbing>
+  <MOC_V9_Evo_Collective>Collective</MOC_V9_Evo_Collective>
+  <MOC_V9_Evo_Artificial>Artificial</MOC_V9_Evo_Artificial>
+  <MOC_V9_Evo_Unstable>Unstable</MOC_V9_Evo_Unstable>
+  <MOC_V9_Evo_Spatial>Spatial</MOC_V9_Evo_Spatial>
+  <MOC_V9_EvoDesc_Standard>Balanced default core without specialized restructuring.</MOC_V9_EvoDesc_Standard>
+  <MOC_V9_EvoDesc_Compressed>Builds dense surge charge and refunds 20% spell mana on burst.</MOC_V9_EvoDesc_Compressed>
+  <MOC_V9_EvoDesc_Split>Maintains a twin sub-reserve (up to 60% max mana) that auto-refills the core when low.</MOC_V9_EvoDesc_Split>
+  <MOC_V9_EvoDesc_Living>Regenerates core integrity passively; consumes nutrition if mana runs critically dry.</MOC_V9_EvoDesc_Living>
+  <MOC_V9_EvoDesc_Absorbing>Siphons ambient mana from nearby hostile casters within 12 tiles.</MOC_V9_EvoDesc_Absorbing>
+  <MOC_V9_EvoDesc_Collective>Stores overflow above 80% in a shared colony pool and pulls back below 40%.</MOC_V9_EvoDesc_Collective>
+  <MOC_V9_EvoDesc_Artificial>Immune to magical aging drift; accepts up to 3 engineered regeneration modules.</MOC_V9_EvoDesc_Artificial>
+  <MOC_V9_EvoDesc_Unstable>Builds volatile charge rapidly for burst mana refills at risk of channel burns.</MOC_V9_EvoDesc_Unstable>
+  <MOC_V9_EvoDesc_Spatial>Banks excess mana in pocket space (up to 150% max mana) for prolonged combat.</MOC_V9_EvoDesc_Spatial>
+
+  <!-- Mechanics 03, 04, 05 -->
+  <MOC_V9_Channels_Header>03. Biological Mana Channels</MOC_V9_Channels_Header>
+  <MOC_V9_Channels_Status>Artificial Conduit: {0} | Blockage: {1} | Channel Burn: {2}</MOC_V9_Channels_Status>
+  <MOC_V9_Recovery_Header>04. Mana Recovery (+{0}/rare tick; leading: {1})</MOC_V9_Recovery_Header>
+  <MOC_V9_Prio_0>Off</MOC_V9_Prio_0>
+  <MOC_V9_Prio_1>Normal</MOC_V9_Prio_1>
+  <MOC_V9_Prio_2>Preferred</MOC_V9_Prio_2>
+  <MOC_V9_Rec_Meditation>Meditation</MOC_V9_Rec_Meditation>
+  <MOC_V9_Rec_Sleep>Deep Sleep</MOC_V9_Rec_Sleep>
+  <MOC_V9_Rec_Sunlight>Sunlight</MOC_V9_Rec_Sunlight>
+  <MOC_V9_Rec_Moonlight>Moonlight</MOC_V9_Rec_Moonlight>
+  <MOC_V9_Rec_BloodVitality>Blood Vitality</MOC_V9_Rec_BloodVitality>
+  <MOC_V9_Rec_StormAmbient>Storm Ambient</MOC_V9_Rec_StormAmbient>
+  <MOC_V9_Rec_LeyCrystalProximity>Mana Nodes &amp; Storage</MOC_V9_Rec_LeyCrystalProximity>
+  <MOC_V9_Rec_FoodAlchemy>Food Alchemy</MOC_V9_Rec_FoodAlchemy>
+  <MOC_V9_Aging_Header>05. Magical Aging</MOC_V9_Aging_Header>
+  <MOC_V9_Aging_Summary>Bio Age: {0} yrs | Temporal Debt: {1} yrs | Multiplier: x{2}</MOC_V9_Aging_Summary>
+  <MOC_V9_Aging_Slider>Mage aging rate: x{0}</MOC_V9_Aging_Slider>
+  <MOC_V9_Btn_LockYouth>Anchor Youth</MOC_V9_Btn_LockYouth>
+  <MOC_V9_Btn_UnlockYouth>Release Youth Anchor</MOC_V9_Btn_UnlockYouth>
+  <MOC_V9_Btn_Rejuvenate>Rejuvenate (-3 yrs, 180 silv.)</MOC_V9_Btn_Rejuvenate>
+  <MOC_V9_Btn_TransferDebt>Transfer 1 yr debt</MOC_V9_Btn_TransferDebt>
+  <MOC_V9_Aging_Note>Youth anchor continuously drains mana and accrues deferred age debt. Safe floor: 18 years.</MOC_V9_Aging_Note>
+
+  <!-- DLC & 8 synergies -->
+  <MOC_V9_DLC_Header>Active DLCs: {0}/5 | Cross-DLC Synergies: {1}/8</MOC_V9_DLC_Header>
+  <MOC_V9_DLC_Row>{0}: {1}</MOC_V9_DLC_Row>
+  <MOC_V9_Syn_Header>Cross-DLC Combinations</MOC_V9_Syn_Header>
+  <MOC_V9_Syn_RoyaltyBiotech>Royalty + Biotech — Imperial arcane xenotype program</MOC_V9_Syn_RoyaltyBiotech>
+  <MOC_V9_Syn_RoyaltyIdeology>Royalty + Ideology — Arcane state religion</MOC_V9_Syn_RoyaltyIdeology>
+  <MOC_V9_Syn_BiotechAnomaly>Biotech + Anomaly — Anomalous arcane gene research</MOC_V9_Syn_BiotechAnomaly>
+  <MOC_V9_Syn_AnomalyOdyssey>Anomaly + Odyssey — Orbital entity containment lab</MOC_V9_Syn_AnomalyOdyssey>
+  <MOC_V9_Syn_OdysseyRoyalty>Odyssey + Royalty — Imperial flying arcane fortress</MOC_V9_Syn_OdysseyRoyalty>
+  <MOC_V9_Syn_OdysseyBiotech>Odyssey + Biotech — Mobile golem and mechanoid factory</MOC_V9_Syn_OdysseyBiotech>
+  <MOC_V9_Syn_IdeologyAnomaly>Ideology + Anomaly — Arcane entity cult</MOC_V9_Syn_IdeologyAnomaly>
+  <MOC_V9_Syn_BiotechIdeology>Biotech + Ideology — Ideological stance on hereditary mages</MOC_V9_Syn_BiotechIdeology>
+
+  <!-- System / migration / profiler -->
+  <MOC_V9_Sys_Version>Save schema: v{0} | Mod build: {1}</MOC_V9_Sys_Version>
+  <MOC_V9_Sys_Modules>Categories enabled: {0}/{1} | Active in alpha.1: {2}</MOC_V9_Sys_Modules>
+  <MOC_V9_Sys_Migration>Migration status: {0}</MOC_V9_Sys_Migration>
+  <MOC_V9_Sys_Profiler>Enable rare-tick profiler (developer mode)</MOC_V9_Sys_Profiler>
+  <MOC_V9_Sys_ProfilerStats>Ticks: {0} | Cached mages: {1} | Last: {2} ms | Max: {3} ms | Pruned: {4}</MOC_V9_Sys_ProfilerStats>
+  <MOC_V9_Sys_OpenModSettings>Open all 38 category toggles</MOC_V9_Sys_OpenModSettings>
+  <MOC_V9_Sys_RunCleanup>Prune orphaned records &amp; refresh cache</MOC_V9_Sys_RunCleanup>
+  <MOC_V9_Migration_Fresh>Fresh V9 campaign initialized cleanly.</MOC_V9_Migration_Fresh>
+  <MOC_V9_Migration_Upgraded>Save migrated from schema v{0} to v{1} preserving all V7/V8 data.</MOC_V9_Migration_Upgraded>
+
+  <!-- Messages -->
+  <MOC_V9_Msg_NotEnoughSilver>Not enough silver (requires {0}).</MOC_V9_Msg_NotEnoughSilver>
+  <MOC_V9_Msg_NotEnoughUpgrade>Not enough resources to upgrade ({0} silver and {1} steel).</MOC_V9_Msg_NotEnoughUpgrade>
+  <MOC_V9_Msg_NotEnoughComponents>Not enough components (requires {0}).</MOC_V9_Msg_NotEnoughComponents>
+  <MOC_V9_Msg_PartRepaired>{0}: repaired "{1}".</MOC_V9_Msg_PartRepaired>
+  <MOC_V9_Msg_PartUpgraded>{0}: "{1}" upgraded to tier {2}.</MOC_V9_Msg_PartUpgraded>
+  <MOC_V9_Msg_EvoRequiresStage>Core evolution requires at least stage {0}.</MOC_V9_Msg_EvoRequiresStage>
+  <MOC_V9_Msg_EvoChanged>{0}: core evolved to "{1}".</MOC_V9_Msg_EvoChanged>
+  <MOC_V9_Msg_AgeFloorReached>Minimum safe biological age reached (18 years).</MOC_V9_Msg_AgeFloorReached>
+  <MOC_V9_Msg_Rejuvenated>{0}: biological age reduced by {1} yrs.</MOC_V9_Msg_Rejuvenated>
+  <MOC_V9_Msg_DebtTransferred>Transferred {0} yrs of temporal debt from {1} to {2}.</MOC_V9_Msg_DebtTransferred>
+
+  <!-- Stage 3: Education & Heredity tab (Mechanics 16-20) -->
+  <MOC_V9_Tab_EduHeredity>Academy &amp; Blood</MOC_V9_Tab_EduHeredity>
+  <MOC_V9_Edu_AcademyHeader>16. Magic Academy: {0}</MOC_V9_Edu_AcademyHeader>
+  <MOC_V9_Edu_AcademyStatus>{0} | Academy buildings on map: {1}</MOC_V9_Edu_AcademyStatus>
+  <MOC_V9_Edu_NotEnrolled>Not enrolled</MOC_V9_Edu_NotEnrolled>
+  <MOC_V9_Edu_Enrolled>Studying ({0}): {1}%</MOC_V9_Edu_Enrolled>
+  <MOC_V9_Edu_Graduated>Graduate (terms completed: {0})</MOC_V9_Edu_Graduated>
+  <MOC_V9_Btn_EnrollTrack>Enroll in track</MOC_V9_Btn_EnrollTrack>
+  <MOC_V9_Btn_TakeExam>Take exam (req. 80%)</MOC_V9_Btn_TakeExam>
+  <MOC_V9_Track_Basics>Magic Basics</MOC_V9_Track_Basics>
+  <MOC_V9_Track_Control>Mana Control</MOC_V9_Track_Control>
+  <MOC_V9_Track_Alchemy>Alchemy &amp; Herbs</MOC_V9_Track_Alchemy>
+  <MOC_V9_Track_Combat>Combat Magic</MOC_V9_Track_Combat>
+  <MOC_V9_Track_HistoryTheory>History &amp; Theory</MOC_V9_Track_HistoryTheory>
+
+  <!-- Mechanic 17: Mentoring -->
+  <MOC_V9_Edu_MentorHeader>17. Mentoring</MOC_V9_Edu_MentorHeader>
+  <MOC_V9_Edu_MentorActive>Mentor: {0} (training bond: {1}%)</MOC_V9_Edu_MentorActive>
+  <MOC_V9_Edu_MentorNone>No active mentor assigned.</MOC_V9_Edu_MentorNone>
+  <MOC_V9_Btn_AssignMentor>Assign mentor</MOC_V9_Btn_AssignMentor>
+
+  <!-- Mechanic 19: Magical Literacy -->
+  <MOC_V9_Edu_LiteracyHeader>19. Magical Literacy</MOC_V9_Edu_LiteracyHeader>
+  <MOC_V9_Edu_LiteracyStatus>Rank: {0} ({1}/100) | Translation error: {2} | Sessions: {3}</MOC_V9_Edu_LiteracyStatus>
+  <MOC_V9_Btn_StudySession>Study grimoires (20 silv. or library)</MOC_V9_Btn_StudySession>
+  <MOC_V9_LitRank_0>Illiterate</MOC_V9_LitRank_0>
+  <MOC_V9_LitRank_1>Apprentice Reader</MOC_V9_LitRank_1>
+  <MOC_V9_LitRank_2>Archivist</MOC_V9_LitRank_2>
+  <MOC_V9_LitRank_3>Grand Scribe</MOC_V9_LitRank_3>
+
+  <!-- Mechanic 20: Heredity (Biotech) -->
+  <MOC_V9_Edu_HeredityHeader>20. Magical Heredity</MOC_V9_Edu_HeredityHeader>
+  <MOC_V9_Edu_HeredityStatus>Biotech: {0} | Magic genes: {1} | Gene affinity: {2} | Generation: {3}</MOC_V9_Edu_HeredityStatus>
+  <MOC_V9_Btn_CheckInheritance>Estimate child chance with partner...</MOC_V9_Btn_CheckInheritance>
+  <MOC_V9_Edu_InheritOption>{0}: arcane heritage chance ~{1}</MOC_V9_Edu_InheritOption>
+
+  <!-- Mechanic 18: 12 Awakening Paths -->
+  <MOC_V9_Edu_AwakenHeader>18. 12 Awakening Paths</MOC_V9_Edu_AwakenHeader>
+  <MOC_V9_Edu_AwakenedVia>Already awakened via: {0}</MOC_V9_Edu_AwakenedVia>
+  <MOC_V9_Edu_AlreadyMageUnknown>Innate / external source</MOC_V9_Edu_AlreadyMageUnknown>
+  <MOC_V9_Awk_AcademyInitiation>Academy Initiation (building)</MOC_V9_Awk_AcademyInitiation>
+  <MOC_V9_Awk_MeditationEnlightenment>Meditative Enlightenment (Intel. ≥4)</MOC_V9_Awk_MeditationEnlightenment>
+  <MOC_V9_Awk_CrystalResonance>Crystal Resonance (60 silv.)</MOC_V9_Awk_CrystalResonance>
+  <MOC_V9_Awk_AlchemicalElixir>Alchemical Elixir (herbs, risky)</MOC_V9_Awk_AlchemicalElixir>
+  <MOC_V9_Awk_NearDeathCrisis>Near-Death Crisis (&lt;85% HP)</MOC_V9_Awk_NearDeathCrisis>
+  <MOC_V9_Awk_StormLightning>Storm Strike (rain/storm)</MOC_V9_Awk_StormLightning>
+  <MOC_V9_Awk_DreamVision>Dream Vision (Dream school)</MOC_V9_Awk_DreamVision>
+  <MOC_V9_Awk_MentorAwakening>Mentor Awakening (Stage ≥2)</MOC_V9_Awk_MentorAwakening>
+  <MOC_V9_Awk_ForbiddenVoidPact>Forbidden Void Pact (+notoriety)</MOC_V9_Awk_ForbiddenVoidPact>
+  <MOC_V9_Awk_BloodlineCatalyst>Bloodline Catalyst (gene/parent)</MOC_V9_Awk_BloodlineCatalyst>
+  <MOC_V9_Awk_RunicRitual>Runic Ritual (contour node)</MOC_V9_Awk_RunicRitual>
+  <MOC_V9_Awk_AnomalyExposure>Anomaly Exposure (Anomaly DLC)</MOC_V9_Awk_AnomalyExposure>
+
+  <!-- Stage 3 Messages -->
+  <MOC_V9_Msg_Enrolled>{0} enrolled in "{1}".</MOC_V9_Msg_Enrolled>
+  <MOC_V9_Msg_ExamNotReady>Semester progress is insufficient for exam ({0}% / 80%).</MOC_V9_Msg_ExamNotReady>
+  <MOC_V9_Msg_Graduated>{0} graduated in "{1}" (+2 spell points).</MOC_V9_Msg_Graduated>
+  <MOC_V9_Msg_ExamFailed>{0} failed the exam and must review coursework.</MOC_V9_Msg_ExamFailed>
+  <MOC_V9_Msg_MentorNotQualified>{0}: mentoring requires mage stage ≥2 or Academy diploma.</MOC_V9_Msg_MentorNotQualified>
+  <MOC_V9_Msg_MentorAssigned>{0} assigned as mentor to {1}.</MOC_V9_Msg_MentorAssigned>
+  <MOC_V9_Msg_MentorCompleted>Mentoring complete: {0} and {1} forged arcane discipline!</MOC_V9_Msg_MentorCompleted>
+  <MOC_V9_Msg_StudyDone>{0} studied grimoires (literacy: {1}/100).</MOC_V9_Msg_StudyDone>
+  <MOC_V9_Msg_AlreadyMage>{0} is already an awakened mage.</MOC_V9_Msg_AlreadyMage>
+  <MOC_V9_Msg_NeedAcademy>At least one Academy building is required on the map.</MOC_V9_Msg_NeedAcademy>
+  <MOC_V9_Msg_NeedIntel>Requires Intellectual skill ≥{0}.</MOC_V9_Msg_NeedIntel>
+  <MOC_V9_Msg_NeedHerbs>Requires 3 MO_Heartmoss and 2 MO_Manabloom.</MOC_V9_Msg_NeedHerbs>
+  <MOC_V9_Msg_NeedWounded>Pawn must be wounded or stressed (health &lt;85%).</MOC_V9_Msg_NeedWounded>
+  <MOC_V9_Msg_NeedRain>Rain or a storm is required on the current map.</MOC_V9_Msg_NeedRain>
+  <MOC_V9_Msg_NeedMentorOnMap>Another stage ≥2 mage must be on the map.</MOC_V9_Msg_NeedMentorOnMap>
+  <MOC_V9_Msg_NeedBloodline>Requires a Biotech magic gene or awakened parent.</MOC_V9_Msg_NeedBloodline>
+  <MOC_V9_Msg_NeedContourNode>A built contour node (MOC_ContourNode) is required on the map.</MOC_V9_Msg_NeedContourNode>
+  <MOC_V9_Msg_NeedAnomalyDlc>Requires the Anomaly DLC to be active.</MOC_V9_Msg_NeedAnomalyDlc>
+  <MOC_V9_Msg_AwakenedByPath>{0} awakened via "{1}"!</MOC_V9_Msg_AwakenedByPath>
+
+  <!-- Stage 4: Magic Craft & Runes (Mechanics 06-10) -->
+  <MOC_V9_Tab_MagicCraft>Magic &amp; Runes</MOC_V9_Tab_MagicCraft>
+  <MOC_V9_MC_BuilderHeader>06. Spellforge Meta-Builder ({0}): {1} recipes</MOC_V9_MC_BuilderHeader>
+  <MOC_V9_MC_NoRecipes>No forged spells found in this mage's Spellforge book.</MOC_V9_MC_NoRecipes>
+  <MOC_V9_MC_RecipeRow>{0} (links: {1} | calibration: {2}/3)</MOC_V9_MC_RecipeRow>
+  <MOC_V9_Btn_Calibrate>Calibrate (50 silv.)</MOC_V9_Btn_Calibrate>
+  <MOC_V9_ModProf_Balanced>Balanced</MOC_V9_ModProf_Balanced>
+  <MOC_V9_ModProf_Economical>Economical</MOC_V9_ModProf_Economical>
+  <MOC_V9_ModProf_SafeCast>Safe Cast</MOC_V9_ModProf_SafeCast>
+  <MOC_V9_ModProf_Overcharged>Overcharged</MOC_V9_ModProf_Overcharged>
+  <MOC_V9_ModProf_Harmonic>Harmonic</MOC_V9_ModProf_Harmonic>
+  <MOC_V9_MC_ReactionsHeader>07. Colony Elemental Reactions: {0} discovered (MO kinds: {1})</MOC_V9_MC_ReactionsHeader>
+  <MOC_V9_MC_InterruptStatus>10. Interrupted casts for this mage: {0}</MOC_V9_MC_InterruptStatus>
+  <MOC_V9_MC_EvoHeader>08. Individual Spell Evolution (tracked: {0})</MOC_V9_MC_EvoHeader>
+  <MOC_V9_MC_NoEvolutions>Cast any spell to begin tracking its evolution.</MOC_V9_MC_NoEvolutions>
+  <MOC_V9_MC_EvoRow>{0} — casts: {1} | Tier {2}/5</MOC_V9_MC_EvoRow>
+  <MOC_V9_EvoBranch_None>No Branch</MOC_V9_EvoBranch_None>
+  <MOC_V9_EvoBranch_Efficient>Efficient</MOC_V9_EvoBranch_Efficient>
+  <MOC_V9_EvoBranch_Swift>Swift Flow</MOC_V9_EvoBranch_Swift>
+  <MOC_V9_EvoBranch_Empowered>Empowered</MOC_V9_EvoBranch_Empowered>
+  <MOC_V9_EvoBranch_Harmonic>Core Harmonic</MOC_V9_EvoBranch_Harmonic>
+  <MOC_V9_MC_RuneHeader>09. Rune Programs (MOC_ContourNode on map: {0})</MOC_V9_MC_RuneHeader>
+  <MOC_V9_Btn_AddRuneProgram>+ New Program</MOC_V9_Btn_AddRuneProgram>
+  <MOC_V9_RuneTrg_HostileNearby>Hostile Nearby</MOC_V9_RuneTrg_HostileNearby>
+  <MOC_V9_RuneTrg_AllyLowMana>Low Mana</MOC_V9_RuneTrg_AllyLowMana>
+  <MOC_V9_RuneTrg_StormWeather>Rain / Storm</MOC_V9_RuneTrg_StormWeather>
+  <MOC_V9_RuneTrg_NightHours>Night Hours</MOC_V9_RuneTrg_NightHours>
+  <MOC_V9_RuneTrg_ChannelStrain>Channel Strain</MOC_V9_RuneTrg_ChannelStrain>
+  <MOC_V9_RuneCond_Always>Always</MOC_V9_RuneCond_Always>
+  <MOC_V9_RuneCond_TargetAwake>Awake</MOC_V9_RuneCond_TargetAwake>
+  <MOC_V9_RuneCond_TargetNotDowned>Standing</MOC_V9_RuneCond_TargetNotDowned>
+  <MOC_V9_RuneCond_ManaAbove25>Mana ≥25%</MOC_V9_RuneCond_ManaAbove25>
+  <MOC_V9_RuneAct_RestoreMana>Restore Mana</MOC_V9_RuneAct_RestoreMana>
+  <MOC_V9_RuneAct_MendChannels>Mend Channels</MOC_V9_RuneAct_MendChannels>
+  <MOC_V9_RuneAct_GrantRuneWard>Rune Ward</MOC_V9_RuneAct_GrantRuneWard>
+  <MOC_V9_RuneAct_ClearBlockage>Clear Blockage</MOC_V9_RuneAct_ClearBlockage>
+  <MOC_V9_Msg_ReactionDiscovered>Elemental reaction {0} discovered ({1} + {2})! (+1 spell point)</MOC_V9_Msg_ReactionDiscovered>
+  <MOC_V9_Msg_SpellEvolved>{0}: "{1}" evolved to tier {2}!</MOC_V9_Msg_SpellEvolved>
+  <MOC_V9_Msg_CastInterrupted>{0}: spell cast interrupted — mana backlash!</MOC_V9_Msg_CastInterrupted>
+  <MOC_V9_Msg_Calibrated>Recipe {0} calibrated to level {1}/3.</MOC_V9_Msg_Calibrated>
+
+  <!-- Stage 5: Combat Magic (Mechanics 11-15) -->
+  <MOC_V9_Tab_Combat>Combat &amp; Domains</MOC_V9_Tab_Combat>
+  <MOC_V9_Cmb_DuelHeader>11. Mage Duels ({0}): {1} wins</MOC_V9_Cmb_DuelHeader>
+  <MOC_V9_Cmb_DuelProgress>Duel active — round {0} (score {1} : {2})</MOC_V9_Cmb_DuelProgress>
+  <MOC_V9_Cmb_DuelIdle>No active duel right now.</MOC_V9_Cmb_DuelIdle>
+  <MOC_V9_Btn_StartDuel>Challenge mage to duel...</MOC_V9_Btn_StartDuel>
+  <MOC_V9_DuelRule_NonLethal>Non-Lethal</MOC_V9_DuelRule_NonLethal>
+  <MOC_V9_DuelRule_ManaExhaustion>Mana Exhaustion</MOC_V9_DuelRule_ManaExhaustion>
+  <MOC_V9_DuelRule_HonorMatch>Honor Match</MOC_V9_DuelRule_HonorMatch>
+  <MOC_V9_Cmb_DomainHeader>12. Active Mage Domain</MOC_V9_Cmb_DomainHeader>
+  <MOC_V9_Cmb_DomainActive>Affinity: {0} | Radius: {1} cells | Clash strength: {2}</MOC_V9_Cmb_DomainActive>
+  <MOC_V9_Cmb_DomainNone>No active domain on this mage right now.</MOC_V9_Cmb_DomainNone>
+  <MOC_V9_Btn_ReinforceDomain>Reinforce domain (25 mana)</MOC_V9_Btn_ReinforceDomain>
+  <MOC_V9_Cmb_FormHeader>13. Mage Squad Formation: {0}</MOC_V9_Cmb_FormHeader>
+  <MOC_V9_Form_None>None</MOC_V9_Form_None>
+  <MOC_V9_Form_AegisLine>Aegis</MOC_V9_Form_AegisLine>
+  <MOC_V9_Form_ArcaneLance>Lance</MOC_V9_Form_ArcaneLance>
+  <MOC_V9_Form_MeditationCircle>Mana Circle</MOC_V9_Form_MeditationCircle>
+  <MOC_V9_Form_InterceptWeb>Intercept</MOC_V9_Form_InterceptWeb>
+  <MOC_V9_Cmb_InterceptHeader>14. Hostile Spell Interception (total intercepted: {0})</MOC_V9_Cmb_InterceptHeader>
+  <MOC_V9_Btn_InterceptOn>Intercept: ON (18 mana)</MOC_V9_Btn_InterceptOn>
+  <MOC_V9_Btn_InterceptOff>Intercept: OFF</MOC_V9_Btn_InterceptOff>
+  <MOC_V9_Cmb_SurrenderHeader>15. Non-Lethal Surrender (wavering foes: {0} | surrendered: {1})</MOC_V9_Cmb_SurrenderHeader>
+  <MOC_V9_Btn_DemandSurrender>Demand enemy surrender</MOC_V9_Btn_DemandSurrender>
+  <MOC_V9_Msg_DuelAlreadyActive>A duel is already active — wait for it to finish.</MOC_V9_Msg_DuelAlreadyActive>
+  <MOC_V9_Msg_DuelSameMap>Both duelists must be on the same map.</MOC_V9_Msg_DuelSameMap>
+  <MOC_V9_Msg_DuelStarted>Mage duel started: {0} vs {1} ({2})!</MOC_V9_Msg_DuelStarted>
+  <MOC_V9_Msg_DuelFinished>Duel ended after {2} round(s): {0} defeated {1}.</MOC_V9_Msg_DuelFinished>
+  <MOC_V9_Msg_NoActiveDomain>{0} has no active domain right now.</MOC_V9_Msg_NoActiveDomain>
+  <MOC_V9_Msg_NeedManaAmount>Not enough mana (requires {0}).</MOC_V9_Msg_NeedManaAmount>
+  <MOC_V9_Msg_DomainReinforced>{0} reinforced their domain (radius: {1} cells).</MOC_V9_Msg_DomainReinforced>
+  <MOC_V9_Msg_SpellIntercepted>{0} intercepted an enemy spell cast by {1}!</MOC_V9_Msg_SpellIntercepted>
+  <MOC_V9_Msg_SurrenderDemandResult>Surrender demand: {0} hostile(s) laid down arms.</MOC_V9_Msg_SurrenderDemandResult>
+
+  <!-- Stage 6: Industry & Economy (Mechanics 21-25) -->
+  <MOC_V9_Tab_Industry>Industry</MOC_V9_Tab_Industry>
+  <MOC_V9_Ind_GridHeader>21. Mana Grid: {0} / {1} (V8 storages: {2})</MOC_V9_Ind_GridHeader>
+  <MOC_V9_Ind_ChainsHeader>22. Non-Electric Chains (runs: {0})</MOC_V9_Ind_ChainsHeader>
+  <MOC_V9_Chain_SteelFromMana>Mana Steel (30 en. → 25 steel)</MOC_V9_Chain_SteelFromMana>
+  <MOC_V9_Chain_HerbsToSilver>Alchem Extract (25 en. + 3 moss → 35 silv.)</MOC_V9_Chain_HerbsToSilver>
+  <MOC_V9_Chain_ComponentAssembly>Assemble Comp. (75 en. + 20 steel → 1 comp.)</MOC_V9_Chain_ComponentAssembly>
+  <MOC_V9_Chain_CrystalCondense>Condense Crystal (90 en. + 40 silv. → 1 cryst.)</MOC_V9_Chain_CrystalCondense>
+  <MOC_V9_Ind_GolemHeader>23. Golem Builder ({0}/{1})</MOC_V9_Ind_GolemHeader>
+  <MOC_V9_Btn_BuildGolem>Build Golem (50 steel, 1 comp., 40 en.)</MOC_V9_Btn_BuildGolem>
+  <MOC_V9_Ind_GolemRow>Golem #{0}: {1} ({2} core) — {3}% integrity</MOC_V9_Ind_GolemRow>
+  <MOC_V9_GolemRole_Worker>Worker (steel)</MOC_V9_GolemRole_Worker>
+  <MOC_V9_GolemRole_Harvester>Harvester (herbs)</MOC_V9_GolemRole_Harvester>
+  <MOC_V9_GolemRole_Guardian>Guardian (defense)</MOC_V9_GolemRole_Guardian>
+  <MOC_V9_GolemRole_Carrier>Carrier (V8 sync)</MOC_V9_GolemRole_Carrier>
+  <MOC_V9_GolemCore_Clay>Clay</MOC_V9_GolemCore_Clay>
+  <MOC_V9_GolemCore_Iron>Iron</MOC_V9_GolemCore_Iron>
+  <MOC_V9_GolemCore_Crystal>Crystal</MOC_V9_GolemCore_Crystal>
+  <MOC_V9_GolemCore_Arcane>Arcane</MOC_V9_GolemCore_Arcane>
+  <MOC_V9_Ind_ArtHeader>24. Evolving Artifacts (tracked: {0})</MOC_V9_Ind_ArtHeader>
+  <MOC_V9_Ind_ArtActive>Equipped: {0} — Lv. {1}/5 (XP: {2})</MOC_V9_Ind_ArtActive>
+  <MOC_V9_Ind_ArtNone>Equip a weapon or artifact to start tracking its growth.</MOC_V9_Ind_ArtNone>
+  <MOC_V9_Ind_EcoHeader>25. Dynamic Economy (contracts: {0})</MOC_V9_Ind_EcoHeader>
+  <MOC_V9_Mkt_Crystals>Sell 1 Dream Crystal</MOC_V9_Mkt_Crystals>
+  <MOC_V9_Mkt_Herbs>Sell 5 Heartmoss</MOC_V9_Mkt_Herbs>
+  <MOC_V9_Mkt_Steel>Sell 40 Steel</MOC_V9_Mkt_Steel>
+  <MOC_V9_Mkt_Relics>Sell 2 Components</MOC_V9_Mkt_Relics>
+  <MOC_V9_Msg_NeedGridEnergy>Not enough mana grid energy (requires {0}).</MOC_V9_Msg_NeedGridEnergy>
+  <MOC_V9_Msg_NeedChainInputs>Not enough inputs: requires {0} × {1}.</MOC_V9_Msg_NeedChainInputs>
+  <MOC_V9_Msg_ChainComplete>{0}: produced {1} × {2}.</MOC_V9_Msg_ChainComplete>
+  <MOC_V9_Msg_GolemCap>Active golem limit reached ({0}).</MOC_V9_Msg_GolemCap>
+  <MOC_V9_Msg_NeedGolemCost>Golem assembly requires 50 steel, 1 component, and 40 mana grid energy.</MOC_V9_Msg_NeedGolemCost>
+  <MOC_V9_Msg_GolemBuilt>Constructed new golem: {0} ({1} core)!</MOC_V9_Msg_GolemBuilt>
+  <MOC_V9_Msg_ContractSold>Contract "{0}" filled: +{1} silver!</MOC_V9_Msg_ContractSold>
+
+  <!-- Stages 7 & 8: World, Animals, Expeditions, Council & Laws (26, 28, 30, 31-35) -->
+  <MOC_V9_Tab_WorldPolitics>World &amp; Council</MOC_V9_Tab_WorldPolitics>
+  <MOC_V9_WP_FlowsHeader>26. World Mana Flows (click to attune, 20 en.)</MOC_V9_WP_FlowsHeader>
+  <MOC_V9_Flow_Storm>Storm Current</MOC_V9_Flow_Storm>
+  <MOC_V9_Flow_Verdant>Verdant Current</MOC_V9_Flow_Verdant>
+  <MOC_V9_Flow_Glacial>Glacial Current</MOC_V9_Flow_Glacial>
+  <MOC_V9_Flow_Aether>Aether Current</MOC_V9_Flow_Aether>
+  <MOC_V9_Flow_Solar>Solar Current</MOC_V9_Flow_Solar>
+  <MOC_V9_Flow_Umbral>Umbral Current</MOC_V9_Flow_Umbral>
+  <MOC_V9_WP_AnimalsHeader>28. Animal Evolution (awakened: {0})</MOC_V9_WP_AnimalsHeader>
+  <MOC_V9_Btn_InfuseAnimal>Infuse colony animal (25 en.)</MOC_V9_Btn_InfuseAnimal>
+  <MOC_V9_WP_ExpHeader>30. Expeditions: {0} (completed: {1})</MOC_V9_WP_ExpHeader>
+  <MOC_V9_WP_ExpIdle>none active</MOC_V9_WP_ExpIdle>
+  <MOC_V9_Exp_SunkenLibrary>Sunken Library</MOC_V9_Exp_SunkenLibrary>
+  <MOC_V9_Exp_CrystalCavern>Crystal Cavern</MOC_V9_Exp_CrystalCavern>
+  <MOC_V9_Exp_RunicCrypt>Runic Crypt</MOC_V9_Exp_RunicCrypt>
+  <MOC_V9_Exp_SkyObelisk>Sky Obelisk</MOC_V9_Exp_SkyObelisk>
+  <MOC_V9_WP_CouncilHeader>31. Magic Council Factions (gift 60 silv.)</MOC_V9_WP_CouncilHeader>
+  <MOC_V9_CFac_Orthodox>Orthodox</MOC_V9_CFac_Orthodox>
+  <MOC_V9_CFac_Academists>Academists</MOC_V9_CFac_Academists>
+  <MOC_V9_CFac_Guildsmiths>Guildsmiths</MOC_V9_CFac_Guildsmiths>
+  <MOC_V9_CFac_ShadowSeekers>Shadow Seekers</MOC_V9_CFac_ShadowSeekers>
+  <MOC_V9_CFac_Restorers>Restorers</MOC_V9_CFac_Restorers>
+  <MOC_V9_CFac_Purists>Purists</MOC_V9_CFac_Purists>
+  <MOC_V9_WP_LawsHeader>32. Colony Arcane Laws</MOC_V9_WP_LawsHeader>
+  <MOC_V9_Law_FreeResearch>Free Research</MOC_V9_Law_FreeResearch>
+  <MOC_V9_Law_StrictLicensing>Strict Licensing</MOC_V9_Law_StrictLicensing>
+  <MOC_V9_Law_OpenAcademy>Open Academy</MOC_V9_Law_OpenAcademy>
+  <MOC_V9_Law_NonLethalCode>Non-Lethal Code</MOC_V9_Law_NonLethalCode>
+  <MOC_V9_Law_ArtifactTribute>Artifact Tribute</MOC_V9_Law_ArtifactTribute>
+  <MOC_V9_Law_NightCurfew>Night Curfew</MOC_V9_Law_NightCurfew>
+  <MOC_V9_WP_CaseHeader>33. Investigation: {0} (closed: {1})</MOC_V9_WP_CaseHeader>
+  <MOC_V9_WP_NoCase>no open case</MOC_V9_WP_NoCase>
+  <MOC_V9_Case_Contraband>Artifact Contraband</MOC_V9_Case_Contraband>
+  <MOC_V9_Case_UnlicensedCast>Unlicensed Casting</MOC_V9_Case_UnlicensedCast>
+  <MOC_V9_Case_MissingScroll>Missing Scroll</MOC_V9_Case_MissingScroll>
+  <MOC_V9_Case_Acquit>Case Acquittal</MOC_V9_Case_Acquit>
+  <MOC_V9_Btn_OpenCase>Open Case</MOC_V9_Btn_OpenCase>
+  <MOC_V9_Btn_GatherClue>Gather Clue (10 en.)</MOC_V9_Btn_GatherClue>
+  <MOC_V9_Btn_CloseCase>Pass Verdict</MOC_V9_Btn_CloseCase>
+  <MOC_V9_WP_SocHeader>34. Secret Society: {0} (rep. {1}/100)</MOC_V9_WP_SocHeader>
+  <MOC_V9_Soc_None>None</MOC_V9_Soc_None>
+  <MOC_V9_Soc_SilverLantern>Silver Lantern</MOC_V9_Soc_SilverLantern>
+  <MOC_V9_Soc_AstralVeil>Astral Veil</MOC_V9_Soc_AstralVeil>
+  <MOC_V9_Soc_IronSeal>Iron Seal</MOC_V9_Soc_IronSeal>
+  <MOC_V9_Btn_JoinSociety>Cycle Order</MOC_V9_Btn_JoinSociety>
+  <MOC_V9_Btn_SocietyOp>Covert Operation (25 en.)</MOC_V9_Btn_SocietyOp>
+  <MOC_V9_WP_FactionsHeader>35. World Faction Arcane Power (tracked: {0})</MOC_V9_WP_FactionsHeader>
+  <MOC_V9_Msg_FlowAttuned>Colony attuned to world mana flow #{0}.</MOC_V9_Msg_FlowAttuned>
+  <MOC_V9_Msg_NoColonyAnimal>No tamed colony animals found on the map.</MOC_V9_Msg_NoColonyAnimal>
+  <MOC_V9_Msg_AnimalInfused>{0} absorbed arcane mana (tier {1}/4)!</MOC_V9_Msg_AnimalInfused>
+  <MOC_V9_Msg_ExpAlreadyActive>An expedition is already underway.</MOC_V9_Msg_ExpAlreadyActive>
+  <MOC_V9_Msg_ExpLaunched>Launched expedition: {0} (depth {1})!</MOC_V9_Msg_ExpLaunched>
+  <MOC_V9_Msg_ExpComplete>Expedition "{0}" returned: +{1} silver, +{2} Dream Crystal, and spell points!</MOC_V9_Msg_ExpComplete>
+  <MOC_V9_Msg_CouncilGift>Council faction "{0}" accepted your gift (+15 rep).</MOC_V9_Msg_CouncilGift>
+  <MOC_V9_Msg_CaseOpened>Opened investigation: {0}.</MOC_V9_Msg_CaseOpened>
+  <MOC_V9_Msg_ClueFound>Uncovered new clue ({0}/4).</MOC_V9_Msg_ClueFound>
+  <MOC_V9_Msg_NeedMoreClues>Gather all 4 clues first ({0}/4 found).</MOC_V9_Msg_NeedMoreClues>
+  <MOC_V9_Msg_CaseClosed>Investigation closed! Total closed: {0}.</MOC_V9_Msg_CaseClosed>
+  <MOC_V9_Msg_SocietyOpDone>Secret operation for "{0}" completed!</MOC_V9_Msg_SocietyOpDone>
+  <MOC_V9_Tab_LifeSpaces>Life &amp; Spaces</MOC_V9_Tab_LifeSpaces>
+  <MOC_V9_Tab_EndgameSociety>Endgame &amp; Society</MOC_V9_Tab_EndgameSociety>
+  <MOC_V9_LS_PersHeader>36. Personality ({0}): {1} — Lv {2}</MOC_V9_LS_PersHeader>
+  <MOC_V9_Btn_CyclePers>Cycle personality archetype</MOC_V9_Btn_CyclePers>
+  <MOC_V9_Pers_Contemplator>Contemplator</MOC_V9_Pers_Contemplator>
+  <MOC_V9_Pers_Catalyst>Catalyst</MOC_V9_Pers_Catalyst>
+  <MOC_V9_Pers_Archivist>Archivist</MOC_V9_Pers_Archivist>
+  <MOC_V9_Pers_Guardian>Guardian</MOC_V9_Pers_Guardian>
+  <MOC_V9_Pers_Trickster>Trickster</MOC_V9_Pers_Trickster>
+  <MOC_V9_Pers_Dreamer>Dreamer</MOC_V9_Pers_Dreamer>
+  <MOC_V9_LS_DreamHeader>38. Shared Dreams (total: {0}, last: {1})</MOC_V9_LS_DreamHeader>
+  <MOC_V9_Dream_AstralCommons>Astral Commons</MOC_V9_Dream_AstralCommons>
+  <MOC_V9_Dream_PropheticForge>Prophetic Forge</MOC_V9_Dream_PropheticForge>
+  <MOC_V9_Dream_SereneGarden>Serene Garden</MOC_V9_Dream_SereneGarden>
+  <MOC_V9_Dream_StarLibrary>Star Library</MOC_V9_Dream_StarLibrary>
+  <MOC_V9_Dream_MirrorArena>Mirror Arena</MOC_V9_Dream_MirrorArena>
+  <MOC_V9_Dream_MemoryWeave>Memory Weave</MOC_V9_Dream_MemoryWeave>
+  <MOC_V9_Dream_Triggered>Shared dream woven: {0}.</MOC_V9_Dream_Triggered>
+  <MOC_V9_LS_FamHeader>39. Persistent Familiar: {0}</MOC_V9_LS_FamHeader>
+  <MOC_V9_LS_NoFam>unbound</MOC_V9_LS_NoFam>
+  <MOC_V9_Fam_Owl>Owl</MOC_V9_Fam_Owl>
+  <MOC_V9_Fam_Fox>Fox</MOC_V9_Fam_Fox>
+  <MOC_V9_Fam_Drake>Drake</MOC_V9_Fam_Drake>
+  <MOC_V9_Fam_Wisp>Wisp</MOC_V9_Fam_Wisp>
+  <MOC_V9_Fam_Stag>Stag</MOC_V9_Fam_Stag>
+  <MOC_V9_Fam_Raven>Raven</MOC_V9_Fam_Raven>
+  <MOC_V9_Btn_FeedFam>Feed familiar (12 en.)</MOC_V9_Btn_FeedFam>
+  <MOC_V9_Fam_Bound>{0} bound familiar '{1}' (Rank {2}).</MOC_V9_Fam_Bound>
+  <MOC_V9_Fam_Fed>{0}'s familiar bond rose to {1} (Rank {2}).</MOC_V9_Fam_Fed>
+  <MOC_V9_LS_PocketHeader>41. Pocket Dimensions (silver &amp; stability)</MOC_V9_LS_PocketHeader>
+  <MOC_V9_LS_PocketRow>{0} T{1} | stab. {2}% | silv.: {3}</MOC_V9_LS_PocketRow>
+  <MOC_V9_Pkt_Vault>Vault</MOC_V9_Pkt_Vault>
+  <MOC_V9_Pkt_Sanctuary>Sanctuary</MOC_V9_Pkt_Sanctuary>
+  <MOC_V9_Pkt_Lab>Laboratory</MOC_V9_Pkt_Lab>
+  <MOC_V9_Pkt_Garden>Garden</MOC_V9_Pkt_Garden>
+  <MOC_V9_Btn_Stab>Stabil. (16)</MOC_V9_Btn_Stab>
+  <MOC_V9_Btn_Dep50>+50 silv.</MOC_V9_Btn_Dep50>
+  <MOC_V9_Btn_Wit50>-50 silv.</MOC_V9_Btn_Wit50>
+  <MOC_V9_Pocket_Stabilized>Pocket '{0}' stabilized to Tier {1}.</MOC_V9_Pocket_Stabilized>
+  <MOC_V9_Pocket_Deposited>Deposited {0} silver into pocket (total {1}).</MOC_V9_Pocket_Deposited>
+  <MOC_V9_Pocket_Withdrawn>Withdrew {0} silver from pocket ({1} left).</MOC_V9_Pocket_Withdrawn>
+  <MOC_V9_LS_LivingHeader>42. Living Buildings: Lv {0} (resonance {1})</MOC_V9_LS_LivingHeader>
+  <MOC_V9_Btn_AwakenLiving>Awaken building resonance (24 en.)</MOC_V9_Btn_AwakenLiving>
+  <MOC_V9_Living_Awakened>Colony architecture reached living Lv {0} ({1}).</MOC_V9_Living_Awakened>
+  <MOC_V9_LS_RoomsHeader>43. Specialized Rooms: {0}/{1}</MOC_V9_LS_RoomsHeader>
+  <MOC_V9_Room_GrandLibrary>Grand Library</MOC_V9_Room_GrandLibrary>
+  <MOC_V9_Room_AlchemyLab>Alchemy Lab</MOC_V9_Room_AlchemyLab>
+  <MOC_V9_Room_DuelDojo>Duel Dojo</MOC_V9_Room_DuelDojo>
+  <MOC_V9_Room_CoreSanctuary>Core Sanctuary</MOC_V9_Room_CoreSanctuary>
+  <MOC_V9_Room_RuneWorkshop>Rune Workshop</MOC_V9_Room_RuneWorkshop>
+  <MOC_V9_Room_GolemFoundry>Golem Foundry</MOC_V9_Room_GolemFoundry>
+  <MOC_V9_Room_DreamDormitory>Dream Dormitory</MOC_V9_Room_DreamDormitory>
+  <MOC_V9_Room_CouncilChamber>Council Chamber</MOC_V9_Room_CouncilChamber>
+  <MOC_V9_Room_ManaConservatory>Mana Conservatory</MOC_V9_Room_ManaConservatory>
+  <MOC_V9_Room_RiftObservatory>Rift Observatory</MOC_V9_Room_RiftObservatory>
+  <MOC_V9_Room_Consecrated>Consecrated room '{0}' ({1}/10).</MOC_V9_Room_Consecrated>
+  <MOC_V9_LS_TransHeader>44. Arcane Transport (trips: {0})</MOC_V9_LS_TransHeader>
+  <MOC_V9_Trans_LeySkiff>Ley Skiff</MOC_V9_Trans_LeySkiff>
+  <MOC_V9_Trans_AstralPortal>Astral Portal</MOC_V9_Trans_AstralPortal>
+  <MOC_V9_Trans_WindGale>Wind Gale</MOC_V9_Trans_WindGale>
+  <MOC_V9_Trans_GolemCaravan>Golem Caravan</MOC_V9_Trans_GolemCaravan>
+  <MOC_V9_Trans_Done>{0} used transit: {1}.</MOC_V9_Trans_Done>
+  <MOC_V9_LS_MobHeader>45. Mobile Citadel: {0} | T{1} ({2}%)</MOC_V9_LS_MobHeader>
+  <MOC_V9_Btn_ToggleMobile>Toggle mobile citadel mode</MOC_V9_Btn_ToggleMobile>
+  <MOC_V9_Mob_Activated>Mobile citadel activated (T{0}).</MOC_V9_Mob_Activated>
+  <MOC_V9_Mob_Parked>Mobile citadel anchored (T{0}).</MOC_V9_Mob_Parked>
+  <MOC_V9_ES_SciHeader>46–47. Science (ok: {0}) | relics: {1}</MOC_V9_ES_SciHeader>
+  <MOC_V9_Sci_LeyCondensation>Ley Condensation</MOC_V9_Sci_LeyCondensation>
+  <MOC_V9_Sci_SoulHarmonics>Soul Harmonics</MOC_V9_Sci_SoulHarmonics>
+  <MOC_V9_Sci_PhaseGeometry>Phase Geometry</MOC_V9_Sci_PhaseGeometry>
+  <MOC_V9_Sci_AetherBiology>Aether Biology</MOC_V9_Sci_AetherBiology>
+  <MOC_V9_Sci_Success>{0} made a breakthrough in '{1}'.</MOC_V9_Sci_Success>
+  <MOC_V9_Sci_Fail>{0}: experiment '{1}' fizzled (-12 mana).</MOC_V9_Sci_Fail>
+  <MOC_V9_Btn_FindRelic>Recover relic (14 en.)</MOC_V9_Btn_FindRelic>
+  <MOC_V9_Btn_DecodeRelic>Decode relic (12 en.)</MOC_V9_Btn_DecodeRelic>
+  <MOC_V9_Relic_0>Star Tablet</MOC_V9_Relic_0>
+  <MOC_V9_Relic_1>First-Core Shard</MOC_V9_Relic_1>
+  <MOC_V9_Relic_2>Crystal Orb</MOC_V9_Relic_2>
+  <MOC_V9_Relic_3>Silent Grimoire</MOC_V9_Relic_3>
+  <MOC_V9_Relic_4>Astral Compass</MOC_V9_Relic_4>
+  <MOC_V9_Relic_5>Abyssal Rune Key</MOC_V9_Relic_5>
+  <MOC_V9_Relic_Found>Discovered unknown relic: {0}.</MOC_V9_Relic_Found>
+  <MOC_V9_Relic_Progress>Decoding '{0}': {1}%.</MOC_V9_Relic_Progress>
+  <MOC_V9_Relic_Decoded>Relic '{0}' fully decoded!</MOC_V9_Relic_Decoded>
+  <MOC_V9_ES_SchoolHeader>48. Custom Magic School: {0}</MOC_V9_ES_SchoolHeader>
+  <MOC_V9_ES_NoSchool>not founded</MOC_V9_ES_NoSchool>
+  <MOC_V9_SchFoc_Resonance>Resonance</MOC_V9_SchFoc_Resonance>
+  <MOC_V9_SchFoc_Warding>Warding</MOC_V9_SchFoc_Warding>
+  <MOC_V9_SchFoc_Weaving>Weaving</MOC_V9_SchFoc_Weaving>
+  <MOC_V9_SchFoc_Dominion>Dominion</MOC_V9_SchFoc_Dominion>
+  <MOC_V9_School_Updated>Custom school ({0}) reached Rank {1}.</MOC_V9_School_Updated>
+  <MOC_V9_ES_MegaHeader>49. Magical Megaprojects: {0}/{1}</MOC_V9_ES_MegaHeader>
+  <MOC_V9_Mega_GrandAetherSpire>Grand Aether Spire</MOC_V9_Mega_GrandAetherSpire>
+  <MOC_V9_Mega_WorldLeyRing>World Ley Ring</MOC_V9_Mega_WorldLeyRing>
+  <MOC_V9_Mega_AstralLibrary>Astral Library</MOC_V9_Mega_AstralLibrary>
+  <MOC_V9_Mega_LivingBastion>Living Bastion</MOC_V9_Mega_LivingBastion>
+  <MOC_V9_Mega_HarmonyBeacon>Harmony Beacon</MOC_V9_Mega_HarmonyBeacon>
+  <MOC_V9_Mega_EternalAcademy>Eternal Academy</MOC_V9_Mega_EternalAcademy>
+  <MOC_V9_Mega_SoulMirror>Soul Mirror</MOC_V9_Mega_SoulMirror>
+  <MOC_V9_Mega_StarDock>Star Dock</MOC_V9_Mega_StarDock>
+  <MOC_V9_Mega_VoidSeal>Void Seal</MOC_V9_Mega_VoidSeal>
+  <MOC_V9_Mega_ConcordanceNexus>Concordance Nexus</MOC_V9_Mega_ConcordanceNexus>
+  <MOC_V9_Mega_Step>Megaproject '{0}': {1}%.</MOC_V9_Mega_Step>
+  <MOC_V9_Mega_Done>Megaproject '{0}' completed! (+40 grid cap)</MOC_V9_Mega_Done>
+  <MOC_V9_ES_EndHeader>50. Age of Magic Endings (10)</MOC_V9_ES_EndHeader>
+  <MOC_V9_End_Enlightenment>Enlightenment</MOC_V9_End_Enlightenment>
+  <MOC_V9_End_ArcaneRepublic>Arcane Republic</MOC_V9_End_ArcaneRepublic>
+  <MOC_V9_End_WorldHarmony>World Harmony</MOC_V9_End_WorldHarmony>
+  <MOC_V9_End_StarExodus>Star Exodus</MOC_V9_End_StarExodus>
+  <MOC_V9_End_EternalAcademyEnd>Eternal Academy</MOC_V9_End_EternalAcademyEnd>
+  <MOC_V9_End_CouncilHegemony>Council Hegemony</MOC_V9_End_CouncilHegemony>
+  <MOC_V9_End_SanctuaryVeil>Sanctuary Veil</MOC_V9_End_SanctuaryVeil>
+  <MOC_V9_End_GolemEpoch>Golem Epoch</MOC_V9_End_GolemEpoch>
+  <MOC_V9_End_DreamAscension>Dream Ascension</MOC_V9_End_DreamAscension>
+  <MOC_V9_End_ConcordanceAge>Age of Concordance</MOC_V9_End_ConcordanceAge>
+  <MOC_V9_End_Locked>Requirements for this ending are not met yet.</MOC_V9_End_Locked>
+  <MOC_V9_End_LetterTitle>Finale: {0}</MOC_V9_End_LetterTitle>
+  <MOC_V9_End_LetterBody>Your colony reached '{0}'! Megaprojects: {1}/10, school rank: {2}, expeditions: {3}.</MOC_V9_End_LetterBody>
+  <MOC_V9_ES_DocHeader>Doctrines: {0} + {1} | hybrid: {2}</MOC_V9_ES_DocHeader>
+  <MOC_V9_Doc_None>none</MOC_V9_Doc_None>
+  <MOC_V9_Doc_AcademicOrder>Academic Order</MOC_V9_Doc_AcademicOrder>
+  <MOC_V9_Doc_GuildIndustry>Guild Industry</MOC_V9_Doc_GuildIndustry>
+  <MOC_V9_Doc_ArcanePeace>Arcane Peace</MOC_V9_Doc_ArcanePeace>
+  <MOC_V9_Doc_WarCollege>War College</MOC_V9_Doc_WarCollege>
+  <MOC_V9_Doc_LivingNature>Living Nature</MOC_V9_Doc_LivingNature>
+  <MOC_V9_Doc_ShadowVeil>Shadow Veil</MOC_V9_Doc_ShadowVeil>
+  <MOC_V9_Doc_CivicLaw>Civic Law</MOC_V9_Doc_CivicLaw>
+  <MOC_V9_Doc_DreamCommunion>Dream Communion</MOC_V9_Doc_DreamCommunion>
+  <MOC_V9_Doc_StarExploration>Star Exploration</MOC_V9_Doc_StarExploration>
+  <MOC_V9_Doc_PureAscension>Pure Ascension</MOC_V9_Doc_PureAscension>
+  <MOC_V9_Hyb_None>none</MOC_V9_Hyb_None>
+  <MOC_V9_Hyb_TechnoMagi>Techno-Magi</MOC_V9_Hyb_TechnoMagi>
+  <MOC_V9_Hyb_PhilosopherKings>Philosopher-Kings</MOC_V9_Hyb_PhilosopherKings>
+  <MOC_V9_Hyb_AstralNomads>Astral Nomads</MOC_V9_Hyb_AstralNomads>
+  <MOC_V9_Hyb_DreamWardens>Dream Wardens</MOC_V9_Hyb_DreamWardens>
+  <MOC_V9_Hyb_ShadowLegislators>Shadow Legislators</MOC_V9_Hyb_ShadowLegislators>
+  <MOC_V9_Hyb_SolarConcord>Solar Concord</MOC_V9_Hyb_SolarConcord>
+  <MOC_V9_Doc_HybridActive>Doctrine hybrid activated: {0}!</MOC_V9_Doc_HybridActive>
+  <MOC_V9_ES_ProfHeader>Profession ({0}): {1} (Rank {2})</MOC_V9_ES_ProfHeader>
+  <MOC_V9_Prof_None>none</MOC_V9_Prof_None>
+  <MOC_V9_Prof_CoreSurgeon>Core Surgeon</MOC_V9_Prof_CoreSurgeon>
+  <MOC_V9_Prof_SpellWeaver>Spell Weaver</MOC_V9_Prof_SpellWeaver>
+  <MOC_V9_Prof_RuneScribe>Rune Scribe</MOC_V9_Prof_RuneScribe>
+  <MOC_V9_Prof_GolemEngineer>Golem Engineer</MOC_V9_Prof_GolemEngineer>
+  <MOC_V9_Prof_LeyTechnician>Ley Technician</MOC_V9_Prof_LeyTechnician>
+  <MOC_V9_Prof_ArtifactKeeper>Artifact Keeper</MOC_V9_Prof_ArtifactKeeper>
+  <MOC_V9_Prof_AcademyMentor>Academy Mentor</MOC_V9_Prof_AcademyMentor>
+  <MOC_V9_Prof_DuelChampion>Duel Champion</MOC_V9_Prof_DuelChampion>
+  <MOC_V9_Prof_DomainArchitect>Domain Architect</MOC_V9_Prof_DomainArchitect>
+  <MOC_V9_Prof_SpellInterceptor>Spell Interceptor</MOC_V9_Prof_SpellInterceptor>
+  <MOC_V9_Prof_Inquisitor>Inquisitor</MOC_V9_Prof_Inquisitor>
+  <MOC_V9_Prof_CouncilEnvoy>Council Envoy</MOC_V9_Prof_CouncilEnvoy>
+  <MOC_V9_Prof_BeastTamer>Beast Tamer</MOC_V9_Prof_BeastTamer>
+  <MOC_V9_Prof_DreamGuide>Dream Guide</MOC_V9_Prof_DreamGuide>
+  <MOC_V9_Prof_FamiliarBinder>Familiar Binder</MOC_V9_Prof_FamiliarBinder>
+  <MOC_V9_Prof_PocketCurator>Pocket Curator</MOC_V9_Prof_PocketCurator>
+  <MOC_V9_Prof_PortalNavigator>Portal Navigator</MOC_V9_Prof_PortalNavigator>
+  <MOC_V9_Prof_RelicDecoder>Relic Decoder</MOC_V9_Prof_RelicDecoder>
+  <MOC_V9_Prof_AlchemicalTrader>Alchemical Trader</MOC_V9_Prof_AlchemicalTrader>
+  <MOC_V9_Prof_CodexMaster>Codex Master</MOC_V9_Prof_CodexMaster>
+  <MOC_V9_Prof_Assigned>{0} assigned profession: {1}.</MOC_V9_Prof_Assigned>
+</LanguageData>

@@ -27,6 +27,9 @@ namespace ManaOdysseyConcordance
         public bool enableGroundCorruption = true;
         public bool enableAutoNightWatch = true;
 
+        // V9.0 "Age of Magic" modular settings (38 categories + 9 presets)
+        public ConcordanceV9Settings v9 = new ConcordanceV9Settings();
+
         public override void ExposeData()
         {
             Scribe_Values.Look(ref enableGrimoireScroll, "enableGrimoireScroll", true);
@@ -47,6 +50,8 @@ namespace ManaOdysseyConcordance
             Scribe_Values.Look(ref enableSandboxTab, "enableSandboxTab", false);
             Scribe_Values.Look(ref enableGroundCorruption, "enableGroundCorruption", true);
             Scribe_Values.Look(ref enableAutoNightWatch, "enableAutoNightWatch", true);
+            Scribe_Deep.Look(ref v9, "v9");
+            if (Scribe.mode == LoadSaveMode.PostLoadInit && v9 == null) v9 = new ConcordanceV9Settings();
         }
     }
 
@@ -67,10 +72,17 @@ namespace ManaOdysseyConcordance
 
         public override void DoSettingsWindowContents(Rect inRect)
         {
-            Rect viewRect = new Rect(0f, 0f, inRect.width - 20f, 700f);
+            Rect viewRect = new Rect(0f, 0f, inRect.width - 20f, 750f);
             Widgets.BeginScrollView(inRect, ref scrollPos, viewRect);
             Listing_Standard listing = new Listing_Standard();
             listing.Begin(viewRect);
+
+            if (Settings.v9 == null) Settings.v9 = new ConcordanceV9Settings();
+            if (listing.ButtonText("MOC_V9_OpenSettingsButton".Translate(Settings.v9.CountEnabled(), ConcordanceV9Settings.Catalog.Length)))
+            {
+                Find.WindowStack.Add(new Dialog_ConcordanceV9Modules(Settings.v9));
+            }
+            listing.GapLine(8f);
 
             listing.CheckboxLabeled("MOC_Settings_GrimoireScroll".Translate(), ref Settings.enableGrimoireScroll,
                 "MOC_Settings_GrimoireScroll_Desc".Translate());
