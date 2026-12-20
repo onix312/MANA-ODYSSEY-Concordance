@@ -186,6 +186,13 @@ namespace ManaOdysseyConcordance
                     harmony.Patch(spellCancel, postfix: new HarmonyMethod(typeof(ConcordanceHarmonyBoot), nameof(Postfix_SpellRunCancel)));
                 }
 
+                // 17. V9 Stage 5 (#14 Hostile Spell Interception)
+                MethodInfo spellRelease = AccessTools.Method(typeof(SpellRun), nameof(SpellRun.Release));
+                if (spellRelease != null)
+                {
+                    harmony.Patch(spellRelease, prefix: new HarmonyMethod(typeof(ConcordanceHarmonyBoot), nameof(Prefix_SpellRunRelease)));
+                }
+
                 Log.Message($"{ConcordanceMod.LogPrefix} Loaded 18 schools + 54 Divergents + V7 FINAL (Epochs/Charter/SmartAI/Megaprojects), Harmony patches active.");
             }
             catch (Exception e)
@@ -702,6 +709,16 @@ namespace ManaOdysseyConcordance
         }
 
         // --- 12. V4 (#2/#25): Record Living Weapon casts & discover divergent usage ---
+        private static bool Prefix_SpellRunRelease(SpellRun __instance)
+        {
+            try { return !ConcordanceV9Combat.TryInterceptHostileRelease(__instance); }
+            catch (Exception ex)
+            {
+                Log.Warning(ConcordanceMod.LogPrefix + " V9 SpellRun.Release hook failed: " + ex.Message);
+                return true;
+            }
+        }
+
         private static void Postfix_SpellRunCancel(SpellRun __instance)
         {
             try { ConcordanceV9MagicCraft.OnSpellCancelled(__instance); }

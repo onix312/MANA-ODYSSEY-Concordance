@@ -16,11 +16,11 @@
 | 08 | Эволюция отдельных заклинаний | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9MagicCraft.cs` (`SpellEvolutionEntry`, ранги 0–5, 4 ветви) |
 | 09 | Руническое программирование | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9MagicCraft.cs` (`RuneProgram` → реальные `MOC_ContourNode` + `MOC_V9_RuneWard`) |
 | 10 | Прерванное колдовство | `IMPLEMENTED` / `STATIC_TESTED` | `HarmonyPatches.cs` (`SpellRun.Cancel`) → `ConcordanceV9MagicCraft.OnSpellCancelled` + `MOC_V9_InterruptDaze` |
-| 11 | Активные магические дуэли | `PLANNED` | Этап 5 |
-| 12 | Переработка доменов (`ManaDomain`/`DomainClashes`) | `PLANNED` | Этап 5 |
-| 13 | Магические построения | `PLANNED` | Этап 5 |
-| 14 | Перехват заклинаний | `PLANNED` | Этап 5 |
-| 15 | Сдача и нелетальный плен | `PLANNED` | Этап 5 (расширение `ResolveUtility`) |
+| 11 | Активные магические дуэли | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Combat.cs` (`ActiveDuelRecord`, 3 правила, `MOC_V9_DuelMomentum`) |
+| 12 | Переработка доменов (`ManaDomain`/`DomainClashes`) | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Combat.cs` (публичный доступ `HediffComp_ManaDomain`, усиление радиуса/силы) |
+| 13 | Магические построения | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Combat.cs` + `Hediffs_V9_Combat.xml` (4 формации) |
+| 14 | Перехват заклинаний | `IMPLEMENTED` / `STATIC_TESTED` | `HarmonyPatches.cs` (`SpellRun.Release` prefix) → `TryInterceptHostileRelease` |
+| 15 | Сдача и нелетальный плен | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Combat.cs` (интеграция с `ResolveUtility.ComputeResolve` / `TrySurrender`) |
 | 16 | Магическая академия | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9EducationAndHeredity.cs` (5 курсов, экзамены, `MOC_V9_AcademyGraduate`, связь с `MOC_Academy*` и V6) |
 | 17 | Наставничество | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9EducationAndHeredity.cs` (`MentorPairRecord`, `MOC_V9_MentoredBond`, +очки чар) |
 | 18 | Способы пробуждения магии (12) | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9EducationAndHeredity.cs` (12 путей поверх `AwakeningAndControlUtil`) |

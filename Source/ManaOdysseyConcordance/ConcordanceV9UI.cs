@@ -58,6 +58,7 @@ namespace ManaOdysseyConcordance
                 "MOC_V9_Tab_ChannelsRecoveryAge".Translate(),
                 "MOC_V9_Tab_EduHeredity".Translate(),
                 "MOC_V9_Tab_MagicCraft".Translate(),
+                "MOC_V9_Tab_Combat".Translate(),
                 "MOC_V9_Tab_DLC".Translate(),
                 "MOC_V9_Tab_System".Translate()
             };
@@ -78,7 +79,7 @@ namespace ManaOdysseyConcordance
             Rect body = new Rect(inRect.x, inRect.y + 76f, inRect.width, inRect.height - 80f);
             Widgets.DrawLineHorizontal(body.x, body.y - 4f, body.width);
 
-            if (activeTab <= 2 || activeTab == 4)
+            if (activeTab <= 2 || activeTab == 4 || activeTab == 5)
             {
                 DrawPawnSplitLayout(body, gc, cfg, false);
             }
@@ -86,7 +87,7 @@ namespace ManaOdysseyConcordance
             {
                 DrawPawnSplitLayout(body, gc, cfg, true);
             }
-            else if (activeTab == 5)
+            else if (activeTab == 6)
             {
                 DrawDlcTab(body);
             }
@@ -159,7 +160,8 @@ namespace ManaOdysseyConcordance
             else if (activeTab == 1) DrawEvolutionPanel(rightRect, selected, gc, cfg);
             else if (activeTab == 2) DrawChannelsRecoveryAgingPanel(rightRect, selected, filtered, gc, cfg);
             else if (activeTab == 3) DrawEduHeredityPanel(rightRect, selected, filtered, gc, cfg);
-            else DrawMagicCraftPanel(rightRect, selected, gc, cfg);
+            else if (activeTab == 4) DrawMagicCraftPanel(rightRect, selected, gc, cfg);
+            else DrawCombatPanel(rightRect, selected, filtered, gc, cfg);
         }
 
         private void DrawAnatomyPanel(Rect rect, Pawn pawn, GameComponent_ConcordanceV9 gc, ConcordanceV9Settings cfg)
@@ -688,6 +690,120 @@ namespace ManaOdysseyConcordance
             Widgets.EndScrollView();
         }
 
+        private void DrawCombatPanel(Rect rect, Pawn pawn, List<Pawn> mages, GameComponent_ConcordanceV9 gc, ConcordanceV9Settings cfg)
+        {
+            Rect view = new Rect(0f, 0f, rect.width - 20f, 640f);
+            Widgets.BeginScrollView(rect, ref rightScroll, view);
+            float y = 4f;
+
+            // 11. Active Mage Duels
+            int wins = gc.duelWinsByPawn.TryGetValue(pawn.thingIDNumber, out int wc) ? wc : 0;
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Cmb_DuelHeader".Translate(pawn.LabelShortCap, wins));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            if (gc.activeDuel != null && !gc.activeDuel.finished)
+            {
+                Widgets.Label(new Rect(0f, y, view.width, 24f),
+                    "MOC_V9_Cmb_DuelProgress".Translate(gc.activeDuel.round, gc.activeDuel.scoreA.ToString("0.0"), gc.activeDuel.scoreB.ToString("0.0")));
+            }
+            else
+            {
+                Widgets.Label(new Rect(0f, y, view.width, 24f), "MOC_V9_Cmb_DuelIdle".Translate());
+            }
+            y += 28f;
+            if (Widgets.ButtonText(new Rect(0f, y, 240f, 28f), "MOC_V9_Btn_StartDuel".Translate()))
+            {
+                var opts = new List<FloatMenuOption>();
+                for (int i = 0; i < mages.Count; i++)
+                {
+                    Pawn opp = mages[i];
+                    if (opp == pawn) continue;
+                    opts.Add(new FloatMenuOption(opp.LabelShortCap,
+                        () => ConcordanceV9Combat.TryStartDuel(pawn, opp, DuelRuleKind.NonLethal)));
+                    opts.Add(new FloatMenuOption($"{opp.LabelShortCap} ({("MOC_V9_DuelRule_HonorMatch").Translate()})",
+                        () => ConcordanceV9Combat.TryStartDuel(pawn, opp, DuelRuleKind.HonorMatch)));
+                }
+                if (opts.Count > 0) Find.WindowStack.Add(new FloatMenu(opts));
+            }
+            y += 38f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 12. Domains
+            var dom = ConcordanceV9Combat.GetActiveDomain(pawn);
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Cmb_DomainHeader".Translate());
+            Text.Font = GameFont.Small;
+            y += 28f;
+            if (dom != null)
+            {
+                Widgets.Label(new Rect(0f, y, view.width, 24f),
+                    "MOC_V9_Cmb_DomainActive".Translate(dom.affinity ?? "-", dom.radius.ToString("0.0"), dom.Strength.ToString("0.0")));
+            }
+            else
+            {
+                Widgets.Label(new Rect(0f, y, view.width, 24f), "MOC_V9_Cmb_DomainNone".Translate());
+            }
+            y += 26f;
+            if (Widgets.ButtonText(new Rect(0f, y, 260f, 28f), "MOC_V9_Btn_ReinforceDomain".Translate()))
+            {
+                ConcordanceV9Combat.TryReinforceDomain(pawn);
+            }
+            y += 38f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 13. Combat Formations
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f),
+                "MOC_V9_Cmb_FormHeader".Translate(("MOC_V9_Form_" + gc.activeFormation).Translate()));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            float fw = (view.width - 16f) / 5f;
+            for (int i = 0; i < 5; i++)
+            {
+                CombatFormationKind fk = (CombatFormationKind)i;
+                Rect br = new Rect(i * (fw + 4f), y, fw, 30f);
+                GUI.color = gc.activeFormation == fk ? new Color(0.95f, 0.85f, 0.45f) : Color.white;
+                if (Widgets.ButtonText(br, ("MOC_V9_Form_" + fk).Translate()))
+                    gc.activeFormation = fk;
+                GUI.color = Color.white;
+            }
+            y += 42f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 14. Spell Interception
+            bool intOn = ConcordanceV9Combat.IsInterceptEnabled(gc, pawn);
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Cmb_InterceptHeader".Translate(gc.interceptionsTotal));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            if (Widgets.ButtonText(new Rect(0f, y, 280f, 28f),
+                    intOn ? "MOC_V9_Btn_InterceptOn".Translate() : "MOC_V9_Btn_InterceptOff".Translate()))
+            {
+                ConcordanceV9Combat.ToggleIntercept(gc, pawn);
+            }
+            y += 38f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 15. Deep Non-Lethal Surrender
+            int wavering = ConcordanceV9Combat.CountWaveringHostiles(pawn.Map);
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f),
+                "MOC_V9_Cmb_SurrenderHeader".Translate(wavering, gc.surrendersAcceptedTotal));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            if (Widgets.ButtonText(new Rect(0f, y, 290f, 30f), "MOC_V9_Btn_DemandSurrender".Translate()))
+            {
+                ConcordanceV9Combat.TryDemandSurrender(pawn);
+            }
+
+            Widgets.EndScrollView();
+        }
+
         private void DrawDlcTab(Rect rect)
         {
             Rect view = new Rect(0f, 0f, rect.width - 20f, 600f);
@@ -741,7 +857,7 @@ namespace ManaOdysseyConcordance
             Listing_Standard ls = new Listing_Standard();
             ls.Begin(view);
 
-            ls.Label("MOC_V9_Sys_Version".Translate(gc.saveSchemaVersion, "9.0.0-alpha.3"));
+            ls.Label("MOC_V9_Sys_Version".Translate(gc.saveSchemaVersion, "9.0.0-alpha.4"));
             ls.Label("MOC_V9_Sys_Modules".Translate(cfg.CountEnabled(), ConcordanceV9Settings.Catalog.Length, cfg.CountImplementedActive()));
             ls.Label("MOC_V9_Sys_Migration".Translate(string.IsNullOrEmpty(gc.lastMigrationNote) ? "-" : gc.lastMigrationNote));
             ls.GapLine(8f);

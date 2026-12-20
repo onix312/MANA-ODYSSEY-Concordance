@@ -306,4 +306,38 @@
   <MOC_V9_Msg_SpellEvolved>{0}: "{1}" evolved to tier {2}!</MOC_V9_Msg_SpellEvolved>
   <MOC_V9_Msg_CastInterrupted>{0}: spell cast interrupted — mana backlash!</MOC_V9_Msg_CastInterrupted>
   <MOC_V9_Msg_Calibrated>Recipe {0} calibrated to level {1}/3.</MOC_V9_Msg_Calibrated>
+
+  <!-- Stage 5: Combat Magic (Mechanics 11-15) -->
+  <MOC_V9_Tab_Combat>Combat &amp; Domains</MOC_V9_Tab_Combat>
+  <MOC_V9_Cmb_DuelHeader>11. Mage Duels ({0}): {1} wins</MOC_V9_Cmb_DuelHeader>
+  <MOC_V9_Cmb_DuelProgress>Duel active — round {0} (score {1} : {2})</MOC_V9_Cmb_DuelProgress>
+  <MOC_V9_Cmb_DuelIdle>No active duel right now.</MOC_V9_Cmb_DuelIdle>
+  <MOC_V9_Btn_StartDuel>Challenge mage to duel...</MOC_V9_Btn_StartDuel>
+  <MOC_V9_DuelRule_NonLethal>Non-Lethal</MOC_V9_DuelRule_NonLethal>
+  <MOC_V9_DuelRule_ManaExhaustion>Mana Exhaustion</MOC_V9_DuelRule_ManaExhaustion>
+  <MOC_V9_DuelRule_HonorMatch>Honor Match</MOC_V9_DuelRule_HonorMatch>
+  <MOC_V9_Cmb_DomainHeader>12. Active Mage Domain</MOC_V9_Cmb_DomainHeader>
+  <MOC_V9_Cmb_DomainActive>Affinity: {0} | Radius: {1} cells | Clash strength: {2}</MOC_V9_Cmb_DomainActive>
+  <MOC_V9_Cmb_DomainNone>No active domain on this mage right now.</MOC_V9_Cmb_DomainNone>
+  <MOC_V9_Btn_ReinforceDomain>Reinforce domain (25 mana)</MOC_V9_Btn_ReinforceDomain>
+  <MOC_V9_Cmb_FormHeader>13. Mage Squad Formation: {0}</MOC_V9_Cmb_FormHeader>
+  <MOC_V9_Form_None>None</MOC_V9_Form_None>
+  <MOC_V9_Form_AegisLine>Aegis</MOC_V9_Form_AegisLine>
+  <MOC_V9_Form_ArcaneLance>Lance</MOC_V9_Form_ArcaneLance>
+  <MOC_V9_Form_MeditationCircle>Mana Circle</MOC_V9_Form_MeditationCircle>
+  <MOC_V9_Form_InterceptWeb>Intercept</MOC_V9_Form_InterceptWeb>
+  <MOC_V9_Cmb_InterceptHeader>14. Hostile Spell Interception (total intercepted: {0})</MOC_V9_Cmb_InterceptHeader>
+  <MOC_V9_Btn_InterceptOn>Intercept: ON (18 mana)</MOC_V9_Btn_InterceptOn>
+  <MOC_V9_Btn_InterceptOff>Intercept: OFF</MOC_V9_Btn_InterceptOff>
+  <MOC_V9_Cmb_SurrenderHeader>15. Non-Lethal Surrender (wavering foes: {0} | surrendered: {1})</MOC_V9_Cmb_SurrenderHeader>
+  <MOC_V9_Btn_DemandSurrender>Demand enemy surrender</MOC_V9_Btn_DemandSurrender>
+  <MOC_V9_Msg_DuelAlreadyActive>A duel is already active — wait for it to finish.</MOC_V9_Msg_DuelAlreadyActive>
+  <MOC_V9_Msg_DuelSameMap>Both duelists must be on the same map.</MOC_V9_Msg_DuelSameMap>
+  <MOC_V9_Msg_DuelStarted>Mage duel started: {0} vs {1} ({2})!</MOC_V9_Msg_DuelStarted>
+  <MOC_V9_Msg_DuelFinished>Duel ended after {2} round(s): {0} defeated {1}.</MOC_V9_Msg_DuelFinished>
+  <MOC_V9_Msg_NoActiveDomain>{0} has no active domain right now.</MOC_V9_Msg_NoActiveDomain>
+  <MOC_V9_Msg_NeedManaAmount>Not enough mana (requires {0}).</MOC_V9_Msg_NeedManaAmount>
+  <MOC_V9_Msg_DomainReinforced>{0} reinforced their domain (radius: {1} cells).</MOC_V9_Msg_DomainReinforced>
+  <MOC_V9_Msg_SpellIntercepted>{0} intercepted an enemy spell cast by {1}!</MOC_V9_Msg_SpellIntercepted>
+  <MOC_V9_Msg_SurrenderDemandResult>Surrender demand: {0} hostile(s) laid down arms.</MOC_V9_Msg_SurrenderDemandResult>
 </LanguageData>

@@ -306,4 +306,38 @@
   <MOC_V9_Msg_SpellEvolved>{0}: заклинание «{1}» эволюционировало до ранга {2}!</MOC_V9_Msg_SpellEvolved>
   <MOC_V9_Msg_CastInterrupted>{0}: чтение заклинания прервано — отдача маны!</MOC_V9_Msg_CastInterrupted>
   <MOC_V9_Msg_Calibrated>Рецепт {0} откалиброван до уровня {1}/3.</MOC_V9_Msg_Calibrated>
+
+  <!-- Этап 5: Боевая магия (Механики 11–15) -->
+  <MOC_V9_Tab_Combat>Бой и домены</MOC_V9_Tab_Combat>
+  <MOC_V9_Cmb_DuelHeader>11. Магические дуэли ({0}): побед {1}</MOC_V9_Cmb_DuelHeader>
+  <MOC_V9_Cmb_DuelProgress>Идёт дуэль — раунд {0} (счёт {1} : {2})</MOC_V9_Cmb_DuelProgress>
+  <MOC_V9_Cmb_DuelIdle>Активной дуэли сейчас нет.</MOC_V9_Cmb_DuelIdle>
+  <MOC_V9_Btn_StartDuel>Вызвать мага на дуэль...</MOC_V9_Btn_StartDuel>
+  <MOC_V9_DuelRule_NonLethal>Нелетальная</MOC_V9_DuelRule_NonLethal>
+  <MOC_V9_DuelRule_ManaExhaustion>До истощения маны</MOC_V9_DuelRule_ManaExhaustion>
+  <MOC_V9_DuelRule_HonorMatch>Поединок чести</MOC_V9_DuelRule_HonorMatch>
+  <MOC_V9_Cmb_DomainHeader>12. Активный домен мага</MOC_V9_Cmb_DomainHeader>
+  <MOC_V9_Cmb_DomainActive>Стихия: {0} | Радиус: {1} кл. | Сила в столкновении: {2}</MOC_V9_Cmb_DomainActive>
+  <MOC_V9_Cmb_DomainNone>Сейчас у мага нет открытого домена.</MOC_V9_Cmb_DomainNone>
+  <MOC_V9_Btn_ReinforceDomain>Усилить домен (25 маны)</MOC_V9_Btn_ReinforceDomain>
+  <MOC_V9_Cmb_FormHeader>13. Построение отряда магов: {0}</MOC_V9_Cmb_FormHeader>
+  <MOC_V9_Form_None>Нет</MOC_V9_Form_None>
+  <MOC_V9_Form_AegisLine>Эгида</MOC_V9_Form_AegisLine>
+  <MOC_V9_Form_ArcaneLance>Копьё</MOC_V9_Form_ArcaneLance>
+  <MOC_V9_Form_MeditationCircle>Круг маны</MOC_V9_Form_MeditationCircle>
+  <MOC_V9_Form_InterceptWeb>Перехват</MOC_V9_Form_InterceptWeb>
+  <MOC_V9_Cmb_InterceptHeader>14. Перехват вражеских чар (всего перехватов: {0})</MOC_V9_Cmb_InterceptHeader>
+  <MOC_V9_Btn_InterceptOn>Перехват: ВКЛ (18 маны)</MOC_V9_Btn_InterceptOn>
+  <MOC_V9_Btn_InterceptOff>Перехват: ВЫКЛ</MOC_V9_Btn_InterceptOff>
+  <MOC_V9_Cmb_SurrenderHeader>15. Нелетальная сдача (дрогнувших врагов: {0} | сдалось: {1})</MOC_V9_Cmb_SurrenderHeader>
+  <MOC_V9_Btn_DemandSurrender>Потребовать сдачу врагам</MOC_V9_Btn_DemandSurrender>
+  <MOC_V9_Msg_DuelAlreadyActive>Дуэль уже идёт — дождитесь завершения.</MOC_V9_Msg_DuelAlreadyActive>
+  <MOC_V9_Msg_DuelSameMap>Оба дуэлянта должны находиться на одной карте.</MOC_V9_Msg_DuelSameMap>
+  <MOC_V9_Msg_DuelStarted>Начата магическая дуэль: {0} против {1} ({2})!</MOC_V9_Msg_DuelStarted>
+  <MOC_V9_Msg_DuelFinished>Дуэль завершена за {2} раунда(ов): победил {0}, уступил {1}.</MOC_V9_Msg_DuelFinished>
+  <MOC_V9_Msg_NoActiveDomain>У {0} сейчас нет активного домена.</MOC_V9_Msg_NoActiveDomain>
+  <MOC_V9_Msg_NeedManaAmount>Недостаточно маны (требуется {0}).</MOC_V9_Msg_NeedManaAmount>
+  <MOC_V9_Msg_DomainReinforced>{0} усилил свой домен (радиус: {1} кл.).</MOC_V9_Msg_DomainReinforced>
+  <MOC_V9_Msg_SpellIntercepted>{0} перехватил вражеское заклинание от {1}!</MOC_V9_Msg_SpellIntercepted>
+  <MOC_V9_Msg_SurrenderDemandResult>Требование сдачи: сложили оружие {0} враг(ов).</MOC_V9_Msg_SurrenderDemandResult>
 </LanguageData>

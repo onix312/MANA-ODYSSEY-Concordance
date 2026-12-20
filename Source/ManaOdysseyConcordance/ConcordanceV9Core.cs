@@ -203,11 +203,11 @@ namespace ManaOdysseyConcordance
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellEvolution, "SpellEvolution", "alpha.3"),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.RuneProgramming, "RuneProgramming", "alpha.3"),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.InterruptedCasting, "InterruptedCasting", "alpha.3"),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ActiveDuels, "ActiveDuels", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DomainsRework, "DomainsRework", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CombatFormations, "CombatFormations", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellInterception, "SpellInterception", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.NonLethalSurrender, "NonLethalSurrender", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ActiveDuels, "ActiveDuels", "alpha.4"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DomainsRework, "DomainsRework", "alpha.4"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CombatFormations, "CombatFormations", "alpha.4"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellInterception, "SpellInterception", "alpha.4"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.NonLethalSurrender, "NonLethalSurrender", "alpha.4"),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.AcademyAndMentoring, "AcademyAndMentoring", "alpha.2"),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.AwakeningPaths, "AwakeningPaths", "alpha.2"),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.MagicalLiteracy, "MagicalLiteracy", "alpha.2"),
@@ -472,6 +472,14 @@ namespace ManaOdysseyConcordance
         public HashSet<string> discoveredReactions = new HashSet<string>();
         public Dictionary<int, int> interruptCountByPawn = new Dictionary<int, int>();
 
+        // Stage 5 (Mechanics 11-15): Duels, Domains, Formations, Interception, Surrender
+        public ActiveDuelRecord activeDuel;
+        public Dictionary<int, int> duelWinsByPawn = new Dictionary<int, int>();
+        public CombatFormationKind activeFormation = CombatFormationKind.None;
+        public HashSet<int> interceptDisabledIds = new HashSet<int>();
+        public int interceptionsTotal = 0;
+        public int surrendersAcceptedTotal = 0;
+
         // Explicit flat list serialization avoids Dictionary<K, Deep> Scribe edge cases across RimWorld versions
         private List<PawnV9Record> savedRecords;
         private List<PawnV9EduRecord> savedEduRecords;
@@ -537,6 +545,8 @@ namespace ManaOdysseyConcordance
             if (runePrograms == null) runePrograms = new List<RuneProgram>();
             if (discoveredReactions == null) discoveredReactions = new HashSet<string>();
             if (interruptCountByPawn == null) interruptCountByPawn = new Dictionary<int, int>();
+            if (duelWinsByPawn == null) duelWinsByPawn = new Dictionary<int, int>();
+            if (interceptDisabledIds == null) interceptDisabledIds = new HashSet<int>();
 
             if (saveSchemaVersion < CurrentSchemaVersion)
             {
@@ -668,6 +678,7 @@ namespace ManaOdysseyConcordance
             ConcordanceV9CoreMechanics.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
             ConcordanceV9EducationAndHeredity.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
             ConcordanceV9MagicCraft.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
+            ConcordanceV9Combat.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
 
             pruneCounter++;
             if (pruneCounter >= 24) // ~1 in-game hour cleanup
@@ -718,6 +729,7 @@ namespace ManaOdysseyConcordance
             PrunedRecordsTotal += PruneDict(awakeningRecords, alive);
             PrunedRecordsTotal += PruneDict(literacyStates, alive);
             PrunedRecordsTotal += PruneDict(interruptCountByPawn, alive);
+            PrunedRecordsTotal += PruneDict(duelWinsByPawn, alive);
             if (spellEvolutions != null)
             {
                 for (int i = spellEvolutions.Count - 1; i >= 0; i--)
@@ -781,6 +793,12 @@ namespace ManaOdysseyConcordance
             Scribe_Collections.Look(ref runePrograms, "v9_runePrograms", LookMode.Deep);
             Scribe_Collections.Look(ref discoveredReactions, "v9_discoveredReactions", LookMode.Value);
             Scribe_Collections.Look(ref interruptCountByPawn, "v9_interruptCounts", LookMode.Value, LookMode.Value);
+            Scribe_Deep.Look(ref activeDuel, "v9_activeDuel");
+            Scribe_Collections.Look(ref duelWinsByPawn, "v9_duelWins", LookMode.Value, LookMode.Value);
+            Scribe_Values.Look(ref activeFormation, "v9_activeFormation", CombatFormationKind.None);
+            Scribe_Collections.Look(ref interceptDisabledIds, "v9_interceptDisabledIds", LookMode.Value);
+            Scribe_Values.Look(ref interceptionsTotal, "v9_interceptionsTotal", 0);
+            Scribe_Values.Look(ref surrendersAcceptedTotal, "v9_surrendersAcceptedTotal", 0);
 
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {

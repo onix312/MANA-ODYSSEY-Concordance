@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mechanic 11: Victorious duel momentum -->
+  <HediffDef>
+    <defName>MOC_V9_DuelMomentum</defName>
+    <label>duelist composure</label>
+    <description>Sharpened arcane reflexes earned in an active mage duel.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.96, 0.72, 0.36)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>15000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MO_ManaRegen>0.14</MO_ManaRegen>
+          <ShootingAccuracyPawn>1.5</ShootingAccuracyPawn>
+          <MeleeDodgeChance>3</MeleeDodgeChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 13: Combat Formation — Aegis Line -->
+  <HediffDef>
+    <defName>MOC_V9_Form_Aegis</defName>
+    <label>aegis formation</label>
+    <description>Defensive arcane alignment linking nearby mages against incoming fire and shock.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.42, 0.78, 0.96)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.10</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.08</ArmorRating_Blunt>
+          <MentalBreakThreshold>-0.03</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 13: Combat Formation — Arcane Lance -->
+  <HediffDef>
+    <defName>MOC_V9_Form_Lance</defName>
+    <label>arcane lance formation</label>
+    <description>Offensive synchronization amplifying mage focus, speed, and spell tempo.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.96, 0.44, 0.44)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.18</MoveSpeed>
+          <MO_ManaRegen>0.12</MO_ManaRegen>
+          <PsychicSensitivity>0.08</PsychicSensitivity>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 13: Combat Formation — Meditation Circle -->
+  <HediffDef>
+    <defName>MOC_V9_Form_Circle</defName>
+    <label>harmonic circle formation</label>
+    <description>Linked breathing circle accelerating passive mana recovery across nearby mages.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.38, 0.92, 0.72)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MO_ManaRegen>0.28</MO_ManaRegen>
+          <MO_ManaReserve>20</MO_ManaReserve>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 13: Combat Formation — Intercept Web -->
+  <HediffDef>
+    <defName>MOC_V9_Form_Intercept</defName>
+    <label>interception web formation</label>
+    <description>Heightened counter-spell vigilance expanding hostile spell interception reach.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.84, 0.56, 0.98)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MO_ManaRegen>0.16</MO_ManaRegen>
+          <PsychicSensitivity>0.12</PsychicSensitivity>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>
