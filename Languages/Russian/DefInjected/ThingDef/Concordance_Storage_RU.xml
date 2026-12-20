@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MOC_RiftChest.label>сундук Разлома</MOC_RiftChest.label>
+  <MOC_RiftChest.description>Карманная складка пространства внутри усиленного корпуса. Вмещает 12 стаков в клетку, защищает от дождя и распада и подключается к сети хранилищ Конкорданса.</MOC_RiftChest.description>
+
+  <MOC_TetherChest.label>сетевой сундук Уз</MOC_TetherChest.label>
+  <MOC_TetherChest.description>Связывается по 8 каналам с любыми хранилищами Конкорданса на карте — или между колониями при включении межкартного режима — автоматически пересылая разрешённые предметы.</MOC_TetherChest.description>
+
+  <MOC_CrystalReliquary.label>кристальный реликварий</MOC_CrystalReliquary.label>
+  <MOC_CrystalReliquary.description>Парадное хранилище кристаллов маны MANA ODYSSEY и Конкорданса. Пассивно заряжает ближайшие батареи маны и магов и ускоряет связанные Тигли Маны.</MOC_CrystalReliquary.description>
+
+  <MOC_GravityPallet.label>грави-паллета</MOC_GravityPallet.label>
+  <MOC_GravityPallet.description>Массивный гравитационно-магнитный стеллаж для руды, камней, сплавов и компонентов. Притягивает подходящие ресурсы в радиусе 8 клеток прямо на полки.</MOC_GravityPallet.description>
+
+  <MOC_RuneArmoryRack.label>оружейная печать</MOC_RuneArmoryRack.label>
+  <MOC_RuneArmoryRack.description>Стойка для оружия и брони с рунами починки. Медленно восстанавливает прочность вещей и даёт кнопку «Надеть комплект» для выбранного колониста.</MOC_RuneArmoryRack.description>
+
+  <MOC_ScrollTechniqueCabinet.label>шкаф свитков и техник</MOC_ScrollTechniqueCabinet.label>
+  <MOC_ScrollTechniqueCabinet.description>Огнестойкое хранилище для гримуаров MANA ODYSSEY, свитков техник и книг. Подключается к столам исследований RimWorld и даёт опыт интеллекта рядом.</MOC_ScrollTechniqueCabinet.description>
+
+  <MOC_AlchemyRack.label>алхимический стеллаж</MOC_AlchemyRack.label>
+  <MOC_AlchemyRack.description>Герметичный стеллаж для зелий MANA ODYSSEY, лекарств, трав и препаратов. Останавливает гниение без электричества и ускоряет связанные лаборатории.</MOC_AlchemyRack.description>
+
+  <MOC_ChronoSarcophagus.label>хроно-саркофаг стазиса</MOC_ChronoSarcophagus.label>
+  <MOC_ChronoSarcophagus.description>Бестоковый саркофаг стазиса. Полностью останавливает распад еды, органов, тел, трав и редких реагентов, оставаясь частью сети хранилищ.</MOC_ChronoSarcophagus.description>
+
+  <MOC_MirageStash.label>маскированный тайник</MOC_MirageStash.label>
+  <MOC_MirageStash.description>Замаскирован чарами Миража под обычную мебель. Прячет нелегальные фолианты и инжекторы, снижая рост розыска Совета Магов на карте на 20%.</MOC_MirageStash.description>
+
+  <MOC_SteamCondenserBin.label>утилизационная урна-конденсатор</MOC_SteamCondenserBin.label>
+  <MOC_SteamCondenserBin.description>Пароалхимический утилизатор. Разбирает гниль, испорченную одежду и хлам в заряд батарей маны или кристаллизует новый кристалл маны при буфере 100%.</MOC_SteamCondenserBin.description>
+
+  <MOC_SteamBath.label>паровая купель</MOC_SteamBath.label>
+  <MOC_SteamBath.description>Тёплый хаммам школы Пара: убирает грязь, выводит токсины, согревает комнату и мягко восстанавливает отдых и радость.</MOC_SteamBath.description>
+
+  <MOC_CovenantCalligraphyDesk.label>стол каллиграфии Завета</MOC_CovenantCalligraphyDesk.label>
+  <MOC_CovenantCalligraphyDesk.description>Позолоченный стол переписчика школы Чернил. Работает как верстак и подключается к столам исследований и Тиглям Маны MANA ODYSSEY.</MOC_CovenantCalligraphyDesk.description>
+
+  <MOC_FloatingMeditationChair.label>парящее кресло-медитатор</MOC_FloatingMeditationChair.label>
+  <MOC_FloatingMeditationChair.description>Левитирующее кресло Гравитации и Сна: быстрее восстанавливает ману и ускоряет очищение ядра маны AManaOdyssey при медитации рядом.</MOC_FloatingMeditationChair.description>
+
+  <MOC_RuneWardCarpet.label>рунический ковёр-оберег</MOC_RuneWardCarpet.label>
+  <MOC_RuneWardCarpet.description>Тканый ковёр с рунами чистоты и покоя: чистит грязь, слегка греет комнату и выравнивает настроение.</MOC_RuneWardCarpet.description>
+
+  <MOC_DreamerCouch.label>кушетка сновидца</MOC_DreamerCouch.label>
+  <MOC_DreamerCouch.description>Бархатная кушетка школы Сна: ускоряет дневной отдых, повышает радость и снимает кошмары наяву.</MOC_DreamerCouch.description>
+
+  <MOC_CartographerAstrolabe.label>астролябия картографа</MOC_CartographerAstrolabe.label>
+  <MOC_CartographerAstrolabe.description>Бронзовая армиллярная сфера Астрала. Ускоряет подключённые столы исследований RimWorld и обучает интеллекту соседних учёных.</MOC_CartographerAstrolabe.description>
+
+  <MOC_MagneticGearStand.label>магнитная стойка наборов</MOC_MagneticGearStand.label>
+  <MOC_MagneticGearStand.description>Магнитный манекен для быстрого переключения колониста между сохранённым мирным и боевым комплектом снаряжения.</MOC_MagneticGearStand.description>
+
+  <MOC_QuietStarsLamp.label>бра «Тихие звёзды»</MOC_QuietStarsLamp.label>
+  <MOC_QuietStarsLamp.description>Бестоковый мягкий светильник с успокаивающим светом для спален и лазаретов.</MOC_QuietStarsLamp.description>
+
+  <MOC_CuratorPodium.label>кабинет куратора</MOC_CuratorPodium.label>
+  <MOC_CuratorPodium.description>Подиум трофеев Конкорданса: сильно повышает красоту зала и пассивно обучает соседних колонистов общению и интеллекту.</MOC_CuratorPodium.description>
+</LanguageData>

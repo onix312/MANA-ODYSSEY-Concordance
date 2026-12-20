@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Connect Concordance V8 facilities to VANILLA RimWorld SimpleResearchBench -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="SimpleResearchBench"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="SimpleResearchBench"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+      <value>
+        <li>MOC_ScrollTechniqueCabinet</li>
+        <li>MOC_CovenantCalligraphyDesk</li>
+        <li>MOC_CartographerAstrolabe</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="SimpleResearchBench"]/comps</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="SimpleResearchBench"]/comps</xpath>
+        <value>
+          <li Class="CompProperties_AffectedByFacilities">
+            <linkableFacilities>
+              <li>MOC_ScrollTechniqueCabinet</li>
+              <li>MOC_CovenantCalligraphyDesk</li>
+              <li>MOC_CartographerAstrolabe</li>
+            </linkableFacilities>
+          </li>
+        </value>
+      </match>
+    </nomatch>
+  </Operation>
+
+  <!-- Connect Concordance V8 facilities to VANILLA RimWorld HiTechResearchBench -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="HiTechResearchBench"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HiTechResearchBench"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+      <value>
+        <li>MOC_ScrollTechniqueCabinet</li>
+        <li>MOC_CovenantCalligraphyDesk</li>
+        <li>MOC_CartographerAstrolabe</li>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- Connect Alchemy Rack to VANILLA RimWorld DrugLab -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DrugLab"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DrugLab"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+      <value>
+        <li>MOC_AlchemyRack</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="DrugLab"]/comps</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DrugLab"]/comps</xpath>
+        <value>
+          <li Class="CompProperties_AffectedByFacilities">
+            <linkableFacilities>
+              <li>MOC_AlchemyRack</li>
+            </linkableFacilities>
+          </li>
+        </value>
+      </match>
+    </nomatch>
+  </Operation>
+
+  <!-- Connect Crystal Reliquary & Calligraphy Desk directly to MANA ODYSSEY MO_ManaCrucible -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="MO_ManaCrucible"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="MO_ManaCrucible"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+      <value>
+        <li>MOC_CrystalReliquary</li>
+        <li>MOC_CovenantCalligraphyDesk</li>
+        <li>MOC_AlchemyRack</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="MO_ManaCrucible"]/comps</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MO_ManaCrucible"]/comps</xpath>
+        <value>
+          <li Class="CompProperties_AffectedByFacilities">
+            <linkableFacilities>
+              <li>MOC_CrystalReliquary</li>
+              <li>MOC_CovenantCalligraphyDesk</li>
+              <li>MOC_AlchemyRack</li>
+            </linkableFacilities>
+          </li>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MO_ManaCrucible"]</xpath>
+        <value>
+          <comps>
+            <li Class="CompProperties_AffectedByFacilities">
+              <linkableFacilities>
+                <li>MOC_CrystalReliquary</li>
+                <li>MOC_CovenantCalligraphyDesk</li>
+                <li>MOC_AlchemyRack</li>
+              </linkableFacilities>
+            </li>
+          </comps>
+        </value>
+      </nomatch>
+    </nomatch>
+  </Operation>
+
+  <!-- Connect V8 facilities to Concordance's own Academic Lectern & Seal Workbench -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="MOC_AcademicLectern"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="MOC_AcademicLectern"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+      <value>
+        <li>MOC_ScrollTechniqueCabinet</li>
+        <li>MOC_CovenantCalligraphyDesk</li>
+        <li>MOC_CartographerAstrolabe</li>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="MOC_SealWorkbench"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="MOC_SealWorkbench"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+      <value>
+        <li>MOC_CrystalReliquary</li>
+        <li>MOC_CovenantCalligraphyDesk</li>
+      </value>
+    </match>
+  </Operation>
+</Patch>

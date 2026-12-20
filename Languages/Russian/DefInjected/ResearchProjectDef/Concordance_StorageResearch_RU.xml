@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MOC_SpatialPockets.label>пространственные карманы</MOC_SpatialPockets.label>
+  <MOC_SpatialPockets.description>Открывает Сундук Разлома на 12 стаков в клетку с защитой от погоды.</MOC_SpatialPockets.description>
+
+  <MOC_TetherNetwork.label>сеть Уз и пересылки</MOC_TetherNetwork.label>
+  <MOC_TetherNetwork.description>Открывает Сетевой сундук Уз с 8 каналами, поиском и межкартной связью.</MOC_TetherNetwork.description>
+
+  <MOC_ChronoPreservation.label>хроно-консервация</MOC_ChronoPreservation.label>
+  <MOC_ChronoPreservation.description>Открывает Хроно-саркофаг стазиса и Кристальный реликварий.</MOC_ChronoPreservation.description>
+
+  <MOC_ConcordantSynthesis.label>синтез Конкордантов</MOC_ConcordantSynthesis.label>
+  <MOC_ConcordantSynthesis.description>Мастер-доктрина, объединяющая сеть хранилищ, промышленность RimWorld и техники MANA ODYSSEY.</MOC_ConcordantSynthesis.description>
+
+  <MOC_MagneticLogistics.label>магнитная логистика</MOC_MagneticLogistics.label>
+  <MOC_MagneticLogistics.description>Открывает Грави-паллету и Магнитную стойку наборов.</MOC_MagneticLogistics.description>
+
+  <MOC_ArmorySeals.label>оружейные печати</MOC_ArmorySeals.label>
+  <MOC_ArmorySeals.description>Открывает Оружейную печать с автопочинкой снаряжения.</MOC_ArmorySeals.description>
+
+  <MOC_IllusionStash.label>иллюзия неприметности</MOC_IllusionStash.label>
+  <MOC_IllusionStash.description>Открывает Маскированный тайник, снижающий розыск Совета Магов.</MOC_IllusionStash.description>
+
+  <MOC_SteamComfort.label>паровой комфорт и переработка</MOC_SteamComfort.label>
+  <MOC_SteamComfort.description>Открывает Паровую купель, Алхимический стеллаж и Урну-конденсатор.</MOC_SteamComfort.description>
+
+  <MOC_CovenantCalligraphy.label>каллиграфия Завета</MOC_CovenantCalligraphy.label>
+  <MOC_CovenantCalligraphy.description>Открывает Шкаф свитков и техник и Стол каллиграфии Завета.</MOC_CovenantCalligraphy.description>
+
+  <MOC_DreamAbode.label>обитель сновидений</MOC_DreamAbode.label>
+  <MOC_DreamAbode.description>Открывает Парящее кресло-медитатор и Кушетку сновидца.</MOC_DreamAbode.description>
+
+  <MOC_ConcordComfort.label>уют Согласия</MOC_ConcordComfort.label>
+  <MOC_ConcordComfort.description>Открывает Рунический ковёр-оберег и бра «Тихие звёзды».</MOC_ConcordComfort.description>
+
+  <MOC_AstralCartography.label>астрономическая картография</MOC_AstralCartography.label>
+  <MOC_AstralCartography.description>Открывает Астролябию картографа и Кабинет куратора.</MOC_AstralCartography.description>
+</LanguageData>

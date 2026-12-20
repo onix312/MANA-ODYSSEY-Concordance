@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MOC_Inspect_LinkedStorage>Network: {0} | Mode: {1} | Priority: {2} ({3}/{4} stacks)</MOC_Inspect_LinkedStorage>
+  <MOC_Inspect_CrossMapOn>Cross-Map Tether Link: ACTIVE</MOC_Inspect_CrossMapOn>
+  <MOC_Inspect_StealthStash>Mirage Stealth: {0} contraband item(s) veiled (-20% Council heat)</MOC_Inspect_StealthStash>
+  <MOC_Inspect_CondenserBuf>Condenser Buffer: {0}% (100% = MO_ManaCrystal)</MOC_Inspect_CondenserBuf>
+  <MOC_Inspect_ZeroPowerStasis>Zero-Power Stasis: Rot frozen</MOC_Inspect_ZeroPowerStasis>
+
+  <MOC_Gizmo_OpenStorageNet>Storage Network</MOC_Gizmo_OpenStorageNet>
+  <MOC_Gizmo_OpenStorageNet_Desc>Open the Concordance Linked Storage Network manager to search, route, and pull items across all channels.</MOC_Gizmo_OpenStorageNet_Desc>
+  <MOC_Gizmo_StorageChannel>Channel #{0}</MOC_Gizmo_StorageChannel>
+  <MOC_Gizmo_StorageChannel_Desc>Cycle linked storage channel (1-8).</MOC_Gizmo_StorageChannel_Desc>
+  <MOC_Gizmo_StorageMode>Mode: {0}</MOC_Gizmo_StorageMode>
+  <MOC_Gizmo_StorageMode_Desc>Cycle transfer mode: Disabled / Provider / Receiver / Buffer / Balanced.</MOC_Gizmo_StorageMode_Desc>
+  <MOC_Gizmo_StoragePrio>Priority: {0}</MOC_Gizmo_StoragePrio>
+  <MOC_Gizmo_StoragePrio_Desc>Cycle network routing priority.</MOC_Gizmo_StoragePrio_Desc>
+  <MOC_Gizmo_StorageSyncNow>Sync Now</MOC_Gizmo_StorageSyncNow>
+  <MOC_Gizmo_StorageSyncNow_Desc>Trigger an immediate transfer pulse across all linked storage channels.</MOC_Gizmo_StorageSyncNow_Desc>
+  <MOC_Gizmo_CrossMap>Cross-Map Link</MOC_Gizmo_CrossMap>
+  <MOC_Gizmo_CrossMap_Desc>Allow this Tether Chest to transfer items between different player colony maps.</MOC_Gizmo_CrossMap_Desc>
+  <MOC_Gizmo_EquipKit>Equip Best Kit</MOC_Gizmo_EquipKit>
+  <MOC_Gizmo_EquipKit_Desc>Equip the best repaired weapon and up to 3 apparel pieces from this rack onto the selected colonist.</MOC_Gizmo_EquipKit_Desc>
+
+  <MOC_Gizmo_SaveCivilian>Save Civilian Kit</MOC_Gizmo_SaveCivilian>
+  <MOC_Gizmo_SaveCivilian_Desc>Remember the selected colonist's current weapon and apparel as their Civilian loadout.</MOC_Gizmo_SaveCivilian_Desc>
+  <MOC_Gizmo_SaveCombat>Save Combat Kit</MOC_Gizmo_SaveCombat>
+  <MOC_Gizmo_SaveCombat_Desc>Remember the selected colonist's current weapon and apparel as their Combat loadout.</MOC_Gizmo_SaveCombat_Desc>
+  <MOC_Gizmo_SwapLoadout>Swap Loadout</MOC_Gizmo_SwapLoadout>
+  <MOC_Gizmo_SwapLoadout_Desc>Swap the selected colonist between their saved Civilian and Combat loadouts.</MOC_Gizmo_SwapLoadout_Desc>
+
+  <MOC_StorageUI_Title>Concordance Linked Storage Network</MOC_StorageUI_Title>
+  <MOC_StorageUI_TabNetwork>Network</MOC_StorageUI_TabNetwork>
+  <MOC_StorageUI_TabSearch>Search &amp; Pull</MOC_StorageUI_TabSearch>
+  <MOC_StorageUI_TabChannels>Channels</MOC_StorageUI_TabChannels>
+  <MOC_StorageUI_Search>Search:</MOC_StorageUI_Search>
+  <MOC_StorageUI_PullToColonist>Pull to Colonist</MOC_StorageUI_PullToColonist>
+  <MOC_StorageUI_Footer>Linked storages: {0} | Total transfers: {1}</MOC_StorageUI_Footer>
+
+  <MOC_Msg_StorageSynced>Storage network synced: moved {0} stack(s).</MOC_Msg_StorageSynced>
+  <MOC_Msg_CondenserCrystal>Steam Condenser Bin crystallized a fresh mana crystal!</MOC_Msg_CondenserCrystal>
+  <MOC_Msg_KitEquipped>{0} equipped gear from the Rune Armory Rack.</MOC_Msg_KitEquipped>
+  <MOC_Msg_NeedCrossMapTether>Enable Cross-Map Link on a Tether Chest to pull items from another map.</MOC_Msg_NeedCrossMapTether>
+  <MOC_Msg_LoadoutSaved>Saved {1} loadout for {0}.</MOC_Msg_LoadoutSaved>
+  <MOC_Msg_LoadoutEmpty>Save both a Civilian and Combat loadout first.</MOC_Msg_LoadoutEmpty>
+  <MOC_Msg_LoadoutSwapped>{0} swapped to {1} loadout.</MOC_Msg_LoadoutSwapped>
+</LanguageData>
