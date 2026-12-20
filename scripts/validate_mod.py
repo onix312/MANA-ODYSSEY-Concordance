@@ -216,7 +216,10 @@ for rel, td in spell_trees:
 
 # 4. Validate class refs in XML against C# source
 cs_classes = set()
-cs_files = sorted((ROOT / "Source" / "ManaOdysseyConcordance").glob("*.cs"))
+cs_files = sorted(
+    list((ROOT / "Source" / "ManaOdysseyConcordance").glob("*.cs"))
+    + list((ROOT / "Source").glob("Concordance*.cs"))
+)
 for cf in cs_files:
     txt = cf.read_text(encoding="utf-8")
     for m in re.finditer(r"\bclass\s+([A-Za-z_][A-Za-z0-9_]*)", txt):

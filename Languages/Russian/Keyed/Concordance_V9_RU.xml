@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Кнопки входа -->
+  <MOC_V9_OpenButton>V9: Эпоха магии</MOC_V9_OpenButton>
+  <MOC_V9_OpenSettingsButton>Настройки V9: Эпоха магии ({0}/{1} модулей)</MOC_V9_OpenSettingsButton>
+
+  <!-- Заголовок и вкладки окна V9 -->
+  <MOC_V9_UI_Title>Concordance V9.0 — Эпоха магии (alpha.1)</MOC_V9_UI_Title>
+  <MOC_V9_UI_NoGame>Откройте сохранение, чтобы управлять системами V9.</MOC_V9_UI_NoGame>
+  <MOC_V9_UI_NoMages>На карте нет пробуждённых магов колонии.</MOC_V9_UI_NoMages>
+  <MOC_V9_UI_ModuleDisabled>Модуль отключён в настройках: {0}</MOC_V9_UI_ModuleDisabled>
+  <MOC_V9_Tab_Anatomy>Ядро (01)</MOC_V9_Tab_Anatomy>
+  <MOC_V9_Tab_Evolution>Эволюция (02)</MOC_V9_Tab_Evolution>
+  <MOC_V9_Tab_ChannelsRecoveryAge>Каналы/Мана/Возраст</MOC_V9_Tab_ChannelsRecoveryAge>
+  <MOC_V9_Tab_DLC>DLC и синергии</MOC_V9_Tab_DLC>
+  <MOC_V9_Tab_System>Система и профайл</MOC_V9_Tab_System>
+
+  <!-- Общие -->
+  <MOC_V9_Yes>Да</MOC_V9_Yes>
+  <MOC_V9_No>Нет</MOC_V9_No>
+  <MOC_V9_Active>Активен</MOC_V9_Active>
+  <MOC_V9_NotInstalled>Не установлен</MOC_V9_NotInstalled>
+  <MOC_V9_Badge_Alpha1>[alpha.1]</MOC_V9_Badge_Alpha1>
+  <MOC_V9_Badge_Roadmap>[этап 3–12]</MOC_V9_Badge_Roadmap>
+
+  <!-- Пресеты -->
+  <MOC_V9_Preset_Badge>Пресет: {0}</MOC_V9_Preset_Badge>
+  <MOC_V9_Preset_ClassicMO>Классический MANA ODYSSEY</MOC_V9_Preset_ClassicMO>
+  <MOC_V9_Preset_Recommended>Рекомендуемый</MOC_V9_Preset_Recommended>
+  <MOC_V9_Preset_Full>Полный</MOC_V9_Preset_Full>
+  <MOC_V9_Preset_Lite>Лёгкий</MOC_V9_Preset_Lite>
+  <MOC_V9_Preset_PeacefulMagic>Мирная магия</MOC_V9_Preset_PeacefulMagic>
+  <MOC_V9_Preset_MagicIndustry>Магическая индустрия</MOC_V9_Preset_MagicIndustry>
+  <MOC_V9_Preset_HardcoreMagic>Хардкорная магия</MOC_V9_Preset_HardcoreMagic>
+  <MOC_V9_Preset_Sandbox>Песочница</MOC_V9_Preset_Sandbox>
+  <MOC_V9_Preset_Custom>Пользовательский</MOC_V9_Preset_Custom>
+
+  <!-- Настройки 38 модулей -->
+  <MOC_V9_Settings_Title>Concordance V9 — модули ({0}/{1} включено)</MOC_V9_Settings_Title>
+  <MOC_V9_Settings_RestartWarn>Внимание: некоторые изменённые параметры с меткой [R] требуют перезапуска игры.</MOC_V9_Settings_RestartWarn>
+  <MOC_V9_Settings_DepWarn>  ↳ Требуется включить зависимый модуль: {0}</MOC_V9_Settings_DepWarn>
+  <MOC_V9_Settings_DlcWarn>  ↳ Требуется DLC: {0}</MOC_V9_Settings_DlcWarn>
+  <MOC_V9_Settings_SandboxEvo>Разрешить свободную эволюцию ядра (без требования стадии и стоимости)</MOC_V9_Settings_SandboxEvo>
+
+  <!-- Баланс -->
+  <MOC_V9_Bal_Recovery>Скорость восстановления маны: x{0}</MOC_V9_Bal_Recovery>
+  <MOC_V9_Bal_Aging>Темп магического старения: x{0}</MOC_V9_Bal_Aging>
+  <MOC_V9_Bal_Strain>Износ каналов при заклинаниях: x{0}</MOC_V9_Bal_Strain>
+  <MOC_V9_Bal_RepairCost>Стоимость ремонта и эволюции ядра: x{0}</MOC_V9_Bal_RepairCost>
+  <MOC_V9_Bal_EvoPower>Сила эффектов эволюции ядра: x{0}</MOC_V9_Bal_EvoPower>
+
+  <!-- 38 категорий модулей -->
+  <MOC_V9_Mod_CoreAnatomy>01. Индивидуальная структура ядра</MOC_V9_Mod_CoreAnatomy>
+  <MOC_V9_Mod_CoreEvolution>02. Эволюция ядра (8 направлений)</MOC_V9_Mod_CoreEvolution>
+  <MOC_V9_Mod_BodyChannels>03. Магические каналы организма</MOC_V9_Mod_BodyChannels>
+  <MOC_V9_Mod_ManaRecovery>04. Способы восстановления маны (8)</MOC_V9_Mod_ManaRecovery>
+  <MOC_V9_Mod_MagicalAging>05. Магическое старение и молодость</MOC_V9_Mod_MagicalAging>
+  <MOC_V9_Mod_SpellBuilder>06. Конструктор заклинаний</MOC_V9_Mod_SpellBuilder>
+  <MOC_V9_Mod_ElementalReactions>07. Стихийные реакции</MOC_V9_Mod_ElementalReactions>
+  <MOC_V9_Mod_SpellEvolution>08. Эволюция заклинаний</MOC_V9_Mod_SpellEvolution>
+  <MOC_V9_Mod_RuneProgramming>09. Руническое программирование</MOC_V9_Mod_RuneProgramming>
+  <MOC_V9_Mod_InterruptedCasting>10. Прерванное колдовство</MOC_V9_Mod_InterruptedCasting>
+  <MOC_V9_Mod_ActiveDuels>11. Активные магические дуэли</MOC_V9_Mod_ActiveDuels>
+  <MOC_V9_Mod_DomainsRework>12. Переработка доменов</MOC_V9_Mod_DomainsRework>
+  <MOC_V9_Mod_CombatFormations>13. Магические построения</MOC_V9_Mod_CombatFormations>
+  <MOC_V9_Mod_SpellInterception>14. Перехват заклинаний</MOC_V9_Mod_SpellInterception>
+  <MOC_V9_Mod_NonLethalSurrender>15. Сдача и нелетальный плен</MOC_V9_Mod_NonLethalSurrender>
+  <MOC_V9_Mod_AcademyAndMentoring>16–17. Академия и наставничество</MOC_V9_Mod_AcademyAndMentoring>
+  <MOC_V9_Mod_AwakeningPaths>18. 12 путей пробуждения магии</MOC_V9_Mod_AwakeningPaths>
+  <MOC_V9_Mod_MagicalLiteracy>19. Магическая грамотность</MOC_V9_Mod_MagicalLiteracy>
+  <MOC_V9_Mod_MagicHeredity>20. Наследственность магии (Biotech)</MOC_V9_Mod_MagicHeredity>
+  <MOC_V9_Mod_ManaPowerGrid>21. Сеть распределения маны</MOC_V9_Mod_ManaPowerGrid>
+  <MOC_V9_Mod_NonElectricChains>22. Безэлектрические цепочки производства</MOC_V9_Mod_NonElectricChains>
+  <MOC_V9_Mod_GolemBuilder>23. Конструктор големов</MOC_V9_Mod_GolemBuilder>
+  <MOC_V9_Mod_EvolvingArtifacts>24. Развивающиеся артефакты</MOC_V9_Mod_EvolvingArtifacts>
+  <MOC_V9_Mod_DynamicEconomy>25. Динамическая магическая экономика</MOC_V9_Mod_DynamicEconomy>
+  <MOC_V9_Mod_WorldManaFlows>26. Глобальные потоки маны мира</MOC_V9_Mod_WorldManaFlows>
+  <MOC_V9_Mod_AnimalEvolution>28. Эволюция магических животных</MOC_V9_Mod_AnimalEvolution>
+  <MOC_V9_Mod_ExpeditionsAndRuins>30. Экспедиции и подземелья</MOC_V9_Mod_ExpeditionsAndRuins>
+  <MOC_V9_Mod_CouncilAndLaws>31–32. Совет магов и законы колонии</MOC_V9_Mod_CouncilAndLaws>
+  <MOC_V9_Mod_InvestigationsAndCults>33–34. Расследования и тайные ордена</MOC_V9_Mod_InvestigationsAndCults>
+  <MOC_V9_Mod_WorldFactionSim>35. Динамическое развитие фракций</MOC_V9_Mod_WorldFactionSim>
+  <MOC_V9_Mod_PersonalityAndDreams>36/38. Личность и совместные сны</MOC_V9_Mod_PersonalityAndDreams>
+  <MOC_V9_Mod_Familiars>39. Фамильяры</MOC_V9_Mod_Familiars>
+  <MOC_V9_Mod_PocketDimensionsAndLiving>41–42. Карманные миры и живые здания</MOC_V9_Mod_PocketDimensionsAndLiving>
+  <MOC_V9_Mod_RoomsTransportMobile>43–45. Комнаты, транспорт, мобильная база</MOC_V9_Mod_RoomsTransportMobile>
+  <MOC_V9_Mod_ResearchAndCustomSchool>46–48. Наука, реликвии и своя школа</MOC_V9_Mod_ResearchAndCustomSchool>
+  <MOC_V9_Mod_MegaprojectsAndEndings>49–50. Мегапроекты и 10 концовок</MOC_V9_Mod_MegaprojectsAndEndings>
+  <MOC_V9_Mod_DoctrinesAndProfessions>Доктрины (10) и профессии (20)</MOC_V9_Mod_DoctrinesAndProfessions>
+  <MOC_V9_Mod_CrossDLCSynergies>Интеграция 5 DLC и 8 синергий</MOC_V9_Mod_CrossDLCSynergies>
+
+  <!-- Механика 01: Анатомия ядра -->
+  <MOC_V9_Anatomy_Header>Анатомия ядра: {0}</MOC_V9_Anatomy_Header>
+  <MOC_V9_Anatomy_Summary>Средняя целостность: {0}% | Эффективность чар: {1} | Защита от разрыва: {2}</MOC_V9_Anatomy_Summary>
+  <MOC_V9_Part_Line>{0} — Ур. {1}/5  ({2}%)</MOC_V9_Part_Line>
+  <MOC_V9_Part_Center>Центр ядра</MOC_V9_Part_Center>
+  <MOC_V9_Part_Channels>Основные каналы</MOC_V9_Part_Channels>
+  <MOC_V9_Part_Shell>Защитная оболочка</MOC_V9_Part_Shell>
+  <MOC_V9_Part_Resonators>Резонаторы</MOC_V9_Part_Resonators>
+  <MOC_V9_Part_AuxNodes>Вспомогательные узлы</MOC_V9_Part_AuxNodes>
+  <MOC_V9_PartDesc_Center>Хранит базовый резервуар маны и стабилизирует рост стадий.</MOC_V9_PartDesc_Center>
+  <MOC_V9_PartDesc_Channels>Снижает износ и утечку маны при чтении заклинаний.</MOC_V9_PartDesc_Channels>
+  <MOC_V9_PartDesc_Shell>Защищает от обратного удара и разрыва ядра.</MOC_V9_PartDesc_Shell>
+  <MOC_V9_PartDesc_Resonators>Усиливает эффективность вложения маны в чары.</MOC_V9_PartDesc_Resonators>
+  <MOC_V9_PartDesc_AuxNodes>Стабилизирует одновременные потоки и переполнение.</MOC_V9_PartDesc_AuxNodes>
+  <MOC_V9_Btn_Repair>Ремонт</MOC_V9_Btn_Repair>
+  <MOC_V9_Btn_Upgrade>Усилить</MOC_V9_Btn_Upgrade>
+  <MOC_V9_Btn_MaxTier>Макс.</MOC_V9_Btn_MaxTier>
+
+  <!-- Механика 02: Эволюция ядра -->
+  <MOC_V9_Evo_Header>Эволюция ядра ({0}): {1}</MOC_V9_Evo_Header>
+  <MOC_V9_Evo_Metrics>Доп. резерв: {0} | Заряд всплеска: {1}% | Общий пул колонии: {2}/{3}</MOC_V9_Evo_Metrics>
+  <MOC_V9_Evo_Current>Выбрано</MOC_V9_Evo_Current>
+  <MOC_V9_Btn_SelectEvo>Эволюционировать</MOC_V9_Btn_SelectEvo>
+  <MOC_V9_Btn_InstallArtModule>Установить модуль ({0}/3, 2 комп.)</MOC_V9_Btn_InstallArtModule>
+  <MOC_V9_Evo_Standard>Стандартное</MOC_V9_Evo_Standard>
+  <MOC_V9_Evo_Compressed>Сжатое</MOC_V9_Evo_Compressed>
+  <MOC_V9_Evo_Split>Разделённое</MOC_V9_Evo_Split>
+  <MOC_V9_Evo_Living>Живое</MOC_V9_Evo_Living>
+  <MOC_V9_Evo_Absorbing>Поглощающее</MOC_V9_Evo_Absorbing>
+  <MOC_V9_Evo_Collective>Коллективное</MOC_V9_Evo_Collective>
+  <MOC_V9_Evo_Artificial>Искусственное</MOC_V9_Evo_Artificial>
+  <MOC_V9_Evo_Unstable>Нестабильное</MOC_V9_Evo_Unstable>
+  <MOC_V9_Evo_Spatial>Пространственное</MOC_V9_Evo_Spatial>
+  <MOC_V9_EvoDesc_Standard>Сбалансированное базовое ядро без специализированной перестройки.</MOC_V9_EvoDesc_Standard>
+  <MOC_V9_EvoDesc_Compressed>Накапливает плотный заряд и возвращает 20% стоимости заклинания при перегрузке.</MOC_V9_EvoDesc_Compressed>
+  <MOC_V9_EvoDesc_Split>Формирует второй суб-резерв (до 60% макс. маны), автоматически питающий основу при просадке.</MOC_V9_EvoDesc_Split>
+  <MOC_V9_EvoDesc_Living>Самостоятельно чинит анатомию ядра; при нехватке маны расходует сытость ради выживания.</MOC_V9_EvoDesc_Living>
+  <MOC_V9_EvoDesc_Absorbing>Вытягивает ману из ближайших враждебных магов в радиусе 12 клеток.</MOC_V9_EvoDesc_Absorbing>
+  <MOC_V9_EvoDesc_Collective>Отдаёт излишки выше 80% в общий пул колонии и черпает из него при падении ниже 40%.</MOC_V9_EvoDesc_Collective>
+  <MOC_V9_EvoDesc_Artificial>Не подвержено магическому старению, принимает до 3 инженерных модулей усиления регенерации.</MOC_V9_EvoDesc_Artificial>
+  <MOC_V9_EvoDesc_Unstable>Быстро копит всплеск, резко пополняя ману на пике, но рискует обжечь каналы.</MOC_V9_EvoDesc_Unstable>
+  <MOC_V9_EvoDesc_Spatial>Прячет избыток маны в карманном резерве (до 150% от максимума) для долгого боя.</MOC_V9_EvoDesc_Spatial>
+
+  <!-- Механики 03, 04, 05 -->
+  <MOC_V9_Channels_Header>03. Каналы организма</MOC_V9_Channels_Header>
+  <MOC_V9_Channels_Status>Искусственный кондуит: {0} | Закупорка: {1} | Ожог каналов: {2}</MOC_V9_Channels_Status>
+  <MOC_V9_Recovery_Header>04. Восстановление маны (+{0}/редкий тик; ведущий: {1})</MOC_V9_Recovery_Header>
+  <MOC_V9_Prio_0>Выкл.</MOC_V9_Prio_0>
+  <MOC_V9_Prio_1>Обычный</MOC_V9_Prio_1>
+  <MOC_V9_Prio_2>Приоритет</MOC_V9_Prio_2>
+  <MOC_V9_Rec_Meditation>Медитация</MOC_V9_Rec_Meditation>
+  <MOC_V9_Rec_Sleep>Глубокий сон</MOC_V9_Rec_Sleep>
+  <MOC_V9_Rec_Sunlight>Солнечный свет</MOC_V9_Rec_Sunlight>
+  <MOC_V9_Rec_Moonlight>Лунный свет</MOC_V9_Rec_Moonlight>
+  <MOC_V9_Rec_BloodVitality>Сила крови</MOC_V9_Rec_BloodVitality>
+  <MOC_V9_Rec_StormAmbient>Энергия бури</MOC_V9_Rec_StormAmbient>
+  <MOC_V9_Rec_LeyCrystalProximity>Узлы и хранилища маны</MOC_V9_Rec_LeyCrystalProximity>
+  <MOC_V9_Rec_FoodAlchemy>Алхимия питания</MOC_V9_Rec_FoodAlchemy>
+  <MOC_V9_Aging_Header>05. Магическое старение</MOC_V9_Aging_Header>
+  <MOC_V9_Aging_Summary>Био-возраст: {0} лет | Временной долг: {1} лет | Множитель: x{2}</MOC_V9_Aging_Summary>
+  <MOC_V9_Aging_Slider>Скорость старения мага: x{0}</MOC_V9_Aging_Slider>
+  <MOC_V9_Btn_LockYouth>Закрепить молодость</MOC_V9_Btn_LockYouth>
+  <MOC_V9_Btn_UnlockYouth>Снять якорь молодости</MOC_V9_Btn_UnlockYouth>
+  <MOC_V9_Btn_Rejuvenate>Омолодить (-3 г., 180 сер.)</MOC_V9_Btn_Rejuvenate>
+  <MOC_V9_Btn_TransferDebt>Передать 1 г. долга</MOC_V9_Btn_TransferDebt>
+  <MOC_V9_Aging_Note>Якорь молодости постоянно тратит ману и копит временной долг. Минимальный безопасный возраст: 18 лет.</MOC_V9_Aging_Note>
+
+  <!-- DLC и 8 синергий -->
+  <MOC_V9_DLC_Header>Активные DLC: {0}/5 | Кросс-DLC синергии: {1}/8</MOC_V9_DLC_Header>
+  <MOC_V9_DLC_Row>{0}: {1}</MOC_V9_DLC_Row>
+  <MOC_V9_Syn_Header>Кросс-DLC комбинации</MOC_V9_Syn_Header>
+  <MOC_V9_Syn_RoyaltyBiotech>Royalty + Biotech — Имперская программа магических ксенотипов</MOC_V9_Syn_RoyaltyBiotech>
+  <MOC_V9_Syn_RoyaltyIdeology>Royalty + Ideology — Магическая государственная религия</MOC_V9_Syn_RoyaltyIdeology>
+  <MOC_V9_Syn_BiotechAnomaly>Biotech + Anomaly — Исследование аномальных магических генов</MOC_V9_Syn_BiotechAnomaly>
+  <MOC_V9_Syn_AnomalyOdyssey>Anomaly + Odyssey — Космическая лаборатория содержания сущностей</MOC_V9_Syn_AnomalyOdyssey>
+  <MOC_V9_Syn_OdysseyRoyalty>Odyssey + Royalty — Имперская летающая магическая крепость</MOC_V9_Syn_OdysseyRoyalty>
+  <MOC_V9_Syn_OdysseyBiotech>Odyssey + Biotech — Мобильная фабрика големов и механоидов</MOC_V9_Syn_OdysseyBiotech>
+  <MOC_V9_Syn_IdeologyAnomaly>Ideology + Anomaly — Культ магических сущностей</MOC_V9_Syn_IdeologyAnomaly>
+  <MOC_V9_Syn_BiotechIdeology>Biotech + Ideology — Идеологическое отношение к наследственным магам</MOC_V9_Syn_BiotechIdeology>
+
+  <!-- Система / миграция / профайлер -->
+  <MOC_V9_Sys_Version>Схема сохранения: v{0} | Сборка мода: {1}</MOC_V9_Sys_Version>
+  <MOC_V9_Sys_Modules>Включено категорий: {0}/{1} | Активно в alpha.1: {2}</MOC_V9_Sys_Modules>
+  <MOC_V9_Sys_Migration>Статус миграции: {0}</MOC_V9_Sys_Migration>
+  <MOC_V9_Sys_Profiler>Включить профилировщик редких тиков (режим разработчика)</MOC_V9_Sys_Profiler>
+  <MOC_V9_Sys_ProfilerStats>Тиков: {0} | Кэш магов: {1} | Посл.: {2} мс | Макс.: {3} мс | Очищено записей: {4}</MOC_V9_Sys_ProfilerStats>
+  <MOC_V9_Sys_OpenModSettings>Открыть все 38 категорий настроек</MOC_V9_Sys_OpenModSettings>
+  <MOC_V9_Sys_RunCleanup>Очистить устаревшие записи и кэш</MOC_V9_Sys_RunCleanup>
+  <MOC_V9_Migration_Fresh>Новая кампания V9 инициализирована чисто.</MOC_V9_Migration_Fresh>
+  <MOC_V9_Migration_Upgraded>Сохранение мигрировано со схемы v{0} на v{1} без удаления данных V7/V8.</MOC_V9_Migration_Upgraded>
+
+  <!-- Сообщения -->
+  <MOC_V9_Msg_NotEnoughSilver>Недостаточно серебра (требуется {0}).</MOC_V9_Msg_NotEnoughSilver>
+  <MOC_V9_Msg_NotEnoughUpgrade>Недостаточно ресурсов для усиления ({0} серебра и {1} стали).</MOC_V9_Msg_NotEnoughUpgrade>
+  <MOC_V9_Msg_NotEnoughComponents>Недостаточно компонентов (требуется {0}).</MOC_V9_Msg_NotEnoughComponents>
+  <MOC_V9_Msg_PartRepaired>{0}: восстановлен узел «{1}».</MOC_V9_Msg_PartRepaired>
+  <MOC_V9_Msg_PartUpgraded>{0}: «{1}» усилен до уровня {2}.</MOC_V9_Msg_PartUpgraded>
+  <MOC_V9_Msg_EvoRequiresStage>Для эволюции ядра требуется минимум стадия {0}.</MOC_V9_Msg_EvoRequiresStage>
+  <MOC_V9_Msg_EvoChanged>{0}: тип ядра изменён на «{1}».</MOC_V9_Msg_EvoChanged>
+  <MOC_V9_Msg_AgeFloorReached>Достигнут минимальный безопасный биологический возраст (18 лет).</MOC_V9_Msg_AgeFloorReached>
+  <MOC_V9_Msg_Rejuvenated>{0}: биологический возраст уменьшен на {1} г.</MOC_V9_Msg_Rejuvenated>
+  <MOC_V9_Msg_DebtTransferred>Передано {0} г. временного долга от {1} к {2}.</MOC_V9_Msg_DebtTransferred>
+</LanguageData>

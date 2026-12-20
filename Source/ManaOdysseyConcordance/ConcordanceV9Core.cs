@@ -1,0 +1,755 @@
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using ManaOdyssey.Core;
+using RimWorld;
+using UnityEngine;
+using Verse;
+
+namespace ManaOdysseyConcordance
+{
+    /// <summary>
+    /// All 38 toggleable V9.0 "Age of Magic" categories covering the 46 approved mechanics
+    /// (mechanics 27, 29, 37, 40 intentionally excluded).
+    /// </summary>
+    public enum ConcordanceV9Module
+    {
+        CoreAnatomy = 0,          // 01
+        CoreEvolution = 1,        // 02
+        BodyChannels = 2,         // 03
+        ManaRecovery = 3,         // 04
+        MagicalAging = 4,         // 05
+        SpellBuilder = 5,         // 06
+        ElementalReactions = 6,   // 07
+        SpellEvolution = 7,       // 08
+        RuneProgramming = 8,      // 09
+        InterruptedCasting = 9,   // 10
+        ActiveDuels = 10,         // 11
+        DomainsRework = 11,       // 12
+        CombatFormations = 12,    // 13
+        SpellInterception = 13,   // 14
+        NonLethalSurrender = 14,  // 15
+        AcademyAndMentoring = 15, // 16-17
+        AwakeningPaths = 16,      // 18
+        MagicalLiteracy = 17,     // 19
+        MagicHeredity = 18,       // 20 (Biotech-aware)
+        ManaPowerGrid = 19,       // 21
+        NonElectricChains = 20,   // 22
+        GolemBuilder = 21,        // 23
+        EvolvingArtifacts = 22,   // 24
+        DynamicEconomy = 23,      // 25
+        WorldManaFlows = 24,      // 26
+        AnimalEvolution = 25,     // 28
+        ExpeditionsAndRuins = 26, // 30
+        CouncilAndLaws = 27,      // 31-32
+        InvestigationsAndCults = 28, // 33-34
+        WorldFactionSim = 29,     // 35
+        PersonalityAndDreams = 30,// 36, 38
+        Familiars = 31,           // 39
+        PocketDimensionsAndLiving = 32, // 41-42
+        RoomsTransportMobile = 33,// 43-45
+        ResearchAndCustomSchool = 34,   // 46-48
+        MegaprojectsAndEndings = 35,    // 49-50
+        DoctrinesAndProfessions = 36,   // 10 doctrines + 20 professions
+        CrossDLCSynergies = 37    // 5 DLC modules + 8 cross-DLC synergies
+    }
+
+    /// <summary>9 configuration presets specified for V9.0.</summary>
+    public enum ConcordanceV9Preset
+    {
+        ClassicMO,
+        Recommended,
+        Full,
+        Lite,
+        PeacefulMagic,
+        MagicIndustry,
+        HardcoreMagic,
+        Sandbox,
+        Custom
+    }
+
+    public sealed class ConcordanceV9ModuleMeta
+    {
+        public readonly ConcordanceV9Module module;
+        public readonly string key;
+        public readonly string requiredDlcPackageId;
+        public readonly bool requiresRestart;
+        public readonly bool implementedInAlpha1;
+        public readonly ConcordanceV9Module[] dependencies;
+
+        public ConcordanceV9ModuleMeta(
+            ConcordanceV9Module module,
+            string key,
+            bool implementedInAlpha1,
+            bool requiresRestart = false,
+            string requiredDlcPackageId = null,
+            params ConcordanceV9Module[] dependencies)
+        {
+            this.module = module;
+            this.key = key;
+            this.implementedInAlpha1 = implementedInAlpha1;
+            this.requiresRestart = requiresRestart;
+            this.requiredDlcPackageId = requiredDlcPackageId;
+            this.dependencies = dependencies ?? Array.Empty<ConcordanceV9Module>();
+        }
+    }
+
+    public sealed class ConcordanceV9DLCSynergyInfo
+    {
+        public readonly string key;
+        public readonly string dlcA;
+        public readonly string dlcB;
+        public ConcordanceV9DLCSynergyInfo(string key, string dlcA, string dlcB)
+        {
+            this.key = key;
+            this.dlcA = dlcA;
+            this.dlcB = dlcB;
+        }
+        public bool Active => ConcordanceV9DLC.IsActive(dlcA) && ConcordanceV9DLC.IsActive(dlcB);
+    }
+
+    /// <summary>Safe runtime detection for all 5 RimWorld DLCs and 8 cross-DLC synergies.</summary>
+    public static class ConcordanceV9DLC
+    {
+        public const string RoyaltyId = "ludeon.rimworld.royalty";
+        public const string IdeologyId = "ludeon.rimworld.ideology";
+        public const string BiotechId = "ludeon.rimworld.biotech";
+        public const string AnomalyId = "ludeon.rimworld.anomaly";
+        public const string OdysseyId = "ludeon.rimworld.odyssey";
+
+        public static readonly string[] AllDlcIds =
+        {
+            RoyaltyId, IdeologyId, BiotechId, AnomalyId, OdysseyId
+        };
+
+        public static readonly ConcordanceV9DLCSynergyInfo[] Synergies =
+        {
+            new ConcordanceV9DLCSynergyInfo("MOC_V9_Syn_RoyaltyBiotech", RoyaltyId, BiotechId),
+            new ConcordanceV9DLCSynergyInfo("MOC_V9_Syn_RoyaltyIdeology", RoyaltyId, IdeologyId),
+            new ConcordanceV9DLCSynergyInfo("MOC_V9_Syn_BiotechAnomaly", BiotechId, AnomalyId),
+            new ConcordanceV9DLCSynergyInfo("MOC_V9_Syn_AnomalyOdyssey", AnomalyId, OdysseyId),
+            new ConcordanceV9DLCSynergyInfo("MOC_V9_Syn_OdysseyRoyalty", OdysseyId, RoyaltyId),
+            new ConcordanceV9DLCSynergyInfo("MOC_V9_Syn_OdysseyBiotech", OdysseyId, BiotechId),
+            new ConcordanceV9DLCSynergyInfo("MOC_V9_Syn_IdeologyAnomaly", IdeologyId, AnomalyId),
+            new ConcordanceV9DLCSynergyInfo("MOC_V9_Syn_BiotechIdeology", BiotechId, IdeologyId)
+        };
+
+        public static bool IsActive(string packageId)
+        {
+            if (string.IsNullOrEmpty(packageId)) return true;
+            return ModsConfig.IsActive(packageId);
+        }
+
+        public static bool HasRoyalty => IsActive(RoyaltyId);
+        public static bool HasIdeology => IsActive(IdeologyId);
+        public static bool HasBiotech => IsActive(BiotechId);
+        public static bool HasAnomaly => IsActive(AnomalyId);
+        public static bool HasOdyssey => IsActive(OdysseyId);
+
+        public static int ActiveDlcCount()
+        {
+            int count = 0;
+            for (int i = 0; i < AllDlcIds.Length; i++)
+                if (IsActive(AllDlcIds[i])) count++;
+            return count;
+        }
+
+        public static int ActiveSynergyCount()
+        {
+            int count = 0;
+            for (int i = 0; i < Synergies.Length; i++)
+                if (Synergies[i].Active) count++;
+            return count;
+        }
+    }
+
+    /// <summary>Registry + Scribe-safe settings for all 38 V9.0 categories and 9 presets.</summary>
+    public class ConcordanceV9Settings : IExposable
+    {
+        public static readonly ConcordanceV9ModuleMeta[] Catalog = BuildCatalog();
+
+        public ConcordanceV9Preset activePreset = ConcordanceV9Preset.Recommended;
+        public Dictionary<string, bool> moduleFlags = new Dictionary<string, bool>();
+        public bool developerProfiler = false;
+        public bool enableExperimentalSandboxEvolution = false;
+
+        // Balance sliders
+        public float manaRecoveryMultiplier = 1.0f;
+        public float agingRateMultiplier = 1.0f;
+        public float channelStrainMultiplier = 1.0f;
+        public float coreRepairCostMultiplier = 1.0f;
+        public float evolutionPowerMultiplier = 1.0f;
+
+        private bool pendingRestartNotice;
+
+        public ConcordanceV9Settings()
+        {
+            EnsureDefaults();
+        }
+
+        private static ConcordanceV9ModuleMeta[] BuildCatalog()
+        {
+            return new[]
+            {
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CoreAnatomy, "CoreAnatomy", true),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CoreEvolution, "CoreEvolution", true, false, null, ConcordanceV9Module.CoreAnatomy),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.BodyChannels, "BodyChannels", true, false, null, ConcordanceV9Module.CoreAnatomy),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ManaRecovery, "ManaRecovery", true),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.MagicalAging, "MagicalAging", true, false, null, ConcordanceV9Module.CoreAnatomy),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellBuilder, "SpellBuilder", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ElementalReactions, "ElementalReactions", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellEvolution, "SpellEvolution", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.RuneProgramming, "RuneProgramming", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.InterruptedCasting, "InterruptedCasting", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ActiveDuels, "ActiveDuels", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DomainsRework, "DomainsRework", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CombatFormations, "CombatFormations", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellInterception, "SpellInterception", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.NonLethalSurrender, "NonLethalSurrender", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.AcademyAndMentoring, "AcademyAndMentoring", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.AwakeningPaths, "AwakeningPaths", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.MagicalLiteracy, "MagicalLiteracy", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.MagicHeredity, "MagicHeredity", false, true, ConcordanceV9DLC.BiotechId),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ManaPowerGrid, "ManaPowerGrid", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.NonElectricChains, "NonElectricChains", false, false, null, ConcordanceV9Module.ManaPowerGrid),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.GolemBuilder, "GolemBuilder", false, false, null, ConcordanceV9Module.ManaPowerGrid),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.EvolvingArtifacts, "EvolvingArtifacts", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DynamicEconomy, "DynamicEconomy", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.WorldManaFlows, "WorldManaFlows", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.AnimalEvolution, "AnimalEvolution", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ExpeditionsAndRuins, "ExpeditionsAndRuins", false, false, null, ConcordanceV9Module.WorldManaFlows),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CouncilAndLaws, "CouncilAndLaws", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.InvestigationsAndCults, "InvestigationsAndCults", false, false, null, ConcordanceV9Module.CouncilAndLaws),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.WorldFactionSim, "WorldFactionSim", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.PersonalityAndDreams, "PersonalityAndDreams", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.Familiars, "Familiars", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.PocketDimensionsAndLiving, "PocketDimensionsAndLiving", false, true),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.RoomsTransportMobile, "RoomsTransportMobile", false, true),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ResearchAndCustomSchool, "ResearchAndCustomSchool", false, true),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.MegaprojectsAndEndings, "MegaprojectsAndEndings", false, true),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DoctrinesAndProfessions, "DoctrinesAndProfessions", false),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CrossDLCSynergies, "CrossDLCSynergies", true)
+            };
+        }
+
+        public static ConcordanceV9ModuleMeta GetMeta(ConcordanceV9Module module)
+        {
+            int idx = (int)module;
+            if (idx >= 0 && idx < Catalog.Length && Catalog[idx].module == module) return Catalog[idx];
+            for (int i = 0; i < Catalog.Length; i++)
+                if (Catalog[i].module == module) return Catalog[i];
+            return Catalog[0];
+        }
+
+        public void EnsureDefaults()
+        {
+            if (moduleFlags == null) moduleFlags = new Dictionary<string, bool>();
+            for (int i = 0; i < Catalog.Length; i++)
+            {
+                string key = Catalog[i].key;
+                if (!moduleFlags.ContainsKey(key)) moduleFlags[key] = true;
+            }
+        }
+
+        public bool GetRaw(ConcordanceV9Module module)
+        {
+            EnsureDefaults();
+            return moduleFlags.TryGetValue(GetMeta(module).key, out bool val) ? val : true;
+        }
+
+        public void SetRaw(ConcordanceV9Module module, bool enabled)
+        {
+            EnsureDefaults();
+            var meta = GetMeta(module);
+            bool prev = GetRaw(module);
+            moduleFlags[meta.key] = enabled;
+            if (prev != enabled)
+            {
+                activePreset = ConcordanceV9Preset.Custom;
+                if (meta.requiresRestart) pendingRestartNotice = true;
+            }
+        }
+
+        /// <summary>Returns true only if this module, its optional DLC, and all dependencies are active.</summary>
+        public bool IsModuleActive(ConcordanceV9Module module)
+        {
+            var meta = GetMeta(module);
+            if (!GetRaw(module)) return false;
+            if (!ConcordanceV9DLC.IsActive(meta.requiredDlcPackageId)) return false;
+            for (int i = 0; i < meta.dependencies.Length; i++)
+            {
+                if (!IsModuleActive(meta.dependencies[i])) return false;
+            }
+            return true;
+        }
+
+        public bool HasMissingDependency(ConcordanceV9Module module, out ConcordanceV9Module missing)
+        {
+            var meta = GetMeta(module);
+            for (int i = 0; i < meta.dependencies.Length; i++)
+            {
+                if (!GetRaw(meta.dependencies[i]))
+                {
+                    missing = meta.dependencies[i];
+                    return true;
+                }
+            }
+            missing = ConcordanceV9Module.CoreAnatomy;
+            return false;
+        }
+
+        public int CountEnabled()
+        {
+            EnsureDefaults();
+            int n = 0;
+            for (int i = 0; i < Catalog.Length; i++)
+                if (GetRaw(Catalog[i].module)) n++;
+            return n;
+        }
+
+        public int CountImplementedActive()
+        {
+            int n = 0;
+            for (int i = 0; i < Catalog.Length; i++)
+                if (Catalog[i].implementedInAlpha1 && IsModuleActive(Catalog[i].module)) n++;
+            return n;
+        }
+
+        public bool PendingRestart => pendingRestartNotice;
+
+        public void ApplyPreset(ConcordanceV9Preset preset)
+        {
+            EnsureDefaults();
+            activePreset = preset;
+            if (preset == ConcordanceV9Preset.Custom) return;
+
+            // Start from explicit baseline per preset
+            bool baseValue = preset == ConcordanceV9Preset.Full || preset == ConcordanceV9Preset.Recommended || preset == ConcordanceV9Preset.Sandbox;
+            for (int i = 0; i < Catalog.Length; i++)
+            {
+                moduleFlags[Catalog[i].key] = baseValue;
+            }
+
+            switch (preset)
+            {
+                case ConcordanceV9Preset.ClassicMO:
+                    for (int i = 0; i < Catalog.Length; i++) moduleFlags[Catalog[i].key] = false;
+                    manaRecoveryMultiplier = 1.0f;
+                    agingRateMultiplier = 1.0f;
+                    channelStrainMultiplier = 0.0f;
+                    coreRepairCostMultiplier = 1.0f;
+                    evolutionPowerMultiplier = 1.0f;
+                    enableExperimentalSandboxEvolution = false;
+                    break;
+
+                case ConcordanceV9Preset.Lite:
+                    for (int i = 0; i < Catalog.Length; i++) moduleFlags[Catalog[i].key] = false;
+                    moduleFlags[GetMeta(ConcordanceV9Module.CoreAnatomy).key] = true;
+                    moduleFlags[GetMeta(ConcordanceV9Module.ManaRecovery).key] = true;
+                    moduleFlags[GetMeta(ConcordanceV9Module.BodyChannels).key] = true;
+                    moduleFlags[GetMeta(ConcordanceV9Module.CrossDLCSynergies).key] = true;
+                    manaRecoveryMultiplier = 1.15f;
+                    agingRateMultiplier = 1.0f;
+                    channelStrainMultiplier = 0.65f;
+                    coreRepairCostMultiplier = 0.75f;
+                    evolutionPowerMultiplier = 1.0f;
+                    enableExperimentalSandboxEvolution = false;
+                    break;
+
+                case ConcordanceV9Preset.PeacefulMagic:
+                    moduleFlags[GetMeta(ConcordanceV9Module.ActiveDuels).key] = false;
+                    moduleFlags[GetMeta(ConcordanceV9Module.InterruptedCasting).key] = false;
+                    moduleFlags[GetMeta(ConcordanceV9Module.InvestigationsAndCults).key] = false;
+                    manaRecoveryMultiplier = 1.25f;
+                    agingRateMultiplier = 0.85f;
+                    channelStrainMultiplier = 0.45f;
+                    coreRepairCostMultiplier = 0.70f;
+                    evolutionPowerMultiplier = 1.10f;
+                    enableExperimentalSandboxEvolution = false;
+                    break;
+
+                case ConcordanceV9Preset.MagicIndustry:
+                    for (int i = 0; i < Catalog.Length; i++) moduleFlags[Catalog[i].key] = false;
+                    moduleFlags[GetMeta(ConcordanceV9Module.CoreAnatomy).key] = true;
+                    moduleFlags[GetMeta(ConcordanceV9Module.CoreEvolution).key] = true;
+                    moduleFlags[GetMeta(ConcordanceV9Module.ManaRecovery).key] = true;
+                    moduleFlags[GetMeta(ConcordanceV9Module.ManaPowerGrid).key] = true;
+                    moduleFlags[GetMeta(ConcordanceV9Module.NonElectricChains).key] = true;
+                    moduleFlags[GetMeta(ConcordanceV9Module.GolemBuilder).key] = true;
+                    moduleFlags[GetMeta(ConcordanceV9Module.EvolvingArtifacts).key] = true;
+                    moduleFlags[GetMeta(ConcordanceV9Module.DynamicEconomy).key] = true;
+                    moduleFlags[GetMeta(ConcordanceV9Module.CrossDLCSynergies).key] = true;
+                    manaRecoveryMultiplier = 1.10f;
+                    agingRateMultiplier = 1.0f;
+                    channelStrainMultiplier = 0.85f;
+                    coreRepairCostMultiplier = 0.90f;
+                    evolutionPowerMultiplier = 1.15f;
+                    enableExperimentalSandboxEvolution = false;
+                    break;
+
+                case ConcordanceV9Preset.HardcoreMagic:
+                    for (int i = 0; i < Catalog.Length; i++) moduleFlags[Catalog[i].key] = true;
+                    manaRecoveryMultiplier = 0.80f;
+                    agingRateMultiplier = 1.25f;
+                    channelStrainMultiplier = 1.60f;
+                    coreRepairCostMultiplier = 1.45f;
+                    evolutionPowerMultiplier = 1.0f;
+                    enableExperimentalSandboxEvolution = false;
+                    break;
+
+                case ConcordanceV9Preset.Sandbox:
+                    manaRecoveryMultiplier = 1.80f;
+                    agingRateMultiplier = 0.50f;
+                    channelStrainMultiplier = 0.25f;
+                    coreRepairCostMultiplier = 0.25f;
+                    evolutionPowerMultiplier = 1.35f;
+                    enableExperimentalSandboxEvolution = true;
+                    break;
+
+                case ConcordanceV9Preset.Full:
+                case ConcordanceV9Preset.Recommended:
+                default:
+                    manaRecoveryMultiplier = 1.0f;
+                    agingRateMultiplier = 1.0f;
+                    channelStrainMultiplier = 1.0f;
+                    coreRepairCostMultiplier = 1.0f;
+                    evolutionPowerMultiplier = 1.0f;
+                    enableExperimentalSandboxEvolution = false;
+                    break;
+            }
+            pendingRestartNotice = true;
+        }
+
+        public void ExposeData()
+        {
+            Scribe_Values.Look(ref activePreset, "v9_activePreset", ConcordanceV9Preset.Recommended);
+            Scribe_Collections.Look(ref moduleFlags, "v9_moduleFlags", LookMode.Value, LookMode.Value);
+            Scribe_Values.Look(ref developerProfiler, "v9_developerProfiler", false);
+            Scribe_Values.Look(ref enableExperimentalSandboxEvolution, "v9_sandboxEvo", false);
+            Scribe_Values.Look(ref manaRecoveryMultiplier, "v9_manaRecoveryMult", 1.0f);
+            Scribe_Values.Look(ref agingRateMultiplier, "v9_agingRateMult", 1.0f);
+            Scribe_Values.Look(ref channelStrainMultiplier, "v9_channelStrainMult", 1.0f);
+            Scribe_Values.Look(ref coreRepairCostMultiplier, "v9_coreRepairCostMult", 1.0f);
+            Scribe_Values.Look(ref evolutionPowerMultiplier, "v9_evolutionPowerMult", 1.0f);
+            if (Scribe.mode == LoadSaveMode.PostLoadInit) EnsureDefaults();
+        }
+    }
+
+    /// <summary>
+    /// Versioned V9 GameComponent holding cached colony mage lists, save migration V7/V8 -> V9,
+    /// lightweight profiling metrics, and persistent state for Mechanics 01-05.
+    /// </summary>
+    public class GameComponent_ConcordanceV9 : GameComponent
+    {
+        public const int CurrentSchemaVersion = 9;
+        private const int RareIntervalTicks = 250;
+
+        public static GameComponent_ConcordanceV9 Self => Current.Game?.GetComponent<GameComponent_ConcordanceV9>();
+
+        public int saveSchemaVersion = CurrentSchemaVersion;
+        public string lastMigrationNote = "";
+        public float collectiveManaPool = 0f;
+        public float collectiveManaMax = 0f;
+
+        // Per-pawn persistent dictionaries keyed by thingIDNumber (runtime O(1))
+        public Dictionary<int, CoreAnatomyState> anatomies = new Dictionary<int, CoreAnatomyState>();
+        public Dictionary<int, CoreEvolutionState> evolutions = new Dictionary<int, CoreEvolutionState>();
+        public Dictionary<int, ManaRecoveryPrefs> recoveryPrefs = new Dictionary<int, ManaRecoveryPrefs>();
+        public Dictionary<int, MagicalAgingState> agingStates = new Dictionary<int, MagicalAgingState>();
+
+        // Explicit flat list serialization avoids Dictionary<K, Deep> Scribe edge cases across RimWorld versions
+        private List<PawnV9Record> savedRecords;
+
+        // Runtime-only cache & profiler
+        private readonly List<Pawn> cachedMages = new List<Pawn>();
+        private int cacheRefreshTick = -99999;
+        private int rareTickCounter;
+        private int pruneCounter;
+
+        public double LastTickMs { get; private set; }
+        public double MaxTickMs { get; private set; }
+        public int TotalRareTicks { get; private set; }
+        public int PrunedRecordsTotal { get; private set; }
+        public int CachedMageCount => cachedMages.Count;
+
+        public GameComponent_ConcordanceV9(Game game) { }
+
+        public static ConcordanceV9Settings V9Settings
+        {
+            get
+            {
+                var s = ConcordanceMod.Settings;
+                if (s == null) return null;
+                if (s.v9 == null) s.v9 = new ConcordanceV9Settings();
+                return s.v9;
+            }
+        }
+
+        public static bool IsActive(ConcordanceV9Module module)
+        {
+            var cfg = V9Settings;
+            return cfg != null && cfg.IsModuleActive(module);
+        }
+
+        public override void LoadedGame()
+        {
+            base.LoadedGame();
+            EnsureMigration();
+            InvalidateMageCache();
+        }
+
+        public override void StartedNewGame()
+        {
+            base.StartedNewGame();
+            saveSchemaVersion = CurrentSchemaVersion;
+            lastMigrationNote = "MOC_V9_Migration_Fresh".Translate();
+            InvalidateMageCache();
+        }
+
+        private void EnsureMigration()
+        {
+            if (anatomies == null) anatomies = new Dictionary<int, CoreAnatomyState>();
+            if (evolutions == null) evolutions = new Dictionary<int, CoreEvolutionState>();
+            if (recoveryPrefs == null) recoveryPrefs = new Dictionary<int, ManaRecoveryPrefs>();
+            if (agingStates == null) agingStates = new Dictionary<int, MagicalAgingState>();
+
+            if (saveSchemaVersion < CurrentSchemaVersion)
+            {
+                int prev = saveSchemaVersion;
+                saveSchemaVersion = CurrentSchemaVersion;
+                lastMigrationNote = "MOC_V9_Migration_Upgraded".Translate(prev, CurrentSchemaVersion);
+                Log.Message(ConcordanceMod.LogPrefix + " " + lastMigrationNote);
+            }
+        }
+
+        public void InvalidateMageCache()
+        {
+            cacheRefreshTick = -99999;
+        }
+
+        /// <summary>Returns cached free-colonist mages (refreshed at most once per RareIntervalTicks).</summary>
+        public List<Pawn> GetColonyMagesCached(bool force = false)
+        {
+            int now = Find.TickManager?.TicksGame ?? 0;
+            if (!force && now - cacheRefreshTick < RareIntervalTicks && cachedMages.Count > 0)
+                return cachedMages;
+
+            cachedMages.Clear();
+            var pawns = PawnsFinder.AllMaps_FreeColonistsSpawned;
+            if (pawns != null)
+            {
+                for (int i = 0; i < pawns.Count; i++)
+                {
+                    Pawn p = pawns[i];
+                    if (p == null || p.Dead || p.Destroyed) continue;
+                    var core = p.TryGetComp<CompManaCore>();
+                    if (core != null && core.IsMage) cachedMages.Add(p);
+                }
+            }
+            cacheRefreshTick = now;
+            return cachedMages;
+        }
+
+        public CoreAnatomyState GetOrCreateAnatomy(Pawn p)
+        {
+            if (p == null) return null;
+            if (!anatomies.TryGetValue(p.thingIDNumber, out var st) || st == null)
+            {
+                st = new CoreAnatomyState();
+                anatomies[p.thingIDNumber] = st;
+            }
+            return st;
+        }
+
+        public CoreEvolutionState GetOrCreateEvolution(Pawn p)
+        {
+            if (p == null) return null;
+            if (!evolutions.TryGetValue(p.thingIDNumber, out var st) || st == null)
+            {
+                st = new CoreEvolutionState();
+                evolutions[p.thingIDNumber] = st;
+            }
+            return st;
+        }
+
+        public ManaRecoveryPrefs GetOrCreateRecovery(Pawn p)
+        {
+            if (p == null) return null;
+            if (!recoveryPrefs.TryGetValue(p.thingIDNumber, out var st) || st == null)
+            {
+                st = new ManaRecoveryPrefs();
+                recoveryPrefs[p.thingIDNumber] = st;
+            }
+            return st;
+        }
+
+        public MagicalAgingState GetOrCreateAging(Pawn p)
+        {
+            if (p == null) return null;
+            if (!agingStates.TryGetValue(p.thingIDNumber, out var st) || st == null)
+            {
+                st = new MagicalAgingState();
+                agingStates[p.thingIDNumber] = st;
+            }
+            return st;
+        }
+
+        public override void GameComponentTick()
+        {
+            rareTickCounter++;
+            if (rareTickCounter < RareIntervalTicks) return;
+            rareTickCounter = 0;
+
+            var cfg = V9Settings;
+            if (cfg == null) return;
+
+            bool profile = cfg.developerProfiler;
+            Stopwatch sw = profile ? Stopwatch.StartNew() : null;
+
+            List<Pawn> mages = GetColonyMagesCached(true);
+            ConcordanceV9CoreMechanics.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
+
+            pruneCounter++;
+            if (pruneCounter >= 24) // ~1 in-game hour cleanup
+            {
+                pruneCounter = 0;
+                PruneOrphanedRecords();
+            }
+
+            TotalRareTicks++;
+            if (sw != null)
+            {
+                sw.Stop();
+                LastTickMs = sw.Elapsed.TotalMilliseconds;
+                if (LastTickMs > MaxTickMs) MaxTickMs = LastTickMs;
+            }
+        }
+
+        public void PruneOrphanedRecords()
+        {
+            var alive = new HashSet<int>();
+            var maps = Find.Maps;
+            if (maps != null)
+            {
+                for (int m = 0; m < maps.Count; m++)
+                {
+                    var list = maps[m].mapPawns.AllPawns;
+                    for (int i = 0; i < list.Count; i++)
+                    {
+                        Pawn p = list[i];
+                        if (p != null && !p.Dead && !p.Destroyed) alive.Add(p.thingIDNumber);
+                    }
+                }
+            }
+            if (Find.WorldPawns != null)
+            {
+                var wp = Find.WorldPawns.AllPawnsAlive;
+                for (int i = 0; i < wp.Count; i++)
+                {
+                    if (wp[i] != null) alive.Add(wp[i].thingIDNumber);
+                }
+            }
+
+            PrunedRecordsTotal += PruneDict(anatomies, alive);
+            PrunedRecordsTotal += PruneDict(evolutions, alive);
+            PrunedRecordsTotal += PruneDict(recoveryPrefs, alive);
+            PrunedRecordsTotal += PruneDict(agingStates, alive);
+        }
+
+        private static int PruneDict<T>(Dictionary<int, T> dict, HashSet<int> alive)
+        {
+            if (dict == null || dict.Count == 0) return 0;
+            List<int> deadKeys = null;
+            foreach (var kv in dict)
+            {
+                if (!alive.Contains(kv.Key))
+                {
+                    if (deadKeys == null) deadKeys = new List<int>();
+                    deadKeys.Add(kv.Key);
+                }
+            }
+            if (deadKeys == null) return 0;
+            for (int i = 0; i < deadKeys.Count; i++) dict.Remove(deadKeys[i]);
+            return deadKeys.Count;
+        }
+
+        public override void ExposeData()
+        {
+            base.ExposeData();
+            Scribe_Values.Look(ref saveSchemaVersion, "v9_schemaVersion", 0);
+            Scribe_Values.Look(ref lastMigrationNote, "v9_lastMigrationNote", "");
+            Scribe_Values.Look(ref collectiveManaPool, "v9_collectiveManaPool", 0f);
+            Scribe_Values.Look(ref collectiveManaMax, "v9_collectiveManaMax", 0f);
+
+            if (Scribe.mode == LoadSaveMode.Saving)
+            {
+                savedRecords = BuildRecordList();
+            }
+            Scribe_Collections.Look(ref savedRecords, "v9_pawnRecords", LookMode.Deep);
+
+            if (Scribe.mode == LoadSaveMode.PostLoadInit)
+            {
+                LoadFromRecordList(savedRecords);
+                savedRecords = null;
+                EnsureMigration();
+            }
+        }
+
+        private List<PawnV9Record> BuildRecordList()
+        {
+            var ids = new HashSet<int>();
+            foreach (var k in anatomies.Keys) ids.Add(k);
+            foreach (var k in evolutions.Keys) ids.Add(k);
+            foreach (var k in recoveryPrefs.Keys) ids.Add(k);
+            foreach (var k in agingStates.Keys) ids.Add(k);
+
+            var list = new List<PawnV9Record>(ids.Count);
+            foreach (int id in ids)
+            {
+                var rec = new PawnV9Record { pawnId = id };
+                anatomies.TryGetValue(id, out rec.anatomy);
+                evolutions.TryGetValue(id, out rec.evolution);
+                recoveryPrefs.TryGetValue(id, out rec.recovery);
+                agingStates.TryGetValue(id, out rec.aging);
+                list.Add(rec);
+            }
+            return list;
+        }
+
+        private void LoadFromRecordList(List<PawnV9Record> list)
+        {
+            anatomies = new Dictionary<int, CoreAnatomyState>();
+            evolutions = new Dictionary<int, CoreEvolutionState>();
+            recoveryPrefs = new Dictionary<int, ManaRecoveryPrefs>();
+            agingStates = new Dictionary<int, MagicalAgingState>();
+            if (list == null) return;
+            for (int i = 0; i < list.Count; i++)
+            {
+                var r = list[i];
+                if (r == null) continue;
+                if (r.anatomy != null) anatomies[r.pawnId] = r.anatomy;
+                if (r.evolution != null) evolutions[r.pawnId] = r.evolution;
+                if (r.recovery != null) recoveryPrefs[r.pawnId] = r.recovery;
+                if (r.aging != null) agingStates[r.pawnId] = r.aging;
+            }
+        }
+    }
+
+    public class PawnV9Record : IExposable
+    {
+        public int pawnId;
+        public CoreAnatomyState anatomy;
+        public CoreEvolutionState evolution;
+        public ManaRecoveryPrefs recovery;
+        public MagicalAgingState aging;
+
+        public void ExposeData()
+        {
+            Scribe_Values.Look(ref pawnId, "pawnId", -1);
+            Scribe_Deep.Look(ref anatomy, "anatomy");
+            Scribe_Deep.Look(ref evolution, "evolution");
+            Scribe_Deep.Look(ref recovery, "recovery");
+            Scribe_Deep.Look(ref aging, "aging");
+        }
+    }
+}

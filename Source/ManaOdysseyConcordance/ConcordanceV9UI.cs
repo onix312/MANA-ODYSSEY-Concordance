@@ -1,0 +1,570 @@
+using System;
+using System.Collections.Generic;
+using ManaOdyssey.Core;
+using RimWorld;
+using UnityEngine;
+using Verse;
+
+namespace ManaOdysseyConcordance
+{
+    /// <summary>Adaptive V9.0 "Age of Magic" control center (supports 1366x768 to 2560x1440, 100% Keyed RU/EN).</summary>
+    public class Window_ConcordanceV9 : Window
+    {
+        private int activeTab = 0;
+        private int selectedPawnId = -1;
+        private string searchFilter = "";
+        private Vector2 leftScroll;
+        private Vector2 rightScroll;
+
+        public override Vector2 InitialSize =>
+            new Vector2(Mathf.Min(1120f, UI.screenWidth - 40f), Mathf.Min(740f, UI.screenHeight - 60f));
+
+        public Window_ConcordanceV9()
+        {
+            forcePause = false;
+            doCloseX = true;
+            closeOnClickedOutside = false;
+            absorbInputAroundWindow = false;
+            resizeable = true;
+            draggable = true;
+        }
+
+        public override void DoWindowContents(Rect inRect)
+        {
+            var gc = GameComponent_ConcordanceV9.Self;
+            var cfg = GameComponent_ConcordanceV9.V9Settings;
+            if (gc == null || cfg == null)
+            {
+                Widgets.Label(inRect, "MOC_V9_UI_NoGame".Translate());
+                return;
+            }
+
+            // Header
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(inRect.x, inRect.y, inRect.width - 230f, 32f), "MOC_V9_UI_Title".Translate());
+            Text.Font = GameFont.Small;
+
+            string presetBadge = "MOC_V9_Preset_Badge".Translate(("MOC_V9_Preset_" + cfg.activePreset).Translate());
+            if (Widgets.ButtonText(new Rect(inRect.xMax - 220f, inRect.y + 2f, 218f, 28f), presetBadge))
+            {
+                OpenPresetFloatMenu(cfg);
+            }
+
+            // Navigation tabs
+            string[] tabLabels =
+            {
+                "MOC_V9_Tab_Anatomy".Translate(),
+                "MOC_V9_Tab_Evolution".Translate(),
+                "MOC_V9_Tab_ChannelsRecoveryAge".Translate(),
+                "MOC_V9_Tab_DLC".Translate(),
+                "MOC_V9_Tab_System".Translate()
+            };
+
+            float tabW = (inRect.width - 8f) / tabLabels.Length;
+            for (int i = 0; i < tabLabels.Length; i++)
+            {
+                Rect r = new Rect(inRect.x + i * tabW, inRect.y + 38f, tabW - 4f, 30f);
+                GUI.color = activeTab == i ? new Color(0.95f, 0.85f, 0.45f) : Color.white;
+                if (Widgets.ButtonText(r, tabLabels[i]))
+                {
+                    activeTab = i;
+                    rightScroll = Vector2.zero;
+                }
+                GUI.color = Color.white;
+            }
+
+            Rect body = new Rect(inRect.x, inRect.y + 76f, inRect.width, inRect.height - 80f);
+            Widgets.DrawLineHorizontal(body.x, body.y - 4f, body.width);
+
+            if (activeTab <= 2)
+            {
+                DrawPawnSplitLayout(body, gc, cfg);
+            }
+            else if (activeTab == 3)
+            {
+                DrawDlcTab(body);
+            }
+            else
+            {
+                DrawSystemTab(body, gc, cfg);
+            }
+        }
+
+        private void DrawPawnSplitLayout(Rect body, GameComponent_ConcordanceV9 gc, ConcordanceV9Settings cfg)
+        {
+            float leftW = Mathf.Clamp(body.width * 0.25f, 210f, 280f);
+            Rect leftRect = new Rect(body.x, body.y, leftW, body.height);
+            Rect rightRect = new Rect(leftRect.xMax + 12f, body.y, body.width - leftW - 12f, body.height);
+
+            searchFilter = Widgets.TextField(new Rect(leftRect.x, leftRect.y, leftRect.width, 26f), searchFilter);
+            Rect listOuter = new Rect(leftRect.x, leftRect.y + 32f, leftRect.width, leftRect.height - 32f);
+
+            var allMages = gc.GetColonyMagesCached();
+            var filtered = new List<Pawn>();
+            for (int i = 0; i < allMages.Count; i++)
+            {
+                Pawn mp = allMages[i];
+                if (string.IsNullOrEmpty(searchFilter) || mp.LabelShortCap.IndexOf(searchFilter, StringComparison.OrdinalIgnoreCase) >= 0)
+                    filtered.Add(mp);
+            }
+
+            if (filtered.Count == 0)
+            {
+                Widgets.Label(listOuter, "MOC_V9_UI_NoMages".Translate());
+                return;
+            }
+
+            Pawn selected = null;
+            for (int i = 0; i < filtered.Count; i++)
+            {
+                if (filtered[i].thingIDNumber == selectedPawnId) { selected = filtered[i]; break; }
+            }
+            if (selected == null)
+            {
+                selected = filtered[0];
+                selectedPawnId = selected.thingIDNumber;
+            }
+
+            Rect view = new Rect(0f, 0f, listOuter.width - 18f, Mathf.Max(listOuter.height, filtered.Count * 38f));
+            Widgets.BeginScrollView(listOuter, ref leftScroll, view);
+            float y = 2f;
+            for (int i = 0; i < filtered.Count; i++)
+            {
+                Pawn mp = filtered[i];
+                Rect row = new Rect(0f, y, view.width, 34f);
+                if (mp.thingIDNumber == selectedPawnId) Widgets.DrawHighlightSelected(row);
+                else if (Mouse.IsOver(row)) Widgets.DrawHighlight(row);
+
+                var c = mp.TryGetComp<CompManaCore>();
+                var anat = gc.GetOrCreateAnatomy(mp);
+                string line = $"{mp.LabelShortCap}  [S{c?.Stage ?? 0} | {anat.AverageIntegrity():0}%]";
+                Widgets.Label(new Rect(6f, y + 6f, row.width - 10f, 24f), line);
+                if (Widgets.ButtonInvisible(row)) selectedPawnId = mp.thingIDNumber;
+                y += 38f;
+            }
+            Widgets.EndScrollView();
+
+            if (activeTab == 0) DrawAnatomyPanel(rightRect, selected, gc, cfg);
+            else if (activeTab == 1) DrawEvolutionPanel(rightRect, selected, gc, cfg);
+            else DrawChannelsRecoveryAgingPanel(rightRect, selected, filtered, gc, cfg);
+        }
+
+        private void DrawAnatomyPanel(Rect rect, Pawn pawn, GameComponent_ConcordanceV9 gc, ConcordanceV9Settings cfg)
+        {
+            if (!cfg.IsModuleActive(ConcordanceV9Module.CoreAnatomy))
+            {
+                Widgets.Label(rect, "MOC_V9_UI_ModuleDisabled".Translate("MOC_V9_Mod_CoreAnatomy".Translate()));
+                return;
+            }
+
+            var anat = gc.GetOrCreateAnatomy(pawn);
+            Rect view = new Rect(0f, 0f, rect.width - 20f, 520f);
+            Widgets.BeginScrollView(rect, ref rightScroll, view);
+
+            float y = 4f;
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 28f), "MOC_V9_Anatomy_Header".Translate(pawn.LabelShortCap));
+            Text.Font = GameFont.Small;
+            y += 32f;
+
+            Widgets.Label(new Rect(0f, y, view.width, 24f),
+                "MOC_V9_Anatomy_Summary".Translate(
+                    anat.AverageIntegrity().ToString("0.0"),
+                    anat.CastEfficiencyMultiplier().ToString("P0"),
+                    anat.RuptureResistance().ToString("P0")));
+            y += 32f;
+
+            for (int i = 0; i < 5; i++)
+            {
+                CorePartKind part = (CorePartKind)i;
+                float val = anat.GetIntegrity(part);
+                int tier = anat.GetTier(part);
+
+                Rect card = new Rect(0f, y, view.width, 76f);
+                Widgets.DrawMenuSection(card);
+
+                Widgets.Label(new Rect(10f, y + 6f, card.width - 240f, 24f),
+                    "MOC_V9_Part_Line".Translate(("MOC_V9_Part_" + part).Translate(), tier, val.ToString("0")));
+
+                Rect bar = new Rect(10f, y + 32f, card.width - 250f, 20f);
+                Widgets.FillableBar(bar, val / 100f);
+
+                Widgets.Label(new Rect(10f, y + 54f, card.width - 250f, 20f),
+                    ("MOC_V9_PartDesc_" + part).Translate());
+
+                if (Widgets.ButtonText(new Rect(card.xMax - 224f, y + 12f, 104f, 48f), "MOC_V9_Btn_Repair".Translate()))
+                {
+                    ConcordanceV9CoreMechanics.TryRepairPart(pawn, part);
+                }
+                if (Widgets.ButtonText(new Rect(card.xMax - 112f, y + 12f, 104f, 48f),
+                        tier >= 5 ? "MOC_V9_Btn_MaxTier".Translate() : "MOC_V9_Btn_Upgrade".Translate()))
+                {
+                    ConcordanceV9CoreMechanics.TryUpgradePart(pawn, part);
+                }
+                y += 84f;
+            }
+
+            Widgets.EndScrollView();
+        }
+
+        private void DrawEvolutionPanel(Rect rect, Pawn pawn, GameComponent_ConcordanceV9 gc, ConcordanceV9Settings cfg)
+        {
+            if (!cfg.IsModuleActive(ConcordanceV9Module.CoreEvolution))
+            {
+                Widgets.Label(rect, "MOC_V9_UI_ModuleDisabled".Translate("MOC_V9_Mod_CoreEvolution".Translate()));
+                return;
+            }
+
+            var evo = gc.GetOrCreateEvolution(pawn);
+            Rect view = new Rect(0f, 0f, rect.width - 20f, 820f);
+            Widgets.BeginScrollView(rect, ref rightScroll, view);
+
+            float y = 4f;
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 28f),
+                "MOC_V9_Evo_Header".Translate(pawn.LabelShortCap, ("MOC_V9_Evo_" + evo.path).Translate()));
+            Text.Font = GameFont.Small;
+            y += 32f;
+
+            Widgets.Label(new Rect(0f, y, view.width, 24f),
+                "MOC_V9_Evo_Metrics".Translate(
+                    evo.secondaryReserve.ToString("0.0"),
+                    evo.surgeCharge.ToString("0"),
+                    gc.collectiveManaPool.ToString("0.0"),
+                    gc.collectiveManaMax.ToString("0.0")));
+            y += 30f;
+
+            if (evo.path == CoreEvolutionPath.Artificial)
+            {
+                if (Widgets.ButtonText(new Rect(0f, y, 260f, 28f),
+                        "MOC_V9_Btn_InstallArtModule".Translate(evo.artificialModules)))
+                {
+                    ConcordanceV9CoreMechanics.TryInstallArtificialModule(pawn);
+                }
+                y += 36f;
+            }
+
+            for (int i = 0; i <= 8; i++)
+            {
+                CoreEvolutionPath ep = (CoreEvolutionPath)i;
+                bool active = evo.path == ep;
+                Rect card = new Rect(0f, y, view.width, 68f);
+                Widgets.DrawMenuSection(card);
+                if (active) Widgets.DrawHighlightSelected(card);
+
+                Widgets.Label(new Rect(10f, y + 6f, card.width - 170f, 22f),
+                    ("MOC_V9_Evo_" + ep).Translate());
+                Widgets.Label(new Rect(10f, y + 28f, card.width - 170f, 36f),
+                    ("MOC_V9_EvoDesc_" + ep).Translate());
+
+                if (!active)
+                {
+                    if (Widgets.ButtonText(new Rect(card.xMax - 154f, y + 16f, 144f, 36f), "MOC_V9_Btn_SelectEvo".Translate()))
+                    {
+                        ConcordanceV9CoreMechanics.TrySetEvolutionPath(pawn, ep);
+                    }
+                }
+                else
+                {
+                    Widgets.Label(new Rect(card.xMax - 144f, y + 22f, 134f, 24f), "MOC_V9_Evo_Current".Translate());
+                }
+                y += 74f;
+            }
+
+            Widgets.EndScrollView();
+        }
+
+        private void DrawChannelsRecoveryAgingPanel(
+            Rect rect,
+            Pawn pawn,
+            List<Pawn> allMages,
+            GameComponent_ConcordanceV9 gc,
+            ConcordanceV9Settings cfg)
+        {
+            var prefs = gc.GetOrCreateRecovery(pawn);
+            var aging = gc.GetOrCreateAging(pawn);
+
+            Rect view = new Rect(0f, 0f, rect.width - 20f, 700f);
+            Widgets.BeginScrollView(rect, ref rightScroll, view);
+
+            float y = 4f;
+            // Mechanic 03: Body channels snapshot
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Channels_Header".Translate());
+            Text.Font = GameFont.Small;
+            y += 28f;
+
+            bool hasBlock = pawn.health?.hediffSet?.HasHediff(DefDatabase<HediffDef>.GetNamedSilentFail("MOC_V9_ChannelBlockage")) == true;
+            bool hasBurn = pawn.health?.hediffSet?.HasHediff(DefDatabase<HediffDef>.GetNamedSilentFail("MOC_V9_ChannelBurn")) == true;
+            bool hasConduit = pawn.health?.hediffSet?.HasHediff(DefDatabase<HediffDef>.GetNamedSilentFail("MOC_V9_ArtificialChannel")) == true;
+            Widgets.Label(new Rect(0f, y, view.width, 24f),
+                "MOC_V9_Channels_Status".Translate(
+                    hasConduit ? "MOC_V9_Yes".Translate() : "MOC_V9_No".Translate(),
+                    hasBlock ? "MOC_V9_Yes".Translate() : "MOC_V9_No".Translate(),
+                    hasBurn ? "MOC_V9_Yes".Translate() : "MOC_V9_No".Translate()));
+            y += 28f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // Mechanic 04: 8 Mana Recovery methods
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f),
+                "MOC_V9_Recovery_Header".Translate(prefs.lastBonusPerRareTick.ToString("0.00"), prefs.lastDominantMethodKey.Translate()));
+            Text.Font = GameFont.Small;
+            y += 30f;
+
+            float colW = (view.width - 12f) * 0.5f;
+            for (int i = 0; i < 8; i++)
+            {
+                ManaRecoveryMethod m = (ManaRecoveryMethod)i;
+                int col = i % 2;
+                int row = i / 2;
+                Rect r = new Rect(col * (colW + 12f), y + row * 38f, colW, 32f);
+                int pr = prefs.GetPriority(m);
+                string prText = ("MOC_V9_Prio_" + pr).Translate();
+                if (Widgets.ButtonText(r, $"{("MOC_V9_Rec_" + m).Translate()}: {prText}"))
+                {
+                    prefs.CyclePriority(m);
+                }
+            }
+            y += 4 * 38f + 12f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // Mechanic 05: Magical aging
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Aging_Header".Translate());
+            Text.Font = GameFont.Small;
+            y += 28f;
+
+            float bioYears = pawn.ageTracker?.AgeBiologicalYearsFloat ?? 0f;
+            Widgets.Label(new Rect(0f, y, view.width, 24f),
+                "MOC_V9_Aging_Summary".Translate(bioYears.ToString("0.0"), aging.ageDebtYears.ToString("0.0"), aging.agingMultiplier.ToString("0.00")));
+            y += 28f;
+
+            aging.agingMultiplier = Mathf.Clamp(
+                Widgets.HorizontalSlider(new Rect(0f, y, view.width - 10f, 22f), aging.agingMultiplier, 0.1f, 2.5f, false,
+                    "MOC_V9_Aging_Slider".Translate(aging.agingMultiplier.ToString("0.00"))),
+                0.1f, 2.5f);
+            y += 32f;
+
+            if (Widgets.ButtonText(new Rect(0f, y, 220f, 30f),
+                    aging.youthLocked ? "MOC_V9_Btn_UnlockYouth".Translate() : "MOC_V9_Btn_LockYouth".Translate()))
+            {
+                aging.youthLocked = !aging.youthLocked;
+                if (aging.youthLocked && pawn.ageTracker != null)
+                    aging.lockedBioTicks = pawn.ageTracker.AgeBiologicalTicks;
+            }
+            if (Widgets.ButtonText(new Rect(232f, y, 220f, 30f), "MOC_V9_Btn_Rejuvenate".Translate()))
+            {
+                ConcordanceV9CoreMechanics.TryRejuvenate(pawn, 3f);
+            }
+            if (Widgets.ButtonText(new Rect(464f, y, 220f, 30f), "MOC_V9_Btn_TransferDebt".Translate()))
+            {
+                var opts = new List<FloatMenuOption>();
+                for (int i = 0; i < allMages.Count; i++)
+                {
+                    Pawn target = allMages[i];
+                    if (target == pawn) continue;
+                    opts.Add(new FloatMenuOption(target.LabelShortCap,
+                        () => ConcordanceV9CoreMechanics.TryTransferAgeDebt(pawn, target, 1f)));
+                }
+                if (opts.Count > 0) Find.WindowStack.Add(new FloatMenu(opts));
+            }
+            y += 40f;
+            Widgets.Label(new Rect(0f, y, view.width, 44f), "MOC_V9_Aging_Note".Translate());
+
+            Widgets.EndScrollView();
+        }
+
+        private void DrawDlcTab(Rect rect)
+        {
+            Rect view = new Rect(0f, 0f, rect.width - 20f, 600f);
+            Widgets.BeginScrollView(rect, ref rightScroll, view);
+            float y = 4f;
+
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 28f),
+                "MOC_V9_DLC_Header".Translate(ConcordanceV9DLC.ActiveDlcCount(), ConcordanceV9DLC.ActiveSynergyCount()));
+            Text.Font = GameFont.Small;
+            y += 34f;
+
+            string[] dlcKeys = { "Royalty", "Ideology", "Biotech", "Anomaly", "Odyssey" };
+            for (int i = 0; i < ConcordanceV9DLC.AllDlcIds.Length; i++)
+            {
+                bool on = ConcordanceV9DLC.IsActive(ConcordanceV9DLC.AllDlcIds[i]);
+                GUI.color = on ? new Color(0.55f, 0.95f, 0.65f) : new Color(0.75f, 0.75f, 0.75f);
+                Widgets.Label(new Rect(0f, y, view.width, 24f),
+                    "MOC_V9_DLC_Row".Translate(dlcKeys[i], on ? "MOC_V9_Active".Translate() : "MOC_V9_NotInstalled".Translate()));
+                GUI.color = Color.white;
+                y += 24f;
+            }
+
+            y += 14f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Syn_Header".Translate());
+            Text.Font = GameFont.Small;
+            y += 30f;
+
+            for (int i = 0; i < ConcordanceV9DLC.Synergies.Length; i++)
+            {
+                var syn = ConcordanceV9DLC.Synergies[i];
+                bool on = syn.Active;
+                GUI.color = on ? new Color(0.95f, 0.85f, 0.45f) : new Color(0.68f, 0.68f, 0.68f);
+                Widgets.Label(new Rect(0f, y, view.width, 24f),
+                    $"{(on ? "✓" : "○")} {syn.key.Translate()}");
+                GUI.color = Color.white;
+                y += 26f;
+            }
+
+            Widgets.EndScrollView();
+        }
+
+        private void DrawSystemTab(Rect rect, GameComponent_ConcordanceV9 gc, ConcordanceV9Settings cfg)
+        {
+            Rect view = new Rect(0f, 0f, rect.width - 20f, 480f);
+            Widgets.BeginScrollView(rect, ref rightScroll, view);
+            Listing_Standard ls = new Listing_Standard();
+            ls.Begin(view);
+
+            ls.Label("MOC_V9_Sys_Version".Translate(gc.saveSchemaVersion, "9.0.0-alpha.1"));
+            ls.Label("MOC_V9_Sys_Modules".Translate(cfg.CountEnabled(), ConcordanceV9Settings.Catalog.Length, cfg.CountImplementedActive()));
+            ls.Label("MOC_V9_Sys_Migration".Translate(string.IsNullOrEmpty(gc.lastMigrationNote) ? "-" : gc.lastMigrationNote));
+            ls.GapLine(8f);
+            ls.CheckboxLabeled("MOC_V9_Sys_Profiler".Translate(), ref cfg.developerProfiler);
+            ls.Label("MOC_V9_Sys_ProfilerStats".Translate(
+                gc.TotalRareTicks,
+                gc.CachedMageCount,
+                gc.LastTickMs.ToString("0.000"),
+                gc.MaxTickMs.ToString("0.000"),
+                gc.PrunedRecordsTotal));
+            ls.Gap(8f);
+            if (ls.ButtonText("MOC_V9_Sys_OpenModSettings".Translate()))
+            {
+                Find.WindowStack.Add(new Dialog_ConcordanceV9Modules(cfg));
+            }
+            if (ls.ButtonText("MOC_V9_Sys_RunCleanup".Translate()))
+            {
+                gc.PruneOrphanedRecords();
+                gc.InvalidateMageCache();
+            }
+
+            ls.End();
+            Widgets.EndScrollView();
+        }
+
+        private static void OpenPresetFloatMenu(ConcordanceV9Settings cfg)
+        {
+            var options = new List<FloatMenuOption>();
+            foreach (ConcordanceV9Preset p in Enum.GetValues(typeof(ConcordanceV9Preset)))
+            {
+                if (p == ConcordanceV9Preset.Custom) continue;
+                ConcordanceV9Preset captured = p;
+                options.Add(new FloatMenuOption(("MOC_V9_Preset_" + captured).Translate(), () => cfg.ApplyPreset(captured)));
+            }
+            Find.WindowStack.Add(new FloatMenu(options));
+        }
+    }
+
+    /// <summary>Full 38-category modular settings dialog with presets, dependencies, and restart warnings.</summary>
+    public class Dialog_ConcordanceV9Modules : Window
+    {
+        private readonly ConcordanceV9Settings cfg;
+        private Vector2 scrollPos;
+
+        public override Vector2 InitialSize =>
+            new Vector2(Mathf.Min(920f, UI.screenWidth - 40f), Mathf.Min(700f, UI.screenHeight - 60f));
+
+        public Dialog_ConcordanceV9Modules(ConcordanceV9Settings settings)
+        {
+            cfg = settings ?? new ConcordanceV9Settings();
+            doCloseX = true;
+            forcePause = false;
+            absorbInputAroundWindow = false;
+            resizeable = true;
+        }
+
+        public override void DoWindowContents(Rect inRect)
+        {
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(inRect.x, inRect.y, inRect.width - 230f, 30f),
+                "MOC_V9_Settings_Title".Translate(cfg.CountEnabled(), ConcordanceV9Settings.Catalog.Length));
+            Text.Font = GameFont.Small;
+
+            if (Widgets.ButtonText(new Rect(inRect.xMax - 220f, inRect.y + 2f, 218f, 26f),
+                    "MOC_V9_Preset_Badge".Translate(("MOC_V9_Preset_" + cfg.activePreset).Translate())))
+            {
+                var opts = new List<FloatMenuOption>();
+                foreach (ConcordanceV9Preset p in Enum.GetValues(typeof(ConcordanceV9Preset)))
+                {
+                    if (p == ConcordanceV9Preset.Custom) continue;
+                    ConcordanceV9Preset cap = p;
+                    opts.Add(new FloatMenuOption(("MOC_V9_Preset_" + cap).Translate(), () => cfg.ApplyPreset(cap)));
+                }
+                Find.WindowStack.Add(new FloatMenu(opts));
+            }
+
+            float top = inRect.y + 36f;
+            if (cfg.PendingRestart)
+            {
+                GUI.color = new Color(0.98f, 0.80f, 0.35f);
+                Widgets.Label(new Rect(inRect.x, top, inRect.width, 22f), "MOC_V9_Settings_RestartWarn".Translate());
+                GUI.color = Color.white;
+                top += 24f;
+            }
+
+            Rect outer = new Rect(inRect.x, top, inRect.width, inRect.height - (top - inRect.y) - 6f);
+            float height = 180f + ConcordanceV9Settings.Catalog.Length * 32f;
+            Rect view = new Rect(0f, 0f, outer.width - 20f, height);
+
+            Widgets.BeginScrollView(outer, ref scrollPos, view);
+            Listing_Standard ls = new Listing_Standard();
+            ls.Begin(view);
+
+            ls.Label("MOC_V9_Bal_Recovery".Translate(cfg.manaRecoveryMultiplier.ToString("0.00")));
+            cfg.manaRecoveryMultiplier = Mathf.Clamp(ls.Slider(cfg.manaRecoveryMultiplier, 0.1f, 3.0f), 0.1f, 3.0f);
+            ls.Label("MOC_V9_Bal_Aging".Translate(cfg.agingRateMultiplier.ToString("0.00")));
+            cfg.agingRateMultiplier = Mathf.Clamp(ls.Slider(cfg.agingRateMultiplier, 0.05f, 3.0f), 0.05f, 3.0f);
+            ls.Label("MOC_V9_Bal_Strain".Translate(cfg.channelStrainMultiplier.ToString("0.00")));
+            cfg.channelStrainMultiplier = Mathf.Clamp(ls.Slider(cfg.channelStrainMultiplier, 0f, 2.5f), 0f, 2.5f);
+            ls.Label("MOC_V9_Bal_RepairCost".Translate(cfg.coreRepairCostMultiplier.ToString("0.00")));
+            cfg.coreRepairCostMultiplier = Mathf.Clamp(ls.Slider(cfg.coreRepairCostMultiplier, 0.1f, 3.0f), 0.1f, 3.0f);
+            ls.Label("MOC_V9_Bal_EvoPower".Translate(cfg.evolutionPowerMultiplier.ToString("0.00")));
+            cfg.evolutionPowerMultiplier = Mathf.Clamp(ls.Slider(cfg.evolutionPowerMultiplier, 0.25f, 2.5f), 0.25f, 2.5f);
+            ls.CheckboxLabeled("MOC_V9_Settings_SandboxEvo".Translate(), ref cfg.enableExperimentalSandboxEvolution);
+            ls.GapLine(8f);
+
+            for (int i = 0; i < ConcordanceV9Settings.Catalog.Length; i++)
+            {
+                var meta = ConcordanceV9Settings.Catalog[i];
+                bool cur = cfg.GetRaw(meta.module);
+                bool next = cur;
+                string tag = meta.implementedInAlpha1 ? "MOC_V9_Badge_Alpha1".Translate() : "MOC_V9_Badge_Roadmap".Translate();
+                if (meta.requiresRestart) tag += " [R]";
+                string label = $"{i + 1:00}. {("MOC_V9_Mod_" + meta.key).Translate()}  {tag}";
+
+                ls.CheckboxLabeled(label, ref next);
+                if (next != cur) cfg.SetRaw(meta.module, next);
+
+                if (next && cfg.HasMissingDependency(meta.module, out ConcordanceV9Module missing))
+                {
+                    GUI.color = new Color(0.95f, 0.50f, 0.40f);
+                    ls.Label("MOC_V9_Settings_DepWarn".Translate(("MOC_V9_Mod_" + ConcordanceV9Settings.GetMeta(missing).key).Translate()));
+                    GUI.color = Color.white;
+                }
+                if (next && !ConcordanceV9DLC.IsActive(meta.requiredDlcPackageId))
+                {
+                    GUI.color = new Color(0.85f, 0.72f, 0.40f);
+                    ls.Label("MOC_V9_Settings_DlcWarn".Translate(meta.requiredDlcPackageId));
+                    GUI.color = Color.white;
+                }
+            }
+
+            ls.End();
+            Widgets.EndScrollView();
+        }
+    }
+}

@@ -63,4 +63,15 @@
     </Reference>
     <PackageReference Include="Lib.Harmony" Version="2.2.2" ExcludeAssets="runtime" />
   </ItemGroup>
+
+  <!-- Explicitly link the 7 v7.3 root C# files (excluding Source/Legacy/ completely) -->
+  <ItemGroup>
+    <Compile Include="..\ConcordanceCapstones.cs" Link="V7Root\ConcordanceCapstones.cs" />
+    <Compile Include="..\ConcordanceCastVisuals.cs" Link="V7Root\ConcordanceCastVisuals.cs" />
+    <Compile Include="..\ConcordanceDelayed.cs" Link="V7Root\ConcordanceDelayed.cs" />
+    <Compile Include="..\ConcordanceGlyphs.cs" Link="V7Root\ConcordanceGlyphs.cs" />
+    <Compile Include="..\ConcordanceMastery.cs" Link="V7Root\ConcordanceMastery.cs" />
+    <Compile Include="..\ConcordancePresentationFix.cs" Link="V7Root\ConcordancePresentationFix.cs" />
+    <Compile Include="..\ConcordanceTechniques.cs" Link="V7Root\ConcordanceTechniques.cs" />
+  </ItemGroup>
 </Project>

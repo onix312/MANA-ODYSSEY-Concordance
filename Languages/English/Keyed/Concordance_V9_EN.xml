@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Entry buttons -->
+  <MOC_V9_OpenButton>V9: Age of Magic</MOC_V9_OpenButton>
+  <MOC_V9_OpenSettingsButton>V9 Age of Magic Settings ({0}/{1} modules)</MOC_V9_OpenSettingsButton>
+
+  <!-- Window header & tabs -->
+  <MOC_V9_UI_Title>Concordance V9.0 — Age of Magic (alpha.1)</MOC_V9_UI_Title>
+  <MOC_V9_UI_NoGame>Load a colony save to manage V9 systems.</MOC_V9_UI_NoGame>
+  <MOC_V9_UI_NoMages>No awakened colony mages found.</MOC_V9_UI_NoMages>
+  <MOC_V9_UI_ModuleDisabled>Module disabled in settings: {0}</MOC_V9_UI_ModuleDisabled>
+  <MOC_V9_Tab_Anatomy>Core (01)</MOC_V9_Tab_Anatomy>
+  <MOC_V9_Tab_Evolution>Evolution (02)</MOC_V9_Tab_Evolution>
+  <MOC_V9_Tab_ChannelsRecoveryAge>Channels/Mana/Age</MOC_V9_Tab_ChannelsRecoveryAge>
+  <MOC_V9_Tab_DLC>DLC &amp; Synergies</MOC_V9_Tab_DLC>
+  <MOC_V9_Tab_System>System &amp; Profiler</MOC_V9_Tab_System>
+
+  <!-- Common -->
+  <MOC_V9_Yes>Yes</MOC_V9_Yes>
+  <MOC_V9_No>No</MOC_V9_No>
+  <MOC_V9_Active>Active</MOC_V9_Active>
+  <MOC_V9_NotInstalled>Not installed</MOC_V9_NotInstalled>
+  <MOC_V9_Badge_Alpha1>[alpha.1]</MOC_V9_Badge_Alpha1>
+  <MOC_V9_Badge_Roadmap>[stage 3–12]</MOC_V9_Badge_Roadmap>
+
+  <!-- Presets -->
+  <MOC_V9_Preset_Badge>Preset: {0}</MOC_V9_Preset_Badge>
+  <MOC_V9_Preset_ClassicMO>Classic MANA ODYSSEY</MOC_V9_Preset_ClassicMO>
+  <MOC_V9_Preset_Recommended>Recommended</MOC_V9_Preset_Recommended>
+  <MOC_V9_Preset_Full>Full</MOC_V9_Preset_Full>
+  <MOC_V9_Preset_Lite>Lite</MOC_V9_Preset_Lite>
+  <MOC_V9_Preset_PeacefulMagic>Peaceful Magic</MOC_V9_Preset_PeacefulMagic>
+  <MOC_V9_Preset_MagicIndustry>Magic Industry</MOC_V9_Preset_MagicIndustry>
+  <MOC_V9_Preset_HardcoreMagic>Hardcore Magic</MOC_V9_Preset_HardcoreMagic>
+  <MOC_V9_Preset_Sandbox>Sandbox</MOC_V9_Preset_Sandbox>
+  <MOC_V9_Preset_Custom>Custom</MOC_V9_Preset_Custom>
+
+  <!-- 38 module settings -->
+  <MOC_V9_Settings_Title>Concordance V9 — Modules ({0}/{1} enabled)</MOC_V9_Settings_Title>
+  <MOC_V9_Settings_RestartWarn>Warning: changed options marked [R] require restarting RimWorld.</MOC_V9_Settings_RestartWarn>
+  <MOC_V9_Settings_DepWarn>  ↳ Requires dependent module enabled: {0}</MOC_V9_Settings_DepWarn>
+  <MOC_V9_Settings_DlcWarn>  ↳ Requires DLC: {0}</MOC_V9_Settings_DlcWarn>
+  <MOC_V9_Settings_SandboxEvo>Allow unrestricted core evolution (bypass stage and silver cost)</MOC_V9_Settings_SandboxEvo>
+
+  <!-- Balance sliders -->
+  <MOC_V9_Bal_Recovery>Mana recovery multiplier: x{0}</MOC_V9_Bal_Recovery>
+  <MOC_V9_Bal_Aging>Magical aging rate multiplier: x{0}</MOC_V9_Bal_Aging>
+  <MOC_V9_Bal_Strain>Casting channel strain multiplier: x{0}</MOC_V9_Bal_Strain>
+  <MOC_V9_Bal_RepairCost>Core repair and evolution cost multiplier: x{0}</MOC_V9_Bal_RepairCost>
+  <MOC_V9_Bal_EvoPower>Core evolution power multiplier: x{0}</MOC_V9_Bal_EvoPower>
+
+  <!-- 38 module labels -->
+  <MOC_V9_Mod_CoreAnatomy>01. Individual Core Anatomy</MOC_V9_Mod_CoreAnatomy>
+  <MOC_V9_Mod_CoreEvolution>02. Core Evolution (8 paths)</MOC_V9_Mod_CoreEvolution>
+  <MOC_V9_Mod_BodyChannels>03. Biological Mana Channels</MOC_V9_Mod_BodyChannels>
+  <MOC_V9_Mod_ManaRecovery>04. Mana Recovery Methods (8)</MOC_V9_Mod_ManaRecovery>
+  <MOC_V9_Mod_MagicalAging>05. Magical Aging &amp; Youth</MOC_V9_Mod_MagicalAging>
+  <MOC_V9_Mod_SpellBuilder>06. Spell Builder</MOC_V9_Mod_SpellBuilder>
+  <MOC_V9_Mod_ElementalReactions>07. Elemental Reactions</MOC_V9_Mod_ElementalReactions>
+  <MOC_V9_Mod_SpellEvolution>08. Spell Evolution</MOC_V9_Mod_SpellEvolution>
+  <MOC_V9_Mod_RuneProgramming>09. Rune Programming</MOC_V9_Mod_RuneProgramming>
+  <MOC_V9_Mod_InterruptedCasting>10. Interrupted Casting</MOC_V9_Mod_InterruptedCasting>
+  <MOC_V9_Mod_ActiveDuels>11. Active Mage Duels</MOC_V9_Mod_ActiveDuels>
+  <MOC_V9_Mod_DomainsRework>12. Domains Rework</MOC_V9_Mod_DomainsRework>
+  <MOC_V9_Mod_CombatFormations>13. Combat Formations</MOC_V9_Mod_CombatFormations>
+  <MOC_V9_Mod_SpellInterception>14. Spell Interception</MOC_V9_Mod_SpellInterception>
+  <MOC_V9_Mod_NonLethalSurrender>15. Non-Lethal Surrender &amp; Capture</MOC_V9_Mod_NonLethalSurrender>
+  <MOC_V9_Mod_AcademyAndMentoring>16–17. Academy &amp; Mentoring</MOC_V9_Mod_AcademyAndMentoring>
+  <MOC_V9_Mod_AwakeningPaths>18. 12 Awakening Paths</MOC_V9_Mod_AwakeningPaths>
+  <MOC_V9_Mod_MagicalLiteracy>19. Magical Literacy</MOC_V9_Mod_MagicalLiteracy>
+  <MOC_V9_Mod_MagicHeredity>20. Magic Heredity (Biotech)</MOC_V9_Mod_MagicHeredity>
+  <MOC_V9_Mod_ManaPowerGrid>21. Mana Distribution Grid</MOC_V9_Mod_ManaPowerGrid>
+  <MOC_V9_Mod_NonElectricChains>22. Non-Electric Production Chains</MOC_V9_Mod_NonElectricChains>
+  <MOC_V9_Mod_GolemBuilder>23. Golem Builder</MOC_V9_Mod_GolemBuilder>
+  <MOC_V9_Mod_EvolvingArtifacts>24. Evolving Artifacts</MOC_V9_Mod_EvolvingArtifacts>
+  <MOC_V9_Mod_DynamicEconomy>25. Dynamic Magic Economy</MOC_V9_Mod_DynamicEconomy>
+  <MOC_V9_Mod_WorldManaFlows>26. World Mana Flows</MOC_V9_Mod_WorldManaFlows>
+  <MOC_V9_Mod_AnimalEvolution>28. Magical Animal Evolution</MOC_V9_Mod_AnimalEvolution>
+  <MOC_V9_Mod_ExpeditionsAndRuins>30. Expeditions &amp; Dungeons</MOC_V9_Mod_ExpeditionsAndRuins>
+  <MOC_V9_Mod_CouncilAndLaws>31–32. Magic Council &amp; Colony Laws</MOC_V9_Mod_CouncilAndLaws>
+  <MOC_V9_Mod_InvestigationsAndCults>33–34. Investigations &amp; Secret Societies</MOC_V9_Mod_InvestigationsAndCults>
+  <MOC_V9_Mod_WorldFactionSim>35. Dynamic Faction Simulation</MOC_V9_Mod_WorldFactionSim>
+  <MOC_V9_Mod_PersonalityAndDreams>36/38. Personality &amp; Shared Dreams</MOC_V9_Mod_PersonalityAndDreams>
+  <MOC_V9_Mod_Familiars>39. Familiars</MOC_V9_Mod_Familiars>
+  <MOC_V9_Mod_PocketDimensionsAndLiving>41–42. Pocket Dimensions &amp; Living Buildings</MOC_V9_Mod_PocketDimensionsAndLiving>
+  <MOC_V9_Mod_RoomsTransportMobile>43–45. Rooms, Transport &amp; Mobile Colony</MOC_V9_Mod_RoomsTransportMobile>
+  <MOC_V9_Mod_ResearchAndCustomSchool>46–48. Research, Relics &amp; Custom School</MOC_V9_Mod_ResearchAndCustomSchool>
+  <MOC_V9_Mod_MegaprojectsAndEndings>49–50. Megaprojects &amp; 10 Endings</MOC_V9_Mod_MegaprojectsAndEndings>
+  <MOC_V9_Mod_DoctrinesAndProfessions>Doctrines (10) &amp; Professions (20)</MOC_V9_Mod_DoctrinesAndProfessions>
+  <MOC_V9_Mod_CrossDLCSynergies>5-DLC Integration &amp; 8 Synergies</MOC_V9_Mod_CrossDLCSynergies>
+
+  <!-- Mechanic 01: Core anatomy -->
+  <MOC_V9_Anatomy_Header>Core Anatomy: {0}</MOC_V9_Anatomy_Header>
+  <MOC_V9_Anatomy_Summary>Avg. Integrity: {0}% | Cast Efficiency: {1} | Rupture Resist: {2}</MOC_V9_Anatomy_Summary>
+  <MOC_V9_Part_Line>{0} — Tier {1}/5  ({2}%)</MOC_V9_Part_Line>
+  <MOC_V9_Part_Center>Core Center</MOC_V9_Part_Center>
+  <MOC_V9_Part_Channels>Primary Channels</MOC_V9_Part_Channels>
+  <MOC_V9_Part_Shell>Protective Shell</MOC_V9_Part_Shell>
+  <MOC_V9_Part_Resonators>Resonators</MOC_V9_Part_Resonators>
+  <MOC_V9_Part_AuxNodes>Auxiliary Nodes</MOC_V9_Part_AuxNodes>
+  <MOC_V9_PartDesc_Center>Holds the primary mana reservoir and stabilizes stage growth.</MOC_V9_PartDesc_Center>
+  <MOC_V9_PartDesc_Channels>Reduces casting wear and leakage across pathways.</MOC_V9_PartDesc_Channels>
+  <MOC_V9_PartDesc_Shell>Shields against backlash and core rupture.</MOC_V9_PartDesc_Shell>
+  <MOC_V9_PartDesc_Resonators>Boosts spell investment efficiency.</MOC_V9_PartDesc_Resonators>
+  <MOC_V9_PartDesc_AuxNodes>Stabilizes simultaneous streams and overflow.</MOC_V9_PartDesc_AuxNodes>
+  <MOC_V9_Btn_Repair>Repair</MOC_V9_Btn_Repair>
+  <MOC_V9_Btn_Upgrade>Upgrade</MOC_V9_Btn_Upgrade>
+  <MOC_V9_Btn_MaxTier>Max</MOC_V9_Btn_MaxTier>
+
+  <!-- Mechanic 02: Core evolution -->
+  <MOC_V9_Evo_Header>Core Evolution ({0}): {1}</MOC_V9_Evo_Header>
+  <MOC_V9_Evo_Metrics>Aux Reserve: {0} | Surge Charge: {1}% | Colony Pool: {2}/{3}</MOC_V9_Evo_Metrics>
+  <MOC_V9_Evo_Current>Active</MOC_V9_Evo_Current>
+  <MOC_V9_Btn_SelectEvo>Evolve</MOC_V9_Btn_SelectEvo>
+  <MOC_V9_Btn_InstallArtModule>Install Module ({0}/3, 2 comp.)</MOC_V9_Btn_InstallArtModule>
+  <MOC_V9_Evo_Standard>Standard</MOC_V9_Evo_Standard>
+  <MOC_V9_Evo_Compressed>Compressed</MOC_V9_Evo_Compressed>
+  <MOC_V9_Evo_Split>Split</MOC_V9_Evo_Split>
+  <MOC_V9_Evo_Living>Living</MOC_V9_Evo_Living>
+  <MOC_V9_Evo_Absorbing>Absorbing</MOC_V9_Evo_Absorbing>
+  <MOC_V9_Evo_Collective>Collective</MOC_V9_Evo_Collective>
+  <MOC_V9_Evo_Artificial>Artificial</MOC_V9_Evo_Artificial>
+  <MOC_V9_Evo_Unstable>Unstable</MOC_V9_Evo_Unstable>
+  <MOC_V9_Evo_Spatial>Spatial</MOC_V9_Evo_Spatial>
+  <MOC_V9_EvoDesc_Standard>Balanced default core without specialized restructuring.</MOC_V9_EvoDesc_Standard>
+  <MOC_V9_EvoDesc_Compressed>Builds dense surge charge and refunds 20% spell mana on burst.</MOC_V9_EvoDesc_Compressed>
+  <MOC_V9_EvoDesc_Split>Maintains a twin sub-reserve (up to 60% max mana) that auto-refills the core when low.</MOC_V9_EvoDesc_Split>
+  <MOC_V9_EvoDesc_Living>Regenerates core integrity passively; consumes nutrition if mana runs critically dry.</MOC_V9_EvoDesc_Living>
+  <MOC_V9_EvoDesc_Absorbing>Siphons ambient mana from nearby hostile casters within 12 tiles.</MOC_V9_EvoDesc_Absorbing>
+  <MOC_V9_EvoDesc_Collective>Stores overflow above 80% in a shared colony pool and pulls back below 40%.</MOC_V9_EvoDesc_Collective>
+  <MOC_V9_EvoDesc_Artificial>Immune to magical aging drift; accepts up to 3 engineered regeneration modules.</MOC_V9_EvoDesc_Artificial>
+  <MOC_V9_EvoDesc_Unstable>Builds volatile charge rapidly for burst mana refills at risk of channel burns.</MOC_V9_EvoDesc_Unstable>
+  <MOC_V9_EvoDesc_Spatial>Banks excess mana in pocket space (up to 150% max mana) for prolonged combat.</MOC_V9_EvoDesc_Spatial>
+
+  <!-- Mechanics 03, 04, 05 -->
+  <MOC_V9_Channels_Header>03. Biological Mana Channels</MOC_V9_Channels_Header>
+  <MOC_V9_Channels_Status>Artificial Conduit: {0} | Blockage: {1} | Channel Burn: {2}</MOC_V9_Channels_Status>
+  <MOC_V9_Recovery_Header>04. Mana Recovery (+{0}/rare tick; leading: {1})</MOC_V9_Recovery_Header>
+  <MOC_V9_Prio_0>Off</MOC_V9_Prio_0>
+  <MOC_V9_Prio_1>Normal</MOC_V9_Prio_1>
+  <MOC_V9_Prio_2>Preferred</MOC_V9_Prio_2>
+  <MOC_V9_Rec_Meditation>Meditation</MOC_V9_Rec_Meditation>
+  <MOC_V9_Rec_Sleep>Deep Sleep</MOC_V9_Rec_Sleep>
+  <MOC_V9_Rec_Sunlight>Sunlight</MOC_V9_Rec_Sunlight>
+  <MOC_V9_Rec_Moonlight>Moonlight</MOC_V9_Rec_Moonlight>
+  <MOC_V9_Rec_BloodVitality>Blood Vitality</MOC_V9_Rec_BloodVitality>
+  <MOC_V9_Rec_StormAmbient>Storm Ambient</MOC_V9_Rec_StormAmbient>
+  <MOC_V9_Rec_LeyCrystalProximity>Mana Nodes &amp; Storage</MOC_V9_Rec_LeyCrystalProximity>
+  <MOC_V9_Rec_FoodAlchemy>Food Alchemy</MOC_V9_Rec_FoodAlchemy>
+  <MOC_V9_Aging_Header>05. Magical Aging</MOC_V9_Aging_Header>
+  <MOC_V9_Aging_Summary>Bio Age: {0} yrs | Temporal Debt: {1} yrs | Multiplier: x{2}</MOC_V9_Aging_Summary>
+  <MOC_V9_Aging_Slider>Mage aging rate: x{0}</MOC_V9_Aging_Slider>
+  <MOC_V9_Btn_LockYouth>Anchor Youth</MOC_V9_Btn_LockYouth>
+  <MOC_V9_Btn_UnlockYouth>Release Youth Anchor</MOC_V9_Btn_UnlockYouth>
+  <MOC_V9_Btn_Rejuvenate>Rejuvenate (-3 yrs, 180 silv.)</MOC_V9_Btn_Rejuvenate>
+  <MOC_V9_Btn_TransferDebt>Transfer 1 yr debt</MOC_V9_Btn_TransferDebt>
+  <MOC_V9_Aging_Note>Youth anchor continuously drains mana and accrues deferred age debt. Safe floor: 18 years.</MOC_V9_Aging_Note>
+
+  <!-- DLC & 8 synergies -->
+  <MOC_V9_DLC_Header>Active DLCs: {0}/5 | Cross-DLC Synergies: {1}/8</MOC_V9_DLC_Header>
+  <MOC_V9_DLC_Row>{0}: {1}</MOC_V9_DLC_Row>
+  <MOC_V9_Syn_Header>Cross-DLC Combinations</MOC_V9_Syn_Header>
+  <MOC_V9_Syn_RoyaltyBiotech>Royalty + Biotech — Imperial arcane xenotype program</MOC_V9_Syn_RoyaltyBiotech>
+  <MOC_V9_Syn_RoyaltyIdeology>Royalty + Ideology — Arcane state religion</MOC_V9_Syn_RoyaltyIdeology>
+  <MOC_V9_Syn_BiotechAnomaly>Biotech + Anomaly — Anomalous arcane gene research</MOC_V9_Syn_BiotechAnomaly>
+  <MOC_V9_Syn_AnomalyOdyssey>Anomaly + Odyssey — Orbital entity containment lab</MOC_V9_Syn_AnomalyOdyssey>
+  <MOC_V9_Syn_OdysseyRoyalty>Odyssey + Royalty — Imperial flying arcane fortress</MOC_V9_Syn_OdysseyRoyalty>
+  <MOC_V9_Syn_OdysseyBiotech>Odyssey + Biotech — Mobile golem and mechanoid factory</MOC_V9_Syn_OdysseyBiotech>
+  <MOC_V9_Syn_IdeologyAnomaly>Ideology + Anomaly — Arcane entity cult</MOC_V9_Syn_IdeologyAnomaly>
+  <MOC_V9_Syn_BiotechIdeology>Biotech + Ideology — Ideological stance on hereditary mages</MOC_V9_Syn_BiotechIdeology>
+
+  <!-- System / migration / profiler -->
+  <MOC_V9_Sys_Version>Save schema: v{0} | Mod build: {1}</MOC_V9_Sys_Version>
+  <MOC_V9_Sys_Modules>Categories enabled: {0}/{1} | Active in alpha.1: {2}</MOC_V9_Sys_Modules>
+  <MOC_V9_Sys_Migration>Migration status: {0}</MOC_V9_Sys_Migration>
+  <MOC_V9_Sys_Profiler>Enable rare-tick profiler (developer mode)</MOC_V9_Sys_Profiler>
+  <MOC_V9_Sys_ProfilerStats>Ticks: {0} | Cached mages: {1} | Last: {2} ms | Max: {3} ms | Pruned: {4}</MOC_V9_Sys_ProfilerStats>
+  <MOC_V9_Sys_OpenModSettings>Open all 38 category toggles</MOC_V9_Sys_OpenModSettings>
+  <MOC_V9_Sys_RunCleanup>Prune orphaned records &amp; refresh cache</MOC_V9_Sys_RunCleanup>
+  <MOC_V9_Migration_Fresh>Fresh V9 campaign initialized cleanly.</MOC_V9_Migration_Fresh>
+  <MOC_V9_Migration_Upgraded>Save migrated from schema v{0} to v{1} preserving all V7/V8 data.</MOC_V9_Migration_Upgraded>
+
+  <!-- Messages -->
+  <MOC_V9_Msg_NotEnoughSilver>Not enough silver (requires {0}).</MOC_V9_Msg_NotEnoughSilver>
+  <MOC_V9_Msg_NotEnoughUpgrade>Not enough resources to upgrade ({0} silver and {1} steel).</MOC_V9_Msg_NotEnoughUpgrade>
+  <MOC_V9_Msg_NotEnoughComponents>Not enough components (requires {0}).</MOC_V9_Msg_NotEnoughComponents>
+  <MOC_V9_Msg_PartRepaired>{0}: repaired "{1}".</MOC_V9_Msg_PartRepaired>
+  <MOC_V9_Msg_PartUpgraded>{0}: "{1}" upgraded to tier {2}.</MOC_V9_Msg_PartUpgraded>
+  <MOC_V9_Msg_EvoRequiresStage>Core evolution requires at least stage {0}.</MOC_V9_Msg_EvoRequiresStage>
+  <MOC_V9_Msg_EvoChanged>{0}: core evolved to "{1}".</MOC_V9_Msg_EvoChanged>
+  <MOC_V9_Msg_AgeFloorReached>Minimum safe biological age reached (18 years).</MOC_V9_Msg_AgeFloorReached>
+  <MOC_V9_Msg_Rejuvenated>{0}: biological age reduced by {1} yrs.</MOC_V9_Msg_Rejuvenated>
+  <MOC_V9_Msg_DebtTransferred>Transferred {0} yrs of temporal debt from {1} to {2}.</MOC_V9_Msg_DebtTransferred>
+</LanguageData>

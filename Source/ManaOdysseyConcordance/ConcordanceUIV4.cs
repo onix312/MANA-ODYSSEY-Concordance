@@ -21,9 +21,13 @@ namespace ManaOdysseyConcordance
         public override void DoWindowContents(Rect inRect)
         {
             Text.Font = GameFont.Medium;
-            Widgets.Label(new Rect(inRect.x, inRect.y, 520f, 32f), "MOC_Tab_Title".Translate());
+            Widgets.Label(new Rect(inRect.x, inRect.y, 440f, 32f), "MOC_Tab_Title".Translate());
             Text.Font = GameFont.Small;
 
+            if (Widgets.ButtonText(new Rect(inRect.xMax - 404f, inRect.y + 2f, 194f, 26f), "MOC_V9_OpenButton".Translate()))
+            {
+                Find.WindowStack.Add(new Window_ConcordanceV9());
+            }
             if (Widgets.ButtonText(new Rect(inRect.xMax - 204f, inRect.y + 2f, 200f, 26f), "MOC_Gizmo_OpenStorageNet".Translate()))
             {
                 Find.WindowStack.Add(new Dialog_ConcordanceStorageNet());

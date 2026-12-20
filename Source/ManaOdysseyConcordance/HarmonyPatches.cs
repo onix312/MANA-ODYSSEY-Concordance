@@ -705,6 +705,7 @@ namespace ManaOdysseyConcordance
                 if (caster.equipment?.Primary != null)
                     v4.RecordLivingWeaponCast(caster.equipment.Primary, caster);
                 GameComponent_ConcordanceV7.Self?.RecordSpellUse(caster, spell);
+                ConcordanceV9CoreMechanics.OnSpellCast(caster, spell);
                 if (spell.affinity != null && DefDatabase<AffinityVariantDef>.GetNamedSilentFail(spell.affinity) != null)
                     v4.RegisterDivergent(spell.affinity);
                 // If hostile human standing nearby took spell impact, tag for combos
