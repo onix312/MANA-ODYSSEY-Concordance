@@ -643,6 +643,8 @@ namespace ManaOdysseyConcordance
                     if (cast != null) cast.SetMana(Mathf.Min(cast.MaxMana, cast.Mana + spellCost * 0.20f));
                 }
             }
+
+            ConcordanceV9MagicCraft.OnSpellCast(caster, spell);
         }
 
         private static void InflictChannelBurn(Pawn p, float severity)

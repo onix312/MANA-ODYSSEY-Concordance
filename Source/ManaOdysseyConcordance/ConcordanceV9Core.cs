@@ -198,11 +198,11 @@ namespace ManaOdysseyConcordance
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.BodyChannels, "BodyChannels", "alpha.1", false, null, ConcordanceV9Module.CoreAnatomy),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.ManaRecovery, "ManaRecovery", "alpha.1"),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.MagicalAging, "MagicalAging", "alpha.1", false, null, ConcordanceV9Module.CoreAnatomy),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellBuilder, "SpellBuilder", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ElementalReactions, "ElementalReactions", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellEvolution, "SpellEvolution", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.RuneProgramming, "RuneProgramming", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.InterruptedCasting, "InterruptedCasting", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellBuilder, "SpellBuilder", "alpha.3"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ElementalReactions, "ElementalReactions", "alpha.3"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.SpellEvolution, "SpellEvolution", "alpha.3"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.RuneProgramming, "RuneProgramming", "alpha.3"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.InterruptedCasting, "InterruptedCasting", "alpha.3"),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.ActiveDuels, "ActiveDuels", null),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.DomainsRework, "DomainsRework", null),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.CombatFormations, "CombatFormations", null),
@@ -465,6 +465,13 @@ namespace ManaOdysseyConcordance
         public Dictionary<int, LiteracyState> literacyStates = new Dictionary<int, LiteracyState>();
         public List<MentorPairRecord> mentorPairs = new List<MentorPairRecord>();
 
+        // Stage 4 (Mechanics 06-10): Spellforge modifiers, reactions, evolution, runes, interrupts
+        public List<SpellModifierEntry> spellModifiers = new List<SpellModifierEntry>();
+        public List<SpellEvolutionEntry> spellEvolutions = new List<SpellEvolutionEntry>();
+        public List<RuneProgram> runePrograms = new List<RuneProgram>();
+        public HashSet<string> discoveredReactions = new HashSet<string>();
+        public Dictionary<int, int> interruptCountByPawn = new Dictionary<int, int>();
+
         // Explicit flat list serialization avoids Dictionary<K, Deep> Scribe edge cases across RimWorld versions
         private List<PawnV9Record> savedRecords;
         private List<PawnV9EduRecord> savedEduRecords;
@@ -525,6 +532,11 @@ namespace ManaOdysseyConcordance
             if (awakeningRecords == null) awakeningRecords = new Dictionary<int, AwakeningRecord>();
             if (literacyStates == null) literacyStates = new Dictionary<int, LiteracyState>();
             if (mentorPairs == null) mentorPairs = new List<MentorPairRecord>();
+            if (spellModifiers == null) spellModifiers = new List<SpellModifierEntry>();
+            if (spellEvolutions == null) spellEvolutions = new List<SpellEvolutionEntry>();
+            if (runePrograms == null) runePrograms = new List<RuneProgram>();
+            if (discoveredReactions == null) discoveredReactions = new HashSet<string>();
+            if (interruptCountByPawn == null) interruptCountByPawn = new Dictionary<int, int>();
 
             if (saveSchemaVersion < CurrentSchemaVersion)
             {
@@ -655,6 +667,7 @@ namespace ManaOdysseyConcordance
             List<Pawn> mages = GetColonyMagesCached(true);
             ConcordanceV9CoreMechanics.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
             ConcordanceV9EducationAndHeredity.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
+            ConcordanceV9MagicCraft.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
 
             pruneCounter++;
             if (pruneCounter >= 24) // ~1 in-game hour cleanup
@@ -704,6 +717,18 @@ namespace ManaOdysseyConcordance
             PrunedRecordsTotal += PruneDict(academyStates, alive);
             PrunedRecordsTotal += PruneDict(awakeningRecords, alive);
             PrunedRecordsTotal += PruneDict(literacyStates, alive);
+            PrunedRecordsTotal += PruneDict(interruptCountByPawn, alive);
+            if (spellEvolutions != null)
+            {
+                for (int i = spellEvolutions.Count - 1; i >= 0; i--)
+                {
+                    if (spellEvolutions[i] == null || !alive.Contains(spellEvolutions[i].pawnId))
+                    {
+                        spellEvolutions.RemoveAt(i);
+                        PrunedRecordsTotal++;
+                    }
+                }
+            }
             if (mentorPairs != null)
             {
                 for (int i = mentorPairs.Count - 1; i >= 0; i--)
@@ -751,6 +776,11 @@ namespace ManaOdysseyConcordance
             Scribe_Collections.Look(ref savedRecords, "v9_pawnRecords", LookMode.Deep);
             Scribe_Collections.Look(ref savedEduRecords, "v9_eduRecords", LookMode.Deep);
             Scribe_Collections.Look(ref mentorPairs, "v9_mentorPairs", LookMode.Deep);
+            Scribe_Collections.Look(ref spellModifiers, "v9_spellModifiers", LookMode.Deep);
+            Scribe_Collections.Look(ref spellEvolutions, "v9_spellEvolutions", LookMode.Deep);
+            Scribe_Collections.Look(ref runePrograms, "v9_runePrograms", LookMode.Deep);
+            Scribe_Collections.Look(ref discoveredReactions, "v9_discoveredReactions", LookMode.Value);
+            Scribe_Collections.Look(ref interruptCountByPawn, "v9_interruptCounts", LookMode.Value, LookMode.Value);
 
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mechanic 10: Brief disorientation after an interrupted spell cast -->
+  <HediffDef>
+    <defName>MOC_V9_InterruptDaze</defName>
+    <label>cast interruption backlash</label>
+    <description>Mental ringing and unstable mana residue caused by a spell being cancelled mid-cast.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <defaultLabelColor>(0.92, 0.48, 0.28)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>3600</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <painOffset>0.06</painOffset>
+        <statOffsets>
+          <MO_ManaRegen>-0.12</MO_ManaRegen>
+        </statOffsets>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>-0.08</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 09: Short buff granted by a triggered rune program -->
+  <HediffDef>
+    <defName>MOC_V9_RuneWard</defName>
+    <label>programmed rune ward</label>
+    <description>A protective harmonic pulse discharged by a nearby programmed contour node.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <defaultLabelColor>(0.42, 0.88, 0.92)</defaultLabelColor>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>5000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MO_ManaRegen>0.18</MO_ManaRegen>
+          <MentalBreakThreshold>-0.04</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

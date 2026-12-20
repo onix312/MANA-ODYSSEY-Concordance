@@ -1,33 +1,24 @@
 # MANA ODYSSEY: Concordance V9.0 — Прогресс
 
-Версия текущей сборки: **`9.0.0-alpha.2`**  
+Версия текущей сборки: **`9.0.0-alpha.3`**  
 Рабочая ветка: **`arena/ebdbd803-mana-odyssey-concordance`** (PR #7, база `origin/main` = `d558b81`)
 
-## Завершённые этапы
-- **Stage 0 (аудит и починка базы) — `STATIC_TESTED`:**
-  - Проверен реальный API `Reference/ManaOdyssey/Source/AManaOdyssey/`.
-  - Удалён устаревший дублирующийся `Source/ManaOdysseyConcordance.csproj`.
-  - Явно прилинкованы 7 потерянных файлов `Source/Concordance*.cs` в активный `.csproj`.
-  - Добавлен `Languages/English/Keyed/Concordance_Paths_EN.xml` (54 ключа `MO_Path_*`).
-  - `scripts/validate_mod.py`: **0 ошибок** (было 144!).
-- **Stage 1 (модульное ядро, `alpha.1`) — `IMPLEMENTED` / `STATIC_TESTED`:**
-  - `ConcordanceV9Core.cs`: 38 категорий, 9 пресетов, зависимости, предупреждения `[R]`, `ConcordanceV9DLC` (5 DLC + 8 кросс-DLC синергий), `GameComponent_ConcordanceV9` (схема `v9`, миграция V7/V8→V9, кэш магов, профилировщик).
-- **Stage 2 (Механики 01–05, `alpha.1`) — `IMPLEMENTED` / `STATIC_TESTED`:**
-  - `ConcordanceV9CoreMechanics.cs` + `Defs/Hediffs/Hediffs_V9_Core.xml` + `Defs/Recipes/Recipes_V9_Core.xml`: анатомия ядра (01), 8 эволюций (02), каналы/хирургия (03), 8 способов восстановления маны (04), магическое старение/долг/омоложение (05).
-- **Stage 3 (Механики 16–20, `alpha.2`) — `IMPLEMENTED` / `STATIC_TESTED`:**
-  - `ConcordanceV9EducationAndHeredity.cs` + `Defs/Hediffs/Hediffs_V9_Education.xml`:
-    - **16** Магическая академия (5 направлений, экзамены, связь с `MOC_Academy*`/`MOC_ScrollTechniqueCabinet`/`MOC_ArchiveOfAllTime` и `GameComponent_ConcordanceV6`, диплом `MOC_V9_AcademyGraduate`).
-    - **17** Наставничество (`MentorPairRecord`, связь обучения, бонус очков чар, `MOC_V9_MentoredBond`).
-    - **18** 12 путей пробуждения магии поверх `AwakeningAndControlUtil` (включая работу по не-магам колонии в UI).
-    - **19** Магическая грамотность (4 ранга, шанс ошибки перевода, «Изучать гримуары», `MOC_V9_ArcaneLiteracy`).
-    - **20** Магическая наследственность с безопасной интеграцией `ManaOdyssey.Core.MagicGenes` (`Biotech`), прогнозом шанса потомства (100% / 50%) и `MOC_V9_BloodlineResonance`.
-  - Вкладка `Академия и род` в `ConcordanceV9UI.cs` + плоская сериализация `PawnV9EduRecord` + `mentorPairs` в `ConcordanceV9Core.cs` (обратная совместимость с `alpha.1`/V7/V8 сохранена).
-  - Полный паритет RU/EN ключей (`Concordance_V9_RU.xml` / `Concordance_V9_EN.xml`).
+## Завершённые этапы (`15 / 46` утверждённых механик — `IMPLEMENTED` / `STATIC_TESTED`)
+- **Stage 0** (аудит и починка базы: удалён дубль `.csproj`, прилинкованы 7 `Source/Concordance*.cs`, добавлены 54 EN-ключа `MO_Path_*`, `validate_mod.py` → `0` ошибок).
+- **Stage 1 (`alpha.1`)** — 38 модулей, 9 пресетов, зависимости/`[R]`, 5 DLC + 8 синергий, `GameComponent_ConcordanceV9` (схема `v9`, миграция V7/V8→V9, кэш магов, профилировщик).
+- **Stage 2 (`alpha.1`)** — Механики **01–05** (`ConcordanceV9CoreMechanics.cs`, `Hediffs_V9_Core.xml`, `Recipes_V9_Core.xml`).
+- **Stage 3 (`alpha.2`)** — Механики **16–20** (`ConcordanceV9EducationAndHeredity.cs`, `Hediffs_V9_Education.xml`).
+- **Stage 4 (`alpha.3`)** — Механики **06–10** (`ConcordanceV9MagicCraft.cs`, `Hediffs_V9_MagicCraft.xml`):
+  - **06** Мета-конструктор поверх реального `GameComponent_Spellforge.BookOf(pawn)` (5 профилей + калибровка 0–3).
+  - **07** Отслеживание стихийных реакций поверх `ManaOdyssey.Reactions.NatureOf` / `Between` (+1 очко чар за открытие).
+  - **08** Эволюция отдельных заклинаний (ранги 0–5, 4 ветви).
+  - **09** Руническое программирование поверх `MOC_ContourNode` (триггер/условие/действие, `MOC_V9_RuneWard`).
+  - **10** Прерванное колдовство через Harmony Postfix на `ManaOdyssey.SpellRun.Cancel` (`MOC_V9_InterruptDaze`).
 
 ## Честный статус проверок
-- **`STATIC_TESTED`:** `python3 scripts/validate_mod.py` + паритет RU/EN + баланс скобок + 0 дублей `defName` + 0 захардкоженной кириллицы в `ConcordanceV9*.cs`.
-- **`COMPILED`:** **НЕ ВЫПОЛНЕНО** (нет `dotnet` / RimWorld / `AManaOdyssey.dll` в Linux-песочнице).
+- **`STATIC_TESTED`:** `python3 scripts/validate_mod.py` (`0` ошибок), паритет RU/EN, 0 дублей `defName`, 0 кириллицы в `ConcordanceV9*.cs`, баланс скобок.
+- **`COMPILED`:** **НЕ ВЫПОЛНЕНО** (нет `dotnet`/RimWorld/`AManaOdyssey.dll` в Linux-песочнице).
 - **`RUNTIME_TESTED`:** **НЕ ВЫПОЛНЕНО** (требуется RimWorld 1.6/1.7 на Windows).
 
 ## Следующий этап
-Этап 4: Механики **06–10** (глубокий конструктор заклинаний поверх `Spellforge`/`SpellComposer`, стихийные реакции поверх `MO.Reactions`, эволюция отдельных заклинаний, руническое программирование, прерванное колдовство).
+**Этап 5 — Механики 11–15:** активные дуэли, переработка доменов (`ManaDomain`/`DomainClashes`), боевые построения, перехват заклинаний, глубокая нелетальная сдача и плен (`ResolveUtility`).

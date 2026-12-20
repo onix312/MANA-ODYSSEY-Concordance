@@ -179,6 +179,13 @@ namespace ManaOdysseyConcordance
                         postfix: new HarmonyMethod(typeof(ConcordanceHarmonyBoot), nameof(Postfix_RaidEnemy)));
                 }
 
+                // 16. V9 Stage 4 (#10 Interrupted Casting)
+                MethodInfo spellCancel = AccessTools.Method(typeof(SpellRun), nameof(SpellRun.Cancel));
+                if (spellCancel != null)
+                {
+                    harmony.Patch(spellCancel, postfix: new HarmonyMethod(typeof(ConcordanceHarmonyBoot), nameof(Postfix_SpellRunCancel)));
+                }
+
                 Log.Message($"{ConcordanceMod.LogPrefix} Loaded 18 schools + 54 Divergents + V7 FINAL (Epochs/Charter/SmartAI/Megaprojects), Harmony patches active.");
             }
             catch (Exception e)
@@ -695,6 +702,12 @@ namespace ManaOdysseyConcordance
         }
 
         // --- 12. V4 (#2/#25): Record Living Weapon casts & discover divergent usage ---
+        private static void Postfix_SpellRunCancel(SpellRun __instance)
+        {
+            try { ConcordanceV9MagicCraft.OnSpellCancelled(__instance); }
+            catch (Exception ex) { Log.Warning(ConcordanceMod.LogPrefix + " V9 SpellRun.Cancel hook failed: " + ex.Message); }
+        }
+
         private static void Postfix_NotifySpellCast(CompManaCore __instance, SpellDef spell)
         {
             try

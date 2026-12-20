@@ -265,4 +265,45 @@
   <MOC_V9_Msg_NeedContourNode>На карте требуется построенный узел контура (MOC_ContourNode).</MOC_V9_Msg_NeedContourNode>
   <MOC_V9_Msg_NeedAnomalyDlc>Требуется активное DLC Anomaly.</MOC_V9_Msg_NeedAnomalyDlc>
   <MOC_V9_Msg_AwakenedByPath>{0} пробудился через путь «{1}»!</MOC_V9_Msg_AwakenedByPath>
+
+  <!-- Этап 4: Магия и руны (Механики 06–10) -->
+  <MOC_V9_Tab_MagicCraft>Магия и руны</MOC_V9_Tab_MagicCraft>
+  <MOC_V9_MC_BuilderHeader>06. Конструктор чар Spellforge ({0}): рецептов {1}</MOC_V9_MC_BuilderHeader>
+  <MOC_V9_MC_NoRecipes>У мага нет выкованных заклинаний в книге Spellforge.</MOC_V9_MC_NoRecipes>
+  <MOC_V9_MC_RecipeRow>{0} (связок: {1} | калибровка: {2}/3)</MOC_V9_MC_RecipeRow>
+  <MOC_V9_Btn_Calibrate>Калибровать (50 сер.)</MOC_V9_Btn_Calibrate>
+  <MOC_V9_ModProf_Balanced>Сбалансиров.</MOC_V9_ModProf_Balanced>
+  <MOC_V9_ModProf_Economical>Экономный</MOC_V9_ModProf_Economical>
+  <MOC_V9_ModProf_SafeCast>Щадящий</MOC_V9_ModProf_SafeCast>
+  <MOC_V9_ModProf_Overcharged>Перегрузка</MOC_V9_ModProf_Overcharged>
+  <MOC_V9_ModProf_Harmonic>Гармоничный</MOC_V9_ModProf_Harmonic>
+  <MOC_V9_MC_ReactionsHeader>07. Стихийные реакции колонии: открыто {0} (типов в MO: {1})</MOC_V9_MC_ReactionsHeader>
+  <MOC_V9_MC_InterruptStatus>10. Срывов колдовства у мага: {0}</MOC_V9_MC_InterruptStatus>
+  <MOC_V9_MC_EvoHeader>08. Эволюция заклинаний (отслеживается: {0})</MOC_V9_MC_EvoHeader>
+  <MOC_V9_MC_NoEvolutions>Прочитайте любое заклинание, чтобы начать отслеживание эволюции.</MOC_V9_MC_NoEvolutions>
+  <MOC_V9_MC_EvoRow>{0} — кастов: {1} | Ранг {2}/5</MOC_V9_MC_EvoRow>
+  <MOC_V9_EvoBranch_None>Без ветви</MOC_V9_EvoBranch_None>
+  <MOC_V9_EvoBranch_Efficient>Экономичность</MOC_V9_EvoBranch_Efficient>
+  <MOC_V9_EvoBranch_Swift>Щадящий поток</MOC_V9_EvoBranch_Swift>
+  <MOC_V9_EvoBranch_Empowered>Усиление</MOC_V9_EvoBranch_Empowered>
+  <MOC_V9_EvoBranch_Harmonic>Резонанс ядра</MOC_V9_EvoBranch_Harmonic>
+  <MOC_V9_MC_RuneHeader>09. Рунические программы (узлов MOC_ContourNode: {0})</MOC_V9_MC_RuneHeader>
+  <MOC_V9_Btn_AddRuneProgram>+ Новая программа</MOC_V9_Btn_AddRuneProgram>
+  <MOC_V9_RuneTrg_HostileNearby>Враг рядом</MOC_V9_RuneTrg_HostileNearby>
+  <MOC_V9_RuneTrg_AllyLowMana>Мало маны</MOC_V9_RuneTrg_AllyLowMana>
+  <MOC_V9_RuneTrg_StormWeather>Дождь / буря</MOC_V9_RuneTrg_StormWeather>
+  <MOC_V9_RuneTrg_NightHours>Ночь</MOC_V9_RuneTrg_NightHours>
+  <MOC_V9_RuneTrg_ChannelStrain>Износ каналов</MOC_V9_RuneTrg_ChannelStrain>
+  <MOC_V9_RuneCond_Always>Всегда</MOC_V9_RuneCond_Always>
+  <MOC_V9_RuneCond_TargetAwake>Бодрствует</MOC_V9_RuneCond_TargetAwake>
+  <MOC_V9_RuneCond_TargetNotDowned>На ногах</MOC_V9_RuneCond_TargetNotDowned>
+  <MOC_V9_RuneCond_ManaAbove25>Мана ≥25%</MOC_V9_RuneCond_ManaAbove25>
+  <MOC_V9_RuneAct_RestoreMana>Вернуть ману</MOC_V9_RuneAct_RestoreMana>
+  <MOC_V9_RuneAct_MendChannels>Чинить каналы</MOC_V9_RuneAct_MendChannels>
+  <MOC_V9_RuneAct_GrantRuneWard>Рунный барьер</MOC_V9_RuneAct_GrantRuneWard>
+  <MOC_V9_RuneAct_ClearBlockage>Снять закупорку</MOC_V9_RuneAct_ClearBlockage>
+  <MOC_V9_Msg_ReactionDiscovered>Открыта стихийная реакция {0} ({1} + {2})! (+1 очко чар)</MOC_V9_Msg_ReactionDiscovered>
+  <MOC_V9_Msg_SpellEvolved>{0}: заклинание «{1}» эволюционировало до ранга {2}!</MOC_V9_Msg_SpellEvolved>
+  <MOC_V9_Msg_CastInterrupted>{0}: чтение заклинания прервано — отдача маны!</MOC_V9_Msg_CastInterrupted>
+  <MOC_V9_Msg_Calibrated>Рецепт {0} откалиброван до уровня {1}/3.</MOC_V9_Msg_Calibrated>
 </LanguageData>

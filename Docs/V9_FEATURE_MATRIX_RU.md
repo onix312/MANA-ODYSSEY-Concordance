@@ -11,11 +11,11 @@
 | 03 | Магические каналы организма | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9CoreMechanics.cs` + `Defs/Hediffs/Hediffs_V9_Core.xml` + `Defs/Recipes/Recipes_V9_Core.xml` |
 | 04 | Способы восстановления маны (8) | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9CoreMechanics.cs` (`ManaRecoveryPrefs`, редкий тик с кэшем) |
 | 05 | Магическое старение | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9CoreMechanics.cs` (`MagicalAgingState`, защита от отриц. возраста) |
-| 06 | Конструктор заклинаний (расширение `Spellforge`) | `PLANNED` | Этап 4 (поверх `ManaOdyssey.Forge.Spellforge`/`SpellComposer`) |
-| 07 | Стихийные реакции (расширение `Reactions`) | `PLANNED` | Этап 4 (поверх существующего `ComboReactionSystem` + `MO.Reactions`) |
-| 08 | Эволюция отдельных заклинаний | `PLANNED` | Этап 4 |
-| 09 | Руническое программирование | `PLANNED` | Этап 4 (расширение `MOC_RuneContourNode`) |
-| 10 | Прерванное колдовство | `PLANNED` | Этап 4 |
+| 06 | Конструктор заклинаний (расширение `Spellforge`) | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9MagicCraft.cs` (мета-профили + калибровка поверх `GameComponent_Spellforge.BookOf`) |
+| 07 | Стихийные реакции (расширение `Reactions`) | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9MagicCraft.cs` (`Reactions.NatureOf` / `Between`, открытия + очки чар) |
+| 08 | Эволюция отдельных заклинаний | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9MagicCraft.cs` (`SpellEvolutionEntry`, ранги 0–5, 4 ветви) |
+| 09 | Руническое программирование | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9MagicCraft.cs` (`RuneProgram` → реальные `MOC_ContourNode` + `MOC_V9_RuneWard`) |
+| 10 | Прерванное колдовство | `IMPLEMENTED` / `STATIC_TESTED` | `HarmonyPatches.cs` (`SpellRun.Cancel`) → `ConcordanceV9MagicCraft.OnSpellCancelled` + `MOC_V9_InterruptDaze` |
 | 11 | Активные магические дуэли | `PLANNED` | Этап 5 |
 | 12 | Переработка доменов (`ManaDomain`/`DomainClashes`) | `PLANNED` | Этап 5 |
 | 13 | Магические построения | `PLANNED` | Этап 5 |

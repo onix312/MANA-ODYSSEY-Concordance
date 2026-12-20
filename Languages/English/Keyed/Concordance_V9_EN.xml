@@ -265,4 +265,45 @@
   <MOC_V9_Msg_NeedContourNode>A built contour node (MOC_ContourNode) is required on the map.</MOC_V9_Msg_NeedContourNode>
   <MOC_V9_Msg_NeedAnomalyDlc>Requires the Anomaly DLC to be active.</MOC_V9_Msg_NeedAnomalyDlc>
   <MOC_V9_Msg_AwakenedByPath>{0} awakened via "{1}"!</MOC_V9_Msg_AwakenedByPath>
+
+  <!-- Stage 4: Magic Craft & Runes (Mechanics 06-10) -->
+  <MOC_V9_Tab_MagicCraft>Magic &amp; Runes</MOC_V9_Tab_MagicCraft>
+  <MOC_V9_MC_BuilderHeader>06. Spellforge Meta-Builder ({0}): {1} recipes</MOC_V9_MC_BuilderHeader>
+  <MOC_V9_MC_NoRecipes>No forged spells found in this mage's Spellforge book.</MOC_V9_MC_NoRecipes>
+  <MOC_V9_MC_RecipeRow>{0} (links: {1} | calibration: {2}/3)</MOC_V9_MC_RecipeRow>
+  <MOC_V9_Btn_Calibrate>Calibrate (50 silv.)</MOC_V9_Btn_Calibrate>
+  <MOC_V9_ModProf_Balanced>Balanced</MOC_V9_ModProf_Balanced>
+  <MOC_V9_ModProf_Economical>Economical</MOC_V9_ModProf_Economical>
+  <MOC_V9_ModProf_SafeCast>Safe Cast</MOC_V9_ModProf_SafeCast>
+  <MOC_V9_ModProf_Overcharged>Overcharged</MOC_V9_ModProf_Overcharged>
+  <MOC_V9_ModProf_Harmonic>Harmonic</MOC_V9_ModProf_Harmonic>
+  <MOC_V9_MC_ReactionsHeader>07. Colony Elemental Reactions: {0} discovered (MO kinds: {1})</MOC_V9_MC_ReactionsHeader>
+  <MOC_V9_MC_InterruptStatus>10. Interrupted casts for this mage: {0}</MOC_V9_MC_InterruptStatus>
+  <MOC_V9_MC_EvoHeader>08. Individual Spell Evolution (tracked: {0})</MOC_V9_MC_EvoHeader>
+  <MOC_V9_MC_NoEvolutions>Cast any spell to begin tracking its evolution.</MOC_V9_MC_NoEvolutions>
+  <MOC_V9_MC_EvoRow>{0} — casts: {1} | Tier {2}/5</MOC_V9_MC_EvoRow>
+  <MOC_V9_EvoBranch_None>No Branch</MOC_V9_EvoBranch_None>
+  <MOC_V9_EvoBranch_Efficient>Efficient</MOC_V9_EvoBranch_Efficient>
+  <MOC_V9_EvoBranch_Swift>Swift Flow</MOC_V9_EvoBranch_Swift>
+  <MOC_V9_EvoBranch_Empowered>Empowered</MOC_V9_EvoBranch_Empowered>
+  <MOC_V9_EvoBranch_Harmonic>Core Harmonic</MOC_V9_EvoBranch_Harmonic>
+  <MOC_V9_MC_RuneHeader>09. Rune Programs (MOC_ContourNode on map: {0})</MOC_V9_MC_RuneHeader>
+  <MOC_V9_Btn_AddRuneProgram>+ New Program</MOC_V9_Btn_AddRuneProgram>
+  <MOC_V9_RuneTrg_HostileNearby>Hostile Nearby</MOC_V9_RuneTrg_HostileNearby>
+  <MOC_V9_RuneTrg_AllyLowMana>Low Mana</MOC_V9_RuneTrg_AllyLowMana>
+  <MOC_V9_RuneTrg_StormWeather>Rain / Storm</MOC_V9_RuneTrg_StormWeather>
+  <MOC_V9_RuneTrg_NightHours>Night Hours</MOC_V9_RuneTrg_NightHours>
+  <MOC_V9_RuneTrg_ChannelStrain>Channel Strain</MOC_V9_RuneTrg_ChannelStrain>
+  <MOC_V9_RuneCond_Always>Always</MOC_V9_RuneCond_Always>
+  <MOC_V9_RuneCond_TargetAwake>Awake</MOC_V9_RuneCond_TargetAwake>
+  <MOC_V9_RuneCond_TargetNotDowned>Standing</MOC_V9_RuneCond_TargetNotDowned>
+  <MOC_V9_RuneCond_ManaAbove25>Mana ≥25%</MOC_V9_RuneCond_ManaAbove25>
+  <MOC_V9_RuneAct_RestoreMana>Restore Mana</MOC_V9_RuneAct_RestoreMana>
+  <MOC_V9_RuneAct_MendChannels>Mend Channels</MOC_V9_RuneAct_MendChannels>
+  <MOC_V9_RuneAct_GrantRuneWard>Rune Ward</MOC_V9_RuneAct_GrantRuneWard>
+  <MOC_V9_RuneAct_ClearBlockage>Clear Blockage</MOC_V9_RuneAct_ClearBlockage>
+  <MOC_V9_Msg_ReactionDiscovered>Elemental reaction {0} discovered ({1} + {2})! (+1 spell point)</MOC_V9_Msg_ReactionDiscovered>
+  <MOC_V9_Msg_SpellEvolved>{0}: "{1}" evolved to tier {2}!</MOC_V9_Msg_SpellEvolved>
+  <MOC_V9_Msg_CastInterrupted>{0}: spell cast interrupted — mana backlash!</MOC_V9_Msg_CastInterrupted>
+  <MOC_V9_Msg_Calibrated>Recipe {0} calibrated to level {1}/3.</MOC_V9_Msg_Calibrated>
 </LanguageData>

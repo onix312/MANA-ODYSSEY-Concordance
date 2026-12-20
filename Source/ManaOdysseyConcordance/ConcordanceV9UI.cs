@@ -57,6 +57,7 @@ namespace ManaOdysseyConcordance
                 "MOC_V9_Tab_Evolution".Translate(),
                 "MOC_V9_Tab_ChannelsRecoveryAge".Translate(),
                 "MOC_V9_Tab_EduHeredity".Translate(),
+                "MOC_V9_Tab_MagicCraft".Translate(),
                 "MOC_V9_Tab_DLC".Translate(),
                 "MOC_V9_Tab_System".Translate()
             };
@@ -77,7 +78,7 @@ namespace ManaOdysseyConcordance
             Rect body = new Rect(inRect.x, inRect.y + 76f, inRect.width, inRect.height - 80f);
             Widgets.DrawLineHorizontal(body.x, body.y - 4f, body.width);
 
-            if (activeTab <= 2)
+            if (activeTab <= 2 || activeTab == 4)
             {
                 DrawPawnSplitLayout(body, gc, cfg, false);
             }
@@ -85,7 +86,7 @@ namespace ManaOdysseyConcordance
             {
                 DrawPawnSplitLayout(body, gc, cfg, true);
             }
-            else if (activeTab == 4)
+            else if (activeTab == 5)
             {
                 DrawDlcTab(body);
             }
@@ -157,7 +158,8 @@ namespace ManaOdysseyConcordance
             if (activeTab == 0) DrawAnatomyPanel(rightRect, selected, gc, cfg);
             else if (activeTab == 1) DrawEvolutionPanel(rightRect, selected, gc, cfg);
             else if (activeTab == 2) DrawChannelsRecoveryAgingPanel(rightRect, selected, filtered, gc, cfg);
-            else DrawEduHeredityPanel(rightRect, selected, filtered, gc, cfg);
+            else if (activeTab == 3) DrawEduHeredityPanel(rightRect, selected, filtered, gc, cfg);
+            else DrawMagicCraftPanel(rightRect, selected, gc, cfg);
         }
 
         private void DrawAnatomyPanel(Rect rect, Pawn pawn, GameComponent_ConcordanceV9 gc, ConcordanceV9Settings cfg)
@@ -561,6 +563,131 @@ namespace ManaOdysseyConcordance
             Widgets.EndScrollView();
         }
 
+        private void DrawMagicCraftPanel(Rect rect, Pawn pawn, GameComponent_ConcordanceV9 gc, ConcordanceV9Settings cfg)
+        {
+            var recipes = ConcordanceV9MagicCraft.GetSpellforgeRecipes(pawn);
+            var evos = ConcordanceV9MagicCraft.GetPawnEvolutions(gc, pawn.thingIDNumber);
+            int totalHeight = 420 + Mathf.Max(1, recipes.Count) * 44 + Mathf.Max(1, evos.Count) * 34 + Mathf.Max(1, gc.runePrograms.Count) * 42;
+            Rect view = new Rect(0f, 0f, rect.width - 20f, Mathf.Max(rect.height, totalHeight));
+            Widgets.BeginScrollView(rect, ref rightScroll, view);
+            float y = 4f;
+
+            // 06. Spellforge Meta-Builder
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_MC_BuilderHeader".Translate(pawn.LabelShortCap, recipes.Count));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            if (recipes.Count == 0)
+            {
+                Widgets.Label(new Rect(0f, y, view.width, 24f), "MOC_V9_MC_NoRecipes".Translate());
+                y += 28f;
+            }
+            else
+            {
+                for (int i = 0; i < recipes.Count; i++)
+                {
+                    var rec = recipes[i];
+                    if (rec == null) continue;
+                    var mod = ConcordanceV9MagicCraft.GetOrCreateModifier(gc, rec.DefName);
+                    Rect row = new Rect(0f, y, view.width, 36f);
+                    Widgets.DrawMenuSection(row);
+                    Widgets.Label(new Rect(8f, y + 8f, view.width - 280f, 22f),
+                        "MOC_V9_MC_RecipeRow".Translate(rec.DefName, rec.Count, mod.calibrationLevel));
+                    if (Widgets.ButtonText(new Rect(row.xMax - 266f, y + 4f, 150f, 28f),
+                            ("MOC_V9_ModProf_" + mod.profile).Translate()))
+                    {
+                        mod.profile = (SpellModifierProfile)(((int)mod.profile + 1) % 5);
+                    }
+                    if (Widgets.ButtonText(new Rect(row.xMax - 110f, y + 4f, 102f, 28f),
+                            mod.calibrationLevel >= 3 ? "MOC_V9_Btn_MaxTier".Translate() : "MOC_V9_Btn_Calibrate".Translate()))
+                    {
+                        ConcordanceV9MagicCraft.TryCalibrateModifier(pawn, rec.DefName);
+                    }
+                    y += 42f;
+                }
+            }
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 07 & 10. Elemental Reactions + Interrupt Counter
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f),
+                "MOC_V9_MC_ReactionsHeader".Translate(gc.discoveredReactions.Count, 13));
+            Text.Font = GameFont.Small;
+            y += 26f;
+            Widgets.Label(new Rect(0f, y, view.width, 24f),
+                "MOC_V9_MC_InterruptStatus".Translate(ConcordanceV9MagicCraft.GetInterruptCount(gc, pawn)));
+            y += 28f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 08. Spell Evolution
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_MC_EvoHeader".Translate(evos.Count));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            if (evos.Count == 0)
+            {
+                Widgets.Label(new Rect(0f, y, view.width, 24f), "MOC_V9_MC_NoEvolutions".Translate());
+                y += 26f;
+            }
+            else
+            {
+                for (int i = 0; i < evos.Count; i++)
+                {
+                    var ev = evos[i];
+                    Widgets.Label(new Rect(4f, y + 4f, view.width - 170f, 22f),
+                        "MOC_V9_MC_EvoRow".Translate(ev.spellDefName, ev.casts, ev.Tier));
+                    if (Widgets.ButtonText(new Rect(view.width - 160f, y, 152f, 26f),
+                            ("MOC_V9_EvoBranch_" + ev.branch).Translate()))
+                    {
+                        ev.branch = (SpellEvolutionBranch)(((int)ev.branch + 1) % 5);
+                    }
+                    y += 32f;
+                }
+            }
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 09. Rune Programming (linked to built MOC_ContourNode)
+            ThingDef nodeDef = DefDatabase<ThingDef>.GetNamedSilentFail("MOC_ContourNode");
+            int nodeCount = (pawn.Map != null && nodeDef != null) ? pawn.Map.listerThings.ThingsOfDef(nodeDef).Count : 0;
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width - 210f, 26f), "MOC_V9_MC_RuneHeader".Translate(nodeCount));
+            Text.Font = GameFont.Small;
+            if (Widgets.ButtonText(new Rect(view.width - 200f, y, 192f, 26f), "MOC_V9_Btn_AddRuneProgram".Translate()))
+            {
+                ConcordanceV9MagicCraft.AddRuneProgram(gc);
+            }
+            y += 34f;
+
+            for (int i = gc.runePrograms.Count - 1; i >= 0; i--)
+            {
+                var rp = gc.runePrograms[i];
+                Rect row = new Rect(0f, y, view.width, 34f);
+                Widgets.DrawMenuSection(row);
+                float x = 6f;
+                if (Widgets.ButtonText(new Rect(x, y + 4f, 64f, 26f), rp.enabled ? "MOC_V9_Yes".Translate() : "MOC_V9_No".Translate()))
+                    rp.enabled = !rp.enabled;
+                x += 70f;
+                if (Widgets.ButtonText(new Rect(x, y + 4f, 150f, 26f), ("MOC_V9_RuneTrg_" + rp.trigger).Translate()))
+                    rp.trigger = (RuneTriggerKind)(((int)rp.trigger + 1) % 5);
+                x += 156f;
+                if (Widgets.ButtonText(new Rect(x, y + 4f, 140f, 26f), ("MOC_V9_RuneCond_" + rp.condition).Translate()))
+                    rp.condition = (RuneConditionKind)(((int)rp.condition + 1) % 4);
+                x += 146f;
+                if (Widgets.ButtonText(new Rect(x, y + 4f, 150f, 26f), ("MOC_V9_RuneAct_" + rp.action).Translate()))
+                    rp.action = (RuneActionKind)(((int)rp.action + 1) % 4);
+                x += 156f;
+                Widgets.Label(new Rect(x, y + 7f, 60f, 20f), $"#{rp.fireCount}");
+                if (Widgets.ButtonText(new Rect(row.xMax - 40f, y + 4f, 32f, 26f), "X"))
+                    gc.runePrograms.RemoveAt(i);
+                y += 40f;
+            }
+
+            Widgets.EndScrollView();
+        }
+
         private void DrawDlcTab(Rect rect)
         {
             Rect view = new Rect(0f, 0f, rect.width - 20f, 600f);
@@ -614,7 +741,7 @@ namespace ManaOdysseyConcordance
             Listing_Standard ls = new Listing_Standard();
             ls.Begin(view);
 
-            ls.Label("MOC_V9_Sys_Version".Translate(gc.saveSchemaVersion, "9.0.0-alpha.2"));
+            ls.Label("MOC_V9_Sys_Version".Translate(gc.saveSchemaVersion, "9.0.0-alpha.3"));
             ls.Label("MOC_V9_Sys_Modules".Translate(cfg.CountEnabled(), ConcordanceV9Settings.Catalog.Length, cfg.CountImplementedActive()));
             ls.Label("MOC_V9_Sys_Migration".Translate(string.IsNullOrEmpty(gc.lastMigrationNote) ? "-" : gc.lastMigrationNote));
             ls.GapLine(8f);
