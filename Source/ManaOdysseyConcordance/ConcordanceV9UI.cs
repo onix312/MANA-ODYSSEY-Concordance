@@ -50,7 +50,7 @@ namespace ManaOdysseyConcordance
                 OpenPresetFloatMenu(cfg);
             }
 
-            // Navigation tabs
+            // Navigation tabs — clean 2-row grid so long RU labels never clip on 1366x768
             string[] tabLabels =
             {
                 "MOC_V9_Tab_Anatomy".Translate(),
@@ -59,14 +59,18 @@ namespace ManaOdysseyConcordance
                 "MOC_V9_Tab_EduHeredity".Translate(),
                 "MOC_V9_Tab_MagicCraft".Translate(),
                 "MOC_V9_Tab_Combat".Translate(),
+                "MOC_V9_Tab_Industry".Translate(),
                 "MOC_V9_Tab_DLC".Translate(),
                 "MOC_V9_Tab_System".Translate()
             };
 
-            float tabW = (inRect.width - 8f) / tabLabels.Length;
+            const int cols = 5;
+            float tabW = (inRect.width - 8f) / cols;
             for (int i = 0; i < tabLabels.Length; i++)
             {
-                Rect r = new Rect(inRect.x + i * tabW, inRect.y + 38f, tabW - 4f, 30f);
+                int row = i / cols;
+                int col = i % cols;
+                Rect r = new Rect(inRect.x + col * tabW, inRect.y + 38f + row * 32f, tabW - 4f, 28f);
                 GUI.color = activeTab == i ? new Color(0.95f, 0.85f, 0.45f) : Color.white;
                 if (Widgets.ButtonText(r, tabLabels[i]))
                 {
@@ -76,10 +80,10 @@ namespace ManaOdysseyConcordance
                 GUI.color = Color.white;
             }
 
-            Rect body = new Rect(inRect.x, inRect.y + 76f, inRect.width, inRect.height - 80f);
+            Rect body = new Rect(inRect.x, inRect.y + 108f, inRect.width, inRect.height - 112f);
             Widgets.DrawLineHorizontal(body.x, body.y - 4f, body.width);
 
-            if (activeTab <= 2 || activeTab == 4 || activeTab == 5)
+            if (activeTab <= 2 || activeTab == 4 || activeTab == 5 || activeTab == 6)
             {
                 DrawPawnSplitLayout(body, gc, cfg, false);
             }
@@ -87,7 +91,7 @@ namespace ManaOdysseyConcordance
             {
                 DrawPawnSplitLayout(body, gc, cfg, true);
             }
-            else if (activeTab == 6)
+            else if (activeTab == 7)
             {
                 DrawDlcTab(body);
             }
@@ -161,7 +165,8 @@ namespace ManaOdysseyConcordance
             else if (activeTab == 2) DrawChannelsRecoveryAgingPanel(rightRect, selected, filtered, gc, cfg);
             else if (activeTab == 3) DrawEduHeredityPanel(rightRect, selected, filtered, gc, cfg);
             else if (activeTab == 4) DrawMagicCraftPanel(rightRect, selected, gc, cfg);
-            else DrawCombatPanel(rightRect, selected, filtered, gc, cfg);
+            else if (activeTab == 5) DrawCombatPanel(rightRect, selected, filtered, gc, cfg);
+            else DrawIndustryPanel(rightRect, selected, gc);
         }
 
         private void DrawAnatomyPanel(Rect rect, Pawn pawn, GameComponent_ConcordanceV9 gc, ConcordanceV9Settings cfg)
@@ -804,6 +809,99 @@ namespace ManaOdysseyConcordance
             Widgets.EndScrollView();
         }
 
+        private void DrawIndustryPanel(Rect rect, Pawn pawn, GameComponent_ConcordanceV9 gc)
+        {
+            int storages = GameComponent_ConcordanceStorageNet.Self?.ActiveStorages().Count ?? 0;
+            Rect view = new Rect(0f, 0f, rect.width - 20f, 680f + gc.golems.Count * 28f);
+            Widgets.BeginScrollView(rect, ref rightScroll, view);
+            float y = 4f;
+
+            // 21. Mana Grid
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Ind_GridHeader".Translate(gc.manaGridEnergy.ToString("0"), gc.manaGridCapacity.ToString("0"), storages));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            Widgets.FillableBar(new Rect(0f, y, view.width - 10f, 18f), Mathf.Clamp01(gc.manaGridEnergy / Mathf.Max(1f, gc.manaGridCapacity)));
+            y += 28f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 22. Non-Electric Production Chains
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Ind_ChainsHeader".Translate(gc.chainRunsTotal));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            float cw = (view.width - 12f) * 0.5f;
+            for (int i = 0; i < 4; i++)
+            {
+                ManaChainKind ck = (ManaChainKind)i;
+                Rect br = new Rect((i % 2) * (cw + 12f), y + (i / 2) * 34f, cw, 30f);
+                if (Widgets.ButtonText(br, ("MOC_V9_Chain_" + ck).Translate()))
+                    ConcordanceV9Industry.TryRunManaChain(pawn, ck);
+            }
+            y += 80f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 23. Golem Builder
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Ind_GolemHeader".Translate(gc.golems.Count, 12));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            if (Widgets.ButtonText(new Rect(0f, y, 280f, 28f), "MOC_V9_Btn_BuildGolem".Translate()))
+            {
+                var opts = new List<FloatMenuOption>();
+                foreach (GolemRoleKind rk in Enum.GetValues(typeof(GolemRoleKind)))
+                {
+                    GolemRoleKind capR = rk;
+                    opts.Add(new FloatMenuOption(("MOC_V9_GolemRole_" + capR).Translate(),
+                        () => ConcordanceV9Industry.TryBuildGolem(pawn, capR, GolemCoreMaterial.Crystal)));
+                }
+                Find.WindowStack.Add(new FloatMenu(opts));
+            }
+            y += 34f;
+            for (int i = 0; i < gc.golems.Count; i++)
+            {
+                var g = gc.golems[i];
+                Widgets.Label(new Rect(6f, y, view.width - 10f, 22f),
+                    "MOC_V9_Ind_GolemRow".Translate(g.id, ("MOC_V9_GolemRole_" + g.role).Translate(), ("MOC_V9_GolemCore_" + g.coreMaterial).Translate(), g.integrity.ToString("0")));
+                y += 24f;
+            }
+            y += 8f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 24. Evolving Artifacts
+            var eqArt = ConcordanceV9Industry.FindEquippedArtifact(gc, pawn);
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Ind_ArtHeader".Translate(gc.evolvingArtifacts.Count));
+            Text.Font = GameFont.Small;
+            y += 26f;
+            Widgets.Label(new Rect(0f, y, view.width, 24f),
+                eqArt != null
+                    ? "MOC_V9_Ind_ArtActive".Translate(eqArt.defName, eqArt.Level, eqArt.xp)
+                    : "MOC_V9_Ind_ArtNone".Translate());
+            y += 32f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 25. Dynamic Magic Economy
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_Ind_EcoHeader".Translate(gc.economyContractsDone));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 0; i < 4; i++)
+            {
+                MarketCategoryKind mk = (MarketCategoryKind)i;
+                float mult = (gc.marketMultipliers != null && gc.marketMultipliers.Length > i) ? gc.marketMultipliers[i] : 1f;
+                Rect br = new Rect((i % 2) * (cw + 12f), y + (i / 2) * 34f, cw, 30f);
+                if (Widgets.ButtonText(br, $"{("MOC_V9_Mkt_" + mk).Translate()} (x{mult:0.00})"))
+                    ConcordanceV9Industry.TrySellMarketContract(pawn, mk);
+            }
+
+            Widgets.EndScrollView();
+        }
+
         private void DrawDlcTab(Rect rect)
         {
             Rect view = new Rect(0f, 0f, rect.width - 20f, 600f);
@@ -857,7 +955,7 @@ namespace ManaOdysseyConcordance
             Listing_Standard ls = new Listing_Standard();
             ls.Begin(view);
 
-            ls.Label("MOC_V9_Sys_Version".Translate(gc.saveSchemaVersion, "9.0.0-alpha.4"));
+            ls.Label("MOC_V9_Sys_Version".Translate(gc.saveSchemaVersion, "9.0.0-alpha.5"));
             ls.Label("MOC_V9_Sys_Modules".Translate(cfg.CountEnabled(), ConcordanceV9Settings.Catalog.Length, cfg.CountImplementedActive()));
             ls.Label("MOC_V9_Sys_Migration".Translate(string.IsNullOrEmpty(gc.lastMigrationNote) ? "-" : gc.lastMigrationNote));
             ls.GapLine(8f);

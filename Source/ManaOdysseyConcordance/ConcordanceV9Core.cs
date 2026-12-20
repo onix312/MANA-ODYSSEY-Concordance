@@ -212,11 +212,11 @@ namespace ManaOdysseyConcordance
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.AwakeningPaths, "AwakeningPaths", "alpha.2"),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.MagicalLiteracy, "MagicalLiteracy", "alpha.2"),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.MagicHeredity, "MagicHeredity", "alpha.2", true, ConcordanceV9DLC.BiotechId),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ManaPowerGrid, "ManaPowerGrid", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.NonElectricChains, "NonElectricChains", null, false, null, ConcordanceV9Module.ManaPowerGrid),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.GolemBuilder, "GolemBuilder", null, false, null, ConcordanceV9Module.ManaPowerGrid),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.EvolvingArtifacts, "EvolvingArtifacts", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DynamicEconomy, "DynamicEconomy", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ManaPowerGrid, "ManaPowerGrid", "alpha.5"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.NonElectricChains, "NonElectricChains", "alpha.5", false, null, ConcordanceV9Module.ManaPowerGrid),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.GolemBuilder, "GolemBuilder", "alpha.5", false, null, ConcordanceV9Module.ManaPowerGrid),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.EvolvingArtifacts, "EvolvingArtifacts", "alpha.5"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DynamicEconomy, "DynamicEconomy", "alpha.5"),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.WorldManaFlows, "WorldManaFlows", null),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.AnimalEvolution, "AnimalEvolution", null),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.ExpeditionsAndRuins, "ExpeditionsAndRuins", null, false, null, ConcordanceV9Module.WorldManaFlows),
@@ -480,6 +480,16 @@ namespace ManaOdysseyConcordance
         public int interceptionsTotal = 0;
         public int surrendersAcceptedTotal = 0;
 
+        // Stage 6 (Mechanics 21-25): Mana grid, non-electric chains, golems, evolving artifacts, economy
+        public float manaGridEnergy = 40f;
+        public float manaGridCapacity = 100f;
+        public int chainRunsTotal = 0;
+        public List<GolemUnitRecord> golems = new List<GolemUnitRecord>();
+        public List<ArtifactEvolutionRecord> evolvingArtifacts = new List<ArtifactEvolutionRecord>();
+        public float[] marketMultipliers = { 1.0f, 1.0f, 1.0f, 1.0f };
+        public int economyUpdatedTick = -99999;
+        public int economyContractsDone = 0;
+
         // Explicit flat list serialization avoids Dictionary<K, Deep> Scribe edge cases across RimWorld versions
         private List<PawnV9Record> savedRecords;
         private List<PawnV9EduRecord> savedEduRecords;
@@ -547,6 +557,10 @@ namespace ManaOdysseyConcordance
             if (interruptCountByPawn == null) interruptCountByPawn = new Dictionary<int, int>();
             if (duelWinsByPawn == null) duelWinsByPawn = new Dictionary<int, int>();
             if (interceptDisabledIds == null) interceptDisabledIds = new HashSet<int>();
+            if (golems == null) golems = new List<GolemUnitRecord>();
+            if (evolvingArtifacts == null) evolvingArtifacts = new List<ArtifactEvolutionRecord>();
+            if (marketMultipliers == null || marketMultipliers.Length < 4)
+                marketMultipliers = new[] { 1.0f, 1.0f, 1.0f, 1.0f };
 
             if (saveSchemaVersion < CurrentSchemaVersion)
             {
@@ -679,6 +693,7 @@ namespace ManaOdysseyConcordance
             ConcordanceV9EducationAndHeredity.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
             ConcordanceV9MagicCraft.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
             ConcordanceV9Combat.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
+            ConcordanceV9Industry.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
 
             pruneCounter++;
             if (pruneCounter >= 24) // ~1 in-game hour cleanup
@@ -799,6 +814,16 @@ namespace ManaOdysseyConcordance
             Scribe_Collections.Look(ref interceptDisabledIds, "v9_interceptDisabledIds", LookMode.Value);
             Scribe_Values.Look(ref interceptionsTotal, "v9_interceptionsTotal", 0);
             Scribe_Values.Look(ref surrendersAcceptedTotal, "v9_surrendersAcceptedTotal", 0);
+            Scribe_Values.Look(ref manaGridEnergy, "v9_manaGridEnergy", 40f);
+            Scribe_Values.Look(ref manaGridCapacity, "v9_manaGridCapacity", 100f);
+            Scribe_Values.Look(ref chainRunsTotal, "v9_chainRunsTotal", 0);
+            Scribe_Collections.Look(ref golems, "v9_golems", LookMode.Deep);
+            Scribe_Collections.Look(ref evolvingArtifacts, "v9_evolvingArtifacts", LookMode.Deep);
+            Scribe_Values.Look(ref economyUpdatedTick, "v9_economyUpdatedTick", -99999);
+            Scribe_Values.Look(ref economyContractsDone, "v9_economyContractsDone", 0);
+            if (marketMultipliers == null || marketMultipliers.Length < 4) marketMultipliers = new[] { 1.0f, 1.0f, 1.0f, 1.0f };
+            for (int i = 0; i < 4; i++)
+                Scribe_Values.Look(ref marketMultipliers[i], "v9_mkt_" + i, 1.0f);
 
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {

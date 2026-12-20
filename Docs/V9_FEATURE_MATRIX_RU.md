@@ -26,11 +26,11 @@
 | 18 | Способы пробуждения магии (12) | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9EducationAndHeredity.cs` (12 путей поверх `AwakeningAndControlUtil`) |
 | 19 | Магическая грамотность | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9EducationAndHeredity.cs` (`LiteracyState`, 4 ранга, `MOC_V9_ArcaneLiteracy`) |
 | 20 | Магическая наследственность (Biotech) | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9EducationAndHeredity.cs` (`MagicGenes.Read`, прогноз пары, `MOC_V9_BloodlineResonance`) |
-| 21 | Сеть распределения маны | `PLANNED` | Этап 6 (интеграция с батареями/хранилищами V8) |
-| 22 | Магические производственные цепочки | `PLANNED` | Этап 6 |
-| 23 | Конструктор големов | `PLANNED` | Этап 6 |
-| 24 | Развивающиеся артефакты | `PLANNED` | Этап 6 |
-| 25 | Динамическая магическая экономика | `PLANNED` | Этап 6 |
+| 21 | Сеть распределения маны | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Industry.cs` (поверх `GameComponent_ConcordanceStorageNet` V8 и `MOC_ContourNode`) |
+| 22 | Магические производственные цепочки | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Industry.cs` (4 безэлектрические цепочки, спавн предметов) |
+| 23 | Конструктор големов | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Industry.cs` (`GolemUnitRecord`, 4 роли включая синхронизацию V8) |
+| 24 | Развивающиеся артефакты | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Industry.cs` (`CompArtefact`-aware, `MOC_V9_ArtifactResonance`) |
+| 25 | Динамическая магическая экономика | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Industry.cs` (суточные индексы спроса + контракты) |
 | 26 | Глобальная карта потоков маны | `PLANNED` | Этап 7 |
 | 28 | Эволюция магических животных | `PLANNED` | Этап 7 |
 | 30 | Экспедиции и подземелья | `PLANNED` | Этап 7 |

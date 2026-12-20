@@ -340,4 +340,39 @@
   <MOC_V9_Msg_DomainReinforced>{0} усилил свой домен (радиус: {1} кл.).</MOC_V9_Msg_DomainReinforced>
   <MOC_V9_Msg_SpellIntercepted>{0} перехватил вражеское заклинание от {1}!</MOC_V9_Msg_SpellIntercepted>
   <MOC_V9_Msg_SurrenderDemandResult>Требование сдачи: сложили оружие {0} враг(ов).</MOC_V9_Msg_SurrenderDemandResult>
+
+  <!-- Этап 6: Индустрия и экономика (Механики 21–25) -->
+  <MOC_V9_Tab_Industry>Индустрия</MOC_V9_Tab_Industry>
+  <MOC_V9_Ind_GridHeader>21. Сеть маны: {0} / {1} (хранилищ V8: {2})</MOC_V9_Ind_GridHeader>
+  <MOC_V9_Ind_ChainsHeader>22. Цепочки без электричества (циклов: {0})</MOC_V9_Ind_ChainsHeader>
+  <MOC_V9_Chain_SteelFromMana>Сталь из маны (30 эн. → 25 стали)</MOC_V9_Chain_SteelFromMana>
+  <MOC_V9_Chain_HerbsToSilver>Алхим-экстракт (25 эн. + 3 мха → 35 сер.)</MOC_V9_Chain_HerbsToSilver>
+  <MOC_V9_Chain_ComponentAssembly>Сборка комп. (75 эн. + 20 стали → 1 комп.)</MOC_V9_Chain_ComponentAssembly>
+  <MOC_V9_Chain_CrystalCondense>Кристаллизация (90 эн. + 40 сер. → 1 крист.)</MOC_V9_Chain_CrystalCondense>
+  <MOC_V9_Ind_GolemHeader>23. Конструктор големов ({0}/{1})</MOC_V9_Ind_GolemHeader>
+  <MOC_V9_Btn_BuildGolem>Собрать голема (50 ст., 1 комп., 40 эн.)</MOC_V9_Btn_BuildGolem>
+  <MOC_V9_Ind_GolemRow>Голем #{0}: {1} ({2} ядро) — цел. {3}%</MOC_V9_Ind_GolemRow>
+  <MOC_V9_GolemRole_Worker>Рабочий (сталь)</MOC_V9_GolemRole_Worker>
+  <MOC_V9_GolemRole_Harvester>Травник (мох)</MOC_V9_GolemRole_Harvester>
+  <MOC_V9_GolemRole_Guardian>Страж (защита)</MOC_V9_GolemRole_Guardian>
+  <MOC_V9_GolemRole_Carrier>Курьер (синхр. V8)</MOC_V9_GolemRole_Carrier>
+  <MOC_V9_GolemCore_Clay>Глиняное</MOC_V9_GolemCore_Clay>
+  <MOC_V9_GolemCore_Iron>Железное</MOC_V9_GolemCore_Iron>
+  <MOC_V9_GolemCore_Crystal>Кристальное</MOC_V9_GolemCore_Crystal>
+  <MOC_V9_GolemCore_Arcane>Арканное</MOC_V9_GolemCore_Arcane>
+  <MOC_V9_Ind_ArtHeader>24. Развивающиеся артефакты (отслеживается: {0})</MOC_V9_Ind_ArtHeader>
+  <MOC_V9_Ind_ArtActive>Экипировано: {0} — Ур. {1}/5 (опыт: {2})</MOC_V9_Ind_ArtActive>
+  <MOC_V9_Ind_ArtNone>Экипируйте оружие или артефакт, чтобы начать его развитие.</MOC_V9_Ind_ArtNone>
+  <MOC_V9_Ind_EcoHeader>25. Динамическая экономика (контрактов: {0})</MOC_V9_Ind_EcoHeader>
+  <MOC_V9_Mkt_Crystals>Продать 1 крист. сна</MOC_V9_Mkt_Crystals>
+  <MOC_V9_Mkt_Herbs>Продать 5 сердцемоха</MOC_V9_Mkt_Herbs>
+  <MOC_V9_Mkt_Steel>Продать 40 стали</MOC_V9_Mkt_Steel>
+  <MOC_V9_Mkt_Relics>Продать 2 компонента</MOC_V9_Mkt_Relics>
+  <MOC_V9_Msg_NeedGridEnergy>Недостаточно энергии в сети маны (требуется {0}).</MOC_V9_Msg_NeedGridEnergy>
+  <MOC_V9_Msg_NeedChainInputs>Недостаточно ресурсов: требуется {0} × {1}.</MOC_V9_Msg_NeedChainInputs>
+  <MOC_V9_Msg_ChainComplete>{0}: произведено {1} × {2}.</MOC_V9_Msg_ChainComplete>
+  <MOC_V9_Msg_GolemCap>Достигнут предел активных големов ({0}).</MOC_V9_Msg_GolemCap>
+  <MOC_V9_Msg_NeedGolemCost>Для сборки голема нужно 50 стали, 1 компонент и 40 энергии сети маны.</MOC_V9_Msg_NeedGolemCost>
+  <MOC_V9_Msg_GolemBuilt>Собран новый голем: {0} ({1} ядро)!</MOC_V9_Msg_GolemBuilt>
+  <MOC_V9_Msg_ContractSold>Контракт «{0}» выполнен: +{1} серебра!</MOC_V9_Msg_ContractSold>
 </LanguageData>

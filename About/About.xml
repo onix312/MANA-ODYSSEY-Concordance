@@ -3,22 +3,23 @@
     <name>MANA ODYSSEY: Concordance</name>
     <author>onix312</author>
     <packageId>Onix.ManaOdyssey.Concordance</packageId>
-    <modVersion>9.0.0-alpha.4</modVersion>
+    <modVersion>9.0.0-alpha.5</modVersion>
     <supportedVersions>
         <li>1.6</li>
         <li>1.7</li>
     </supportedVersions>
-    <description><![CDATA[MANA ODYSSEY: Concordance 9.0.0-alpha.4 «Age of Magic»
+    <description><![CDATA[MANA ODYSSEY: Concordance 9.0.0-alpha.5 «Age of Magic»
 
-Alpha build (Stages 0–5): 20/46 approved mechanics implemented across
+Alpha build (Stages 0–6): 25/46 approved mechanics implemented across
 core anatomy/evolution/channels/recovery/aging (01–05), Spellforge builder,
 reactions, spell evolution, runes, interrupts (06–10), active duels, domains,
-combat formations, spell interception, non-lethal surrender (11–15), academy,
-mentoring, 12 awakenings, literacy, and Biotech heredity (16–20).
+formations, interception, surrender (11–15), academy, mentoring, 12 awakenings,
+literacy, Biotech heredity (16–20), V8-linked mana grid, non-electric chains,
+golem builder, evolving artifacts, and dynamic magic economy (21–25).
 
-Альфа-сборка (Этапы 0–5): 20/46 утверждённых механик — основы (01–05),
-ремесло магии и руны (06–10), боевая магия и домены (11–15),
-академия и наследственность Biotech (16–20). 38 модулей, 9 пресетов, 5 DLC.
+Альфа-сборка (Этапы 0–6): 25/46 утверждённых механик — основы (01–05),
+магия и руны (06–10), боевая магия и домены (11–15), академия и род (16–20),
+энергосеть V8, цепочки без электричества, големы, артефакты и экономика (21–25).
 
 Requires Harmony, Royalty and MANA ODYSSEY. Supports RimWorld 1.6 and 1.7.
 ]]></description>
