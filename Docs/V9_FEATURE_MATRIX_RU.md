@@ -31,14 +31,14 @@
 | 23 | Конструктор големов | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Industry.cs` (`GolemUnitRecord`, 4 роли включая синхронизацию V8) |
 | 24 | Развивающиеся артефакты | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Industry.cs` (`CompArtefact`-aware, `MOC_V9_ArtifactResonance`) |
 | 25 | Динамическая магическая экономика | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Industry.cs` (суточные индексы спроса + контракты) |
-| 26 | Глобальная карта потоков маны | `PLANNED` | Этап 7 |
-| 28 | Эволюция магических животных | `PLANNED` | Этап 7 |
-| 30 | Экспедиции и подземелья | `PLANNED` | Этап 7 |
-| 31 | Переработка Совета магов (6 фракций) | `PLANNED` | Этап 8 |
-| 32 | Собственные законы колонии | `PLANNED` | Этап 8 (расширение законов V7) |
-| 33 | Магические расследования | `PLANNED` | Этап 8 |
-| 34 | Тайные организации | `PLANNED` | Этап 8 |
-| 35 | Динамическое развитие фракций | `PLANNED` | Этап 8 |
+| 26 | Глобальная карта потоков маны | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9World.cs` (6 потоков по seed мира, сонастройка питает сеть маны) |
+| 28 | Эволюция магических животных | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9World.cs` + `MOC_V9_ArcaneBeast` (уровни 1–4) |
+| 30 | Экспедиции и подземелья | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9World.cs` (4 локации, награды серебром/кристаллами/грамотностью/очками) |
+| 31 | Переработка Совета магов (6 фракций) | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Politics.cs` (6 фракций, репутация, снижение розыска Совета) |
+| 32 | Собственные законы колонии | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Politics.cs` + `MOC_V9_LawHarmony` (6 указов) |
+| 33 | Магические расследования | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Politics.cs` (`ActiveInvestigationRecord`, 4 улики, вердикт) |
+| 34 | Тайные организации | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Politics.cs` (3 ордена, тайные операции) |
+| 35 | Динамическое развитие фракций | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Politics.cs` (`Find.FactionManager.AllFactionsVisible`, суточная симуляция) |
 | 36 | Магическая личность | `PLANNED` | Этап 9 |
 | 38 | Совместные сновидения | `PLANNED` | Этап 9 |
 | 39 | Фамильяры | `PLANNED` | Этап 9 |

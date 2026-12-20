@@ -375,4 +375,65 @@
   <MOC_V9_Msg_NeedGolemCost>Golem assembly requires 50 steel, 1 component, and 40 mana grid energy.</MOC_V9_Msg_NeedGolemCost>
   <MOC_V9_Msg_GolemBuilt>Constructed new golem: {0} ({1} core)!</MOC_V9_Msg_GolemBuilt>
   <MOC_V9_Msg_ContractSold>Contract "{0}" filled: +{1} silver!</MOC_V9_Msg_ContractSold>
+
+  <!-- Stages 7 & 8: World, Animals, Expeditions, Council & Laws (26, 28, 30, 31-35) -->
+  <MOC_V9_Tab_WorldPolitics>World &amp; Council</MOC_V9_Tab_WorldPolitics>
+  <MOC_V9_WP_FlowsHeader>26. World Mana Flows (click to attune, 20 en.)</MOC_V9_WP_FlowsHeader>
+  <MOC_V9_Flow_Storm>Storm Current</MOC_V9_Flow_Storm>
+  <MOC_V9_Flow_Verdant>Verdant Current</MOC_V9_Flow_Verdant>
+  <MOC_V9_Flow_Glacial>Glacial Current</MOC_V9_Flow_Glacial>
+  <MOC_V9_Flow_Aether>Aether Current</MOC_V9_Flow_Aether>
+  <MOC_V9_Flow_Solar>Solar Current</MOC_V9_Flow_Solar>
+  <MOC_V9_Flow_Umbral>Umbral Current</MOC_V9_Flow_Umbral>
+  <MOC_V9_WP_AnimalsHeader>28. Animal Evolution (awakened: {0})</MOC_V9_WP_AnimalsHeader>
+  <MOC_V9_Btn_InfuseAnimal>Infuse colony animal (25 en.)</MOC_V9_Btn_InfuseAnimal>
+  <MOC_V9_WP_ExpHeader>30. Expeditions: {0} (completed: {1})</MOC_V9_WP_ExpHeader>
+  <MOC_V9_WP_ExpIdle>none active</MOC_V9_WP_ExpIdle>
+  <MOC_V9_Exp_SunkenLibrary>Sunken Library</MOC_V9_Exp_SunkenLibrary>
+  <MOC_V9_Exp_CrystalCavern>Crystal Cavern</MOC_V9_Exp_CrystalCavern>
+  <MOC_V9_Exp_RunicCrypt>Runic Crypt</MOC_V9_Exp_RunicCrypt>
+  <MOC_V9_Exp_SkyObelisk>Sky Obelisk</MOC_V9_Exp_SkyObelisk>
+  <MOC_V9_WP_CouncilHeader>31. Magic Council Factions (gift 60 silv.)</MOC_V9_WP_CouncilHeader>
+  <MOC_V9_CFac_Orthodox>Orthodox</MOC_V9_CFac_Orthodox>
+  <MOC_V9_CFac_Academists>Academists</MOC_V9_CFac_Academists>
+  <MOC_V9_CFac_Guildsmiths>Guildsmiths</MOC_V9_CFac_Guildsmiths>
+  <MOC_V9_CFac_ShadowSeekers>Shadow Seekers</MOC_V9_CFac_ShadowSeekers>
+  <MOC_V9_CFac_Restorers>Restorers</MOC_V9_CFac_Restorers>
+  <MOC_V9_CFac_Purists>Purists</MOC_V9_CFac_Purists>
+  <MOC_V9_WP_LawsHeader>32. Colony Arcane Laws</MOC_V9_WP_LawsHeader>
+  <MOC_V9_Law_FreeResearch>Free Research</MOC_V9_Law_FreeResearch>
+  <MOC_V9_Law_StrictLicensing>Strict Licensing</MOC_V9_Law_StrictLicensing>
+  <MOC_V9_Law_OpenAcademy>Open Academy</MOC_V9_Law_OpenAcademy>
+  <MOC_V9_Law_NonLethalCode>Non-Lethal Code</MOC_V9_Law_NonLethalCode>
+  <MOC_V9_Law_ArtifactTribute>Artifact Tribute</MOC_V9_Law_ArtifactTribute>
+  <MOC_V9_Law_NightCurfew>Night Curfew</MOC_V9_Law_NightCurfew>
+  <MOC_V9_WP_CaseHeader>33. Investigation: {0} (closed: {1})</MOC_V9_WP_CaseHeader>
+  <MOC_V9_WP_NoCase>no open case</MOC_V9_WP_NoCase>
+  <MOC_V9_Case_Contraband>Artifact Contraband</MOC_V9_Case_Contraband>
+  <MOC_V9_Case_UnlicensedCast>Unlicensed Casting</MOC_V9_Case_UnlicensedCast>
+  <MOC_V9_Case_MissingScroll>Missing Scroll</MOC_V9_Case_MissingScroll>
+  <MOC_V9_Case_Acquit>Case Acquittal</MOC_V9_Case_Acquit>
+  <MOC_V9_Btn_OpenCase>Open Case</MOC_V9_Btn_OpenCase>
+  <MOC_V9_Btn_GatherClue>Gather Clue (10 en.)</MOC_V9_Btn_GatherClue>
+  <MOC_V9_Btn_CloseCase>Pass Verdict</MOC_V9_Btn_CloseCase>
+  <MOC_V9_WP_SocHeader>34. Secret Society: {0} (rep. {1}/100)</MOC_V9_WP_SocHeader>
+  <MOC_V9_Soc_None>None</MOC_V9_Soc_None>
+  <MOC_V9_Soc_SilverLantern>Silver Lantern</MOC_V9_Soc_SilverLantern>
+  <MOC_V9_Soc_AstralVeil>Astral Veil</MOC_V9_Soc_AstralVeil>
+  <MOC_V9_Soc_IronSeal>Iron Seal</MOC_V9_Soc_IronSeal>
+  <MOC_V9_Btn_JoinSociety>Cycle Order</MOC_V9_Btn_JoinSociety>
+  <MOC_V9_Btn_SocietyOp>Covert Operation (25 en.)</MOC_V9_Btn_SocietyOp>
+  <MOC_V9_WP_FactionsHeader>35. World Faction Arcane Power (tracked: {0})</MOC_V9_WP_FactionsHeader>
+  <MOC_V9_Msg_FlowAttuned>Colony attuned to world mana flow #{0}.</MOC_V9_Msg_FlowAttuned>
+  <MOC_V9_Msg_NoColonyAnimal>No tamed colony animals found on the map.</MOC_V9_Msg_NoColonyAnimal>
+  <MOC_V9_Msg_AnimalInfused>{0} absorbed arcane mana (tier {1}/4)!</MOC_V9_Msg_AnimalInfused>
+  <MOC_V9_Msg_ExpAlreadyActive>An expedition is already underway.</MOC_V9_Msg_ExpAlreadyActive>
+  <MOC_V9_Msg_ExpLaunched>Launched expedition: {0} (depth {1})!</MOC_V9_Msg_ExpLaunched>
+  <MOC_V9_Msg_ExpComplete>Expedition "{0}" returned: +{1} silver, +{2} Dream Crystal, and spell points!</MOC_V9_Msg_ExpComplete>
+  <MOC_V9_Msg_CouncilGift>Council faction "{0}" accepted your gift (+15 rep).</MOC_V9_Msg_CouncilGift>
+  <MOC_V9_Msg_CaseOpened>Opened investigation: {0}.</MOC_V9_Msg_CaseOpened>
+  <MOC_V9_Msg_ClueFound>Uncovered new clue ({0}/4).</MOC_V9_Msg_ClueFound>
+  <MOC_V9_Msg_NeedMoreClues>Gather all 4 clues first ({0}/4 found).</MOC_V9_Msg_NeedMoreClues>
+  <MOC_V9_Msg_CaseClosed>Investigation closed! Total closed: {0}.</MOC_V9_Msg_CaseClosed>
+  <MOC_V9_Msg_SocietyOpDone>Secret operation for "{0}" completed!</MOC_V9_Msg_SocietyOpDone>
 </LanguageData>

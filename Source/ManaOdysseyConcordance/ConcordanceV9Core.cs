@@ -217,12 +217,12 @@ namespace ManaOdysseyConcordance
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.GolemBuilder, "GolemBuilder", "alpha.5", false, null, ConcordanceV9Module.ManaPowerGrid),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.EvolvingArtifacts, "EvolvingArtifacts", "alpha.5"),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.DynamicEconomy, "DynamicEconomy", "alpha.5"),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.WorldManaFlows, "WorldManaFlows", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.AnimalEvolution, "AnimalEvolution", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ExpeditionsAndRuins, "ExpeditionsAndRuins", null, false, null, ConcordanceV9Module.WorldManaFlows),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CouncilAndLaws, "CouncilAndLaws", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.InvestigationsAndCults, "InvestigationsAndCults", null, false, null, ConcordanceV9Module.CouncilAndLaws),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.WorldFactionSim, "WorldFactionSim", null),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.WorldManaFlows, "WorldManaFlows", "alpha.6"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.AnimalEvolution, "AnimalEvolution", "alpha.6"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ExpeditionsAndRuins, "ExpeditionsAndRuins", "alpha.6", false, null, ConcordanceV9Module.WorldManaFlows),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CouncilAndLaws, "CouncilAndLaws", "alpha.7"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.InvestigationsAndCults, "InvestigationsAndCults", "alpha.7", false, null, ConcordanceV9Module.CouncilAndLaws),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.WorldFactionSim, "WorldFactionSim", "alpha.7"),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.PersonalityAndDreams, "PersonalityAndDreams", null),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.Familiars, "Familiars", null),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.PocketDimensionsAndLiving, "PocketDimensionsAndLiving", null, true),
@@ -490,6 +490,23 @@ namespace ManaOdysseyConcordance
         public int economyUpdatedTick = -99999;
         public int economyContractsDone = 0;
 
+        // Stage 7 (Mechanics 26, 28, 30): World mana flows, animal evolution, expeditions
+        public List<WorldManaFlowNode> worldManaFlows = new List<WorldManaFlowNode>();
+        public int worldFlowsDriftTick = -99999;
+        public List<AnimalArcaneRecord> animalEvolutions = new List<AnimalArcaneRecord>();
+        public ActiveExpeditionRecord activeExpedition;
+        public int expeditionsCompleted = 0;
+
+        // Stage 8 (Mechanics 31-35): Council 6 factions, laws, investigations, secret societies, world factions
+        public float[] councilFactionReps = new float[6];
+        public int activeLawsMask = 0;
+        public ActiveInvestigationRecord activeInvestigation;
+        public int casesClosedTotal = 0;
+        public SecretSocietyKind joinedSociety = SecretSocietyKind.None;
+        public int societyReputation = 0;
+        public List<WorldFactionPowerRecord> worldFactionPowers = new List<WorldFactionPowerRecord>();
+        public int worldFactionsSimTick = -99999;
+
         // Explicit flat list serialization avoids Dictionary<K, Deep> Scribe edge cases across RimWorld versions
         private List<PawnV9Record> savedRecords;
         private List<PawnV9EduRecord> savedEduRecords;
@@ -561,6 +578,10 @@ namespace ManaOdysseyConcordance
             if (evolvingArtifacts == null) evolvingArtifacts = new List<ArtifactEvolutionRecord>();
             if (marketMultipliers == null || marketMultipliers.Length < 4)
                 marketMultipliers = new[] { 1.0f, 1.0f, 1.0f, 1.0f };
+            if (worldManaFlows == null) worldManaFlows = new List<WorldManaFlowNode>();
+            if (animalEvolutions == null) animalEvolutions = new List<AnimalArcaneRecord>();
+            if (councilFactionReps == null || councilFactionReps.Length < 6) councilFactionReps = new float[6];
+            if (worldFactionPowers == null) worldFactionPowers = new List<WorldFactionPowerRecord>();
 
             if (saveSchemaVersion < CurrentSchemaVersion)
             {
@@ -694,6 +715,8 @@ namespace ManaOdysseyConcordance
             ConcordanceV9MagicCraft.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
             ConcordanceV9Combat.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
             ConcordanceV9Industry.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
+            ConcordanceV9World.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
+            ConcordanceV9Politics.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
 
             pruneCounter++;
             if (pruneCounter >= 24) // ~1 in-game hour cleanup
@@ -824,6 +847,21 @@ namespace ManaOdysseyConcordance
             if (marketMultipliers == null || marketMultipliers.Length < 4) marketMultipliers = new[] { 1.0f, 1.0f, 1.0f, 1.0f };
             for (int i = 0; i < 4; i++)
                 Scribe_Values.Look(ref marketMultipliers[i], "v9_mkt_" + i, 1.0f);
+            Scribe_Collections.Look(ref worldManaFlows, "v9_worldManaFlows", LookMode.Deep);
+            Scribe_Values.Look(ref worldFlowsDriftTick, "v9_worldFlowsDriftTick", -99999);
+            Scribe_Collections.Look(ref animalEvolutions, "v9_animalEvolutions", LookMode.Deep);
+            Scribe_Deep.Look(ref activeExpedition, "v9_activeExpedition");
+            Scribe_Values.Look(ref expeditionsCompleted, "v9_expeditionsCompleted", 0);
+            if (councilFactionReps == null || councilFactionReps.Length < 6) councilFactionReps = new float[6];
+            for (int i = 0; i < 6; i++)
+                Scribe_Values.Look(ref councilFactionReps[i], "v9_cfac_" + i, 0f);
+            Scribe_Values.Look(ref activeLawsMask, "v9_activeLawsMask", 0);
+            Scribe_Deep.Look(ref activeInvestigation, "v9_activeInvestigation");
+            Scribe_Values.Look(ref casesClosedTotal, "v9_casesClosedTotal", 0);
+            Scribe_Values.Look(ref joinedSociety, "v9_joinedSociety", SecretSocietyKind.None);
+            Scribe_Values.Look(ref societyReputation, "v9_societyReputation", 0);
+            Scribe_Collections.Look(ref worldFactionPowers, "v9_worldFactionPowers", LookMode.Deep);
+            Scribe_Values.Look(ref worldFactionsSimTick, "v9_worldFactionsSimTick", -99999);
 
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {

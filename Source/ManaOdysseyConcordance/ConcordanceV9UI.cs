@@ -50,7 +50,7 @@ namespace ManaOdysseyConcordance
                 OpenPresetFloatMenu(cfg);
             }
 
-            // Navigation tabs — clean 2-row grid so long RU labels never clip on 1366x768
+            // Navigation tabs — clean 2x5 grid so long RU labels never clip on 1366x768
             string[] tabLabels =
             {
                 "MOC_V9_Tab_Anatomy".Translate(),
@@ -60,6 +60,7 @@ namespace ManaOdysseyConcordance
                 "MOC_V9_Tab_MagicCraft".Translate(),
                 "MOC_V9_Tab_Combat".Translate(),
                 "MOC_V9_Tab_Industry".Translate(),
+                "MOC_V9_Tab_WorldPolitics".Translate(),
                 "MOC_V9_Tab_DLC".Translate(),
                 "MOC_V9_Tab_System".Translate()
             };
@@ -83,7 +84,7 @@ namespace ManaOdysseyConcordance
             Rect body = new Rect(inRect.x, inRect.y + 108f, inRect.width, inRect.height - 112f);
             Widgets.DrawLineHorizontal(body.x, body.y - 4f, body.width);
 
-            if (activeTab <= 2 || activeTab == 4 || activeTab == 5 || activeTab == 6)
+            if (activeTab <= 2 || activeTab == 4 || activeTab == 5 || activeTab == 6 || activeTab == 7)
             {
                 DrawPawnSplitLayout(body, gc, cfg, false);
             }
@@ -91,7 +92,7 @@ namespace ManaOdysseyConcordance
             {
                 DrawPawnSplitLayout(body, gc, cfg, true);
             }
-            else if (activeTab == 7)
+            else if (activeTab == 8)
             {
                 DrawDlcTab(body);
             }
@@ -166,7 +167,8 @@ namespace ManaOdysseyConcordance
             else if (activeTab == 3) DrawEduHeredityPanel(rightRect, selected, filtered, gc, cfg);
             else if (activeTab == 4) DrawMagicCraftPanel(rightRect, selected, gc, cfg);
             else if (activeTab == 5) DrawCombatPanel(rightRect, selected, filtered, gc, cfg);
-            else DrawIndustryPanel(rightRect, selected, gc);
+            else if (activeTab == 6) DrawIndustryPanel(rightRect, selected, gc);
+            else DrawWorldPoliticsPanel(rightRect, selected, gc);
         }
 
         private void DrawAnatomyPanel(Rect rect, Pawn pawn, GameComponent_ConcordanceV9 gc, ConcordanceV9Settings cfg)
@@ -902,6 +904,141 @@ namespace ManaOdysseyConcordance
             Widgets.EndScrollView();
         }
 
+        private void DrawWorldPoliticsPanel(Rect rect, Pawn pawn, GameComponent_ConcordanceV9 gc)
+        {
+            ConcordanceV9World.EnsureWorldFlows(gc);
+            int extraH = gc.worldFactionPowers.Count * 22;
+            Rect view = new Rect(0f, 0f, rect.width - 20f, 940f + extraH);
+            Widgets.BeginScrollView(rect, ref rightScroll, view);
+            float y = 4f;
+            float cw = (view.width - 12f) * 0.5f;
+
+            // 26. World Mana Flows
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_WP_FlowsHeader".Translate());
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 0; i < gc.worldManaFlows.Count; i++)
+            {
+                var fl = gc.worldManaFlows[i];
+                Rect br = new Rect((i % 2) * (cw + 12f), y + (i / 2) * 32f, cw, 28f);
+                GUI.color = fl.attuned ? new Color(0.95f, 0.85f, 0.45f) : Color.white;
+                if (Widgets.ButtonText(br, $"{fl.labelKey.Translate()} ({fl.strength:0.00})"))
+                    ConcordanceV9World.TryAttuneFlow(fl.id);
+                GUI.color = Color.white;
+            }
+            y += 104f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 28. Magical Animals & 30. Expeditions
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_WP_AnimalsHeader".Translate(gc.animalEvolutions.Count));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            if (Widgets.ButtonText(new Rect(0f, y, 280f, 28f), "MOC_V9_Btn_InfuseAnimal".Translate()))
+                ConcordanceV9World.TryInfuseAnimal(pawn);
+            y += 38f;
+
+            Text.Font = GameFont.Medium;
+            string expStat = (gc.activeExpedition != null && gc.activeExpedition.active)
+                ? $"{("MOC_V9_Exp_" + gc.activeExpedition.site).Translate()} {gc.activeExpedition.progress}%"
+                : "MOC_V9_WP_ExpIdle".Translate().ToString();
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_WP_ExpHeader".Translate(expStat, gc.expeditionsCompleted));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 0; i < 4; i++)
+            {
+                ExpeditionSiteKind sk = (ExpeditionSiteKind)i;
+                Rect br = new Rect((i % 2) * (cw + 12f), y + (i / 2) * 32f, cw, 28f);
+                if (Widgets.ButtonText(br, ("MOC_V9_Exp_" + sk).Translate()))
+                    ConcordanceV9World.TryLaunchExpedition(pawn, sk, 1);
+            }
+            y += 74f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 31. Council 6 Factions
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_WP_CouncilHeader".Translate());
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 0; i < 6; i++)
+            {
+                CouncilFactionKind cf = (CouncilFactionKind)i;
+                float rep = ConcordanceV9Politics.GetCouncilRep(gc, cf);
+                Rect br = new Rect((i % 2) * (cw + 12f), y + (i / 2) * 32f, cw, 28f);
+                if (Widgets.ButtonText(br, $"{("MOC_V9_CFac_" + cf).Translate()}: {rep:0} (+60s)"))
+                    ConcordanceV9Politics.TryCouncilGift(pawn, cf);
+            }
+            y += 104f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 32. Colony Laws
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_WP_LawsHeader".Translate());
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 0; i < 6; i++)
+            {
+                ColonyLawKind lk = (ColonyLawKind)i;
+                bool on = ConcordanceV9Politics.HasLaw(gc, lk);
+                Rect br = new Rect((i % 2) * (cw + 12f), y + (i / 2) * 32f, cw, 28f);
+                GUI.color = on ? new Color(0.55f, 0.95f, 0.65f) : Color.white;
+                if (Widgets.ButtonText(br, $"{("MOC_V9_Law_" + lk).Translate()}: {(on ? "MOC_V9_Yes".Translate() : "MOC_V9_No".Translate())}"))
+                    ConcordanceV9Politics.ToggleLaw(gc, lk);
+                GUI.color = Color.white;
+            }
+            y += 104f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 33. Investigations & 34. Secret Societies
+            Text.Font = GameFont.Medium;
+            string caseInfo = (gc.activeInvestigation != null && gc.activeInvestigation.active)
+                ? $"{gc.activeInvestigation.caseKey.Translate()} ({gc.activeInvestigation.cluesFound}/4)"
+                : "MOC_V9_WP_NoCase".Translate().ToString();
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_WP_CaseHeader".Translate(caseInfo, gc.casesClosedTotal));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            float b3 = (view.width - 12f) / 3f;
+            if (Widgets.ButtonText(new Rect(0f, y, b3, 28f), "MOC_V9_Btn_OpenCase".Translate()))
+                ConcordanceV9Politics.TryOpenInvestigation(pawn);
+            if (Widgets.ButtonText(new Rect(b3 + 6f, y, b3, 28f), "MOC_V9_Btn_GatherClue".Translate()))
+                ConcordanceV9Politics.TryGatherClue(pawn);
+            if (Widgets.ButtonText(new Rect((b3 + 6f) * 2f, y, b3, 28f), "MOC_V9_Btn_CloseCase".Translate()))
+                ConcordanceV9Politics.TryResolveInvestigation(pawn, true);
+            y += 38f;
+
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f),
+                "MOC_V9_WP_SocHeader".Translate(("MOC_V9_Soc_" + gc.joinedSociety).Translate(), gc.societyReputation));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            if (Widgets.ButtonText(new Rect(0f, y, cw, 28f), "MOC_V9_Btn_JoinSociety".Translate()))
+                gc.joinedSociety = (SecretSocietyKind)(((int)gc.joinedSociety + 1) % 4);
+            if (Widgets.ButtonText(new Rect(cw + 12f, y, cw, 28f), "MOC_V9_Btn_SocietyOp".Translate()))
+                ConcordanceV9Politics.TrySocietyOperation(pawn);
+            y += 38f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 35. World Factions Power
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_WP_FactionsHeader".Translate(gc.worldFactionPowers.Count));
+            Text.Font = GameFont.Small;
+            y += 26f;
+            for (int i = 0; i < gc.worldFactionPowers.Count; i++)
+            {
+                var wf = gc.worldFactionPowers[i];
+                Widgets.Label(new Rect(6f, y, view.width - 12f, 20f), $"{wf.name} — {wf.arcanePower:0.00}");
+                y += 22f;
+            }
+
+            Widgets.EndScrollView();
+        }
+
         private void DrawDlcTab(Rect rect)
         {
             Rect view = new Rect(0f, 0f, rect.width - 20f, 600f);
@@ -955,7 +1092,7 @@ namespace ManaOdysseyConcordance
             Listing_Standard ls = new Listing_Standard();
             ls.Begin(view);
 
-            ls.Label("MOC_V9_Sys_Version".Translate(gc.saveSchemaVersion, "9.0.0-alpha.5"));
+            ls.Label("MOC_V9_Sys_Version".Translate(gc.saveSchemaVersion, "9.0.0-alpha.7"));
             ls.Label("MOC_V9_Sys_Modules".Translate(cfg.CountEnabled(), ConcordanceV9Settings.Catalog.Length, cfg.CountImplementedActive()));
             ls.Label("MOC_V9_Sys_Migration".Translate(string.IsNullOrEmpty(gc.lastMigrationNote) ? "-" : gc.lastMigrationNote));
             ls.GapLine(8f);

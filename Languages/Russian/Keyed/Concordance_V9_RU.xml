@@ -375,4 +375,65 @@
   <MOC_V9_Msg_NeedGolemCost>Для сборки голема нужно 50 стали, 1 компонент и 40 энергии сети маны.</MOC_V9_Msg_NeedGolemCost>
   <MOC_V9_Msg_GolemBuilt>Собран новый голем: {0} ({1} ядро)!</MOC_V9_Msg_GolemBuilt>
   <MOC_V9_Msg_ContractSold>Контракт «{0}» выполнен: +{1} серебра!</MOC_V9_Msg_ContractSold>
+
+  <!-- Этап 7 и 8: Мир, животные, экспедиции, Совет и законы (26, 28, 30, 31–35) -->
+  <MOC_V9_Tab_WorldPolitics>Мир и Совет</MOC_V9_Tab_WorldPolitics>
+  <MOC_V9_WP_FlowsHeader>26. Потоки маны мира (выберите поток, 20 эн.)</MOC_V9_WP_FlowsHeader>
+  <MOC_V9_Flow_Storm>Буревой поток</MOC_V9_Flow_Storm>
+  <MOC_V9_Flow_Verdant>Зелёный поток</MOC_V9_Flow_Verdant>
+  <MOC_V9_Flow_Glacial>Ледяной поток</MOC_V9_Flow_Glacial>
+  <MOC_V9_Flow_Aether>Эфирный поток</MOC_V9_Flow_Aether>
+  <MOC_V9_Flow_Solar>Солнечный поток</MOC_V9_Flow_Solar>
+  <MOC_V9_Flow_Umbral>Теневой поток</MOC_V9_Flow_Umbral>
+  <MOC_V9_WP_AnimalsHeader>28. Эволюция животных (пробуждённых: {0})</MOC_V9_WP_AnimalsHeader>
+  <MOC_V9_Btn_InfuseAnimal>Напитать питомца маной (25 эн.)</MOC_V9_Btn_InfuseAnimal>
+  <MOC_V9_WP_ExpHeader>30. Экспедиции: {0} (завершено: {1})</MOC_V9_WP_ExpHeader>
+  <MOC_V9_WP_ExpIdle>нет активной</MOC_V9_WP_ExpIdle>
+  <MOC_V9_Exp_SunkenLibrary>Затонувшая библиотека</MOC_V9_Exp_SunkenLibrary>
+  <MOC_V9_Exp_CrystalCavern>Кристальные пещеры</MOC_V9_Exp_CrystalCavern>
+  <MOC_V9_Exp_RunicCrypt>Рунический склеп</MOC_V9_Exp_RunicCrypt>
+  <MOC_V9_Exp_SkyObelisk>Небесный обелиск</MOC_V9_Exp_SkyObelisk>
+  <MOC_V9_WP_CouncilHeader>31. Фракции Совета магов (дар 60 сер.)</MOC_V9_WP_CouncilHeader>
+  <MOC_V9_CFac_Orthodox>Ортодоксы</MOC_V9_CFac_Orthodox>
+  <MOC_V9_CFac_Academists>Академисты</MOC_V9_CFac_Academists>
+  <MOC_V9_CFac_Guildsmiths>Гильдия мастеров</MOC_V9_CFac_Guildsmiths>
+  <MOC_V9_CFac_ShadowSeekers>Искатели тени</MOC_V9_CFac_ShadowSeekers>
+  <MOC_V9_CFac_Restorers>Хранители равновесия</MOC_V9_CFac_Restorers>
+  <MOC_V9_CFac_Purists>Пуристы</MOC_V9_CFac_Purists>
+  <MOC_V9_WP_LawsHeader>32. Законы колонии</MOC_V9_WP_LawsHeader>
+  <MOC_V9_Law_FreeResearch>Свободные исследования</MOC_V9_Law_FreeResearch>
+  <MOC_V9_Law_StrictLicensing>Строгое лицензирование</MOC_V9_Law_StrictLicensing>
+  <MOC_V9_Law_OpenAcademy>Открытая академия</MOC_V9_Law_OpenAcademy>
+  <MOC_V9_Law_NonLethalCode>Нелетальный кодекс</MOC_V9_Law_NonLethalCode>
+  <MOC_V9_Law_ArtifactTribute>Дань артефактами</MOC_V9_Law_ArtifactTribute>
+  <MOC_V9_Law_NightCurfew>Ночной комендантский час</MOC_V9_Law_NightCurfew>
+  <MOC_V9_WP_CaseHeader>33. Расследование: {0} (закрыто дел: {1})</MOC_V9_WP_CaseHeader>
+  <MOC_V9_WP_NoCase>нет дела</MOC_V9_WP_NoCase>
+  <MOC_V9_Case_Contraband>Контрабанда артефактов</MOC_V9_Case_Contraband>
+  <MOC_V9_Case_UnlicensedCast>Тайное колдовство</MOC_V9_Case_UnlicensedCast>
+  <MOC_V9_Case_MissingScroll>Пропавший свиток</MOC_V9_Case_MissingScroll>
+  <MOC_V9_Case_Acquit>Оправдание по делу</MOC_V9_Case_Acquit>
+  <MOC_V9_Btn_OpenCase>Открыть дело</MOC_V9_Btn_OpenCase>
+  <MOC_V9_Btn_GatherClue>Найти улику (10 эн.)</MOC_V9_Btn_GatherClue>
+  <MOC_V9_Btn_CloseCase>Вынести вердикт</MOC_V9_Btn_CloseCase>
+  <MOC_V9_WP_SocHeader>34. Тайный орден: {0} (реп. {1}/100)</MOC_V9_WP_SocHeader>
+  <MOC_V9_Soc_None>Не состоит</MOC_V9_Soc_None>
+  <MOC_V9_Soc_SilverLantern>Серебряный Фонарь</MOC_V9_Soc_SilverLantern>
+  <MOC_V9_Soc_AstralVeil>Астральная Завеса</MOC_V9_Soc_AstralVeil>
+  <MOC_V9_Soc_IronSeal>Железная Печать</MOC_V9_Soc_IronSeal>
+  <MOC_V9_Btn_JoinSociety>Сменить орден</MOC_V9_Btn_JoinSociety>
+  <MOC_V9_Btn_SocietyOp>Тайная операция (25 эн.)</MOC_V9_Btn_SocietyOp>
+  <MOC_V9_WP_FactionsHeader>35. Сила фракций мира (отслеживается: {0})</MOC_V9_WP_FactionsHeader>
+  <MOC_V9_Msg_FlowAttuned>Колония сонастроена с мировым потоком маны #{0}.</MOC_V9_Msg_FlowAttuned>
+  <MOC_V9_Msg_NoColonyAnimal>На карте нет приручённых животных колонии.</MOC_V9_Msg_NoColonyAnimal>
+  <MOC_V9_Msg_AnimalInfused>{0} впитал арканную ману (ранг {1}/4)!</MOC_V9_Msg_AnimalInfused>
+  <MOC_V9_Msg_ExpAlreadyActive>Экспедиция уже в пути.</MOC_V9_Msg_ExpAlreadyActive>
+  <MOC_V9_Msg_ExpLaunched>Отправлена экспедиция: {0} (глубина {1})!</MOC_V9_Msg_ExpLaunched>
+  <MOC_V9_Msg_ExpComplete>Экспедиция «{0}» завершена: +{1} сер., +{2} крист. сна и очки чар!</MOC_V9_Msg_ExpComplete>
+  <MOC_V9_Msg_CouncilGift>Фракция Совета «{0}» приняла дар (+15 реп.).</MOC_V9_Msg_CouncilGift>
+  <MOC_V9_Msg_CaseOpened>Открыто расследование: {0}.</MOC_V9_Msg_CaseOpened>
+  <MOC_V9_Msg_ClueFound>Обнаружена новая улика ({0}/4).</MOC_V9_Msg_ClueFound>
+  <MOC_V9_Msg_NeedMoreClues>Нужно собрать все 4 улики (сейчас {0}/4).</MOC_V9_Msg_NeedMoreClues>
+  <MOC_V9_Msg_CaseClosed>Дело закрыто! Всего раскрыто дел: {0}.</MOC_V9_Msg_CaseClosed>
+  <MOC_V9_Msg_SocietyOpDone>Операция ордена «{0}» выполнена!</MOC_V9_Msg_SocietyOpDone>
 </LanguageData>
