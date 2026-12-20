@@ -223,14 +223,14 @@ namespace ManaOdysseyConcordance
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.CouncilAndLaws, "CouncilAndLaws", "alpha.7"),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.InvestigationsAndCults, "InvestigationsAndCults", "alpha.7", false, null, ConcordanceV9Module.CouncilAndLaws),
                 new ConcordanceV9ModuleMeta(ConcordanceV9Module.WorldFactionSim, "WorldFactionSim", "alpha.7"),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.PersonalityAndDreams, "PersonalityAndDreams", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.Familiars, "Familiars", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.PocketDimensionsAndLiving, "PocketDimensionsAndLiving", null, true),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.RoomsTransportMobile, "RoomsTransportMobile", null, true),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ResearchAndCustomSchool, "ResearchAndCustomSchool", null, true),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.MegaprojectsAndEndings, "MegaprojectsAndEndings", null, true),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DoctrinesAndProfessions, "DoctrinesAndProfessions", null),
-                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CrossDLCSynergies, "CrossDLCSynergies", "alpha.1")
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.PersonalityAndDreams, "PersonalityAndDreams", "alpha.8"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.Familiars, "Familiars", "alpha.8"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.PocketDimensionsAndLiving, "PocketDimensionsAndLiving", "alpha.9", true),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.RoomsTransportMobile, "RoomsTransportMobile", "alpha.9", true),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.ResearchAndCustomSchool, "ResearchAndCustomSchool", "alpha.10", true),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.MegaprojectsAndEndings, "MegaprojectsAndEndings", "alpha.10", true),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.DoctrinesAndProfessions, "DoctrinesAndProfessions", "alpha.11"),
+                new ConcordanceV9ModuleMeta(ConcordanceV9Module.CrossDLCSynergies, "CrossDLCSynergies", "alpha.11")
             };
         }
 
@@ -507,6 +507,38 @@ namespace ManaOdysseyConcordance
         public List<WorldFactionPowerRecord> worldFactionPowers = new List<WorldFactionPowerRecord>();
         public int worldFactionsSimTick = -99999;
 
+        // Stage 9 (Mechanics 36, 38, 39): Personality, shared dreams, persistent familiars
+        public List<MagicPersonalityRecord> personalities = new List<MagicPersonalityRecord>();
+        public int sharedDreamsTotal = 0;
+        public SharedDreamKind lastSharedDream = SharedDreamKind.AstralCommons;
+        public List<FamiliarRecord> familiars = new List<FamiliarRecord>();
+
+        // Stage 10 (Mechanics 41-45): Pocket dimensions, living buildings, 10 rooms, transit, mobile citadel
+        public List<PocketDimensionRecord> pocketDimensions = new List<PocketDimensionRecord>();
+        public float livingBuildingResonance = 0f;
+        public int livingBuildingLevel = 1;
+        public int consecratedRoomsMask = 0;
+        public int arcaneTransitsTotal = 0;
+        public bool mobileCitadelActive = false;
+        public float mobileCitadelCharge = 20f;
+        public int mobileCitadelTier = 1;
+
+        // Stage 11 (Mechanics 46-50): Experimental science, unknown relics, custom school, megaprojects, endings
+        public int experimentsSucceeded = 0;
+        public List<UnknownRelicRecord> unknownRelics = new List<UnknownRelicRecord>();
+        public int decodedRelicsTotal = 0;
+        public bool customSchoolFounded = false;
+        public CustomSchoolFocus customSchoolFocus = CustomSchoolFocus.Resonance;
+        public int customSchoolRank = 0;
+        public int[] megaprojectProgress = new int[10];
+        public CampaignEndingKind proclaimedEnding = CampaignEndingKind.ConcordanceAge;
+        public bool endingProclaimed = false;
+
+        // Stage 12: 10 doctrines + hybrids + 20 professions
+        public ColonyDoctrineKind primaryDoctrine = ColonyDoctrineKind.None;
+        public ColonyDoctrineKind secondaryDoctrine = ColonyDoctrineKind.None;
+        public List<PawnProfessionRecord> pawnProfessions = new List<PawnProfessionRecord>();
+
         // Explicit flat list serialization avoids Dictionary<K, Deep> Scribe edge cases across RimWorld versions
         private List<PawnV9Record> savedRecords;
         private List<PawnV9EduRecord> savedEduRecords;
@@ -582,6 +614,12 @@ namespace ManaOdysseyConcordance
             if (animalEvolutions == null) animalEvolutions = new List<AnimalArcaneRecord>();
             if (councilFactionReps == null || councilFactionReps.Length < 6) councilFactionReps = new float[6];
             if (worldFactionPowers == null) worldFactionPowers = new List<WorldFactionPowerRecord>();
+            if (personalities == null) personalities = new List<MagicPersonalityRecord>();
+            if (familiars == null) familiars = new List<FamiliarRecord>();
+            if (pocketDimensions == null) pocketDimensions = new List<PocketDimensionRecord>();
+            if (unknownRelics == null) unknownRelics = new List<UnknownRelicRecord>();
+            if (megaprojectProgress == null || megaprojectProgress.Length < 10) megaprojectProgress = new int[10];
+            if (pawnProfessions == null) pawnProfessions = new List<PawnProfessionRecord>();
 
             if (saveSchemaVersion < CurrentSchemaVersion)
             {
@@ -717,6 +755,10 @@ namespace ManaOdysseyConcordance
             ConcordanceV9Industry.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
             ConcordanceV9World.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
             ConcordanceV9Politics.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
+            ConcordanceV9Life.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
+            ConcordanceV9Spaces.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
+            ConcordanceV9Endgame.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
+            ConcordanceV9Society.ProcessRareTick(this, cfg, mages, RareIntervalTicks);
 
             pruneCounter++;
             if (pruneCounter >= 24) // ~1 in-game hour cleanup
@@ -787,6 +829,39 @@ namespace ManaOdysseyConcordance
                     if (mp == null || !alive.Contains(mp.mentorId) || !alive.Contains(mp.apprenticeId))
                     {
                         mentorPairs.RemoveAt(i);
+                        PrunedRecordsTotal++;
+                    }
+                }
+            }
+            if (personalities != null)
+            {
+                for (int i = personalities.Count - 1; i >= 0; i--)
+                {
+                    if (personalities[i] == null || !alive.Contains(personalities[i].pawnId))
+                    {
+                        personalities.RemoveAt(i);
+                        PrunedRecordsTotal++;
+                    }
+                }
+            }
+            if (familiars != null)
+            {
+                for (int i = familiars.Count - 1; i >= 0; i--)
+                {
+                    if (familiars[i] == null || !alive.Contains(familiars[i].ownerPawnId))
+                    {
+                        familiars.RemoveAt(i);
+                        PrunedRecordsTotal++;
+                    }
+                }
+            }
+            if (pawnProfessions != null)
+            {
+                for (int i = pawnProfessions.Count - 1; i >= 0; i--)
+                {
+                    if (pawnProfessions[i] == null || !alive.Contains(pawnProfessions[i].pawnId))
+                    {
+                        pawnProfessions.RemoveAt(i);
                         PrunedRecordsTotal++;
                     }
                 }
@@ -862,6 +937,32 @@ namespace ManaOdysseyConcordance
             Scribe_Values.Look(ref societyReputation, "v9_societyReputation", 0);
             Scribe_Collections.Look(ref worldFactionPowers, "v9_worldFactionPowers", LookMode.Deep);
             Scribe_Values.Look(ref worldFactionsSimTick, "v9_worldFactionsSimTick", -99999);
+            Scribe_Collections.Look(ref personalities, "v9_personalities", LookMode.Deep);
+            Scribe_Values.Look(ref sharedDreamsTotal, "v9_sharedDreamsTotal", 0);
+            Scribe_Values.Look(ref lastSharedDream, "v9_lastSharedDream", SharedDreamKind.AstralCommons);
+            Scribe_Collections.Look(ref familiars, "v9_familiars", LookMode.Deep);
+            Scribe_Collections.Look(ref pocketDimensions, "v9_pocketDimensions", LookMode.Deep);
+            Scribe_Values.Look(ref livingBuildingResonance, "v9_livingResonance", 0f);
+            Scribe_Values.Look(ref livingBuildingLevel, "v9_livingLevel", 1);
+            Scribe_Values.Look(ref consecratedRoomsMask, "v9_consecratedRoomsMask", 0);
+            Scribe_Values.Look(ref arcaneTransitsTotal, "v9_arcaneTransitsTotal", 0);
+            Scribe_Values.Look(ref mobileCitadelActive, "v9_mobileCitadelActive", false);
+            Scribe_Values.Look(ref mobileCitadelCharge, "v9_mobileCitadelCharge", 20f);
+            Scribe_Values.Look(ref mobileCitadelTier, "v9_mobileCitadelTier", 1);
+            Scribe_Values.Look(ref experimentsSucceeded, "v9_experimentsSucceeded", 0);
+            Scribe_Collections.Look(ref unknownRelics, "v9_unknownRelics", LookMode.Deep);
+            Scribe_Values.Look(ref decodedRelicsTotal, "v9_decodedRelicsTotal", 0);
+            Scribe_Values.Look(ref customSchoolFounded, "v9_customSchoolFounded", false);
+            Scribe_Values.Look(ref customSchoolFocus, "v9_customSchoolFocus", CustomSchoolFocus.Resonance);
+            Scribe_Values.Look(ref customSchoolRank, "v9_customSchoolRank", 0);
+            if (megaprojectProgress == null || megaprojectProgress.Length < 10) megaprojectProgress = new int[10];
+            for (int i = 0; i < 10; i++)
+                Scribe_Values.Look(ref megaprojectProgress[i], "v9_mega_" + i, 0);
+            Scribe_Values.Look(ref proclaimedEnding, "v9_proclaimedEnding", CampaignEndingKind.ConcordanceAge);
+            Scribe_Values.Look(ref endingProclaimed, "v9_endingProclaimed", false);
+            Scribe_Values.Look(ref primaryDoctrine, "v9_primaryDoctrine", ColonyDoctrineKind.None);
+            Scribe_Values.Look(ref secondaryDoctrine, "v9_secondaryDoctrine", ColonyDoctrineKind.None);
+            Scribe_Collections.Look(ref pawnProfessions, "v9_pawnProfessions", LookMode.Deep);
 
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {

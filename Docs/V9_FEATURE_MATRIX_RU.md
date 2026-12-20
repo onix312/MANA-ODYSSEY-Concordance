@@ -39,23 +39,23 @@
 | 33 | Магические расследования | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Politics.cs` (`ActiveInvestigationRecord`, 4 улики, вердикт) |
 | 34 | Тайные организации | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Politics.cs` (3 ордена, тайные операции) |
 | 35 | Динамическое развитие фракций | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Politics.cs` (`Find.FactionManager.AllFactionsVisible`, суточная симуляция) |
-| 36 | Магическая личность | `PLANNED` | Этап 9 |
-| 38 | Совместные сновидения | `PLANNED` | Этап 9 |
-| 39 | Фамильяры | `PLANNED` | Этап 9 |
-| 41 | Карманные измерения | `PLANNED` | Этап 10 |
-| 42 | Живые здания | `PLANNED` | Этап 10 |
-| 43 | Специализированные комнаты (10) | `PLANNED` | Этап 10 |
-| 44 | Магический транспорт | `PLANNED` | Этап 10 |
-| 45 | Мобильная магическая колония | `PLANNED` | Этап 10 |
-| 46 | Экспериментальная наука | `PLANNED` | Этап 11 |
-| 47 | Неизвестные артефакты | `PLANNED` | Этап 11 |
-| 48 | Создание собственной школы | `PLANNED` | Этап 11 |
-| 49 | Магические мегапроекты (10) | `PLANNED` | Этап 11 |
-| 50 | Множественные концовки (10) | `PLANNED` | Этап 11 |
+| 36 | Магическая личность | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Life.cs` (6 архетипов, вывод из черт RimWorld, ур. 1–5) |
+| 38 | Совместные сновидения | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Life.cs` + `MOC_V9_DreamHarmony` (6 типов снов, авто и ручное сплетение) |
+| 39 | Фамильяры | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Life.cs` + `MOC_V9_FamiliarBond` (6 форм, ранги 1–3, питание) |
+| 41 | Карманные измерения | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Spaces.cs` (4 измерения, стабильность, перенос серебра) |
+| 42 | Живые здания | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Spaces.cs` + `MOC_V9_LivingSanctum` (резонанс от сети V8, ур. 1–5) |
+| 43 | Специализированные комнаты (10) | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Spaces.cs` (10 типов комнат, освящение, бонусы `GetRoom()`) |
+| 44 | Магический транспорт | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Spaces.cs` + `MOC_V9_ArcaneTransit` (4 режима, телепорт/груз) |
+| 45 | Мобильная магическая колония | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Spaces.cs` (переключение режима, заряд, синергия Odyssey) |
+| 46 | Экспериментальная наука | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Endgame.cs` + `MOC_V9_RelicInsight` + `V7Reflect.BoostCurrentResearch` |
+| 47 | Неизвестные артефакты | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Endgame.cs` (поиск и пошаговая расшифровка реликвий) |
+| 48 | Создание собственной школы | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Endgame.cs` + `MOC_V9_CustomSchoolAura` (4 фокуса, ранги 1–5) |
+| 49 | Магические мегапроекты (10) | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Endgame.cs` (10 мегапроектов, рост ёмкости энергосети и очки чар) |
+| 50 | Множественные концовки (10) | `IMPLEMENTED` / `STATIC_TESTED` | `ConcordanceV9Endgame.cs` (10 финалов с проверкой условий и письмом) |
 
 ## Дополнительные сквозные требования (Этапы 1 и 12)
-- 38 переключаемых категорий настроек + 9 пресетов: **`IMPLEMENTED` / `STATIC_TESTED`** (`ConcordanceV9Core.cs`)
-- Детектор 5 DLC + 8 кросс-DLC синергий: **`IMPLEMENTED` / `STATIC_TESTED`** (`ConcordanceV9Core.cs`)
-- 10 доктрин колонии + гибриды: `PLANNED` (Этап 12)
-- 20 магических профессий: `PLANNED` (Этап 12)
+- 38 переключаемых категорий настроек + 9 пресетов: **`IMPLEMENTED` / `STATIC_TESTED`** (`ConcordanceV9Core.cs`, 38/38 активны)
+- Детектор 5 DLC + 8 кросс-DLC синергий: **`IMPLEMENTED` / `STATIC_TESTED`** (`ConcordanceV9Core.cs` + `ConcordanceV9Society.cs`)
+- 10 доктрин колонии + 6 гибридов: **`IMPLEMENTED` / `STATIC_TESTED`** (`ConcordanceV9Society.cs` + `MOC_V9_DoctrineBuff`)
+- 20 магических профессий: **`IMPLEMENTED` / `STATIC_TESTED`** (`ConcordanceV9Society.cs` + `MOC_V9_ProfessionMastery`)
 - Связанная сеть хранилищ V8 + 10 хранилищ + 9 мебели + 12 исследований: **`IMPLEMENTED` / `STATIC_TESTED`** (PR #6, `d558b81`)

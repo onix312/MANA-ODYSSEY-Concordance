@@ -436,4 +436,165 @@
   <MOC_V9_Msg_NeedMoreClues>Нужно собрать все 4 улики (сейчас {0}/4).</MOC_V9_Msg_NeedMoreClues>
   <MOC_V9_Msg_CaseClosed>Дело закрыто! Всего раскрыто дел: {0}.</MOC_V9_Msg_CaseClosed>
   <MOC_V9_Msg_SocietyOpDone>Операция ордена «{0}» выполнена!</MOC_V9_Msg_SocietyOpDone>
+  <MOC_V9_Tab_LifeSpaces>Жизнь и миры</MOC_V9_Tab_LifeSpaces>
+  <MOC_V9_Tab_EndgameSociety>Финал и доктрины</MOC_V9_Tab_EndgameSociety>
+  <MOC_V9_LS_PersHeader>36. Личность ({0}): {1} — ур. {2}</MOC_V9_LS_PersHeader>
+  <MOC_V9_Btn_CyclePers>Сменить архетип личности</MOC_V9_Btn_CyclePers>
+  <MOC_V9_Pers_Contemplator>Созерцатель</MOC_V9_Pers_Contemplator>
+  <MOC_V9_Pers_Catalyst>Катализатор</MOC_V9_Pers_Catalyst>
+  <MOC_V9_Pers_Archivist>Архивист</MOC_V9_Pers_Archivist>
+  <MOC_V9_Pers_Guardian>Хранитель</MOC_V9_Pers_Guardian>
+  <MOC_V9_Pers_Trickster>Ловкач</MOC_V9_Pers_Trickster>
+  <MOC_V9_Pers_Dreamer>Сновидец</MOC_V9_Pers_Dreamer>
+  <MOC_V9_LS_DreamHeader>38. Совместные сны (всего: {0}, посл.: {1})</MOC_V9_LS_DreamHeader>
+  <MOC_V9_Dream_AstralCommons>Астральная площадь</MOC_V9_Dream_AstralCommons>
+  <MOC_V9_Dream_PropheticForge>Вещая кузня</MOC_V9_Dream_PropheticForge>
+  <MOC_V9_Dream_SereneGarden>Тихий сад</MOC_V9_Dream_SereneGarden>
+  <MOC_V9_Dream_StarLibrary>Звёздная библиотека</MOC_V9_Dream_StarLibrary>
+  <MOC_V9_Dream_MirrorArena>Зеркальная арена</MOC_V9_Dream_MirrorArena>
+  <MOC_V9_Dream_MemoryWeave>Ткань памяти</MOC_V9_Dream_MemoryWeave>
+  <MOC_V9_Dream_Triggered>Соткан совместный сон: {0}.</MOC_V9_Dream_Triggered>
+  <MOC_V9_LS_FamHeader>39. Постоянный фамильяр: {0}</MOC_V9_LS_FamHeader>
+  <MOC_V9_LS_NoFam>не привязан</MOC_V9_LS_NoFam>
+  <MOC_V9_Fam_Owl>Сова</MOC_V9_Fam_Owl>
+  <MOC_V9_Fam_Fox>Лиса</MOC_V9_Fam_Fox>
+  <MOC_V9_Fam_Drake>Дракончик</MOC_V9_Fam_Drake>
+  <MOC_V9_Fam_Wisp>Огонёк</MOC_V9_Fam_Wisp>
+  <MOC_V9_Fam_Stag>Олень</MOC_V9_Fam_Stag>
+  <MOC_V9_Fam_Raven>Ворон</MOC_V9_Fam_Raven>
+  <MOC_V9_Btn_FeedFam>Насытить фамильяра (12 эн.)</MOC_V9_Btn_FeedFam>
+  <MOC_V9_Fam_Bound>{0} привязал фамильяра «{1}» (ранг {2}).</MOC_V9_Fam_Bound>
+  <MOC_V9_Fam_Fed>Связь фамильяра {0} выросла до {1} (ранг {2}).</MOC_V9_Fam_Fed>
+  <MOC_V9_LS_PocketHeader>41. Карманные измерения (серебро и стабилизация)</MOC_V9_LS_PocketHeader>
+  <MOC_V9_LS_PocketRow>{0} T{1} | стаб. {2}% | сер.: {3}</MOC_V9_LS_PocketRow>
+  <MOC_V9_Pkt_Vault>Хранилище</MOC_V9_Pkt_Vault>
+  <MOC_V9_Pkt_Sanctuary>Святилище</MOC_V9_Pkt_Sanctuary>
+  <MOC_V9_Pkt_Lab>Лаборатория</MOC_V9_Pkt_Lab>
+  <MOC_V9_Pkt_Garden>Оранжерея</MOC_V9_Pkt_Garden>
+  <MOC_V9_Btn_Stab>Стабил. (16)</MOC_V9_Btn_Stab>
+  <MOC_V9_Btn_Dep50>+50 сер.</MOC_V9_Btn_Dep50>
+  <MOC_V9_Btn_Wit50>-50 сер.</MOC_V9_Btn_Wit50>
+  <MOC_V9_Pocket_Stabilized>Измерение «{0}» стабилизировано до уровня T{1}.</MOC_V9_Pocket_Stabilized>
+  <MOC_V9_Pocket_Deposited>В карманное хранилище перенесено {0} сер. (всего {1}).</MOC_V9_Pocket_Deposited>
+  <MOC_V9_Pocket_Withdrawn>Из карманного хранилища извлечено {0} сер. (остаток {1}).</MOC_V9_Pocket_Withdrawn>
+  <MOC_V9_LS_LivingHeader>42. Живые здания: ур. {0} (резонанс {1})</MOC_V9_LS_LivingHeader>
+  <MOC_V9_Btn_AwakenLiving>Пробудить резонанс зданий (24 эн.)</MOC_V9_Btn_AwakenLiving>
+  <MOC_V9_Living_Awakened>Здания колонии достигли резонанса ур. {0} ({1}).</MOC_V9_Living_Awakened>
+  <MOC_V9_LS_RoomsHeader>43. Специализированные комнаты: {0}/{1}</MOC_V9_LS_RoomsHeader>
+  <MOC_V9_Room_GrandLibrary>Великая библиотека</MOC_V9_Room_GrandLibrary>
+  <MOC_V9_Room_AlchemyLab>Алхимическая лаб.</MOC_V9_Room_AlchemyLab>
+  <MOC_V9_Room_DuelDojo>Дуэльное додзё</MOC_V9_Room_DuelDojo>
+  <MOC_V9_Room_CoreSanctuary>Святилище ядра</MOC_V9_Room_CoreSanctuary>
+  <MOC_V9_Room_RuneWorkshop>Рунная мастерская</MOC_V9_Room_RuneWorkshop>
+  <MOC_V9_Room_GolemFoundry>Литейня големов</MOC_V9_Room_GolemFoundry>
+  <MOC_V9_Room_DreamDormitory>Спальня снов</MOC_V9_Room_DreamDormitory>
+  <MOC_V9_Room_CouncilChamber>Зал Совета</MOC_V9_Room_CouncilChamber>
+  <MOC_V9_Room_ManaConservatory>Оранжерея маны</MOC_V9_Room_ManaConservatory>
+  <MOC_V9_Room_RiftObservatory>Обсерватория разлома</MOC_V9_Room_RiftObservatory>
+  <MOC_V9_Room_Consecrated>Освящена комната «{0}» ({1}/10).</MOC_V9_Room_Consecrated>
+  <MOC_V9_LS_TransHeader>44. Магический транспорт (рейсов: {0})</MOC_V9_LS_TransHeader>
+  <MOC_V9_Trans_LeySkiff>Лей-скиф</MOC_V9_Trans_LeySkiff>
+  <MOC_V9_Trans_AstralPortal>Астральный портал</MOC_V9_Trans_AstralPortal>
+  <MOC_V9_Trans_WindGale>Ветровой поток</MOC_V9_Trans_WindGale>
+  <MOC_V9_Trans_GolemCaravan>Караван големов</MOC_V9_Trans_GolemCaravan>
+  <MOC_V9_Trans_Done>{0} применил транспорт: {1}.</MOC_V9_Trans_Done>
+  <MOC_V9_LS_MobHeader>45. Мобильная цитадель: {0} | T{1} ({2}%)</MOC_V9_LS_MobHeader>
+  <MOC_V9_Btn_ToggleMobile>Переключить мобильный режим</MOC_V9_Btn_ToggleMobile>
+  <MOC_V9_Mob_Activated>Мобильная цитадель активирована (T{0}).</MOC_V9_Mob_Activated>
+  <MOC_V9_Mob_Parked>Мобильная цитадель закреплена на земле (T{0}).</MOC_V9_Mob_Parked>
+  <MOC_V9_ES_SciHeader>46–47. Наука (успехов: {0}) | реликвий: {1}</MOC_V9_ES_SciHeader>
+  <MOC_V9_Sci_LeyCondensation>Конденсация лей</MOC_V9_Sci_LeyCondensation>
+  <MOC_V9_Sci_SoulHarmonics>Гармоника души</MOC_V9_Sci_SoulHarmonics>
+  <MOC_V9_Sci_PhaseGeometry>Фазовая геометрия</MOC_V9_Sci_PhaseGeometry>
+  <MOC_V9_Sci_AetherBiology>Эфирная биология</MOC_V9_Sci_AetherBiology>
+  <MOC_V9_Sci_Success>{0} совершил прорыв в «{1}».</MOC_V9_Sci_Success>
+  <MOC_V9_Sci_Fail>{0}: сбой эксперимента «{1}» (-12 маны).</MOC_V9_Sci_Fail>
+  <MOC_V9_Btn_FindRelic>Найти реликвию (14 эн.)</MOC_V9_Btn_FindRelic>
+  <MOC_V9_Btn_DecodeRelic>Расшифровать реликвию (12 эн.)</MOC_V9_Btn_DecodeRelic>
+  <MOC_V9_Relic_0>Звёздная табличка</MOC_V9_Relic_0>
+  <MOC_V9_Relic_1>Осколок Первоядра</MOC_V9_Relic_1>
+  <MOC_V9_Relic_2>Хрустальная сфера</MOC_V9_Relic_2>
+  <MOC_V9_Relic_3>Молчащий гримуар</MOC_V9_Relic_3>
+  <MOC_V9_Relic_4>Астральный компас</MOC_V9_Relic_4>
+  <MOC_V9_Relic_5>Рунный ключ бездны</MOC_V9_Relic_5>
+  <MOC_V9_Relic_Found>Обнаружена неизвестная реликвия: {0}.</MOC_V9_Relic_Found>
+  <MOC_V9_Relic_Progress>Расшифровка «{0}»: {1}%.</MOC_V9_Relic_Progress>
+  <MOC_V9_Relic_Decoded>Реликвия «{0}» полностью расшифрована!</MOC_V9_Relic_Decoded>
+  <MOC_V9_ES_SchoolHeader>48. Собственная школа: {0}</MOC_V9_ES_SchoolHeader>
+  <MOC_V9_ES_NoSchool>не основана</MOC_V9_ES_NoSchool>
+  <MOC_V9_SchFoc_Resonance>Резонанс</MOC_V9_SchFoc_Resonance>
+  <MOC_V9_SchFoc_Warding>Заслон</MOC_V9_SchFoc_Warding>
+  <MOC_V9_SchFoc_Weaving>Ткачество</MOC_V9_SchFoc_Weaving>
+  <MOC_V9_SchFoc_Dominion>Доминион</MOC_V9_SchFoc_Dominion>
+  <MOC_V9_School_Updated>Школа магии ({0}) достигла ранга {1}.</MOC_V9_School_Updated>
+  <MOC_V9_ES_MegaHeader>49. Магические мегапроекты: {0}/{1}</MOC_V9_ES_MegaHeader>
+  <MOC_V9_Mega_GrandAetherSpire>Великий эфирный шпиль</MOC_V9_Mega_GrandAetherSpire>
+  <MOC_V9_Mega_WorldLeyRing>Мировое кольцо лей</MOC_V9_Mega_WorldLeyRing>
+  <MOC_V9_Mega_AstralLibrary>Астральная библиотека</MOC_V9_Mega_AstralLibrary>
+  <MOC_V9_Mega_LivingBastion>Живой бастион</MOC_V9_Mega_LivingBastion>
+  <MOC_V9_Mega_HarmonyBeacon>Маяк гармонии</MOC_V9_Mega_HarmonyBeacon>
+  <MOC_V9_Mega_EternalAcademy>Вечная академия</MOC_V9_Mega_EternalAcademy>
+  <MOC_V9_Mega_SoulMirror>Зеркало душ</MOC_V9_Mega_SoulMirror>
+  <MOC_V9_Mega_StarDock>Звёздный док</MOC_V9_Mega_StarDock>
+  <MOC_V9_Mega_VoidSeal>Печать пустоты</MOC_V9_Mega_VoidSeal>
+  <MOC_V9_Mega_ConcordanceNexus>Нексус Конкорданса</MOC_V9_Mega_ConcordanceNexus>
+  <MOC_V9_Mega_Step>Мегапроект «{0}»: {1}%.</MOC_V9_Mega_Step>
+  <MOC_V9_Mega_Done>Мегапроект «{0}» завершён! (+40 ёмкости сети)</MOC_V9_Mega_Done>
+  <MOC_V9_ES_EndHeader>50. Концовки «Эпохи магии» (10)</MOC_V9_ES_EndHeader>
+  <MOC_V9_End_Enlightenment>Просвещение</MOC_V9_End_Enlightenment>
+  <MOC_V9_End_ArcaneRepublic>Магическая республика</MOC_V9_End_ArcaneRepublic>
+  <MOC_V9_End_WorldHarmony>Мировая гармония</MOC_V9_End_WorldHarmony>
+  <MOC_V9_End_StarExodus>Звёздный исход</MOC_V9_End_StarExodus>
+  <MOC_V9_End_EternalAcademyEnd>Вечная академия</MOC_V9_End_EternalAcademyEnd>
+  <MOC_V9_End_CouncilHegemony>Гегемония Совета</MOC_V9_End_CouncilHegemony>
+  <MOC_V9_End_SanctuaryVeil>Завеса святилища</MOC_V9_End_SanctuaryVeil>
+  <MOC_V9_End_GolemEpoch>Эпоха големов</MOC_V9_End_GolemEpoch>
+  <MOC_V9_End_DreamAscension>Вознесение снов</MOC_V9_End_DreamAscension>
+  <MOC_V9_End_ConcordanceAge>Эпоха Конкорданса</MOC_V9_End_ConcordanceAge>
+  <MOC_V9_End_Locked>Условия этой концовки ещё не выполнены.</MOC_V9_End_Locked>
+  <MOC_V9_End_LetterTitle>Финал: {0}</MOC_V9_End_LetterTitle>
+  <MOC_V9_End_LetterBody>Колония достигла концовки «{0}»! Мегапроекты: {1}/10, ранг школы: {2}, экспедиции: {3}.</MOC_V9_End_LetterBody>
+  <MOC_V9_ES_DocHeader>Доктрины: {0} + {1} | гибрид: {2}</MOC_V9_ES_DocHeader>
+  <MOC_V9_Doc_None>не выбрана</MOC_V9_Doc_None>
+  <MOC_V9_Doc_AcademicOrder>Академический орден</MOC_V9_Doc_AcademicOrder>
+  <MOC_V9_Doc_GuildIndustry>Индустрия гильдий</MOC_V9_Doc_GuildIndustry>
+  <MOC_V9_Doc_ArcanePeace>Арканный мир</MOC_V9_Doc_ArcanePeace>
+  <MOC_V9_Doc_WarCollege>Военный колледж</MOC_V9_Doc_WarCollege>
+  <MOC_V9_Doc_LivingNature>Живая природа</MOC_V9_Doc_LivingNature>
+  <MOC_V9_Doc_ShadowVeil>Завеса тени</MOC_V9_Doc_ShadowVeil>
+  <MOC_V9_Doc_CivicLaw>Гражданский закон</MOC_V9_Doc_CivicLaw>
+  <MOC_V9_Doc_DreamCommunion>Единство снов</MOC_V9_Doc_DreamCommunion>
+  <MOC_V9_Doc_StarExploration>Звёздный поиск</MOC_V9_Doc_StarExploration>
+  <MOC_V9_Doc_PureAscension>Чистое вознесение</MOC_V9_Doc_PureAscension>
+  <MOC_V9_Hyb_None>нет</MOC_V9_Hyb_None>
+  <MOC_V9_Hyb_TechnoMagi>Техномаги</MOC_V9_Hyb_TechnoMagi>
+  <MOC_V9_Hyb_PhilosopherKings>Философы-правители</MOC_V9_Hyb_PhilosopherKings>
+  <MOC_V9_Hyb_AstralNomads>Астральные кочевники</MOC_V9_Hyb_AstralNomads>
+  <MOC_V9_Hyb_DreamWardens>Стражи снов</MOC_V9_Hyb_DreamWardens>
+  <MOC_V9_Hyb_ShadowLegislators>Теневые законники</MOC_V9_Hyb_ShadowLegislators>
+  <MOC_V9_Hyb_SolarConcord>Солнечный Конкорд</MOC_V9_Hyb_SolarConcord>
+  <MOC_V9_Doc_HybridActive>Активирован гибрид доктрин: {0}!</MOC_V9_Doc_HybridActive>
+  <MOC_V9_ES_ProfHeader>Профессия ({0}): {1} (ранг {2})</MOC_V9_ES_ProfHeader>
+  <MOC_V9_Prof_None>нет</MOC_V9_Prof_None>
+  <MOC_V9_Prof_CoreSurgeon>Хирург ядер</MOC_V9_Prof_CoreSurgeon>
+  <MOC_V9_Prof_SpellWeaver>Ткач чар</MOC_V9_Prof_SpellWeaver>
+  <MOC_V9_Prof_RuneScribe>Писец рун</MOC_V9_Prof_RuneScribe>
+  <MOC_V9_Prof_GolemEngineer>Инженер големов</MOC_V9_Prof_GolemEngineer>
+  <MOC_V9_Prof_LeyTechnician>Техник лей</MOC_V9_Prof_LeyTechnician>
+  <MOC_V9_Prof_ArtifactKeeper>Хранитель реликвий</MOC_V9_Prof_ArtifactKeeper>
+  <MOC_V9_Prof_AcademyMentor>Наставник академии</MOC_V9_Prof_AcademyMentor>
+  <MOC_V9_Prof_DuelChampion>Чемпион дуэлей</MOC_V9_Prof_DuelChampion>
+  <MOC_V9_Prof_DomainArchitect>Архитектор доменов</MOC_V9_Prof_DomainArchitect>
+  <MOC_V9_Prof_SpellInterceptor>Перехватчик чар</MOC_V9_Prof_SpellInterceptor>
+  <MOC_V9_Prof_Inquisitor>Инквизитор</MOC_V9_Prof_Inquisitor>
+  <MOC_V9_Prof_CouncilEnvoy>Посланник Совета</MOC_V9_Prof_CouncilEnvoy>
+  <MOC_V9_Prof_BeastTamer>Укротитель зверей</MOC_V9_Prof_BeastTamer>
+  <MOC_V9_Prof_DreamGuide>Проводник снов</MOC_V9_Prof_DreamGuide>
+  <MOC_V9_Prof_FamiliarBinder>Заклинатель духов</MOC_V9_Prof_FamiliarBinder>
+  <MOC_V9_Prof_PocketCurator>Куратор измерений</MOC_V9_Prof_PocketCurator>
+  <MOC_V9_Prof_PortalNavigator>Навигатор порталов</MOC_V9_Prof_PortalNavigator>
+  <MOC_V9_Prof_RelicDecoder>Дешифратор реликвий</MOC_V9_Prof_RelicDecoder>
+  <MOC_V9_Prof_AlchemicalTrader>Алхим-торговец</MOC_V9_Prof_AlchemicalTrader>
+  <MOC_V9_Prof_CodexMaster>Мастер Кодекса</MOC_V9_Prof_CodexMaster>
+  <MOC_V9_Prof_Assigned>{0} назначен на профессию: {1}.</MOC_V9_Prof_Assigned>
 </LanguageData>

@@ -436,4 +436,165 @@
   <MOC_V9_Msg_NeedMoreClues>Gather all 4 clues first ({0}/4 found).</MOC_V9_Msg_NeedMoreClues>
   <MOC_V9_Msg_CaseClosed>Investigation closed! Total closed: {0}.</MOC_V9_Msg_CaseClosed>
   <MOC_V9_Msg_SocietyOpDone>Secret operation for "{0}" completed!</MOC_V9_Msg_SocietyOpDone>
+  <MOC_V9_Tab_LifeSpaces>Life &amp; Spaces</MOC_V9_Tab_LifeSpaces>
+  <MOC_V9_Tab_EndgameSociety>Endgame &amp; Society</MOC_V9_Tab_EndgameSociety>
+  <MOC_V9_LS_PersHeader>36. Personality ({0}): {1} — Lv {2}</MOC_V9_LS_PersHeader>
+  <MOC_V9_Btn_CyclePers>Cycle personality archetype</MOC_V9_Btn_CyclePers>
+  <MOC_V9_Pers_Contemplator>Contemplator</MOC_V9_Pers_Contemplator>
+  <MOC_V9_Pers_Catalyst>Catalyst</MOC_V9_Pers_Catalyst>
+  <MOC_V9_Pers_Archivist>Archivist</MOC_V9_Pers_Archivist>
+  <MOC_V9_Pers_Guardian>Guardian</MOC_V9_Pers_Guardian>
+  <MOC_V9_Pers_Trickster>Trickster</MOC_V9_Pers_Trickster>
+  <MOC_V9_Pers_Dreamer>Dreamer</MOC_V9_Pers_Dreamer>
+  <MOC_V9_LS_DreamHeader>38. Shared Dreams (total: {0}, last: {1})</MOC_V9_LS_DreamHeader>
+  <MOC_V9_Dream_AstralCommons>Astral Commons</MOC_V9_Dream_AstralCommons>
+  <MOC_V9_Dream_PropheticForge>Prophetic Forge</MOC_V9_Dream_PropheticForge>
+  <MOC_V9_Dream_SereneGarden>Serene Garden</MOC_V9_Dream_SereneGarden>
+  <MOC_V9_Dream_StarLibrary>Star Library</MOC_V9_Dream_StarLibrary>
+  <MOC_V9_Dream_MirrorArena>Mirror Arena</MOC_V9_Dream_MirrorArena>
+  <MOC_V9_Dream_MemoryWeave>Memory Weave</MOC_V9_Dream_MemoryWeave>
+  <MOC_V9_Dream_Triggered>Shared dream woven: {0}.</MOC_V9_Dream_Triggered>
+  <MOC_V9_LS_FamHeader>39. Persistent Familiar: {0}</MOC_V9_LS_FamHeader>
+  <MOC_V9_LS_NoFam>unbound</MOC_V9_LS_NoFam>
+  <MOC_V9_Fam_Owl>Owl</MOC_V9_Fam_Owl>
+  <MOC_V9_Fam_Fox>Fox</MOC_V9_Fam_Fox>
+  <MOC_V9_Fam_Drake>Drake</MOC_V9_Fam_Drake>
+  <MOC_V9_Fam_Wisp>Wisp</MOC_V9_Fam_Wisp>
+  <MOC_V9_Fam_Stag>Stag</MOC_V9_Fam_Stag>
+  <MOC_V9_Fam_Raven>Raven</MOC_V9_Fam_Raven>
+  <MOC_V9_Btn_FeedFam>Feed familiar (12 en.)</MOC_V9_Btn_FeedFam>
+  <MOC_V9_Fam_Bound>{0} bound familiar '{1}' (Rank {2}).</MOC_V9_Fam_Bound>
+  <MOC_V9_Fam_Fed>{0}'s familiar bond rose to {1} (Rank {2}).</MOC_V9_Fam_Fed>
+  <MOC_V9_LS_PocketHeader>41. Pocket Dimensions (silver &amp; stability)</MOC_V9_LS_PocketHeader>
+  <MOC_V9_LS_PocketRow>{0} T{1} | stab. {2}% | silv.: {3}</MOC_V9_LS_PocketRow>
+  <MOC_V9_Pkt_Vault>Vault</MOC_V9_Pkt_Vault>
+  <MOC_V9_Pkt_Sanctuary>Sanctuary</MOC_V9_Pkt_Sanctuary>
+  <MOC_V9_Pkt_Lab>Laboratory</MOC_V9_Pkt_Lab>
+  <MOC_V9_Pkt_Garden>Garden</MOC_V9_Pkt_Garden>
+  <MOC_V9_Btn_Stab>Stabil. (16)</MOC_V9_Btn_Stab>
+  <MOC_V9_Btn_Dep50>+50 silv.</MOC_V9_Btn_Dep50>
+  <MOC_V9_Btn_Wit50>-50 silv.</MOC_V9_Btn_Wit50>
+  <MOC_V9_Pocket_Stabilized>Pocket '{0}' stabilized to Tier {1}.</MOC_V9_Pocket_Stabilized>
+  <MOC_V9_Pocket_Deposited>Deposited {0} silver into pocket (total {1}).</MOC_V9_Pocket_Deposited>
+  <MOC_V9_Pocket_Withdrawn>Withdrew {0} silver from pocket ({1} left).</MOC_V9_Pocket_Withdrawn>
+  <MOC_V9_LS_LivingHeader>42. Living Buildings: Lv {0} (resonance {1})</MOC_V9_LS_LivingHeader>
+  <MOC_V9_Btn_AwakenLiving>Awaken building resonance (24 en.)</MOC_V9_Btn_AwakenLiving>
+  <MOC_V9_Living_Awakened>Colony architecture reached living Lv {0} ({1}).</MOC_V9_Living_Awakened>
+  <MOC_V9_LS_RoomsHeader>43. Specialized Rooms: {0}/{1}</MOC_V9_LS_RoomsHeader>
+  <MOC_V9_Room_GrandLibrary>Grand Library</MOC_V9_Room_GrandLibrary>
+  <MOC_V9_Room_AlchemyLab>Alchemy Lab</MOC_V9_Room_AlchemyLab>
+  <MOC_V9_Room_DuelDojo>Duel Dojo</MOC_V9_Room_DuelDojo>
+  <MOC_V9_Room_CoreSanctuary>Core Sanctuary</MOC_V9_Room_CoreSanctuary>
+  <MOC_V9_Room_RuneWorkshop>Rune Workshop</MOC_V9_Room_RuneWorkshop>
+  <MOC_V9_Room_GolemFoundry>Golem Foundry</MOC_V9_Room_GolemFoundry>
+  <MOC_V9_Room_DreamDormitory>Dream Dormitory</MOC_V9_Room_DreamDormitory>
+  <MOC_V9_Room_CouncilChamber>Council Chamber</MOC_V9_Room_CouncilChamber>
+  <MOC_V9_Room_ManaConservatory>Mana Conservatory</MOC_V9_Room_ManaConservatory>
+  <MOC_V9_Room_RiftObservatory>Rift Observatory</MOC_V9_Room_RiftObservatory>
+  <MOC_V9_Room_Consecrated>Consecrated room '{0}' ({1}/10).</MOC_V9_Room_Consecrated>
+  <MOC_V9_LS_TransHeader>44. Arcane Transport (trips: {0})</MOC_V9_LS_TransHeader>
+  <MOC_V9_Trans_LeySkiff>Ley Skiff</MOC_V9_Trans_LeySkiff>
+  <MOC_V9_Trans_AstralPortal>Astral Portal</MOC_V9_Trans_AstralPortal>
+  <MOC_V9_Trans_WindGale>Wind Gale</MOC_V9_Trans_WindGale>
+  <MOC_V9_Trans_GolemCaravan>Golem Caravan</MOC_V9_Trans_GolemCaravan>
+  <MOC_V9_Trans_Done>{0} used transit: {1}.</MOC_V9_Trans_Done>
+  <MOC_V9_LS_MobHeader>45. Mobile Citadel: {0} | T{1} ({2}%)</MOC_V9_LS_MobHeader>
+  <MOC_V9_Btn_ToggleMobile>Toggle mobile citadel mode</MOC_V9_Btn_ToggleMobile>
+  <MOC_V9_Mob_Activated>Mobile citadel activated (T{0}).</MOC_V9_Mob_Activated>
+  <MOC_V9_Mob_Parked>Mobile citadel anchored (T{0}).</MOC_V9_Mob_Parked>
+  <MOC_V9_ES_SciHeader>46–47. Science (ok: {0}) | relics: {1}</MOC_V9_ES_SciHeader>
+  <MOC_V9_Sci_LeyCondensation>Ley Condensation</MOC_V9_Sci_LeyCondensation>
+  <MOC_V9_Sci_SoulHarmonics>Soul Harmonics</MOC_V9_Sci_SoulHarmonics>
+  <MOC_V9_Sci_PhaseGeometry>Phase Geometry</MOC_V9_Sci_PhaseGeometry>
+  <MOC_V9_Sci_AetherBiology>Aether Biology</MOC_V9_Sci_AetherBiology>
+  <MOC_V9_Sci_Success>{0} made a breakthrough in '{1}'.</MOC_V9_Sci_Success>
+  <MOC_V9_Sci_Fail>{0}: experiment '{1}' fizzled (-12 mana).</MOC_V9_Sci_Fail>
+  <MOC_V9_Btn_FindRelic>Recover relic (14 en.)</MOC_V9_Btn_FindRelic>
+  <MOC_V9_Btn_DecodeRelic>Decode relic (12 en.)</MOC_V9_Btn_DecodeRelic>
+  <MOC_V9_Relic_0>Star Tablet</MOC_V9_Relic_0>
+  <MOC_V9_Relic_1>First-Core Shard</MOC_V9_Relic_1>
+  <MOC_V9_Relic_2>Crystal Orb</MOC_V9_Relic_2>
+  <MOC_V9_Relic_3>Silent Grimoire</MOC_V9_Relic_3>
+  <MOC_V9_Relic_4>Astral Compass</MOC_V9_Relic_4>
+  <MOC_V9_Relic_5>Abyssal Rune Key</MOC_V9_Relic_5>
+  <MOC_V9_Relic_Found>Discovered unknown relic: {0}.</MOC_V9_Relic_Found>
+  <MOC_V9_Relic_Progress>Decoding '{0}': {1}%.</MOC_V9_Relic_Progress>
+  <MOC_V9_Relic_Decoded>Relic '{0}' fully decoded!</MOC_V9_Relic_Decoded>
+  <MOC_V9_ES_SchoolHeader>48. Custom Magic School: {0}</MOC_V9_ES_SchoolHeader>
+  <MOC_V9_ES_NoSchool>not founded</MOC_V9_ES_NoSchool>
+  <MOC_V9_SchFoc_Resonance>Resonance</MOC_V9_SchFoc_Resonance>
+  <MOC_V9_SchFoc_Warding>Warding</MOC_V9_SchFoc_Warding>
+  <MOC_V9_SchFoc_Weaving>Weaving</MOC_V9_SchFoc_Weaving>
+  <MOC_V9_SchFoc_Dominion>Dominion</MOC_V9_SchFoc_Dominion>
+  <MOC_V9_School_Updated>Custom school ({0}) reached Rank {1}.</MOC_V9_School_Updated>
+  <MOC_V9_ES_MegaHeader>49. Magical Megaprojects: {0}/{1}</MOC_V9_ES_MegaHeader>
+  <MOC_V9_Mega_GrandAetherSpire>Grand Aether Spire</MOC_V9_Mega_GrandAetherSpire>
+  <MOC_V9_Mega_WorldLeyRing>World Ley Ring</MOC_V9_Mega_WorldLeyRing>
+  <MOC_V9_Mega_AstralLibrary>Astral Library</MOC_V9_Mega_AstralLibrary>
+  <MOC_V9_Mega_LivingBastion>Living Bastion</MOC_V9_Mega_LivingBastion>
+  <MOC_V9_Mega_HarmonyBeacon>Harmony Beacon</MOC_V9_Mega_HarmonyBeacon>
+  <MOC_V9_Mega_EternalAcademy>Eternal Academy</MOC_V9_Mega_EternalAcademy>
+  <MOC_V9_Mega_SoulMirror>Soul Mirror</MOC_V9_Mega_SoulMirror>
+  <MOC_V9_Mega_StarDock>Star Dock</MOC_V9_Mega_StarDock>
+  <MOC_V9_Mega_VoidSeal>Void Seal</MOC_V9_Mega_VoidSeal>
+  <MOC_V9_Mega_ConcordanceNexus>Concordance Nexus</MOC_V9_Mega_ConcordanceNexus>
+  <MOC_V9_Mega_Step>Megaproject '{0}': {1}%.</MOC_V9_Mega_Step>
+  <MOC_V9_Mega_Done>Megaproject '{0}' completed! (+40 grid cap)</MOC_V9_Mega_Done>
+  <MOC_V9_ES_EndHeader>50. Age of Magic Endings (10)</MOC_V9_ES_EndHeader>
+  <MOC_V9_End_Enlightenment>Enlightenment</MOC_V9_End_Enlightenment>
+  <MOC_V9_End_ArcaneRepublic>Arcane Republic</MOC_V9_End_ArcaneRepublic>
+  <MOC_V9_End_WorldHarmony>World Harmony</MOC_V9_End_WorldHarmony>
+  <MOC_V9_End_StarExodus>Star Exodus</MOC_V9_End_StarExodus>
+  <MOC_V9_End_EternalAcademyEnd>Eternal Academy</MOC_V9_End_EternalAcademyEnd>
+  <MOC_V9_End_CouncilHegemony>Council Hegemony</MOC_V9_End_CouncilHegemony>
+  <MOC_V9_End_SanctuaryVeil>Sanctuary Veil</MOC_V9_End_SanctuaryVeil>
+  <MOC_V9_End_GolemEpoch>Golem Epoch</MOC_V9_End_GolemEpoch>
+  <MOC_V9_End_DreamAscension>Dream Ascension</MOC_V9_End_DreamAscension>
+  <MOC_V9_End_ConcordanceAge>Age of Concordance</MOC_V9_End_ConcordanceAge>
+  <MOC_V9_End_Locked>Requirements for this ending are not met yet.</MOC_V9_End_Locked>
+  <MOC_V9_End_LetterTitle>Finale: {0}</MOC_V9_End_LetterTitle>
+  <MOC_V9_End_LetterBody>Your colony reached '{0}'! Megaprojects: {1}/10, school rank: {2}, expeditions: {3}.</MOC_V9_End_LetterBody>
+  <MOC_V9_ES_DocHeader>Doctrines: {0} + {1} | hybrid: {2}</MOC_V9_ES_DocHeader>
+  <MOC_V9_Doc_None>none</MOC_V9_Doc_None>
+  <MOC_V9_Doc_AcademicOrder>Academic Order</MOC_V9_Doc_AcademicOrder>
+  <MOC_V9_Doc_GuildIndustry>Guild Industry</MOC_V9_Doc_GuildIndustry>
+  <MOC_V9_Doc_ArcanePeace>Arcane Peace</MOC_V9_Doc_ArcanePeace>
+  <MOC_V9_Doc_WarCollege>War College</MOC_V9_Doc_WarCollege>
+  <MOC_V9_Doc_LivingNature>Living Nature</MOC_V9_Doc_LivingNature>
+  <MOC_V9_Doc_ShadowVeil>Shadow Veil</MOC_V9_Doc_ShadowVeil>
+  <MOC_V9_Doc_CivicLaw>Civic Law</MOC_V9_Doc_CivicLaw>
+  <MOC_V9_Doc_DreamCommunion>Dream Communion</MOC_V9_Doc_DreamCommunion>
+  <MOC_V9_Doc_StarExploration>Star Exploration</MOC_V9_Doc_StarExploration>
+  <MOC_V9_Doc_PureAscension>Pure Ascension</MOC_V9_Doc_PureAscension>
+  <MOC_V9_Hyb_None>none</MOC_V9_Hyb_None>
+  <MOC_V9_Hyb_TechnoMagi>Techno-Magi</MOC_V9_Hyb_TechnoMagi>
+  <MOC_V9_Hyb_PhilosopherKings>Philosopher-Kings</MOC_V9_Hyb_PhilosopherKings>
+  <MOC_V9_Hyb_AstralNomads>Astral Nomads</MOC_V9_Hyb_AstralNomads>
+  <MOC_V9_Hyb_DreamWardens>Dream Wardens</MOC_V9_Hyb_DreamWardens>
+  <MOC_V9_Hyb_ShadowLegislators>Shadow Legislators</MOC_V9_Hyb_ShadowLegislators>
+  <MOC_V9_Hyb_SolarConcord>Solar Concord</MOC_V9_Hyb_SolarConcord>
+  <MOC_V9_Doc_HybridActive>Doctrine hybrid activated: {0}!</MOC_V9_Doc_HybridActive>
+  <MOC_V9_ES_ProfHeader>Profession ({0}): {1} (Rank {2})</MOC_V9_ES_ProfHeader>
+  <MOC_V9_Prof_None>none</MOC_V9_Prof_None>
+  <MOC_V9_Prof_CoreSurgeon>Core Surgeon</MOC_V9_Prof_CoreSurgeon>
+  <MOC_V9_Prof_SpellWeaver>Spell Weaver</MOC_V9_Prof_SpellWeaver>
+  <MOC_V9_Prof_RuneScribe>Rune Scribe</MOC_V9_Prof_RuneScribe>
+  <MOC_V9_Prof_GolemEngineer>Golem Engineer</MOC_V9_Prof_GolemEngineer>
+  <MOC_V9_Prof_LeyTechnician>Ley Technician</MOC_V9_Prof_LeyTechnician>
+  <MOC_V9_Prof_ArtifactKeeper>Artifact Keeper</MOC_V9_Prof_ArtifactKeeper>
+  <MOC_V9_Prof_AcademyMentor>Academy Mentor</MOC_V9_Prof_AcademyMentor>
+  <MOC_V9_Prof_DuelChampion>Duel Champion</MOC_V9_Prof_DuelChampion>
+  <MOC_V9_Prof_DomainArchitect>Domain Architect</MOC_V9_Prof_DomainArchitect>
+  <MOC_V9_Prof_SpellInterceptor>Spell Interceptor</MOC_V9_Prof_SpellInterceptor>
+  <MOC_V9_Prof_Inquisitor>Inquisitor</MOC_V9_Prof_Inquisitor>
+  <MOC_V9_Prof_CouncilEnvoy>Council Envoy</MOC_V9_Prof_CouncilEnvoy>
+  <MOC_V9_Prof_BeastTamer>Beast Tamer</MOC_V9_Prof_BeastTamer>
+  <MOC_V9_Prof_DreamGuide>Dream Guide</MOC_V9_Prof_DreamGuide>
+  <MOC_V9_Prof_FamiliarBinder>Familiar Binder</MOC_V9_Prof_FamiliarBinder>
+  <MOC_V9_Prof_PocketCurator>Pocket Curator</MOC_V9_Prof_PocketCurator>
+  <MOC_V9_Prof_PortalNavigator>Portal Navigator</MOC_V9_Prof_PortalNavigator>
+  <MOC_V9_Prof_RelicDecoder>Relic Decoder</MOC_V9_Prof_RelicDecoder>
+  <MOC_V9_Prof_AlchemicalTrader>Alchemical Trader</MOC_V9_Prof_AlchemicalTrader>
+  <MOC_V9_Prof_CodexMaster>Codex Master</MOC_V9_Prof_CodexMaster>
+  <MOC_V9_Prof_Assigned>{0} assigned profession: {1}.</MOC_V9_Prof_Assigned>
 </LanguageData>

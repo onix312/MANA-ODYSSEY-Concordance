@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mechanic 38: Shared dreams aura -->
+  <HediffDef>
+    <defName>MOC_V9_DreamHarmony</defName>
+    <label>shared dream harmony</label>
+    <description>Lingering lucidity from sleeping within a collective dream weave alongside fellow mages.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.62, 0.72, 0.98)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MentalBreakThreshold>-0.05</MentalBreakThreshold>
+          <GlobalLearningFactor>0.12</GlobalLearningFactor>
+          <MO_ManaRegen>0.14</MO_ManaRegen>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanic 39: Persistent familiar bond (3 ranks) -->
+  <HediffDef>
+    <defName>MOC_V9_FamiliarBond</defName>
+    <label>familiar resonance</label>
+    <description>A permanent psychic tether linking a mage to their arcane familiar, boosting speed, reserve, and summoning power.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.48, 0.92, 0.72)</defaultLabelColor>
+    <stages>
+      <li>
+        <minSeverity>0.01</minSeverity>
+        <label>fledgling</label>
+        <statOffsets>
+          <MoveSpeed>0.12</MoveSpeed>
+          <MO_ManaReserve>15</MO_ManaReserve>
+          <MO_SummonPower>0.08</MO_SummonPower>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.45</minSeverity>
+        <label>bound</label>
+        <statOffsets>
+          <MoveSpeed>0.26</MoveSpeed>
+          <MO_ManaReserve>30</MO_ManaReserve>
+          <MO_ManaRegen>0.12</MO_ManaRegen>
+          <MO_SummonPower>0.18</MO_SummonPower>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.80</minSeverity>
+        <label>soulbound</label>
+        <statOffsets>
+          <MoveSpeed>0.42</MoveSpeed>
+          <MO_ManaReserve>55</MO_ManaReserve>
+          <MO_ManaRegen>0.24</MO_ManaRegen>
+          <MO_SummonPower>0.32</MO_SummonPower>
+          <MO_SpellPotency>0.08</MO_SpellPotency>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanics 42 & 43: Living buildings & consecrated rooms -->
+  <HediffDef>
+    <defName>MOC_V9_LivingSanctum</defName>
+    <label>living sanctum grace</label>
+    <description>Sustained within awakened colony architecture and consecrated arcane rooms.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.55, 0.96, 0.68)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <ImmunityGainSpeed>0.10</ImmunityGainSpeed>
+          <MO_ManaRegen>0.12</MO_ManaRegen>
+          <ResearchSpeed>0.06</ResearchSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Mechanics 44 & 45: Arcane transport & mobile citadel aura -->
+  <HediffDef>
+    <defName>MOC_V9_ArcaneTransit</defName>
+    <label>leyline transit veil</label>
+    <description>Buoyant magical wind wrapped around travelers and mobile colony operations.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <defaultLabelColor>(0.45, 0.85, 0.98)</defaultLabelColor>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.55</MoveSpeed>
+          <CarryingCapacity>30</CarryingCapacity>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

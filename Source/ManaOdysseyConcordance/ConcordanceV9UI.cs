@@ -50,7 +50,7 @@ namespace ManaOdysseyConcordance
                 OpenPresetFloatMenu(cfg);
             }
 
-            // Navigation tabs — clean 2x5 grid so long RU labels never clip on 1366x768
+            // Navigation tabs — clean 2x6 grid so long RU labels never clip on 1366x768
             string[] tabLabels =
             {
                 "MOC_V9_Tab_Anatomy".Translate(),
@@ -61,11 +61,13 @@ namespace ManaOdysseyConcordance
                 "MOC_V9_Tab_Combat".Translate(),
                 "MOC_V9_Tab_Industry".Translate(),
                 "MOC_V9_Tab_WorldPolitics".Translate(),
+                "MOC_V9_Tab_LifeSpaces".Translate(),
+                "MOC_V9_Tab_EndgameSociety".Translate(),
                 "MOC_V9_Tab_DLC".Translate(),
                 "MOC_V9_Tab_System".Translate()
             };
 
-            const int cols = 5;
+            const int cols = 6;
             float tabW = (inRect.width - 8f) / cols;
             for (int i = 0; i < tabLabels.Length; i++)
             {
@@ -84,7 +86,7 @@ namespace ManaOdysseyConcordance
             Rect body = new Rect(inRect.x, inRect.y + 108f, inRect.width, inRect.height - 112f);
             Widgets.DrawLineHorizontal(body.x, body.y - 4f, body.width);
 
-            if (activeTab <= 2 || activeTab == 4 || activeTab == 5 || activeTab == 6 || activeTab == 7)
+            if (activeTab <= 2 || activeTab == 4 || activeTab == 5 || activeTab == 6 || activeTab == 7 || activeTab == 8 || activeTab == 9)
             {
                 DrawPawnSplitLayout(body, gc, cfg, false);
             }
@@ -92,7 +94,7 @@ namespace ManaOdysseyConcordance
             {
                 DrawPawnSplitLayout(body, gc, cfg, true);
             }
-            else if (activeTab == 8)
+            else if (activeTab == 10)
             {
                 DrawDlcTab(body);
             }
@@ -168,7 +170,9 @@ namespace ManaOdysseyConcordance
             else if (activeTab == 4) DrawMagicCraftPanel(rightRect, selected, gc, cfg);
             else if (activeTab == 5) DrawCombatPanel(rightRect, selected, filtered, gc, cfg);
             else if (activeTab == 6) DrawIndustryPanel(rightRect, selected, gc);
-            else DrawWorldPoliticsPanel(rightRect, selected, gc);
+            else if (activeTab == 7) DrawWorldPoliticsPanel(rightRect, selected, gc);
+            else if (activeTab == 8) DrawLifeSpacesPanel(rightRect, selected, gc);
+            else DrawEndgameSocietyPanel(rightRect, selected, gc);
         }
 
         private void DrawAnatomyPanel(Rect rect, Pawn pawn, GameComponent_ConcordanceV9 gc, ConcordanceV9Settings cfg)
@@ -1039,6 +1043,279 @@ namespace ManaOdysseyConcordance
             Widgets.EndScrollView();
         }
 
+        private void DrawLifeSpacesPanel(Rect rect, Pawn pawn, GameComponent_ConcordanceV9 gc)
+        {
+            ConcordanceV9Spaces.EnsurePockets(gc);
+            Rect view = new Rect(0f, 0f, rect.width - 20f, 1020f);
+            Widgets.BeginScrollView(rect, ref rightScroll, view);
+            float y = 4f;
+            float cw = (view.width - 12f) * 0.5f;
+            float b3 = (view.width - 12f) / 3f;
+
+            // 36. Magical Personality
+            var pers = ConcordanceV9Life.GetOrCreatePersonality(gc, pawn);
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f),
+                "MOC_V9_LS_PersHeader".Translate(pawn.LabelShortCap, ("MOC_V9_Pers_" + (pers?.archetype ?? MagicPersonalityKind.Contemplator)).Translate(), pers?.Level ?? 1));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            if (Widgets.ButtonText(new Rect(0f, y, 260f, 28f), "MOC_V9_Btn_CyclePers".Translate()))
+                ConcordanceV9Life.CyclePersonality(gc, pawn);
+            y += 38f;
+
+            // 38. Shared Dreams
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f),
+                "MOC_V9_LS_DreamHeader".Translate(gc.sharedDreamsTotal, ("MOC_V9_Dream_" + gc.lastSharedDream).Translate()));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 0; i < 6; i++)
+            {
+                SharedDreamKind dk = (SharedDreamKind)i;
+                Rect br = new Rect((i % 2) * (cw + 12f), y + (i / 2) * 32f, cw, 28f);
+                if (Widgets.ButtonText(br, ("MOC_V9_Dream_" + dk).Translate()))
+                    ConcordanceV9Life.TryWeaveSharedDream(pawn, dk);
+            }
+            y += 104f;
+
+            // 39. Persistent Familiars
+            var fam = ConcordanceV9Life.GetFamiliar(gc, pawn);
+            Text.Font = GameFont.Medium;
+            string famInfo = fam != null
+                ? $"{fam.nickKey.Translate()} R{fam.Rank} ({fam.bondXp})"
+                : "MOC_V9_LS_NoFam".Translate().ToString();
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_LS_FamHeader".Translate(famInfo));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 0; i < 6; i++)
+            {
+                FamiliarFormKind fk = (FamiliarFormKind)i;
+                Rect br = new Rect((i % 3) * (b3 + 6f), y + (i / 3) * 32f, b3, 28f);
+                if (Widgets.ButtonText(br, ("MOC_V9_Fam_" + fk).Translate()))
+                    ConcordanceV9Life.TryBindFamiliar(pawn, fk);
+            }
+            y += 66f;
+            if (fam != null && Widgets.ButtonText(new Rect(0f, y, 240f, 28f), "MOC_V9_Btn_FeedFam".Translate()))
+                ConcordanceV9Life.TryFeedFamiliar(pawn);
+            y += 38f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 41. Pocket Dimensions
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_LS_PocketHeader".Translate());
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 0; i < gc.pocketDimensions.Count; i++)
+            {
+                var pd = gc.pocketDimensions[i];
+                Rect row = new Rect(0f, y, view.width, 32f);
+                Widgets.Label(new Rect(4f, y + 6f, view.width - 330f, 22f),
+                    "MOC_V9_LS_PocketRow".Translate(("MOC_V9_Pkt_" + pd.kind).Translate(), pd.tier, pd.stability.ToString("0"), pd.storedSilver));
+                if (Widgets.ButtonText(new Rect(row.xMax - 320f, y + 2f, 102f, 26f), "MOC_V9_Btn_Stab".Translate()))
+                    ConcordanceV9Spaces.TryStabilizePocket(i);
+                if (Widgets.ButtonText(new Rect(row.xMax - 212f, y + 2f, 102f, 26f), "MOC_V9_Btn_Dep50".Translate()))
+                    ConcordanceV9Spaces.TryDepositSilverToPocket(pawn, i, 50);
+                if (Widgets.ButtonText(new Rect(row.xMax - 104f, y + 2f, 102f, 26f), "MOC_V9_Btn_Wit50".Translate()))
+                    ConcordanceV9Spaces.TryWithdrawSilverFromPocket(pawn, i, 50);
+                y += 36f;
+            }
+            y += 8f;
+
+            // 42. Living Buildings
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f),
+                "MOC_V9_LS_LivingHeader".Translate(gc.livingBuildingLevel, gc.livingBuildingResonance.ToString("0")));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            if (Widgets.ButtonText(new Rect(0f, y, 280f, 28f), "MOC_V9_Btn_AwakenLiving".Translate()))
+                ConcordanceV9Spaces.TryAwakenLivingBuilding(pawn);
+            y += 38f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 43. 10 Specialized Rooms
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f),
+                "MOC_V9_LS_RoomsHeader".Translate(ConcordanceV9Spaces.CountConsecratedRooms(gc), ConcordanceV9Spaces.RoomCount));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 0; i < ConcordanceV9Spaces.RoomCount; i++)
+            {
+                SpecializedRoomKind rk = (SpecializedRoomKind)i;
+                bool on = ConcordanceV9Spaces.IsRoomConsecrated(gc, rk);
+                Rect br = new Rect((i % 2) * (cw + 12f), y + (i / 2) * 30f, cw, 26f);
+                GUI.color = on ? new Color(0.55f, 0.95f, 0.65f) : Color.white;
+                if (Widgets.ButtonText(br, $"{("MOC_V9_Room_" + rk).Translate()}: {(on ? "MOC_V9_Yes".Translate() : "MOC_V9_No".Translate())}"))
+                    ConcordanceV9Spaces.TryConsecrateRoom(pawn, rk);
+                GUI.color = Color.white;
+            }
+            y += 160f;
+
+            // 44. Arcane Transport & 45. Mobile Colony
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_LS_TransHeader".Translate(gc.arcaneTransitsTotal));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 0; i < 4; i++)
+            {
+                ArcaneTransportKind tk = (ArcaneTransportKind)i;
+                Rect br = new Rect((i % 2) * (cw + 12f), y + (i / 2) * 30f, cw, 26f);
+                if (Widgets.ButtonText(br, ("MOC_V9_Trans_" + tk).Translate()))
+                    ConcordanceV9Spaces.TryArcaneTransport(pawn, tk);
+            }
+            y += 68f;
+
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f),
+                "MOC_V9_LS_MobHeader".Translate(
+                    gc.mobileCitadelActive ? "MOC_V9_Active".Translate() : "MOC_V9_No".Translate(),
+                    gc.mobileCitadelTier,
+                    gc.mobileCitadelCharge.ToString("0")));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            if (Widgets.ButtonText(new Rect(0f, y, 280f, 28f), "MOC_V9_Btn_ToggleMobile".Translate()))
+                ConcordanceV9Spaces.TryToggleMobileCitadel(pawn);
+
+            Widgets.EndScrollView();
+        }
+
+        private void DrawEndgameSocietyPanel(Rect rect, Pawn pawn, GameComponent_ConcordanceV9 gc)
+        {
+            ConcordanceV9Endgame.EnsureArrays(gc);
+            Rect view = new Rect(0f, 0f, rect.width - 20f, 1280f);
+            Widgets.BeginScrollView(rect, ref rightScroll, view);
+            float y = 4f;
+            float cw = (view.width - 12f) * 0.5f;
+            float b3 = (view.width - 12f) / 3f;
+
+            // 46. Experimental Science & 47. Unknown Relics
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f),
+                "MOC_V9_ES_SciHeader".Translate(gc.experimentsSucceeded, gc.decodedRelicsTotal));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 0; i < 4; i++)
+            {
+                ScienceTrackKind sk = (ScienceTrackKind)i;
+                Rect br = new Rect((i % 2) * (cw + 12f), y + (i / 2) * 30f, cw, 26f);
+                if (Widgets.ButtonText(br, ("MOC_V9_Sci_" + sk).Translate()))
+                    ConcordanceV9Endgame.TryRunExperiment(pawn, sk);
+            }
+            y += 68f;
+            if (Widgets.ButtonText(new Rect(0f, y, cw, 28f), "MOC_V9_Btn_FindRelic".Translate()))
+                ConcordanceV9Endgame.TryRecoverUnknownRelic(pawn);
+            if (Widgets.ButtonText(new Rect(cw + 12f, y, cw, 28f), "MOC_V9_Btn_DecodeRelic".Translate()))
+                ConcordanceV9Endgame.TryDecodeRelic(pawn);
+            y += 38f;
+
+            // 48. Custom Magic School
+            Text.Font = GameFont.Medium;
+            string schInfo = gc.customSchoolFounded
+                ? $"{("MOC_V9_SchFoc_" + gc.customSchoolFocus).Translate()} R{gc.customSchoolRank}"
+                : "MOC_V9_ES_NoSchool".Translate().ToString();
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_ES_SchoolHeader".Translate(schInfo));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 0; i < 4; i++)
+            {
+                CustomSchoolFocus cf = (CustomSchoolFocus)i;
+                Rect br = new Rect((i % 2) * (cw + 12f), y + (i / 2) * 30f, cw, 26f);
+                if (Widgets.ButtonText(br, ("MOC_V9_SchFoc_" + cf).Translate()))
+                    ConcordanceV9Endgame.TryFoundOrUpgradeSchool(pawn, cf);
+            }
+            y += 68f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // 49. 10 Megaprojects
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f),
+                "MOC_V9_ES_MegaHeader".Translate(ConcordanceV9Endgame.CountCompletedMegaprojects(gc), ConcordanceV9Endgame.MegaprojectCount));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 0; i < ConcordanceV9Endgame.MegaprojectCount; i++)
+            {
+                MegaprojectKind mk = (MegaprojectKind)i;
+                int pct = gc.megaprojectProgress[i];
+                Rect br = new Rect((i % 2) * (cw + 12f), y + (i / 2) * 30f, cw, 26f);
+                GUI.color = pct >= 100 ? new Color(0.55f, 0.95f, 0.65f) : Color.white;
+                if (Widgets.ButtonText(br, $"{("MOC_V9_Mega_" + mk).Translate()} ({pct}%)"))
+                    ConcordanceV9Endgame.TryAdvanceMegaproject(pawn, mk);
+                GUI.color = Color.white;
+            }
+            y += 160f;
+
+            // 50. 10 Campaign Endings
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f), "MOC_V9_ES_EndHeader".Translate());
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 0; i < ConcordanceV9Endgame.EndingCount; i++)
+            {
+                CampaignEndingKind ek = (CampaignEndingKind)i;
+                bool open = ConcordanceV9Endgame.IsEndingUnlocked(gc, ek);
+                Rect br = new Rect((i % 2) * (cw + 12f), y + (i / 2) * 30f, cw, 26f);
+                GUI.color = open ? new Color(0.95f, 0.85f, 0.45f) : new Color(0.65f, 0.65f, 0.65f);
+                if (Widgets.ButtonText(br, $"{(open ? "★ " : "")}{("MOC_V9_End_" + ek).Translate()}"))
+                    ConcordanceV9Endgame.TryProclaimEnding(ek);
+                GUI.color = Color.white;
+            }
+            y += 160f;
+            Widgets.DrawLineHorizontal(0f, y, view.width);
+            y += 10f;
+
+            // Stage 12: 10 Colony Doctrines & 6 Hybrids
+            DoctrineHybridKind hyb = ConcordanceV9Society.ComputeHybrid(gc.primaryDoctrine, gc.secondaryDoctrine);
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f),
+                "MOC_V9_ES_DocHeader".Translate(
+                    ("MOC_V9_Doc_" + gc.primaryDoctrine).Translate(),
+                    ("MOC_V9_Doc_" + gc.secondaryDoctrine).Translate(),
+                    ("MOC_V9_Hyb_" + hyb).Translate()));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 1; i <= 10; i++)
+            {
+                ColonyDoctrineKind dk = (ColonyDoctrineKind)i;
+                Rect br = new Rect(((i - 1) % 2) * (cw + 12f), y + ((i - 1) / 2) * 30f, cw, 26f);
+                bool active = gc.primaryDoctrine == dk || gc.secondaryDoctrine == dk;
+                GUI.color = active ? new Color(0.95f, 0.85f, 0.45f) : Color.white;
+                if (Widgets.ButtonText(br, ("MOC_V9_Doc_" + dk).Translate()))
+                {
+                    if (gc.primaryDoctrine == ColonyDoctrineKind.None || gc.primaryDoctrine == dk)
+                        ConcordanceV9Society.SetDoctrine(gc, dk, gc.secondaryDoctrine);
+                    else
+                        ConcordanceV9Society.SetDoctrine(gc, gc.primaryDoctrine, dk);
+                }
+                GUI.color = Color.white;
+            }
+            y += 160f;
+
+            // Stage 12: 20 Active Mage Professions
+            var curProf = ConcordanceV9Society.GetProfession(gc, pawn);
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, y, view.width, 26f),
+                "MOC_V9_ES_ProfHeader".Translate(
+                    pawn.LabelShortCap,
+                    ("MOC_V9_Prof_" + (curProf?.profession ?? MageProfessionKind.None)).Translate(),
+                    curProf?.Rank ?? 0));
+            Text.Font = GameFont.Small;
+            y += 28f;
+            for (int i = 1; i <= 20; i++)
+            {
+                MageProfessionKind pk = (MageProfessionKind)i;
+                Rect br = new Rect(((i - 1) % 3) * (b3 + 6f), y + ((i - 1) / 3) * 28f, b3, 24f);
+                bool isCur = curProf != null && curProf.profession == pk;
+                GUI.color = isCur ? new Color(0.50f, 0.90f, 0.98f) : Color.white;
+                if (Widgets.ButtonText(br, ("MOC_V9_Prof_" + pk).Translate()))
+                    ConcordanceV9Society.AssignProfession(gc, pawn, pk);
+                GUI.color = Color.white;
+            }
+
+            Widgets.EndScrollView();
+        }
+
         private void DrawDlcTab(Rect rect)
         {
             Rect view = new Rect(0f, 0f, rect.width - 20f, 600f);
@@ -1092,7 +1369,7 @@ namespace ManaOdysseyConcordance
             Listing_Standard ls = new Listing_Standard();
             ls.Begin(view);
 
-            ls.Label("MOC_V9_Sys_Version".Translate(gc.saveSchemaVersion, "9.0.0-alpha.7"));
+            ls.Label("MOC_V9_Sys_Version".Translate(gc.saveSchemaVersion, "9.0.0-alpha.11"));
             ls.Label("MOC_V9_Sys_Modules".Translate(cfg.CountEnabled(), ConcordanceV9Settings.Catalog.Length, cfg.CountImplementedActive()));
             ls.Label("MOC_V9_Sys_Migration".Translate(string.IsNullOrEmpty(gc.lastMigrationNote) ? "-" : gc.lastMigrationNote));
             ls.GapLine(8f);
